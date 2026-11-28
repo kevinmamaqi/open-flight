@@ -1,4 +1,4 @@
-import { originCountryName } from './heritage.js?v=7988ca7cb2ce'
+import { originCountryName } from './heritage.js?v=4dcc79f5b055'
 
 const local = (en, ru, es) => ({ en, ru, es })
 
@@ -123,9 +123,9 @@ export const planeCatalog = [
       'Sigue el contorno triangular del ala del Tu-144 en el dibujo de tres vistas de la NASA. Este avión de papel es el dardo tradicional, de autor desconocido; Open Flight le añadió puntas de 4 mm. Un segundo doblez diagonal largo por lado estrecha el triángulo. El ala del avión real tiene un contorno más complejo.',
     ),
     experiment: local(
-      'Fold one Delta Comet. Throw it five times with flat back edges, then bend up the back 15 mm of each wing, next to the body, by 2 mm. Throw five more times with the same firm push. Predict first: which flies flatter and further? Mark where each flight first touches the floor.',
-      'Сложите одну «Дельта-комету». Бросьте её пять раз с ровными задними кромками, затем отогните вверх на 2 мм задние 15 мм каждого крыла у корпуса. Бросьте ещё пять раз так же сильно. Сначала предскажите: в каком случае полёт ровнее и дальше? Отмечайте точку первого касания пола.',
-      'Pliega un Cometa delta. Lánzalo cinco veces con los bordes traseros planos y después dobla 2 mm hacia arriba los últimos 15 mm de cada ala, junto al cuerpo. Lánzalo cinco veces más con el mismo empujón firme. Predice primero: ¿cuándo vuela más recto y más lejos? Marca dónde toca el suelo cada vuelo por primera vez.',
+      'Fold one Delta Comet. Compare flat back edges with a 2 mm upward bend along 15 mm of each back edge next to the body. Predict what will change. Alternate between settings until you have five flights each. Use the same gentle, level push and mark each first touch.',
+      'Сложите одну «Дельта-комету». Сравните ровные задние кромки с кромками, отогнутыми вверх на 2 мм на участках по 15 мм у корпуса. Сначала предположите, что изменится. Чередуйте варианты до пяти запусков каждого. Толкайте модель одинаково плавно и горизонтально. Отмечайте первое касание пола.',
+      'Pliega un Cometa delta. Compara los bordes traseros planos con un doblez de 2 mm hacia arriba en un tramo de 15 mm de cada borde, junto al cuerpo. Predice qué cambiará. Alterna los ajustes hasta hacer cinco vuelos con cada uno. Usa el mismo empujón suave y horizontal y marca cada primer contacto.',
     ),
     reference: {
       label: 'NASA • Tu-144 flight research, Fig. 1',
@@ -487,7 +487,7 @@ export const sheetSizes = { A4: [210, 297], US_LETTER: [215.9, 279.4] }
 export const liveries = ['heritage', 'festival', 'pencil', 'airshow']
 // Revision 1 always folds the whole sheet. Revision 2 adds the sheet edge choice: 'cut' prints a
 // thick border trimMm inside the paper and folds the cut-out sheet; 'whole' folds the full paper.
-export { trimMm, sheetEdges } from '../print-faces.js?v=7988ca7cb2ce'
+export { trimMm, sheetEdges } from '../print-faces.js?v=4dcc79f5b055'
 export const revision = '2'
 export const revisions = ['1', '2']
 export function planeColors(model, livery) {

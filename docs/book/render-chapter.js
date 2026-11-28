@@ -1,22 +1,22 @@
-import { photoCredit, photoFor, photoPath } from './photos.js?v=7988ca7cb2ce'
+import { photoCredit, photoFor, photoPath } from './photos.js?v=4dcc79f5b055'
 // Web rendering of a book chapter: chapterBody(chapterId, lang, base) returns an HTML
 // fragment (no <head>, no site header) for /how-it-flies/, /contests/ and /experiments/.
 // The book pipeline (packages/one-sheet) reuses inline(), chip(), boxes and tables from here,
 // so the web edition and the book set the same words. Styles: apps/editor/chapter.css.
-import { chapterById } from './catalog.js?v=7988ca7cb2ce'
-import howItFlies from './chapters/how-it-flies.js?v=7988ca7cb2ce'
-import contests, { records } from './chapters/contests.js?v=7988ca7cb2ce'
-import experiments from './chapters/experiments.js?v=7988ca7cb2ce'
-import nature from './chapters/nature.js?v=7988ca7cb2ce'
-import * as figuresNature from './figures/chapter-nature.js?v=7988ca7cb2ce'
-import history from './chapters/history.js?v=7988ca7cb2ce'
-import * as figuresHistory from './figures/chapter-history.js?v=7988ca7cb2ce'
-import space from './chapters/space.js?v=7988ca7cb2ce'
-import * as figuresSpace from './figures/chapter-space.js?v=7988ca7cb2ce'
-import games from './chapters/games.js?v=7988ca7cb2ce'
-import * as figuresHow from './figures/chapter-how-it-flies.js?v=7988ca7cb2ce'
-import * as figuresContests from './figures/chapter-contests.js?v=7988ca7cb2ce'
-import * as figuresExperiments from './figures/chapter-experiments.js?v=7988ca7cb2ce'
+import { chapterById } from './catalog.js?v=4dcc79f5b055'
+import howItFlies from './chapters/how-it-flies.js?v=4dcc79f5b055'
+import contests, { records } from './chapters/contests.js?v=4dcc79f5b055'
+import experiments from './chapters/experiments.js?v=4dcc79f5b055'
+import nature from './chapters/nature.js?v=4dcc79f5b055'
+import * as figuresNature from './figures/chapter-nature.js?v=4dcc79f5b055'
+import history from './chapters/history.js?v=4dcc79f5b055'
+import * as figuresHistory from './figures/chapter-history.js?v=4dcc79f5b055'
+import space from './chapters/space.js?v=4dcc79f5b055'
+import * as figuresSpace from './figures/chapter-space.js?v=4dcc79f5b055'
+import games from './chapters/games.js?v=4dcc79f5b055'
+import * as figuresHow from './figures/chapter-how-it-flies.js?v=4dcc79f5b055'
+import * as figuresContests from './figures/chapter-contests.js?v=4dcc79f5b055'
+import * as figuresExperiments from './figures/chapter-experiments.js?v=4dcc79f5b055'
 
 const w = (en, es, ru) => ({ en, es, ru })
 export const chapterModules = { 'how-it-flies': howItFlies, nature, history, space, games, contests, experiments }

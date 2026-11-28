@@ -1,9 +1,9 @@
-import { foldArtwork, showFoldStep } from './fold-lesson.js?v=7988ca7cb2ce'
-import { makePlane, planeCatalog, planeSource, sheetSizes, liveries, sheetEdges, revision } from './assets/planes/core.js?v=7988ca7cb2ce'
-import { planeSvg, planeSpecimen, esc, stripes } from './assets/planes/drawing.js?v=7988ca7cb2ce'
-import { foldSvg, planeGuide } from './assets/planes/guide.js?v=7988ca7cb2ce'
-import { planeBrowserPdf } from './assets/planes/print.js?v=7988ca7cb2ce'
-import { appearanceChoices } from './model-appearance.js?v=7988ca7cb2ce'
+import { foldArtwork, showFoldStep } from './fold-lesson.js?v=4dcc79f5b055'
+import { makePlane, planeCatalog, planeSource, sheetSizes, liveries, sheetEdges, revision } from './assets/planes/core.js?v=4dcc79f5b055'
+import { planeSvg, planeSpecimen, esc, stripes } from './assets/planes/drawing.js?v=4dcc79f5b055'
+import { foldSvg, planeGuide } from './assets/planes/guide.js?v=4dcc79f5b055'
+import { planeBrowserPdf } from './assets/planes/print.js?v=4dcc79f5b055'
+import { appearanceChoices } from './model-appearance.js?v=4dcc79f5b055'
 
 const words = {
   fieldTitle: ['From aircraft to paper', 'От самолёта к бумаге', 'Del avión real al papel'],
@@ -186,10 +186,10 @@ function copyFor(plan) {
       el.textContent = tr(el.dataset.copy)
     })
 }
-import { flightPhysics,physicsTitle } from './atlas-physics.js?v=7988ca7cb2ce'
-import { currentLocale, languageSwitch, localizedLinks } from './atlas-nav.js?v=7988ca7cb2ce'
-import { studioOrigins, bookColorAction } from './studio-origins.js?v=7988ca7cb2ce'
-import { bookFromStudio } from './model-studio.js?v=7988ca7cb2ce'
+import { flightPhysics,physicsTitle } from './atlas-physics.js?v=4dcc79f5b055'
+import { currentLocale, languageSwitch, localizedLinks } from './atlas-nav.js?v=4dcc79f5b055'
+import { studioOrigins, bookColorAction } from './studio-origins.js?v=4dcc79f5b055'
+import { bookFromStudio } from './model-studio.js?v=4dcc79f5b055'
 const $ = (id) => document.getElementById(id)
 const updateAtlas = studioOrigins($('origin-atlas'))
 const params = new URLSearchParams(location.search)
@@ -457,7 +457,7 @@ function renderStep() {
 }
 async function updateViewer() {
   try {
-    loadingViewer ??= import('./flight-viewer.js?v=7988ca7cb2ce')
+    loadingViewer ??= import('./flight-viewer.js?v=4dcc79f5b055')
       .then(({ mountFlightViewer }) => mountFlightViewer($('three')))
       .catch((error) => {
         loadingViewer = undefined

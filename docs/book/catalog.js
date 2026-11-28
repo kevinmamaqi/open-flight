@@ -156,7 +156,7 @@ export const plates = [
   {
     id: 'A4', model: 'tupolev-tu144', chapter: 'airplanes', evidence: evidence.traditional, category: 'distance',
     lineage: w('The classic paper dart, after the Tupolev Tu-144', 'El clásico dardo de papel, inspirado en el Tupolev Tu-144', 'Классический бумажный дротик по мотивам Ту-144'),
-    kind: w('Dart · firm throw', 'Dardo · lanzamiento fuerte', 'Дротик · сильный бросок'),
+    kind: w('Dart · gentle, level launch', 'Dardo · lanzamiento suave y horizontal', 'Дротик · плавный горизонтальный запуск'),
   },
   // Open Flight versions of record and championship planes. The original and its designer are
   // credited on every surface; see docs/research/unusual-flyer-sources.md.

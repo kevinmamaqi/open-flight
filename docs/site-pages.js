@@ -1,10 +1,10 @@
-import { book, chapterById, chapterLabel, chapters, plateFor, plates } from './book/catalog.js?v=7988ca7cb2ce'
-import { fieldModel } from './atlas-guide.js?v=7988ca7cb2ce'
-import { specimenPath } from './model-appearance.js?v=7988ca7cb2ce'
-import { workshopHome } from './assets/workshop-address.js?v=7988ca7cb2ce'
-import { plateMarkup } from './plate.js?v=7988ca7cb2ce'
-import { chapterBody as writtenChapter } from './book/render-chapter.js?v=7988ca7cb2ce'
-import { breadcrumbs, escapeHtml as e, navHref, pageLabel, publicPath, siteFooter, siteHeader, siteLabels, siteLocales } from './site-navigation.js?v=7988ca7cb2ce'
+import { book, chapterById, chapterLabel, chapters, plateFor, plates } from './book/catalog.js?v=4dcc79f5b055'
+import { fieldModel } from './atlas-guide.js?v=4dcc79f5b055'
+import { specimenPath } from './model-appearance.js?v=4dcc79f5b055'
+import { workshopHome } from './assets/workshop-address.js?v=4dcc79f5b055'
+import { plateMarkup } from './plate.js?v=4dcc79f5b055'
+import { chapterBody as writtenChapter } from './book/render-chapter.js?v=4dcc79f5b055'
+import { breadcrumbs, escapeHtml as e, navHref, pageLabel, publicPath, siteFooter, siteHeader, siteLabels, siteLocales } from './site-navigation.js?v=4dcc79f5b055'
 
 const w = (en, es, ru) => ({ en, es, ru })
 const copy = {

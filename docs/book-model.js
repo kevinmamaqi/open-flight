@@ -1,8 +1,8 @@
-import { objects } from './assets/objects/activities.js?v=7988ca7cb2ce'
-import { appearanceChoices, appearanceArtPath, appearanceArtStyles } from './model-appearance.js?v=7988ca7cb2ce'
-import { paperSizes, sheetCatalog, sheetIdFor, sheetLocales } from './family-sheets.js?v=7988ca7cb2ce'
-import { sheetEdges } from './assets/print-faces.js?v=7988ca7cb2ce'
-import { workshopHome } from './assets/workshop-address.js?v=7988ca7cb2ce'
+import { objects } from './assets/objects/activities.js?v=4dcc79f5b055'
+import { appearanceChoices, appearanceArtPath, appearanceArtStyles } from './model-appearance.js?v=4dcc79f5b055'
+import { paperSizes, sheetCatalog, sheetIdFor, sheetLocales } from './family-sheets.js?v=4dcc79f5b055'
+import { sheetEdges } from './assets/print-faces.js?v=4dcc79f5b055'
+import { workshopHome } from './assets/workshop-address.js?v=4dcc79f5b055'
 
 export const monarchTrialSheets = Object.freeze(['monarch-k1', 'monarch-k2'])
 

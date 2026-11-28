@@ -1,4 +1,4 @@
-import { appendix, chapterLabel, chapters } from './book/catalog.js?v=7988ca7cb2ce'
+import { appendix, chapterLabel, chapters } from './book/catalog.js?v=4dcc79f5b055'
 
 export const siteLocales = ['en', 'es', 'ru']
 const words = (en, es, ru) => ({ en, es, ru })

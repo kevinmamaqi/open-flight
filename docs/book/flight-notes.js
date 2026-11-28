@@ -139,15 +139,15 @@ export const flightNotes = {
   },
   'tupolev-tu144': {
     launch: w(
-      'Pinch the body under the wings, near the balance point. Throw firmly and straight, with the nose a little above level. Use a long room or a calm day outdoors, and throw away from faces: the nose is pointed.',
-      'Sujeta el cuerpo por debajo de las alas, cerca del punto de equilibrio. Lánzalo fuerte y recto, con el morro un poco por encima de la horizontal. Usa una sala larga o un día sin viento al aire libre, y nunca lo lances hacia la cara de nadie: la punta es afilada.',
-      'Возьмите корпус снизу, под крыльями, ближе к точке равновесия. Бросайте сильно и прямо, нос чуть выше горизонта. Нужна длинная комната или безветренный день на улице. Не бросайте в сторону лиц: нос острый.',
+      'Hold the body under the wings at shoulder height, with the nose level. Give it a gentle, straight push into a clear flight lane. Aim away from people.',
+      'Sujeta el cuerpo por debajo de las alas a la altura del hombro, con el morro horizontal. Dale un empujón suave y recto hacia un pasillo de vuelo despejado. Apunta lejos de las personas.',
+      'Держите корпус под крыльями на уровне плеча, нос горизонтально. Плавно толкните модель прямо вперёд. Выберите свободную полосу полёта и направляйте модель в сторону от людей.',
     ),
     trim: [
       row(w('Dives', 'Cae en picado', 'Пикирует'),
-        w('Bend the back edges up 1 mm, then 2 mm. Do this before anything else. Nose clips are rarely needed: one clip makes the dive worse.',
-          'Dobla los bordes traseros 1 mm hacia arriba, y luego 2 mm. Hazlo antes que nada. Casi nunca hace falta un clip en el morro: con uno, cae aún más.',
-          'Отогните задние кромки вверх на 1 мм, потом на 2 мм. Начните с этого. Скрепка на носу почти никогда не нужна: с ней дротик пикирует ещё сильнее.')),
+        w('Repeat the gentle, level launch. If it still dives, bend both back edges up 1 mm near the body and try again. Then try 2 mm.',
+          'Repite el lanzamiento suave y horizontal. Si sigue cayendo en picado, dobla ambos bordes traseros 1 mm hacia arriba junto al cuerpo y vuelve a probar. Luego prueba con 2 mm.',
+          'Повторите плавный горизонтальный запуск. Если модель снова пикирует, отогните обе задние кромки у корпуса на 1 мм вверх и повторите запуск. Затем попробуйте 2 мм.')),
       row(w('Flutters or opens in flight', 'Vibra o se abre en el aire', 'Дрожит или раскрывается в полёте'),
         w('Crease the body fold hard again.',
           'Vuelve a marcar con fuerza el pliegue del cuerpo.',
