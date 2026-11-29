@@ -4,7 +4,7 @@
 // 80 g/m²): estimates, not measurements. Records belong to the contests chapter, not here.
 // Spanish (tú) and Russian (вы) are drafts and need a native read before release.
 // Editor: replace the general source for the Tu-144 elevons and canards with a primary source before print.
-import { references as shared } from './A-references.js?v=13599bfa9c99'
+import { references as shared } from './A-references.js?v=039b15e74648'
 const w = (en, es, ru) => ({ en, es, ru })
 
 export default {

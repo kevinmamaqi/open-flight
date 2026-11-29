@@ -1,22 +1,22 @@
-import { photoCredit, photoFor, photoPath } from './photos.js?v=13599bfa9c99'
+import { photoCredit, photoFor, photoPath } from './photos.js?v=039b15e74648'
 // Web rendering of a book chapter: chapterBody(chapterId, lang, base) returns an HTML
 // fragment (no <head>, no site header) for /how-it-flies/, /contests/ and /experiments/.
 // The book pipeline (packages/one-sheet) reuses inline(), chip(), boxes and tables from here,
 // so the web edition and the book set the same words. Styles: apps/editor/chapter.css.
-import { chapterById } from './catalog.js?v=13599bfa9c99'
-import howItFlies from './chapters/how-it-flies.js?v=13599bfa9c99'
-import contests, { records } from './chapters/contests.js?v=13599bfa9c99'
-import experiments from './chapters/experiments.js?v=13599bfa9c99'
-import nature from './chapters/nature.js?v=13599bfa9c99'
-import * as figuresNature from './figures/chapter-nature.js?v=13599bfa9c99'
-import history from './chapters/history.js?v=13599bfa9c99'
-import * as figuresHistory from './figures/chapter-history.js?v=13599bfa9c99'
-import space from './chapters/space.js?v=13599bfa9c99'
-import * as figuresSpace from './figures/chapter-space.js?v=13599bfa9c99'
-import games from './chapters/games.js?v=13599bfa9c99'
-import * as figuresHow from './figures/chapter-how-it-flies.js?v=13599bfa9c99'
-import * as figuresContests from './figures/chapter-contests.js?v=13599bfa9c99'
-import * as figuresExperiments from './figures/chapter-experiments.js?v=13599bfa9c99'
+import { chapterById } from './catalog.js?v=039b15e74648'
+import howItFlies from './chapters/how-it-flies.js?v=039b15e74648'
+import contests, { records } from './chapters/contests.js?v=039b15e74648'
+import experiments from './chapters/experiments.js?v=039b15e74648'
+import nature from './chapters/nature.js?v=039b15e74648'
+import * as figuresNature from './figures/chapter-nature.js?v=039b15e74648'
+import history from './chapters/history.js?v=039b15e74648'
+import * as figuresHistory from './figures/chapter-history.js?v=039b15e74648'
+import space from './chapters/space.js?v=039b15e74648'
+import * as figuresSpace from './figures/chapter-space.js?v=039b15e74648'
+import games from './chapters/games.js?v=039b15e74648'
+import * as figuresHow from './figures/chapter-how-it-flies.js?v=039b15e74648'
+import * as figuresContests from './figures/chapter-contests.js?v=039b15e74648'
+import * as figuresExperiments from './figures/chapter-experiments.js?v=039b15e74648'
 
 const w = (en, es, ru) => ({ en, es, ru })
 export const chapterModules = { 'how-it-flies': howItFlies, nature, history, space, games, contests, experiments }
@@ -109,10 +109,11 @@ export function sectionNumber(chapterId, section) {
 
 export function photoBlock(id, lang, base = './') {
   // Files, captions and credits come from photos.js; a slot without a photograph renders nothing.
+  // The credit links the photo's source page, as plate captions do, so its licence can be checked.
   const photo = photoFor(id)
   if (!photo) return ''
   const alt = photoAlt[id]
-  return `<figure class="chapter-figure chapter-photo" data-photo="${id}"><img src="${e(base + photoPath(id))}" alt="${e(alt ? say(alt, lang) : say(photo.caption, lang))}" loading="lazy" decoding="async"><figcaption>${e(say(photo.caption, lang))} <span class="credit">${e(photoCredit(id, lang))}</span></figcaption></figure>`
+  return `<figure class="chapter-figure chapter-photo${photo.shape === 'tall' ? ' chapter-photo-tall' : ''}" data-photo="${id}"><img src="${e(base + photoPath(id))}" alt="${e(alt ? say(alt, lang) : say(photo.caption, lang))}" loading="lazy" decoding="async"><figcaption>${e(say(photo.caption, lang))} <a class="credit" href="${e(photo.url)}" rel="noopener">${e(photoCredit(id, lang))}</a></figcaption></figure>`
 }
 
 export const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c])

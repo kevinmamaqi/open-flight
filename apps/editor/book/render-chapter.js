@@ -109,10 +109,11 @@ export function sectionNumber(chapterId, section) {
 
 export function photoBlock(id, lang, base = './') {
   // Files, captions and credits come from photos.js; a slot without a photograph renders nothing.
+  // The credit links the photo's source page, as plate captions do, so its licence can be checked.
   const photo = photoFor(id)
   if (!photo) return ''
   const alt = photoAlt[id]
-  return `<figure class="chapter-figure chapter-photo" data-photo="${id}"><img src="${e(base + photoPath(id))}" alt="${e(alt ? say(alt, lang) : say(photo.caption, lang))}" loading="lazy" decoding="async"><figcaption>${e(say(photo.caption, lang))} <span class="credit">${e(photoCredit(id, lang))}</span></figcaption></figure>`
+  return `<figure class="chapter-figure chapter-photo${photo.shape === 'tall' ? ' chapter-photo-tall' : ''}" data-photo="${id}"><img src="${e(base + photoPath(id))}" alt="${e(alt ? say(alt, lang) : say(photo.caption, lang))}" loading="lazy" decoding="async"><figcaption>${e(say(photo.caption, lang))} <a class="credit" href="${e(photo.url)}" rel="noopener">${e(photoCredit(id, lang))}</a></figcaption></figure>`
 }
 
 export const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c])

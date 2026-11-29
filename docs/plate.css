@@ -607,6 +607,7 @@
 }
 .plate-card-art {
   display: grid;
+  grid-template-rows: minmax(0, 1fr); /* a definite row, so the art's max-height applies */
   place-items: center;
   height: 10rem;
   padding: var(--space-3);

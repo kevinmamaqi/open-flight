@@ -1,6 +1,6 @@
 // Original Open Flight diagrams for the traditional origami fold and its physics.
-import { color } from '../../assets/brand/tokens.js?v=13599bfa9c99'
-import { lineStyle } from '../../assets/brand/print.js?v=13599bfa9c99'
+import { color } from '../../assets/brand/tokens.js?v=039b15e74648'
+import { lineStyle } from '../../assets/brand/print.js?v=039b15e74648'
 
 const strokes = { ink: color.text, mut: color.textMuted, acc: color.diagramArrow }
 const w = (en, es, ru) => ({ en, es, ru })
@@ -71,20 +71,22 @@ const waterbombFigures = {
 
 const figures = {
   ...waterbombFigures,
-  'balloon-forces': (lang) => svg(150, 74,
-    paperShape('M72 48C65 36 49 32 49 17C49 -2 101 -2 101 17C101 32 85 36 78 48Z') +
-    P('M72 48L70 53H80L78 48') +
-    T(75, 23, say(w('warmer air', 'aire más cálido', 'более тёплый воздух'), lang), { size: 4.1 }) +
-    arrow([15, 47], [15, 10], 'acc', 0.8) + arrow([135, 17], [135, 43], 'ink', 0.8) +
-    T(23, 62, say(w('buoyancy', 'empuje', 'выталкивающая сила'), lang), { size: 4.3 }) +
-    T(133, 62, say(w('weight', 'peso', 'вес'), lang), { size: 4.3 }),
+  // Both forces act on the balloon, as in the four-forces figure of How flight works:
+  // buoyancy leaves the top of the envelope, weight leaves the basket. Buoyancy is drawn longer, so it rises.
+  'balloon-forces': (lang) => svg(150, 98,
+    paperShape('M72 72C65 60 49 56 49 41C49 22 101 22 101 41C101 56 85 60 78 72Z') +
+    P('M72 72L70 77H80L78 72') +
+    T(75, 47, say(w('Warmer air', 'Aire más cálido', 'Более тёплый воздух'), lang), { size: 4.1 }) +
+    arrow([75, 27], [75, 3], 'acc', 0.8) + arrow([75, 78], [75, 95], 'ink', 0.8) +
+    T(80, 11, say(w('Buoyancy', 'Empuje', 'Выталкивающая сила'), lang), { anchor: 'start', size: 4.3, weight: 700 }) +
+    T(80, 92, say(w('Weight', 'Peso', 'Вес'), lang), { anchor: 'start', size: 4.3, weight: 700 }),
     say(w('Buoyancy points up. Weight points down.', 'El empuje va hacia arriba. El peso, hacia abajo.', 'Выталкивающая сила направлена вверх, вес вниз.'), lang),
   ),
   'balloon-rims': (lang) => svg(148, 65,
     `<circle cx="40" cy="28" r="21.65" fill="${color.surfaceSelected}" stroke="${color.text}" stroke-width="0.5"/>` +
     paperShape('M92 11H126V45H92Z') +
-    T(40, 59, say(w('round rim', 'borde redondo', 'круглый край'), lang), { size: 4.3 }) +
-    T(109, 59, say(w('square rim', 'borde cuadrado', 'квадратный край'), lang), { size: 4.3 }),
+    T(40, 59, say(w('Round rim', 'Borde redondo', 'Круглый край'), lang), { size: 4.3 }) +
+    T(109, 59, say(w('Square rim', 'Borde cuadrado', 'Квадратный край'), lang), { size: 4.3 }),
     say(w('A circle and square with the same perimeter', 'Un círculo y un cuadrado con el mismo perímetro', 'Круг и квадрат с одинаковым периметром'), lang),
   ),
   'balloon-forms': () => svg(150, 65,

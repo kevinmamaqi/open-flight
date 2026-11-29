@@ -16,6 +16,7 @@ import { modelOrigin } from './model-origins.js'
 import { escapeHtml as e, publicPath } from './site-navigation.js'
 import { k3Facts } from './assets/atlas/k3-facts.js'
 import { plateWords } from './plate-words.js'
+import { balloonRoute, balloonText } from './book/chapters/paper-balloons.js'
 
 export { plateWords }
 
@@ -159,6 +160,9 @@ export function plateMarkup(model, lang, base) {
   const { previous, next } = plateNeighbours(model)
   const title = field.name
   const pager = item => item ? `<a href="${e(base + publicPath(item.chapter + '/' + item.model, lang))}"><small>${item.id}</small> ${e(fieldModel(item.model, lang).name)}</a>` : '<span></span>'
+  // After the last flying object comes the chapter's paper balloon lesson.
+  const lesson = !next && plate.chapter === 'flying-objects'
+    ? `<a href="${e(base + publicPath(balloonRoute, lang))}"><small>${e(balloonText[lang].name)}</small> ${e(balloonText[lang].title)}</a>` : null
   const print = base + defaultPrintPath(model, 'A4', lang)
   return `<article class="plate" data-plate-page="${e(model)}" data-plate-id="${plate.id}" data-family="${family}" data-base="${e(base)}">
   <header class="plate-head">
@@ -212,6 +216,6 @@ export function plateMarkup(model, lang, base) {
   ${whyBlock(model, lang, base, content)}
   ${tryBlock(model, lang, base, content)}
   ${grownUpsBlock(model, lang, base, content)}
-  <nav class="plate-pager" aria-label="${t('plates', lang)}">${pager(previous)}${pager(next)}</nav>
+  <nav class="plate-pager" aria-label="${t('plates', lang)}">${pager(previous)}${lesson ?? pager(next)}</nav>
 </article>`
 }

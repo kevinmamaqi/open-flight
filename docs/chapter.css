@@ -213,6 +213,14 @@
   color: var(--color-text-muted);
   font-size: var(--text-sm);
 }
+.chapter-photo .credit {
+  color: inherit;
+  text-decoration-color: var(--color-rule);
+}
+/* Portrait and square pictures keep a readable size instead of filling the page width. */
+.chapter-photo-tall {
+  max-width: 26rem;
+}
 
 /* Boxes: "Try it" has the kite rule (the next action), "For grown-ups" the air-blue rule. */
 .chapter-box {
@@ -318,12 +326,11 @@
   color: var(--color-text-link);
 }
 
+/* inline() already joins adjacent notes as 13,14 inside one superscript. A sibling
+ * selector here would also match two notes separated by text in the same paragraph. */
 .chapter-note {
   font-size: var(--text-xs);
   line-height: 0;
-}
-.chapter-note + .chapter-note::before {
-  content: ',';
 }
 .chapter-note a {
   color: var(--color-text-link);
@@ -438,32 +445,51 @@
   overflow-wrap: anywhere;
 }
 
-.balloon-lesson .chapter-toc ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0 var(--space-5);
-  margin: 0;
-  padding: 0;
-  list-style: none;
+/* The paper balloon lesson in Flying objects: a chapter page with the plates' build steps. */
+.balloon-lesson .chapter-head .chapter-photo img {
+  object-position: 50% 12%; /* the balloon rises in the upper half of the opening photograph */
 }
-.balloon-lesson .chapter-toc a {
-  display: inline-flex;
-  align-items: center;
-  min-height: var(--size-target);
+.balloon-lesson .chapter-head .eyebrow a {
+  color: inherit; /* as on the plates: "Plate F2 · Chapter 6" */
+}
+.balloon-lesson .chapter-head .actions {
+  margin: var(--space-2) 0 var(--space-5);
+}
+.balloon-lesson .plate-steps {
+  margin-bottom: var(--space-5);
 }
 .balloon-lesson .plate-steps h3 {
   margin: 0;
 }
 .balloon-traditions {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
-  gap: var(--space-4);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: var(--space-5);
+  margin: var(--space-4) 0;
+  padding: 0;
+  list-style: none;
 }
-.balloon-traditions dt {
+.balloon-traditions h4 {
+  margin: 0 0 var(--space-2);
+  font-family: var(--font-poster);
+  font-size: var(--text-md);
   font-weight: var(--weight-bold);
+  letter-spacing: var(--tracking-poster);
 }
-.balloon-traditions dd {
-  margin-inline-start: 0;
+.balloon-traditions p {
+  margin: 0;
+}
+.balloon-traditions .chapter-photo {
+  max-width: none;
+  margin: 0 0 var(--space-3);
+}
+.balloon-traditions .chapter-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+.balloon-traditions [data-photo='cantoya-balloon'] img {
+  object-position: 50% 30%;
 }
 
 @media (max-width: 36rem) {

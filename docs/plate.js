@@ -1,21 +1,22 @@
 // A design page is a plate of the book: what it is, how to print it, how it
 // flies, how to make, launch and trim it, why it exists and one experiment.
 // Rendered at build time; plate-page.js adds colours, paper and figure controls.
-import { zoomMarkup, zoomWords } from './viewer-zoom.js?v=13599bfa9c99'
-import { diagrams, instructions } from './assets/atlas/k3-lessons.js?v=13599bfa9c99'
-import { makePlane } from './assets/planes/core.js?v=13599bfa9c99'
-import { foldSvg } from './assets/planes/guide.js?v=13599bfa9c99'
-import { flightObjects } from './assets/objects/activities.js?v=13599bfa9c99'
-import { fieldModel, studioLink } from './atlas-guide.js?v=13599bfa9c99'
-import { chapterById, plateFor, plateNeighbours } from './book/catalog.js?v=13599bfa9c99'
-import { flightNoteLabels, flightNotesFor } from './book/flight-notes.js?v=13599bfa9c99'
-import { plateContent, plateFigure } from './book/content.js?v=13599bfa9c99'
-import { sheetIdFor, sheetPath } from './family-sheets.js?v=13599bfa9c99'
-import { appearanceChoices, specimenPath } from './model-appearance.js?v=13599bfa9c99'
-import { modelOrigin } from './model-origins.js?v=13599bfa9c99'
-import { escapeHtml as e, publicPath } from './site-navigation.js?v=13599bfa9c99'
-import { k3Facts } from './assets/atlas/k3-facts.js?v=13599bfa9c99'
-import { plateWords } from './plate-words.js?v=13599bfa9c99'
+import { zoomMarkup, zoomWords } from './viewer-zoom.js?v=039b15e74648'
+import { diagrams, instructions } from './assets/atlas/k3-lessons.js?v=039b15e74648'
+import { makePlane } from './assets/planes/core.js?v=039b15e74648'
+import { foldSvg } from './assets/planes/guide.js?v=039b15e74648'
+import { flightObjects } from './assets/objects/activities.js?v=039b15e74648'
+import { fieldModel, studioLink } from './atlas-guide.js?v=039b15e74648'
+import { chapterById, plateFor, plateNeighbours } from './book/catalog.js?v=039b15e74648'
+import { flightNoteLabels, flightNotesFor } from './book/flight-notes.js?v=039b15e74648'
+import { plateContent, plateFigure } from './book/content.js?v=039b15e74648'
+import { sheetIdFor, sheetPath } from './family-sheets.js?v=039b15e74648'
+import { appearanceChoices, specimenPath } from './model-appearance.js?v=039b15e74648'
+import { modelOrigin } from './model-origins.js?v=039b15e74648'
+import { escapeHtml as e, publicPath } from './site-navigation.js?v=039b15e74648'
+import { k3Facts } from './assets/atlas/k3-facts.js?v=039b15e74648'
+import { plateWords } from './plate-words.js?v=039b15e74648'
+import { balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=039b15e74648'
 
 export { plateWords }
 
@@ -159,6 +160,9 @@ export function plateMarkup(model, lang, base) {
   const { previous, next } = plateNeighbours(model)
   const title = field.name
   const pager = item => item ? `<a href="${e(base + publicPath(item.chapter + '/' + item.model, lang))}"><small>${item.id}</small> ${e(fieldModel(item.model, lang).name)}</a>` : '<span></span>'
+  // After the last flying object comes the chapter's paper balloon lesson.
+  const lesson = !next && plate.chapter === 'flying-objects'
+    ? `<a href="${e(base + publicPath(balloonRoute, lang))}"><small>${e(balloonText[lang].name)}</small> ${e(balloonText[lang].title)}</a>` : null
   const print = base + defaultPrintPath(model, 'A4', lang)
   return `<article class="plate" data-plate-page="${e(model)}" data-plate-id="${plate.id}" data-family="${family}" data-base="${e(base)}">
   <header class="plate-head">
@@ -212,6 +216,6 @@ export function plateMarkup(model, lang, base) {
   ${whyBlock(model, lang, base, content)}
   ${tryBlock(model, lang, base, content)}
   ${grownUpsBlock(model, lang, base, content)}
-  <nav class="plate-pager" aria-label="${t('plates', lang)}">${pager(previous)}${pager(next)}</nav>
+  <nav class="plate-pager" aria-label="${t('plates', lang)}">${pager(previous)}${lesson ?? pager(next)}</nav>
 </article>`
 }

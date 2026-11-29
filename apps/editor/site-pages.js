@@ -48,6 +48,9 @@ const chapterIntros = {
     w('Three classic experiments: a ring that flies like a shuttlecock, a seed that spins as it falls, and a two-winged glider from a 1918 book.',
       'Tres experimentos clásicos: un anillo que vuela como un volante de bádminton, una semilla que gira al caer y un planeador de dos alas de un libro de 1918.',
       'Три классических опыта: кольцо, которое летит как волан, семя, которое вращается при падении, и двукрылый планёр из книги 1918 года.'),
+    w('Then fold a paper balloon from one square and find out why balloons rise.',
+      'Después, dobla un globo de papel con un cuadrado y descubre por qué se elevan los globos.',
+      'А потом сложите бумажный шар из одного квадрата и узнайте, почему воздушные шары поднимаются.'),
   ],
 }
 
@@ -152,8 +155,20 @@ function balloonCard(lang, base) {
   return `<li><a class="plate-card panel" href="${base}${publicPath(balloonRoute, lang)}">
     <span class="plate-card-art stage-grid"><img src="${base}${balloonArt}" alt="" loading="lazy" decoding="async"></span>
     <span class="plate-card-copy"><small>${e(t.name)}</small><strong>${e(t.title)}</strong>
-    <span>${e(t.description)}</span></span>
+    <span>${e(t.description)}</span>
+    <span class="plate-badges"><span class="chip">${e(t.kind)}</span></span></span>
   </a></li>`
+}
+
+// The balloon lesson follows the chapter's last plate and leads on to the next chapter.
+function balloonPager(lang, base) {
+  const objects = chapterById('flying-objects')
+  const last = plates.find(plate => plate.id === objects.plates.at(-1))
+  const routed = chapters.filter(item => item.route)
+  const next = routed[routed.findIndex(item => item.id === objects.id) + 1]
+  return `<nav class="plate-pager" aria-label="${copy.contents[lang]}">
+    <a href="${e(base + publicPath(last.chapter + '/' + last.model, lang))}"><small>${last.id}</small> ${e(fieldModel(last.model, lang).name)}</a>
+    ${next ? `<a href="${e(base + publicPath(next.route, lang))}"><small>${copy.next[lang]}</small> ${e(chapterLabel(next, lang))}</a>` : '<span></span>'}</nav>`
 }
 
 function chapterPager(chapter, lang, base) {
@@ -350,7 +365,7 @@ export function renderProduct(route, lang, assetKey = '') {
     trail.push({ label: chapterLabel(chapter, lang), route: category }, { label: t.title, route })
     title = t.title + ' · Open Flight'
     description = t.description
-    body = balloonBody(lang, base)
+    body = balloonBody(lang, base) + balloonPager(lang, base)
     styles = ['product.css', 'plate.css', 'chapter.css']
   } else if (plate) {
     const field = fieldModel(model, lang)

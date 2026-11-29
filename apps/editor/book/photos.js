@@ -6,9 +6,15 @@
 // space photographs are likely NASA or SpaceX releases) or use our own photographs.
 // Web files are 1280–1600 px wide. Pexels print masters (3000–5000 px) are kept outside
 // Git in local/book-photos-print/ and used by the press build when present.
+//
+// The paper balloon lesson shows the real places and objects it cites, from Wikimedia
+// Commons. Their licences (CC BY, CC BY-SA, public domain) need the author, licence and
+// source with the picture: photoCredit() adds the licence and the web caption links the
+// file record. They are web files only (resized, metadata removed). Review them before any print use.
 const w = (en, es, ru) => ({ en, es, ru })
 const pexels = (id, slug, user) => ({ source: 'Pexels', url: 'https://www.pexels.com/photo/' + (slug ? slug + '-' : '') + id + '/', user, license: 'Pexels License', checked: '2026-11-25' })
 const pixabay = (id, slug, user) => ({ source: 'Pixabay', url: 'https://pixabay.com/photos/' + slug + '-' + id + '/', user, license: 'Pixabay Content License', checked: '2026-11-26' })
+const commons = (url, user, license, taken) => ({ source: 'Wikimedia Commons', url, user, license, taken, checked: '2026-11-29' })
 
 export const photos = {
   'paper-plane': { file: 'paper-plane.jpg', kind: 'photograph', ...pixabay(2648958, 'airplane-paper-freedom-handmade-fly', 'sinousxl'),
@@ -99,13 +105,35 @@ export const photos = {
     caption: w('One sheet, one throw. Then change one thing and throw again.', 'Una hoja, un lanzamiento. Después cambia una cosa y lanza otra vez.', 'Один лист, один запуск. Потом измените что-то одно и запустите снова.') },
   'paper-plane-forest': { file: 'paper-plane-forest.jpg', kind: 'photograph', print: true, ...pexels(17990325, '', 'Ediprastyo'),
     caption: w('Launch gently and level, then watch where it lands.', 'Lánzalo con suavidad y recto, y mira dónde aterriza.', 'Запускайте мягко и ровно, а потом смотрите, где он приземлится.') },
+  // Wikimedia Commons, added 29 November 2026 for The Art of Floating. Web only.
+  'kamihinokinai-snow': { file: 'kamihinokinai-snow.jpg', kind: 'photograph', ...commons('https://commons.wikimedia.org/wiki/File:Kamihinokinai_no_Kamif%C5%ABsen_age_20230210c.jpg', '掬茶', 'CC BY-SA 4.0', '2023-02-10'),
+    caption: w('A paper balloon rises through falling snow at the Kamihinokinai Paper Balloon Festival in Semboku, Japan.', 'Un globo de papel sube entre la nieve en la fiesta de los globos de papel de Kamihinokinai, en Semboku (Japón).', 'Бумажный шар поднимается сквозь снегопад на празднике бумажных шаров в Камихинокинае (город Сэмбоку, Япония).') },
+  'kamihinokinai-lantern': { file: 'kamihinokinai-lantern.jpg', kind: 'photograph', ...commons('https://commons.wikimedia.org/wiki/File:Kamihinokinai_no_Kamif%C5%ABsen_age_20230210a.jpg', '掬茶', 'CC BY-SA 4.0', '2023-02-10'),
+    caption: w('A painted paper balloon glows at night in Kamihinokinai. A flame at its base heats the air inside.', 'Un globo de papel pintado brilla de noche en Kamihinokinai. Una llama en su base calienta el aire de dentro.', 'Расписанный бумажный шар светится ночью в Камихинокинае. Пламя у его основания нагревает воздух внутри.') },
+  'pingxi-lanterns': { file: 'pingxi-lanterns.jpg', kind: 'photograph', ...commons('https://commons.wikimedia.org/wiki/File:Pingxi_Sky_Lantern_Festival_2014_in_Taiwan.jpg', 'Jirka Matousek', 'CC BY 2.0', '2014-02-08'),
+    caption: w('Sky lanterns fill the night at the Pingxi Sky Lantern Festival in Taiwan, 2014.', 'Los faroles llenan el cielo nocturno en la fiesta de los faroles de Pingxi (Taiwán), en 2014.', 'Небесные фонарики заполняют ночное небо на празднике фонариков в Пинси (Тайвань), 2014 год.') },
+  'cantoya-balloon': { file: 'cantoya-balloon.jpg', kind: 'photograph', shape: 'tall', ...commons('https://commons.wikimedia.org/wiki/File:Globo_de_cantolla_en_tuxtla.jpg', 'Starkeic0', 'CC BY-SA 4.0', '2023-09-16'),
+    caption: w('A Cantoya balloon painted to show the rainforest of Los Tuxtlas, in Mexico.', 'Un globo de Cantoya pintado para representar la selva de Los Tuxtlas, en México.', 'Шар Кантоя, расписанный по мотивам тропического леса Лос-Тустлас в Мексике.') },
+  'betanzos-balloon': { file: 'betanzos-balloon.jpg', kind: 'photograph', ...commons('https://commons.wikimedia.org/wiki/File:Globo_de_Betanzos,_aerostato_de_papel._Betanzos,_Galicia,_Espa%C3%B1a.jpg', 'Carlos Teixidor Cadenas', 'CC BY-SA 4.0', '2019-08-16'),
+    caption: w('Inflating the Betanzos paper balloon beside the bell tower of Santo Domingo church, 16 August 2019.', 'Inflado del globo de papel de Betanzos junto al campanario de la iglesia de Santo Domingo, el 16 de agosto de 2019.', 'Бумажный шар Бетансоса надувают у колокольни церкви Санто-Доминго, 16 августа 2019 года.') },
+  'montgolfier-1783': { file: 'montgolfier-1783.jpg', kind: 'print', shape: 'tall', ...commons('https://commons.wikimedia.org/wiki/File:Experience_de_la_Machine_A%C3%ABrostatique_de_M._Montgolfier_au_Chat._de_la_Muette,_le_21_9bre_1783._-_estampe_-_btv1b550015646.jpg', 'Bibliothèque nationale de France', 'Public domain', '1783'),
+    caption: w('The Montgolfier balloon at the Château de la Muette near Paris on 21 November 1783, the day two people made the first free flight. A print from that year.', 'El globo Montgolfier en el castillo de La Muette, cerca de París, el 21 de noviembre de 1783, el día en que dos personas hicieron el primer vuelo libre. Estampa de ese mismo año.', 'Шар Монгольфье у замка Ла-Мюэт под Парижем 21 ноября 1783 года, в день, когда два человека совершили первый свободный полёт. Гравюра того же года.') },
+  kamifusen: { file: 'kamifusen.jpg', kind: 'photograph', shape: 'tall', ...commons('https://commons.wikimedia.org/wiki/File:Kamifusen_2019.jpg', 'Jim Heaphy', 'CC BY-SA 3.0', '2019-11-24'),
+    caption: w('A kamifūsen, a Japanese paper balloon made from joined panels of thin paper.', 'Un kamifūsen, un globo de papel japonés hecho con piezas de papel fino unidas.', 'Камифусэн — японский бумажный шар из соединённых кусочков тонкой бумаги.') },
 }
 
 export const photoFor = id => photos[id] ?? null
 export const photoPath = id => photos[id] ? 'assets/book/photos/' + photos[id].file : null
+const creditLabels = {
+  photograph: { en: 'Photo', es: 'Foto', ru: 'Фото' },
+  render: { en: 'Render', es: 'Imagen', ru: 'Изображение' },
+  print: { en: 'Print', es: 'Estampa', ru: 'Гравюра' },
+}
+const publicDomain = { en: 'public domain', es: 'dominio público', ru: 'общественное достояние' }
 export const photoCredit = (id, lang) => {
   const p = photos[id]
   if (!p) return ''
-  const by = { en: 'Photo', es: 'Foto', ru: 'Фото' }
-  return (p.kind === 'render' ? { en: 'Render', es: 'Imagen', ru: 'Изображение' }[lang] : by[lang]) + ': ' + p.user + ' · ' + p.source
+  // Commons licences ask for the licence beside the author and source. Pixabay and Pexels do not.
+  const license = p.source === 'Wikimedia Commons' ? ' · ' + (p.license === 'Public domain' ? publicDomain[lang] : p.license) : ''
+  return (creditLabels[p.kind] ?? creditLabels.photograph)[lang] + ': ' + p.user + ' · ' + p.source + license
 }
