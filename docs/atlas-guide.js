@@ -1,9 +1,9 @@
-import { k3Facts } from './assets/atlas/k3-facts.js?v=c010431a095b'
-import { appearanceArtPath } from './model-appearance.js?v=c010431a095b'
-import { objects } from './assets/objects/activities.js?v=c010431a095b'
-import { flightPhysics } from './atlas-physics.js?v=c010431a095b'
-import { baselines } from './assets/atlas/baselines.js?v=c010431a095b'
-import { planeCatalog } from './assets/planes/catalog.js?v=c010431a095b'
+import { k3Facts } from './assets/atlas/k3-facts.js?v=f7519c58c361'
+import { appearanceArtPath } from './model-appearance.js?v=f7519c58c361'
+import { objects } from './assets/objects/activities.js?v=f7519c58c361'
+import { flightPhysics } from './atlas-physics.js?v=f7519c58c361'
+import { baselines } from './assets/atlas/baselines.js?v=f7519c58c361'
+import { planeCatalog } from './assets/planes/catalog.js?v=f7519c58c361'
 
 export const languages = ['en', 'es', 'ru']
 export const words = (en, es, ru) => ({ en, es, ru })
@@ -29,9 +29,9 @@ const copy = {
   butterfly: w('Cut and fold', 'Recortar y plegar', 'Вырезать и сложить'),
   plane: w('Fold a whole sheet', 'Plegar una hoja entera', 'Сложить целый лист'),
   butterflyTools: w(
-    '120 g/m² paper, scissors, ruler, two 33 mm clips and a glue stick',
-    'Papel de 120 g/m², tijeras, regla, dos clips de 33 mm y pegamento de barra',
-    'Бумага 120 г/м², ножницы, линейка, две скрепки по 33 мм и клей-карандаш',
+    '120 g/m² paper, scissors, ruler, one 33 mm clip and a spare, and a glue stick',
+    'Papel de 120 g/m², tijeras, regla, un clip de 33 mm y otro de repuesto, y pegamento de barra',
+    'Бумага 120 г/м², ножницы, линейка, скрепка 33 мм и запасная, клей-карандаш',
   ),
   planeTools: w(
     'One rectangular sheet and a ruler. You can start with plain paper.',

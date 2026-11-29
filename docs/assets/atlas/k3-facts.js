@@ -5,21 +5,21 @@ export const k3Facts = {
     "angle": 8,
     "tip": 18,
     "sweep": 30,
-    "balance": 34
+    "balance": 36
   },
   "morpho": {
     "span": 176,
     "angle": 8,
     "tip": 17,
     "sweep": 37,
-    "balance": 41
+    "balance": 44
   },
   "swallowtail": {
     "span": 176,
     "angle": 8,
     "tip": 18,
     "sweep": 30,
-    "balance": 33
+    "balance": 35
   }
 }
 export const k3SpanRange = {"minimum":150,"maximum":180,"step":2}

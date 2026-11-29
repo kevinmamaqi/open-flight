@@ -161,7 +161,7 @@ export const flightBookCopy = {
       airplane: "Whole sheet of paper",
       cut: "Paper, scissors",
       k2: "Scissors, two 33 mm clips",
-      k3: "Scissors, two 33 mm clips, glue stick",
+      k3: "Scissors, one 33 mm clip and a spare, glue stick",
     },
     construction: {
       k1: "Folded body",
@@ -209,7 +209,7 @@ export const flightBookCopy = {
       airplane: "Hoja entera de papel",
       cut: "Papel, tijeras",
       k2: "Tijeras, dos clips de 33 mm",
-      k3: "Tijeras, dos clips de 33 mm, pegamento de barra",
+      k3: "Tijeras, un clip de 33 mm y otro de repuesto, pegamento de barra",
     },
     construction: {
       k1: "Cuerpo plegado",
@@ -257,7 +257,7 @@ export const flightBookCopy = {
       airplane: "Целый лист бумаги",
       cut: "Бумага, ножницы",
       k2: "Ножницы, две скрепки по 33 мм",
-      k3: "Ножницы, две скрепки по 33 мм, клей-карандаш",
+      k3: "Ножницы, скрепка 33 мм и запасная, клей-карандаш",
     },
     construction: {
       k1: "Складной корпус",

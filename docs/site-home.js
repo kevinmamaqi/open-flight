@@ -2,15 +2,15 @@
 // flight, where each reader starts (families, teachers, publishers and press, the curious), every
 // model, and the chapters. Chapter 1, "One sheet", is set on the page itself. The header comes
 // from site-navigation.js at build time.
-import { appendix, book, chapterLabel, chapters, plates } from './book/catalog.js?v=c010431a095b'
-import { balloonArt, balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=c010431a095b'
-import { openerPhoto } from './book/render-chapter.js?v=c010431a095b'
-import { photoCredit, photoFor, photoPath } from './book/photos.js?v=c010431a095b'
-import { fieldModel } from './atlas-guide.js?v=c010431a095b'
-import { specimenPath } from './model-appearance.js?v=c010431a095b'
-import { readySetById } from './print-and-play.js?v=c010431a095b'
-import { workshopHome } from './assets/workshop-address.js?v=c010431a095b'
-import { escapeHtml as e, publicPath, siteFooter, siteLabels, siteLocales } from './site-navigation.js?v=c010431a095b'
+import { appendix, book, chapterLabel, chapters, plates } from './book/catalog.js?v=f7519c58c361'
+import { balloonArt, balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=f7519c58c361'
+import { openerPhoto } from './book/render-chapter.js?v=f7519c58c361'
+import { photoCredit, photoFor, photoPath } from './book/photos.js?v=f7519c58c361'
+import { fieldModel } from './atlas-guide.js?v=f7519c58c361'
+import { specimenPath } from './model-appearance.js?v=f7519c58c361'
+import { readySetById } from './print-and-play.js?v=f7519c58c361'
+import { workshopHome } from './assets/workshop-address.js?v=f7519c58c361'
+import { escapeHtml as e, publicPath, siteFooter, siteLabels, siteLocales } from './site-navigation.js?v=f7519c58c361'
 
 const w = (en, es, ru) => ({ en, es, ru })
 const copy = {
@@ -44,8 +44,8 @@ const copy = {
     [w('Fly', 'Lanza', 'Запустите'),
       w('Launch it five times from the same spot and mark where each flight lands.',
         'Lánzalo cinco veces desde el mismo sitio y marca dónde aterriza cada vuelo.',
-        'Запустите модель пять раз с одного места и отметьте, где приземлился каждый полёт.')],
-    [w('Change one thing', 'Cambia una cosa', 'Измените одно'),
+        'Запустите модель пять раз с одного места и каждый раз отмечайте, где она приземлилась.')],
+    [w('Change one thing', 'Cambia una cosa', 'Измените что-то одно'),
       w('Bend the back edges or add a paper clip, then fly five more. What changed?',
         'Dobla un poco los bordes traseros o añade un clip y haz otros cinco vuelos. ¿Qué ha cambiado?',
         'Подогните задние кромки или добавьте скрепку и сделайте ещё пять запусков. Что изменилось?')],
@@ -53,21 +53,21 @@ const copy = {
   // Where to start
   startTitle: w('Where to start', 'Por dónde empezar', 'С чего начать'),
   families: w('Families', 'Familias', 'Семьи'),
-  familiesTitle: w('Make one this afternoon', 'Haced uno esta tarde', 'Сделайте модель сегодня же'),
+  familiesTitle: w('Make one this afternoon', 'Haz uno esta tarde', 'Сделайте модель сегодня же'),
   familiesText: w('Print the First flight set: a butterfly, an airplane and a ring. You need scissors and two paper clips.',
     'Imprime el juego Primer vuelo: una mariposa, un avión y un anillo. Necesitas tijeras y dos clips.',
     'Распечатайте набор «Первый полёт»: бабочку, самолёт и кольцо. Понадобятся ножницы и две скрепки.'),
   familiesAction: w('Print the First flight set', 'Imprime el juego Primer vuelo', 'Распечатать набор «Первый полёт»'),
   teachersTitle: w('A fair test for the whole class', 'Una prueba justa para toda la clase', 'Честный опыт для всего класса'),
   teachers: w('Plan copies for your class, print a fair-test sheet and run a contest together.',
-    'Calcula las copias para tu clase, imprime una hoja de prueba justa y organizad juntos una competición.',
-    'Рассчитайте тираж для класса, распечатайте лист честного опыта и устройте соревнование вместе.'),
+    'Calcula las copias para tu clase, imprime una hoja de prueba justa y organiza una competición en clase.',
+    'Рассчитайте, сколько копий нужно классу, распечатайте лист честного опыта и устройте соревнование всем классом.'),
   teachersAction: w('Plan a class', 'Planifica una clase', 'Спланировать урок'),
   publishers: w('Publishers and press', 'Editoriales y prensa', 'Издательства и пресса'),
   publishersTitle: w('A book looking for its publisher', 'Un libro que busca editorial', 'Книга ищет издателя'),
   publishersText: w('{title} is being prepared as a printed book for readers aged 8 to 12, in English, Spanish and Russian. Rights in the printed edition and its translations are available.',
     '{title} se está preparando como libro impreso para lectores de 8 a 12 años, en inglés, español y ruso. Los derechos de la edición impresa y de sus traducciones están disponibles.',
-    '{title} готовится как печатная книга для читателей 8–12 лет на английском, испанском и русском. Права на печатное издание и его переводы доступны.'),
+    '{title} готовится к печати: это книга для читателей 8–12 лет на английском, испанском и русском. Права на печатное издание и переводы свободны.'),
   curious: w('Curious minds', 'Mentes curiosas', 'Любознательным'),
   curiousTitle: w('Why does paper fly?', '¿Por qué vuela el papel?', 'Почему бумага летает?'),
   curiousText: w('Start with lift, weight, balance and drag, then follow flight through nature, history and space.',
@@ -77,7 +77,7 @@ const copy = {
   fleetTitle: w('Fourteen flyers, one sheet each', 'Catorce modelos, una hoja cada uno', 'Четырнадцать моделей, каждая из одного листа'),
   fleetText: w('A slow glider, a classic dart, a butterfly or a spinning seed. Every plate has a 3D view, a printable sheet and step-by-step folds.',
     'Un planeador lento, un dardo clásico, una mariposa o una semilla que gira. Cada lámina tiene vista en 3D, una hoja para imprimir y los pliegues paso a paso.',
-    'Медленный планёр, классический дротик, бабочка или вращающееся семечко. На каждой таблице есть 3D-вид, лист для печати и пошаговые сгибы.'),
+    'Медленный планёр, классический дротик, бабочка или вращающееся семечко. На каждой таблице есть 3D-вид, лист для печати и пошаговая схема сгибов.'),
   show: w('Show', 'Mostrar', 'Показать'),
   all: w('All', 'Todos', 'Все'),
   // Contents
@@ -104,8 +104,8 @@ const copy = {
         'Выберите модель и её окраску. Вдвоём сложные сгибы и надрезы получаются легче. Покажите, где, по-вашему, она приземлится.')],
     [w('Ages 8–12 · run a flight test', 'De 8 a 12 años · una prueba de vuelo', '8–12 лет · лётное испытание'),
       w('Mark where five flights land. Change one fold and fly five more from the same spot. What changed?',
-        'Marca dónde aterrizan cinco vuelos. Cambia un pliegue y haz otros cinco desde el mismo sitio. ¿Qué ha cambiado?',
-        'Отметьте, где приземлятся пять полётов. Измените один сгиб и сделайте ещё пять запусков с того же места. Что изменилось?')],
+        'Marca dónde aterriza en cinco vuelos. Cambia un pliegue y haz otros cinco desde el mismo sitio. ¿Qué ha cambiado?',
+        'Отметьте, куда модель приземлится в пяти полётах. Измените один сгиб и сделайте ещё пять запусков с того же места. Что изменилось?')],
     [w('Any age · go deeper', 'Cualquier edad · más a fondo', 'Любой возраст · копнём глубже'),
       w('Open “Go deeper” on each plate: the real physics, the numbers and where they come from. Then ask what the next flight could tell you, and let the builder choose the next change.',
         'Abre «Más a fondo» en cada lámina: la física de verdad, los números y de dónde salen. Después pregunta qué podría enseñaros el próximo vuelo y deja que quien construye elija el siguiente cambio.',
@@ -115,10 +115,10 @@ const copy = {
   bookEyebrow: w('The printed edition · in preparation', 'La edición impresa · en preparación', 'Печатное издание · готовится'),
   bookTitle: w('On its way to print', 'Camino de la imprenta', 'На пути к печати'),
   bookText: w('We are preparing The Shape of Flight, the first Open Flight collection, as a printed book for readers aged 8 to 12. The current proof has 136 pages with seven chapters, an annex with every model and a section on paper balloons. The chapters on this site are its free web edition.',
-    'Estamos preparando La forma del vuelo, la primera colección de Open Flight, como libro impreso para lectores de 8 a 12 años. La prueba actual tiene 136 páginas con siete capítulos, un anexo con todos los modelos y una sección sobre globos de papel. Los capítulos de esta web son su edición digital gratuita.',
-    'Мы готовим «Форму полёта», первую коллекцию Open Flight, как печатную книгу для читателей 8–12 лет. В текущей версии 136 страниц, семь глав, приложение со всеми моделями и раздел о бумажных шарах. Главы на этом сайте составляют её бесплатное веб-издание.'),
+    'Estamos preparando La forma del vuelo, la primera colección de Open Flight, como libro impreso para lectores de 8 a 12 años. La maqueta actual tiene 136 páginas con siete capítulos, un anexo con todos los modelos y una sección sobre globos de papel. Los capítulos de esta web son su edición digital gratuita.',
+    'Мы готовим к печати «Форму полёта», первую коллекцию Open Flight, — книгу для читателей 8–12 лет. В текущей версии 136 страниц, семь глав, приложение со всеми моделями и раздел о бумажных шарах. Главы на этом сайте составляют её бесплатное веб-издание.'),
   bookFacts: [
-    [w('Pages in the proof', 'Páginas en la prueba', 'Страниц в вёрстке'), '136'],
+    [w('Pages in the proof', 'Páginas en la maqueta', 'Страниц в вёрстке'), '136'],
     [w('Reader ages', 'Edad lectora', 'Возраст читателей'), '8–12'],
     [w('Models', 'Modelos', 'Моделей'), '14'],
     [w('Languages', 'Idiomas', 'Языки'), 'EN · ES · RU'],

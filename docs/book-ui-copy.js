@@ -19,8 +19,8 @@ export const builderCopy = {
       "Bend the small tabs at the back of the wings up or down to adjust the glide.",
     dart: "Dart butterfly (K3)",
     dartHint:
-      "Swept wings, a folded body and a head with two clips. Use 120 g/m² paper. Earlier folds stay in books that already use them.",
-    dartTools: "Scissors, two 33 mm clips, ruler, empty ballpoint pen and glue stick",
+      "Swept wings, a folded body and one clip at the front of the keel. Use 120 g/m² paper. Earlier folds stay in books that already use them.",
+    dartTools: "Scissors, one 33 mm clip and a spare, ruler, empty ballpoint pen and glue stick",
     costa: "Costa glider",
     costaHint:
       "A stiff folded front edge, a longer head for two clips and a balance check. Use 120 g/m² paper.",
@@ -137,8 +137,8 @@ export const builderCopy = {
       "Dobla un poco hacia arriba o hacia abajo las pestañas traseras de las alas para ajustar el planeo.",
     dart: "Mariposa dardo (K3)",
     dartHint:
-      "Alas hacia atrás, cuerpo plegado y cabeza con dos clips. Usa papel de 120 g/m². Los pliegues anteriores siguen en los libros que ya los usan.",
-    dartTools: "Tijeras, dos clips de 33 mm, regla, bolígrafo sin tinta y pegamento de barra",
+      "Alas hacia atrás, cuerpo plegado y un clip en la parte delantera de la quilla. Usa papel de 120 g/m². Los pliegues anteriores siguen en los libros que ya los usan.",
+    dartTools: "Tijeras, un clip de 33 mm y otro de repuesto, regla, bolígrafo sin tinta y pegamento de barra",
     costa: "Planeador con costa",
     costaHint:
       "Borde delantero doblado y rígido, cabeza más larga para dos clips y prueba de equilibrio. Usa papel de 120 g/m².",
@@ -255,9 +255,9 @@ export const builderCopy = {
       "Чуть подними или опусти маленькие язычки на заднем крае крыльев, чтобы изменить планирование.",
     dart: "Бабочка-дротик (K3)",
     dartHint:
-      "Отведённые назад крылья, сложенный корпус и голова с двумя скрепками. Бумага 120 г/м². Ранние варианты остаются в книгах, где они уже есть.",
-    dartTools: "Ножницы, две скрепки по 33 мм, линейка, пустая шариковая ручка и клей-карандаш",
-    costa: "Планер с жилкой",
+      "Отведённые назад крылья, сложенный корпус и одна скрепка на передней части киля. Бумага 120 г/м². Ранние варианты остаются в книгах, где они уже есть.",
+    dartTools: "Ножницы, скрепка 33 мм и запасная, линейка, пустая шариковая ручка и клей-карандаш",
+    costa: "Планёр с жилкой",
     costaHint:
       "Жёсткий подогнутый передний край, длинная голова для двух скрепок и проверка баланса. Нужна бумага 120 г/м².",
     mixed:

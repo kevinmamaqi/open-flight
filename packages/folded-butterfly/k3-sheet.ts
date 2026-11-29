@@ -53,14 +53,14 @@ const halo = '#FFFFFF'
 const green = '#1F7A4D'
 const paperFill = '#FFFFFF'
 const shade = '#EDE7DA'
-const recommended = { paper: '120', clips: 2, clip_g: 0.5 }
+const recommended = { paper: '120', clips: 1, clip_g: 0.5 }
 
 export type K3Plan = Required<K3Settings> & {
   geo: K3Geometry
-  // Two clips (the recommended build), one clip, and two clips with the doublers glued.
+  // One clip (the recommended build), a second clip for trim, and one clip with the doublers glued.
   prediction: K3Estimate
   estimate: K3Estimate
-  estimateOneClip: K3Estimate
+  estimateTwoClips: K3Estimate
   estimateBonded: K3Estimate
   // Same names as the K2 plan, so views and books can use either.
   keel_depth_mm: number
@@ -101,17 +101,18 @@ export function makeK3(settings: K3Settings = {}): K3Plan {
     geo,
     prediction: estimate,
     estimate,
-    estimateOneClip: estimateK3(geo, papers[recommended.paper], recommended.clip_g),
+    estimateTwoClips: estimateK3(geo, papers[recommended.paper], 2 * recommended.clip_g),
     estimateBonded: estimateK3(geo, papers[recommended.paper], clipG, 0.1, true),
     keel_depth_mm: geo.pose.keel_front_mm,
     keel_tail_mm: geo.pose.keel_tail_mm,
     nose_y_mm: geo.head_y,
     wing_root_y_mm: geo.costa[0][1],
     tail_y_mm: geo.tail_y,
-    balance_from_nose_mm: Math.round(estimate.balance_target_from_head_mm),
+    // The dots mark where the recommended build is estimated to balance, so the fingertip test checks the build.
+    balance_from_nose_mm: Math.round(estimate.balance_from_head_mm),
     dihedral_deg: geo.pose.dihedral_deg,
     tip_height_mm: Math.round(keelDepth(geo, tipY) + rise),
-    revision: sha256(JSON.stringify([geo.pose, geo.cutHalf])).slice(0, 10),
+    revision: sha256(JSON.stringify([geo.pose, geo.cutHalf, recommended])).slice(0, 10),
     evidence: 'experimental_unvalidated',
   }
 }
@@ -145,9 +146,9 @@ const words: Record<K3Locale, Words> = {
     mm: 'mm',
     print: 'Print at 100%, landscape. Measure this line before cutting.',
     legend: ['Cut', 'Valley: folds toward you', 'Mountain: folds away', 'Balance dot'],
-    paperLine: '120 g/m² uncoated paper or light card (100–140 works). Two 33 mm metal paper clips. A glue stick makes the front edges stiffer.',
+    paperLine: '120 g/m² uncoated paper or light card (100–140 works). One 33 mm metal paper clip, and a spare for trim. A glue stick makes the front edges stiffer.',
     predicted: (p) =>
-      `Estimate for ${p.span_mm} mm on 120 g/m² with two clips: balance ${p.balance_from_nose_mm} mm behind the head, glide about ${decimal(p.prediction.glide_speed_m_s, 'en')} m/s. Not yet measured.`,
+      `Estimate for ${p.span_mm} mm on 120 g/m² with one clip: balance ${p.balance_from_nose_mm} mm behind the head, glide about ${decimal(p.prediction.glide_speed_m_s, 'en')} m/s. Not yet measured.`,
     strip: 'Tip-height strip',
     stripHelp: (mm) => `Stand it beside a wingtip: tip at ${mm} mm.`,
     guide: 'Fold, balance and trim',
@@ -184,8 +185,8 @@ const words: Record<K3Locale, Words> = {
       },
       {
         title: 'Clip and balance',
-        action: 'Push a clip onto the head from the front, over the nose flap, and a second on top. Rest the wings on two fingertips under the green dots.',
-        check: 'It stays level. Tail drops: add weight at the head. Nose drops: slide a clip back.',
+        action: 'Slide one clip flat onto the outside of the keel at its front, under the wings, over the nose flap. Nothing on the head or wings. Rest the wings on two fingertips under the green dots.',
+        check: 'It stays level. Tail drops: push the clip fully on. Still drops, or flips up in flight: slide a second clip over the first. Nose drops: slide the clip back 2 mm.',
       },
       {
         title: 'Launch and trim',
@@ -202,9 +203,9 @@ const words: Record<K3Locale, Words> = {
     mm: 'mm',
     print: 'Imprime al 100 % y en horizontal. Mide esta línea antes de recortar.',
     legend: ['Corte', 'Valle: se dobla hacia ti', 'Montaña: se dobla hacia atrás', 'Punto de equilibrio'],
-    paperLine: 'Papel sin estucar de 120 g/m² o cartulina ligera (sirve de 100 a 140). Dos clips metálicos de 33 mm. Con pegamento de barra, los bordes delanteros quedan más rígidos.',
+    paperLine: 'Papel sin estucar de 120 g/m² o cartulina ligera (sirve de 100 a 140). Un clip metálico de 33 mm y otro de repuesto para ajustar. Con pegamento de barra, los bordes delanteros quedan más rígidos.',
     predicted: (p) =>
-      `Estimación para ${p.span_mm} mm en 120 g/m² con dos clips: equilibrio a ${p.balance_from_nose_mm} mm detrás de la cabeza, unos ${decimal(p.prediction.glide_speed_m_s, 'es')} m/s. Aún sin medir.`,
+      `Estimación para ${p.span_mm} mm en 120 g/m² con un clip: equilibrio a ${p.balance_from_nose_mm} mm detrás de la cabeza, unos ${decimal(p.prediction.glide_speed_m_s, 'es')} m/s. Aún sin medir.`,
     strip: 'Tira de altura',
     stripHelp: (mm) => `Ponla junto a una punta del ala: punta a ${mm} mm.`,
     guide: 'Dobla, equilibra y ajusta',
@@ -240,9 +241,9 @@ const words: Record<K3Locale, Words> = {
         check: 'El cuerpo es alto en la cabeza y bajo en la cola. Las dos puntas están a la misma altura.',
       },
       {
-        title: 'Clips y equilibrio',
-        action: 'Mete un clip en la cabeza desde delante, sobre la solapa, y otro encima. Apoya las alas en dos dedos bajo los puntos verdes.',
-        check: 'Se queda horizontal. Si cae la cola, añade peso en la cabeza. Si cae la cabeza, retrasa un clip.',
+        title: 'Clip y equilibrio',
+        action: 'Desliza un clip plano por fuera de la quilla, en su parte delantera, bajo las alas, sobre la solapa. Nada en la cabeza ni en las alas. Apoya las alas en dos dedos bajo los puntos verdes.',
+        check: 'Se queda horizontal. Si cae la cola, mete bien el clip. Si sigue cayendo, o se encabrita al volar, pon un segundo clip sobre el primero. Si cae la cabeza, retrasa 2 mm el clip.',
       },
       {
         title: 'Lanza y ajusta',
@@ -259,9 +260,9 @@ const words: Record<K3Locale, Words> = {
     mm: 'мм',
     print: 'Печатай в масштабе 100%, альбомная ориентация. Перед вырезанием измерь эту линию.',
     legend: ['Разрез', 'Долина: сгиб к себе', 'Гора: сгиб от себя', 'Точка баланса'],
-    paperLine: 'Бумага 120 г/м² без покрытия или тонкий картон (подойдёт 100–140). Две металлические скрепки по 33 мм. С клеем-карандашом передние кромки жёстче.',
+    paperLine: 'Бумага 120 г/м² без покрытия или тонкий картон (подойдёт 100–140). Одна металлическая скрепка 33 мм и запасная для балансировки. С клеем-карандашом передние кромки жёстче.',
     predicted: (p) =>
-      `Оценка для ${p.span_mm} мм на 120 г/м² с двумя скрепками: баланс в ${p.balance_from_nose_mm} мм за головой, около ${decimal(p.prediction.glide_speed_m_s, 'ru')} м/с. Ещё не измерено.`,
+      `Оценка для ${p.span_mm} мм на 120 г/м² с одной скрепкой: баланс в ${p.balance_from_nose_mm} мм за головой, около ${decimal(p.prediction.glide_speed_m_s, 'ru')} м/с. Ещё не измерено.`,
     strip: 'Полоска высоты',
     stripHelp: (mm) => `Поставь рядом с кончиком крыла: кончик на ${mm} мм.`,
     guide: 'Сложи, уравновесь и настрой',
@@ -297,9 +298,9 @@ const words: Record<K3Locale, Words> = {
         check: 'Корпус высокий у головы и низкий у хвоста. Оба кончика на одной высоте.',
       },
       {
-        title: 'Скрепки и баланс',
-        action: 'Надень скрепку на голову спереди, поверх клапана, и вторую сверху. Положи крылья на два пальца под зелёными точками.',
-        check: 'Бабочка держится ровно. Хвост опускается — добавь вес на голову. Нос опускается — сдвинь скрепку назад.',
+        title: 'Скрепка и баланс',
+        action: 'Надень одну скрепку плашмя снаружи на переднюю часть киля под крыльями, поверх клапана. На голову и крылья ничего не надевай. Положи крылья на два пальца под зелёными точками.',
+        check: 'Бабочка держится ровно. Хвост опускается — надень скрепку до упора. Всё ещё опускается или в полёте задирает нос — надень вторую скрепку поверх первой. Нос опускается — сдвинь скрепку назад на 2 мм.',
       },
       {
         title: 'Запуск и настройка',
@@ -419,8 +420,8 @@ export function k3SheetLines(plan: K3Plan) {
     for (const i of [0, 1]) slits.push({ id: `elevon-slit-${side}-${i}`, points: [m(el.ends[i]), m(el.hinges[i])], stroke: ink, weight: 0.52 })
     creases.push({ id: 'elevon-hinge-' + side, points: [m(el.hinges[0]), m(el.hinges[1])], dash: valleyDash, stroke: valleyInk, weight: 0.42 })
   }
-  // Balance dots on the wings at the target balance line.
-  const by = geo.head_y + plan.estimate.balance_target_from_head_mm
+  // Balance dots on the wings where the one-clip build is estimated to balance.
+  const by = geo.head_y + plan.estimate.balance_from_head_mm
   const balance: Line[] = []
   for (const side of [1, -1]) {
     const p = flat.toFlat([side * 26, by], side)
@@ -684,7 +685,7 @@ function stepPicture(index: number, plan: K3Plan): Line[] {
   if (index === 5) return boxed(k3View(plan, 'perspective'), 0, 0, 44, 26)
   if (index === 6) {
     const side = k3View(plan, 'side')
-    const by = geo.head_y + plan.estimate.balance_target_from_head_mm
+    const by = geo.head_y + plan.estimate.balance_from_head_mm
     const finger: Line = { id: 'finger', points: [[by - 3, 40], [by - 3, 2], [by, -1], [by + 3, 2], [by + 3, 40]].map(([y, z]): Point => [y, z - 30 + 25]), stroke: green, weight: 0.5 }
     // Side view uses screen x = -y; place the finger at the same screen coordinate.
     const cam = camera(-90, 0.0001)
@@ -744,7 +745,7 @@ export function k3ReviewPage(plan: K3Plan): Drawing {
 
   const k2 = makeK2({ species: plan.species }).prediction
   const e = plan.estimate,
-    e1 = plan.estimateOneClip,
+    e2 = plan.estimateTwoClips,
     eb = plan.estimateBonded
   const rows: [string, string, string][] = [
     ['', 'K2 costa', 'K3 dart'],
@@ -753,8 +754,8 @@ export function k3ReviewPage(plan: K3Plan): Drawing {
     ['Wing area', `${k2.area_cm2.toFixed(0)} cm²`, `${e.area_cm2.toFixed(0)} cm²`],
     ['Aspect ratio', k2.aspect_ratio.toFixed(1), e.aspect_ratio.toFixed(1)],
     ['Paper mass, 120 g/m²', `${k2.paper_g.toFixed(2)} g`, `${e.paper_g.toFixed(2)} g`],
-    ['Static margin, 2 clips', `${Math.round(k2.static_margin * 100)}%`, `${Math.round(e.static_margin * 100)}%`],
-    ['Static margin, 1 clip', '—', `${Math.round(e1.static_margin * 100)}%`],
+    ['Static margin, 1 clip', '—', `${Math.round(e.static_margin * 100)}%`],
+    ['Static margin, 2 clips', `${Math.round(k2.static_margin * 100)}%`, `${Math.round(e2.static_margin * 100)}%`],
     ['Clip for +10% margin', `${k2.clip_needed_g.toFixed(2)} g`, `${e.clip_needed_g.toFixed(2)} g`],
     ['Glide speed', `${k2.glide_speed_m_s.toFixed(1)} m/s`, `${e.glide_speed_m_s.toFixed(1)} m/s`],
     ['Tip bend at 1 g', `${k2.tip_deflection_mm.toFixed(0)} mm`, `${e.tip_deflection_mm.toFixed(0)} mm (${eb.tip_deflection_mm.toFixed(0)} glued)`],
@@ -898,14 +899,14 @@ export function k3Faces(plan: K3Plan) {
       ],
     })
   }
-  // Two 33 mm clips pushed onto the head from the front, seen from the side.
+  // One 33 mm clip pushed flat onto the outside of the keel front, seen from the side.
   const nose = geo.head_y - center - 1.2
   const clip = (offset: number): [number, number, number][] =>
     [
       [nose + 31, 0.5], [nose + 2, 0.5], [nose, 2.5], [nose + 0.3, 5], [nose + 2, 7],
       [nose + 29, 7], [nose + 31, 5], [nose + 29, 3], [nose + 4, 3],
     ].map(([z, rise]): [number, number, number] => [0.55 + offset, rounded(rise - geo.pose.keel_front_mm - 0.3), rounded(z)])
-  return { faces, clips: [clip(0), clip(-1.1)], center }
+  return { faces, clips: [clip(0)], center }
 }
 
 export { clipCentreFromHead, polygonArea }

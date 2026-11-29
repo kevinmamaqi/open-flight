@@ -38,15 +38,15 @@
    "pages": 2
   },
   "singles/B1-a4-en.pdf": {
-   "bytes": 446581,
+   "bytes": 446589,
    "pages": 3
   },
   "singles/B2-a4-en.pdf": {
-   "bytes": 470105,
+   "bytes": 470230,
    "pages": 3
   },
   "singles/B3-a4-en.pdf": {
-   "bytes": 422578,
+   "bytes": 422588,
    "pages": 3
   },
   "singles/F1-a4-en.pdf": {
@@ -62,7 +62,7 @@
    "pages": 2
   },
   "sets/first-flight-a4-en.pdf": {
-   "bytes": 812953,
+   "bytes": 812961,
    "pages": 7
   },
   "sets/no-scissors-a4-en.pdf": {
@@ -90,7 +90,7 @@
    "pages": 2
   },
   "singles/A5-a4-es.pdf": {
-   "bytes": 89164,
+   "bytes": 89168,
    "pages": 2
   },
   "singles/A6-a4-es.pdf": {
@@ -106,15 +106,15 @@
    "pages": 2
   },
   "singles/B1-a4-es.pdf": {
-   "bytes": 448099,
+   "bytes": 448235,
    "pages": 3
   },
   "singles/B2-a4-es.pdf": {
-   "bytes": 471823,
+   "bytes": 472075,
    "pages": 3
   },
   "singles/B3-a4-es.pdf": {
-   "bytes": 423329,
+   "bytes": 423463,
    "pages": 3
   },
   "singles/F1-a4-es.pdf": {
@@ -130,7 +130,7 @@
    "pages": 2
   },
   "sets/first-flight-a4-es.pdf": {
-   "bytes": 817303,
+   "bytes": 817439,
    "pages": 7
   },
   "sets/no-scissors-a4-es.pdf": {
@@ -158,7 +158,7 @@
    "pages": 2
   },
   "singles/A5-a4-ru.pdf": {
-   "bytes": 97570,
+   "bytes": 97589,
    "pages": 2
   },
   "singles/A6-a4-ru.pdf": {
@@ -174,39 +174,39 @@
    "pages": 2
   },
   "singles/B1-a4-ru.pdf": {
-   "bytes": 455011,
+   "bytes": 455077,
    "pages": 3
   },
   "singles/B2-a4-ru.pdf": {
-   "bytes": 478996,
+   "bytes": 479193,
    "pages": 3
   },
   "singles/B3-a4-ru.pdf": {
-   "bytes": 429911,
+   "bytes": 429973,
    "pages": 3
   },
   "singles/F1-a4-ru.pdf": {
-   "bytes": 290484,
+   "bytes": 290567,
    "pages": 2
   },
   "singles/F2-a4-ru.pdf": {
-   "bytes": 223300,
+   "bytes": 223383,
    "pages": 2
   },
   "singles/F3-a4-ru.pdf": {
-   "bytes": 176542,
+   "bytes": 176737,
    "pages": 2
   },
   "sets/first-flight-a4-ru.pdf": {
-   "bytes": 840743,
+   "bytes": 840892,
    "pages": 7
   },
   "sets/no-scissors-a4-ru.pdf": {
-   "bytes": 484291,
+   "bytes": 484374,
    "pages": 6
   },
   "sets/spin-and-glide-a4-ru.pdf": {
-   "bytes": 628497,
+   "bytes": 628726,
    "pages": 6
   },
   "singles/A1-letter-en.pdf": {
@@ -242,15 +242,15 @@
    "pages": 2
   },
   "singles/B1-letter-en.pdf": {
-   "bytes": 445450,
+   "bytes": 445431,
    "pages": 3
   },
   "singles/B2-letter-en.pdf": {
-   "bytes": 468617,
+   "bytes": 468737,
    "pages": 3
   },
   "singles/B3-letter-en.pdf": {
-   "bytes": 420954,
+   "bytes": 420959,
    "pages": 3
   },
   "singles/F1-letter-en.pdf": {
@@ -266,7 +266,7 @@
    "pages": 2
   },
   "sets/first-flight-letter-en.pdf": {
-   "bytes": 811700,
+   "bytes": 811681,
    "pages": 7
   },
   "sets/no-scissors-letter-en.pdf": {
@@ -294,7 +294,7 @@
    "pages": 2
   },
   "singles/A5-letter-es.pdf": {
-   "bytes": 89424,
+   "bytes": 89427,
    "pages": 2
   },
   "singles/A6-letter-es.pdf": {
@@ -310,15 +310,15 @@
    "pages": 2
   },
   "singles/B1-letter-es.pdf": {
-   "bytes": 446962,
+   "bytes": 447066,
    "pages": 3
   },
   "singles/B2-letter-es.pdf": {
-   "bytes": 470322,
+   "bytes": 470561,
    "pages": 3
   },
   "singles/B3-letter-es.pdf": {
-   "bytes": 421674,
+   "bytes": 421803,
    "pages": 3
   },
   "singles/F1-letter-es.pdf": {
@@ -334,7 +334,7 @@
    "pages": 2
   },
   "sets/first-flight-letter-es.pdf": {
-   "bytes": 816018,
+   "bytes": 816122,
    "pages": 7
   },
   "sets/no-scissors-letter-es.pdf": {
@@ -362,7 +362,7 @@
    "pages": 2
   },
   "singles/A5-letter-ru.pdf": {
-   "bytes": 98039,
+   "bytes": 98059,
    "pages": 2
   },
   "singles/A6-letter-ru.pdf": {
@@ -378,39 +378,39 @@
    "pages": 2
   },
   "singles/B1-letter-ru.pdf": {
-   "bytes": 453889,
+   "bytes": 453910,
    "pages": 3
   },
   "singles/B2-letter-ru.pdf": {
-   "bytes": 477509,
+   "bytes": 477677,
    "pages": 3
   },
   "singles/B3-letter-ru.pdf": {
-   "bytes": 428254,
+   "bytes": 428303,
    "pages": 3
   },
   "singles/F1-letter-ru.pdf": {
-   "bytes": 290402,
+   "bytes": 290485,
    "pages": 2
   },
   "singles/F2-letter-ru.pdf": {
-   "bytes": 223227,
+   "bytes": 223310,
    "pages": 2
   },
   "singles/F3-letter-ru.pdf": {
-   "bytes": 176471,
+   "bytes": 176666,
    "pages": 2
   },
   "sets/first-flight-letter-ru.pdf": {
-   "bytes": 839642,
+   "bytes": 839746,
    "pages": 7
   },
   "sets/no-scissors-letter-ru.pdf": {
-   "bytes": 484242,
+   "bytes": 484325,
    "pages": 6
   },
   "sets/spin-and-glide-letter-ru.pdf": {
-   "bytes": 628271,
+   "bytes": 628500,
    "pages": 6
   }
  }

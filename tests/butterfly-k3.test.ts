@@ -154,6 +154,6 @@ test('agents get the same K3 sheet the workshop prints', () => {
   assert.equal(plan.revision, 'k3')
   assert.equal(plan.evidence_state, 'concept')
   const summary = JSON.parse(dartButterflyPlan({}, 'en', 'plan').output.content)
-  assert.ok(summary.static_margin_two_clips > 0.1)
+  assert.ok(summary.static_margin_one_clip > 0.04 && summary.static_margin_two_clips > 0.1)
   assert.equal(summary.steps.length, 8)
 })

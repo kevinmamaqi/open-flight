@@ -1,5 +1,5 @@
-import { breadcrumbs, navHref, navigationLinks, siteHeader, siteLabels, siteLocales, toolTrail } from './site-navigation.js?v=c010431a095b'
-import { movedPage, previousHome, workshopHome } from './assets/workshop-address.js?v=c010431a095b'
+import { breadcrumbs, navHref, navigationLinks, siteHeader, siteLabels, siteLocales, toolTrail } from './site-navigation.js?v=f7519c58c361'
+import { movedPage, previousHome, workshopHome } from './assets/workshop-address.js?v=f7519c58c361'
 
 if (location.href.startsWith(previousHome)) {
   let keepPrevious = new URLSearchParams(location.search).get('previous') === '1'

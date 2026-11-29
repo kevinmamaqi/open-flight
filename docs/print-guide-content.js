@@ -2,11 +2,11 @@
 // the print export lays it out (packages/print-export/quick-guide.js).
 // Nothing here is a flight or a measurement. Launch and trim lines come from
 // book/flight-notes.js, with its note that they are not yet tested on this design.
-import { resolvePlate, shortURL, designURL } from './print-and-play.js?v=c010431a095b'
-import { flightNoteLabels, flightNotesFor } from './book/flight-notes.js?v=c010431a095b'
-import { baselines } from './assets/atlas/baselines.js?v=c010431a095b'
-import { planeCatalog } from './assets/planes/catalog.js?v=c010431a095b'
-import { objects } from './assets/objects/activities.js?v=c010431a095b'
+import { resolvePlate, shortURL, designURL } from './print-and-play.js?v=f7519c58c361'
+import { flightNoteLabels, flightNotesFor } from './book/flight-notes.js?v=f7519c58c361'
+import { baselines } from './assets/atlas/baselines.js?v=f7519c58c361'
+import { planeCatalog } from './assets/planes/catalog.js?v=f7519c58c361'
+import { objects } from './assets/objects/activities.js?v=f7519c58c361'
 
 const w = (en, es, ru) => ({ en, es, ru })
 
@@ -30,9 +30,9 @@ export const guideCopy = {
 // Tools come from the sheets' own text: the K3 sheet (paper, clips, scoring pen, glue stick), the airplane
 // sheets (scissors for the cut border) and the activity cards (objects).
 const butterflyTools = w(
-  '120 g/m² paper, scissors and two 33 mm paper clips. A ruler and an empty ballpoint pen for the folds, a glue stick for the front edges.',
-  'Papel de 120 g/m², tijeras y dos clips de 33 mm. Una regla y un bolígrafo sin tinta para los dobleces, pegamento de barra para los bordes delanteros.',
-  'Бумага 120 г/м², ножницы и две скрепки по 33 мм. Линейка и шариковая ручка без чернил для сгибов, клей-карандаш для передних кромок.',
+  '120 g/m² paper, scissors and one 33 mm paper clip, with a spare for trim. A ruler and an empty ballpoint pen for the folds, a glue stick for the front edges.',
+  'Papel de 120 g/m², tijeras y un clip de 33 mm, con otro de repuesto para ajustar. Una regla y un bolígrafo sin tinta para los dobleces, pegamento de barra para los bordes delanteros.',
+  'Бумага 120 г/м², ножницы и скрепка 33 мм, а также запасная для балансировки. Линейка и шариковая ручка без чернил для сгибов, клей-карандаш для передних кромок.',
 )
 const airplaneTools = {
   cut: w('One sheet of paper and scissors. A paper clip for trimming.',

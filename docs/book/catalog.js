@@ -61,8 +61,8 @@ export const chapters = [
     title: w('Airplanes', 'Aviones', 'Самолёты'),
     standfirst: w(
       'One sheet each. Four folds named after real aircraft, and four Open Flight versions of record-setting paper planes.',
-      'Una hoja cada uno. Cuatro pliegues con el nombre de aviones reales y cuatro versiones Open Flight de aviones de papel de récord.',
-      'Один лист на каждый. Четыре сгиба с настоящими прототипами и четыре версии Open Flight рекордных бумажных самолётов.',
+      'Una hoja cada uno. Cuatro modelos con el nombre de aviones reales y cuatro versiones Open Flight de aviones de papel de récord.',
+      'Один лист на каждый. Четыре модели с настоящими прототипами и четыре версии Open Flight рекордных бумажных самолётов.',
     ),
   },
   {
@@ -171,7 +171,7 @@ export const plates = [
   // credited on every surface; see docs/research/unusual-flyer-sources.md.
   {
     id: 'A5', model: 'red-dart', chapter: 'airplanes', evidence: evidence.record, category: 'distance',
-    lineage: w('A wrapped distance dart, after the Red Dart by Lazar Krstić', 'Un dardo de distancia envuelto, basado en el Red Dart de Lazar Krstić', 'Обёрнутый дротик на дальность по мотивам Red Dart Лазара Крстича'),
+    lineage: w('A wrapped distance dart, after the Red Dart by Lazar Krstić', 'Un dardo de distancia de núcleo envuelto, basado en el Red Dart de Lazar Krstić', 'Дротик на дальность с обёрнутой сердцевиной по мотивам Red Dart Лазара Крстича'),
     kind: w('Distance dart · hard, level throw', 'Dardo de distancia · lanzamiento fuerte y a nivel', 'Дротик на дальность · сильный ровный бросок'),
   },
   {

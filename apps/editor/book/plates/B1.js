@@ -14,7 +14,7 @@ export default {
       body: ['Las monarcas vuelan muy lejos. Cada otoño, muchas monarcas del este de Norteamérica recorren miles de kilómetros hasta los bosques de oyamel del centro de México. Sus orugas comen algodoncillo.',
         'Por el camino, a menudo dejan de aletear y planean o se elevan en corrientes de aire caliente, y así ahorran energía. Unos investigadores de Ontario vieron que, con buen tiempo, ese vuelo planeado era su forma principal de volar.'],
       borrows: 'Nuestra monarca de papel toma prestadas las alas delanteras largas de una viajera.' },
-    ru: { title: 'Планер дальних перелётов',
+    ru: { title: 'Планёр дальних перелётов',
       body: ['Монархи летают на огромные расстояния. Каждую осень многие монархи с востока Северной Америки пролетают тысячи километров до пихтовых лесов центральной Мексики. Их гусеницы едят ваточник.',
         'По пути бабочки часто перестают махать крыльями и планируют или парят в тёплых восходящих потоках, экономя силы. Исследователи в Онтарио заметили, что в хорошую погоду парение у них — главный способ полёта.'],
       borrows: 'Наш бумажный монарх позаимствовал длинные передние крылья у путешественницы.' },

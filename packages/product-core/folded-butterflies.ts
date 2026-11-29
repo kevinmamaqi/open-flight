@@ -49,8 +49,8 @@ export function dartButterflyPlan(settings: K3Settings = {}, locale: Locale = 'e
     span_mm: plan.span_mm, sweep_deg: e.sweep_deg, area_cm2: +e.area_cm2.toFixed(1),
     keel_depth_mm: plan.keel_depth_mm, keel_tail_mm: plan.keel_tail_mm, dihedral_deg: plan.dihedral_deg,
     tip_height_mm: plan.tip_height_mm, balance_from_head_mm: plan.balance_from_nose_mm,
-    paper_g: +e.paper_g.toFixed(2), static_margin_two_clips: +e.static_margin.toFixed(3),
-    static_margin_one_clip: +plan.estimateOneClip.static_margin.toFixed(3), glide_speed_m_s: +e.glide_speed_m_s.toFixed(2),
+    paper_g: +e.paper_g.toFixed(2), static_margin_one_clip: +e.static_margin.toFixed(3),
+    static_margin_two_clips: +plan.estimateTwoClips.static_margin.toFixed(3), glide_speed_m_s: +e.glide_speed_m_s.toFixed(2),
   }
   const render = {
     plan: () => JSON.stringify({ ...summary, steps: k3BuildSteps(plan).map(({ title, action, check }) => ({ title, action, check })) }),

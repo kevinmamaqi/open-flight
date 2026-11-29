@@ -1,8 +1,8 @@
-import { diagrams, instructions } from './assets/atlas/k3-lessons.js?v=c010431a095b'
-import { makePlane } from './assets/planes/core.js?v=c010431a095b'
-import { foldSvg } from './assets/planes/guide.js?v=c010431a095b'
-import { modelOrigin } from './model-origins.js?v=c010431a095b'
-import { escapeHtml as e } from './site-navigation.js?v=c010431a095b'
+import { diagrams, instructions } from './assets/atlas/k3-lessons.js?v=f7519c58c361'
+import { makePlane } from './assets/planes/core.js?v=f7519c58c361'
+import { foldSvg } from './assets/planes/guide.js?v=f7519c58c361'
+import { modelOrigin } from './model-origins.js?v=f7519c58c361'
+import { escapeHtml as e } from './site-navigation.js?v=f7519c58c361'
 
 const words = {
   en: [
@@ -52,7 +52,7 @@ const sources = {
   ring: [
     'The NASA/JPL classroom glider starts with a rectangle. The two corners become peaks behind the folded rim.',
     'El planeador de NASA/JPL parte de una hoja rectangular. Dos esquinas forman las puntas detrás del borde doblado.',
-    'Для планера NASA/JPL берут прямоугольный лист. За сложенным ободом видны две вершины из уголков бумаги.',
+    'Для планёра NASA/JPL берут прямоугольный лист. За сложенным ободом видны две вершины из уголков бумаги.',
   ],
   samara: [
     'Gregory Vogt’s NASA activity follows a winged maple seed. Look for the heavy seed at the base, where the paper model carries its clip.',

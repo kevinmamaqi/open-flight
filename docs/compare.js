@@ -1,5 +1,5 @@
-import { compareModels, designIds, fieldModel } from './atlas-guide.js?v=c010431a095b'
-import { currentLocale, homeURL, localizedLinks } from './atlas-nav.js?v=c010431a095b'
+import { compareModels, designIds, fieldModel } from './atlas-guide.js?v=f7519c58c361'
+import { currentLocale, homeURL, localizedLinks } from './atlas-nav.js?v=f7519c58c361'
 const lang = currentLocale(),
   i = { en: 0, es: 1, ru: 2 }[lang]
 const t = (en, es, ru) => [en, es, ru][i],
@@ -23,12 +23,12 @@ const texts = {
   method: t(
     'Use the same paper stock, builder, release height and direction. Alternate A and B for five launches each. Mark every first touch, including misses. A design pair changes several features at once. To test one fold, make two copies of the same design and change only that fold.',
     'Usa el mismo tipo de papel, la misma persona, altura y dirección de salida. Alterna A y B hasta completar cinco lanzamientos de cada uno. Marca el primer contacto, también los fallos. Entre dos diseños cambian varios rasgos. Para estudiar un solo pliegue, haz dos copias del mismo diseño y cambia solo ese pliegue.',
-    'Возьми одинаковую бумагу. Пусть один человек запускает оба планера с одной высоты и в одном направлении. Чередуй A и B, по пять запусков каждого. Отмечай все первые касания, включая промахи. У разных моделей меняется сразу несколько деталей. Для проверки одного сгиба сделай две копии одной модели.',
+    'Возьми одинаковую бумагу. Пусть один человек запускает оба планёра с одной высоты и в одном направлении. Чередуй A и B, по пять запусков каждого. Отмечай все первые касания, включая промахи. У разных моделей меняется сразу несколько деталей. Для проверки одного сгиба сделай две копии одной модели.',
   ),
   evidence: t(
     'The numbers describe the original printable templates. Flight differences are questions for your experiment. Measure the finished glider’s balance point separately from the nose-clip mark.',
     'Las medidas corresponden a las plantillas originales. Las diferencias de vuelo se investigan con el experimento. Mide el punto de equilibrio del planeador terminado por separado de la marca del clip.',
-    'Числа относятся к исходным шаблонам. Различия в полёте предстоит проверить. Точку равновесия готового планера измеряй отдельно от отметки скрепки.',
+    'Числа относятся к исходным шаблонам. Различия в полёте предстоит проверить. Точку равновесия готового планёра измеряй отдельно от отметки скрепки.',
   ),
   print: t(
     'Print this comparison and scorecard',
@@ -127,7 +127,7 @@ function render() {
   $('method').textContent = pair.models.some(model => model.family === 'object')
     ? t('Follow each design’s release instructions. Watch five attempts per model. Record turns for the spinner and first landings for the gliders. Use each model’s own two settings to test one change.',
       'Sigue las instrucciones de cada modelo. Haz cinco pruebas por modelo. Cuenta las vueltas de la semilla y marca el primer contacto de los planeadores. Prueba dos ajustes del mismo modelo para estudiar un cambio.',
-      'Следуй инструкции по запуску каждой модели. Проведи по пять попыток. Для крылатки считай обороты, для планеров отмечай первое касание пола. Чтобы проверить одно изменение, сравни две настройки одной модели.')
+      'Следуй инструкции по запуску каждой модели. Проведи по пять попыток. Для крылатки считай обороты, для планёров отмечай первое касание пола. Чтобы проверить одно изменение, сравни две настройки одной модели.')
     : texts.method
   $('trial-grid').replaceChildren(
     ...pair.models.map((m, i) => {

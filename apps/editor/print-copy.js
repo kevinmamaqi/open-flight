@@ -37,7 +37,7 @@ export const printCopy = {
   designMany5: w('designs', 'modelos', 'моделей'),
   tools: {
     scissors: w('scissors', 'tijeras', 'ножницы'),
-    clips: w('two clips', 'dos clips', 'две скрепки'),
+    clips: w('a clip and a spare', 'un clip y otro de repuesto', 'скрепка и запасная'),
     clip: w('one clip', 'un clip', 'одна скрепка'),
     paper: w('paper only', 'solo papel', 'только бумага'),
   },

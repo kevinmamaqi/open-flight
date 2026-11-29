@@ -1,6 +1,6 @@
 // Plate F3, Williams tandem glider (Archibald Williams, Things To Make, 1918, Model B).
 // Quotations are from the public-domain text. Spanish and Russian need a native read.
-import { objectData } from '../figures/object-data.js?v=c010431a095b'
+import { objectData } from '../figures/object-data.js?v=f7519c58c361'
 
 const w = (en, es, ru) => ({ en, es, ru })
 const t = objectData.tandem
@@ -30,11 +30,11 @@ export default {
         'Las alas delanteras empujan aire hacia abajo al sustentar, y las traseras vuelan en ese aire. Levantar un poco las cuatro puntas forma una V que ayuda al planeador a volver a ponerse horizontal.'],
       grownUps: [`Con dos alas, una detrás de otra, las dos ayudan a mantener estable el planeador, así que el punto neutro, el lugar donde actúa la sustentación extra cuando el morro se levanta, queda entre ellas. Medido desde el extremo de la plantilla impresa, una cuenta ponderada por el área de las alas lo sitúa a unos ${np[1]} mm. El ala delantera empuja aire hacia abajo sobre la trasera, y eso adelanta el punto hasta unos ${np[0]} mm. Equilibrado por delante de ese punto, el planeador solo puede volar sustentando si el ala delantera está un poco más levantada que la trasera. Los ingenieros lo llaman decalaje o diedro longitudinal. Para su modelo C, Williams escribió que «the front planes are given a somewhat steeper angle than the others» (los planos delanteros llevan un ángulo algo mayor que los demás).`,
         `Nuestra estimación para esta hoja impresa en papel de 80 g/m² sitúa el equilibrio solo con papel a unos ${cg} mm del extremo de la plantilla, detrás del punto neutro: cola pesada. Unos ${comma(grams[0])}–${comma(grams[1])} g de clip cerca del morro llevarían el equilibrio por delante del punto neutro, con un margen del 10 %. Es una estimación a partir de la forma impresa, no una medida, pero coincide con el consejo de Williams de deslizar un clip metálico por la quilla hasta que vuele bien.`] },
-    ru: { lead: 'У этого планера две пары крыльев, одна за другой, на сложенном киле. Обе пары создают подъёмную силу, а задние крылья работают как хвост.',
+    ru: { lead: 'У этого планёра две пары крыльев, одна за другой, на сложенном киле. Обе пары создают подъёмную силу, а задние крылья работают как хвост.',
       body: ['Задние крылья работают как хвост, только если равновесие ближе к передним. Поэтому нос сворачивают и добавляют маленькую скрепку: они сдвигают точку равновесия вперёд.',
-        'Передние крылья, создавая подъёмную силу, отбрасывают воздух вниз, и задние летят в этом потоке. Если чуть приподнять четыре кончика, получится V, которая помогает планеру выровняться.'],
-      grownUps: [`Когда два крыла стоят одно за другим, оба помогают планеру держаться устойчиво, поэтому нейтральная точка — место, где действует добавочная подъёмная сила, когда нос приподнимается, — лежит между ними. Если считать от края печатной заготовки, расчёт с учётом площади крыльев ставит её примерно в ${np[1]} мм. Переднее крыло отбрасывает воздух вниз на заднее, и это сдвигает точку вперёд, примерно до ${np[0]} мм. При равновесии впереди этой точки планер летит с подъёмной силой, только если переднее крыло приподнято чуть больше заднего. Инженеры называют это декаляжем, или продольным V. О своей модели C Уильямс писал: «the front planes are given a somewhat steeper angle than the others» (передним плоскостям дают несколько больший угол, чем остальным).`,
-        `По нашей оценке для этой выкройки на бумаге 80 г/м² равновесие без скрепки примерно в ${cg} мм от края заготовки, позади нейтральной точки: хвост тяжёлый. Около ${comma(grams[0])}–${comma(grams[1])} г скрепки у носа сдвинули бы равновесие впереди нейтральной точки с запасом 10 %. Это оценка по печатной форме, а не измерение, но она совпадает с советом Уильямса двигать металлическую скрепку по килю, пока планер не полетит хорошо.`] },
+        'Передние крылья, создавая подъёмную силу, отбрасывают воздух вниз, и задние летят в этом потоке. Если чуть приподнять четыре кончика, получится V, которая помогает планёру выровняться.'],
+      grownUps: [`Когда два крыла стоят одно за другим, оба помогают планёру держаться устойчиво, поэтому нейтральная точка — место, где действует добавочная подъёмная сила, когда нос приподнимается, — лежит между ними. Если считать от края печатной заготовки, расчёт с учётом площади крыльев ставит её примерно в ${np[1]} мм. Переднее крыло отбрасывает воздух вниз на заднее, и это сдвигает точку вперёд, примерно до ${np[0]} мм. При равновесии впереди этой точки планёр летит с подъёмной силой, только если переднее крыло приподнято чуть больше заднего. Инженеры называют это декаляжем, или продольным V. О своей модели C Уильямс писал: «the front planes are given a somewhat steeper angle than the others» (передним плоскостям дают несколько больший угол, чем остальным).`,
+        `По нашей оценке для этой выкройки на бумаге 80 г/м² равновесие без скрепки примерно в ${cg} мм от края заготовки, позади нейтральной точки: хвост тяжёлый. Около ${comma(grams[0])}–${comma(grams[1])} г скрепки у носа сдвинули бы равновесие впереди нейтральной точки с запасом 10 %. Это оценка по печатной форме, а не измерение, но она совпадает с советом Уильямса двигать металлическую скрепку по килю, пока планёр не полетит хорошо.`] },
   },
   why: {
     en: { title: 'A glider from a 1918 book',
@@ -45,9 +45,9 @@ export default {
       body: ['Archibald Williams publicó este planeador en Things To Make, un libro de proyectos para jóvenes. Escribió que su forma recuerda al aeroplano de vapor de Langley y que uno bien hecho, lanzado boca abajo, se endereza enseguida.',
         'El 6 de mayo de 1896, el Aerodrome n.º 5 de Samuel Langley, sin piloto y con motor de vapor, voló unos 1000 m sobre el río Potomac con dos pares de alas en tándem, como este.'],
       borrows: 'Nuestro redibujo conserva los dos pares de alas y el morro doblado de Williams, con medidas fijas para imprimir.' },
-    ru: { title: 'Планер из книги 1918 года',
-      body: ['Арчибальд Уильямс опубликовал этот планер в книге Things To Make («Что можно сделать»), сборнике поделок для юных мастеров. Он писал, что форма модели напоминает паровой аэроплан Лэнгли и что хорошо сделанный планер, запущенный вверх ногами, сразу переворачивается.',
-        '6 мая 1896 года беспилотный «Аэродром № 5» Сэмюэла Лэнгли с паровым двигателем пролетел около 1000 м над рекой Потомак на двух парах крыльев, расположенных тандемом, как у этого планера.'],
+    ru: { title: 'Планёр из книги 1918 года',
+      body: ['Арчибальд Уильямс опубликовал этот планёр в книге Things To Make («Что можно сделать»), сборнике поделок для юных мастеров. Он писал, что форма модели напоминает паровой аэроплан Лэнгли и что хорошо сделанный планёр, запущенный вверх ногами, сразу переворачивается.',
+        '6 мая 1896 года беспилотный «Аэродром № 5» Сэмюэла Лэнгли с паровым двигателем пролетел около 1000 м над рекой Потомак на двух парах крыльев, расположенных тандемом, как у этого планёра.'],
       borrows: 'В нашей перерисовке сохранены две пары крыльев и сложенный нос Уильямса, а размеры зафиксированы для печати.' },
   },
   tryThis: {

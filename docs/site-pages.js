@@ -1,13 +1,13 @@
-import { book, chapterById, chapterLabel, chapters, plateFor, plates } from './book/catalog.js?v=c010431a095b'
-import { fieldModel } from './atlas-guide.js?v=c010431a095b'
-import { specimenPath } from './model-appearance.js?v=c010431a095b'
-import { workshopHome } from './assets/workshop-address.js?v=c010431a095b'
-import { plateMarkup } from './plate.js?v=c010431a095b'
-import { chapterBody as writtenChapter } from './book/render-chapter.js?v=c010431a095b'
-import { balloonArt, balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=c010431a095b'
-import { balloonBody } from './book/render-paper-balloons.js?v=c010431a095b'
-import { breadcrumbs, escapeHtml as e, navHref, pageLabel, publicPath, siteFooter, siteHeader, siteLabels, siteLocales } from './site-navigation.js?v=c010431a095b'
-import { readingTogether } from './site-home.js?v=c010431a095b'
+import { book, chapterById, chapterLabel, chapters, plateFor, plates } from './book/catalog.js?v=f7519c58c361'
+import { fieldModel } from './atlas-guide.js?v=f7519c58c361'
+import { specimenPath } from './model-appearance.js?v=f7519c58c361'
+import { workshopHome } from './assets/workshop-address.js?v=f7519c58c361'
+import { plateMarkup } from './plate.js?v=f7519c58c361'
+import { chapterBody as writtenChapter } from './book/render-chapter.js?v=f7519c58c361'
+import { balloonArt, balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=f7519c58c361'
+import { balloonBody } from './book/render-paper-balloons.js?v=f7519c58c361'
+import { breadcrumbs, escapeHtml as e, navHref, pageLabel, publicPath, siteFooter, siteHeader, siteLabels, siteLocales } from './site-navigation.js?v=f7519c58c361'
+import { readingTogether } from './site-home.js?v=f7519c58c361'
 
 const w = (en, es, ru) => ({ en, es, ru })
 const copy = {
@@ -73,7 +73,7 @@ const products = {
   },
   teachers: {
     image: lang => 'assets/atlas/book-log-' + lang + '.png', tool: 'classroom',
-    action: w('Plan classroom copies', 'Planifica las copias para el aula', 'Рассчитать тираж для класса'),
+    action: w('Plan classroom copies', 'Planifica las copias para el aula', 'Рассчитать копии для класса'),
     description: w(
       'Plan a paper-flight lesson for your class. Choose a team size and paper format, calculate the copies you need, and give teams a simple test to run together.',
       'Prepara una clase de vuelo en papel. Elige cuántos alumnos habrá en cada equipo y el formato de papel, calcula las copias y asigna a los equipos una prueba sencilla.',
@@ -199,30 +199,30 @@ const bookWords = {
   status: w('The book · in preparation', 'El libro · en preparación', 'Книга · готовится'),
   read: w('Read the free web edition', 'Lee la edición digital gratuita', 'Читать бесплатное веб-издание'),
   inside: w('Inside the printed edition', 'Dentro de la edición impresa', 'Внутри печатного издания'),
-  subtitle: w('Make it fly, find out why', 'Hazla volar, descubre por qué', 'Запустите лист и узнайте, почему он летит'),
+  subtitle: w('Make it fly, find out why', 'Hazlo volar, descubre por qué', 'Запустите лист и узнайте, почему он летит'),
   printedChapters: [
     w('Fold it and let go', 'Dóblalo y suéltalo', 'Сложите и отпустите'),
     w('What changed the flight?', '¿Qué cambió el vuelo?', 'Что изменило полёт?'),
     w('Make a wing into a ring', 'Convierte un ala en un anillo', 'Сверните крыло в кольцо'),
     w('Make something that falls slowly', 'Haz algo que caiga despacio', 'Сделайте то, что падает медленно'),
-    w('Give a glider a butterfly’s shape', 'Dale a un planeador forma de mariposa', 'Планер в форме бабочки'),
+    w('Give a glider a butterfly’s shape', 'Dale a un planeador forma de mariposa', 'Планёр в форме бабочки'),
     w('Run a fair flight test', 'Haz una prueba de vuelo justa', 'Проведите честное лётное испытание'),
     w('Design a better flyer for your room', 'Diseña un mejor modelo volador para tu habitación', 'Придумайте лучшую модель для своей комнаты'),
   ],
   insideNote: w(
     'Chapters 1 to 5 each start with something to make: a plain-paper dart, a ring, a maple spinner and a paper butterfly. You fly it, read what happened, change one thing and fly it again. Chapters 6 and 7 use what you made. An annex gives all fourteen models a page of their own. The longer chapters on nature, history, space and contests stay in the free web edition.',
-    'Los capítulos 1 a 5 empiezan con algo que construir: un dardo de papel normal, un anillo, un helicóptero de arce y una mariposa de papel. Lo vuelas, lees lo que pasó, cambias una cosa y vuelves a volarlo. Los capítulos 6 y 7 usan lo que has construido. Un anexo dedica una página a cada uno de los catorce modelos. Los capítulos más largos sobre naturaleza, historia, espacio y concursos siguen en la edición digital gratuita.',
+    'Los capítulos 1 a 5 empiezan con algo que construir: un dardo de papel normal, un anillo, una semilla de arce giratoria y una mariposa de papel. Lo lanzas, lees lo que pasó, cambias una cosa y lo vuelves a lanzar. Los capítulos 6 y 7 usan lo que has construido. Un anexo dedica una página a cada uno de los catorce modelos. Los capítulos más largos sobre naturaleza, historia, espacio y concursos siguen en la edición digital gratuita.',
     'Главы 1–5 начинаются с того, что нужно сделать: дротик из обычного листа, кольцо, кленовую крылатку и бумажную бабочку. Вы запускаете модель, разбираете, что произошло, меняете одну деталь и запускаете снова. Главы 6 и 7 работают с тем, что вы сделали. В приложении у каждой из четырнадцати моделей своя страница. Длинные главы о природе, истории, космосе и соревнованиях остаются в бесплатном веб-издании.',
   ),
   annex: w('Annex: every model, A1–A8, B1–B3 and F1–F3', 'Anexo: todos los modelos, A1–A8, B1–B3 y F1–F3', 'Приложение: все модели, A1–A8, B1–B3 и F1–F3'),
   edition: w('The edition', 'La edición', 'Издание'),
   facts: [
     [w('Format', 'Formato', 'Формат'), w('210 × 279 mm. It also prints at 100% on A4 and US Letter.', '210 × 279 mm. También se imprime al 100 % en A4 y Carta.', '210 × 279 мм. Печатается в масштабе 100% на A4 и US Letter.')],
-    [w('Pages', 'Páginas', 'Страницы'), w('136 in the current proof, sewn binding planned. The final extent is set with the publisher.', '136 en la prueba actual, con encuadernación cosida prevista. La extensión final se decide con la editorial.', '136 в текущей вёрстке, планируется шитый переплёт. Окончательный объём определяется вместе с издательством.')],
+    [w('Pages', 'Páginas', 'Страницы'), w('136 in the current proof, sewn binding planned. The final extent is set with the publisher.', '136 en la maqueta actual, con encuadernación cosida prevista. La extensión final se decide con la editorial.', '136 в текущей вёрстке, планируется шитый переплёт. Окончательный объём определяется вместе с издательством.')],
     [w('Reader', 'Lectores', 'Читатели'), w('Written for ages 8 to 12 reading on their own. Younger children build with a helper, and adults go deeper.', 'Pensado para niños y niñas de 8 a 12 años que leen solos. Los más pequeños construyen con ayuda y los adultos profundizan.', 'Для детей 8–12 лет, которые читают сами. Младшие собирают модели со взрослым, а взрослые узнают больше.')],
     [w('Languages', 'Idiomas', 'Языки'), w('English, Spanish and Russian. The Spanish and Russian texts are drafts awaiting a native-speaker review.', 'Inglés, español y ruso. Los textos en español y ruso son borradores pendientes de revisión por hablantes nativos.', 'Английский, испанский и русский. Испанский и русский тексты — черновики, их ещё проверят носители языка.')],
     [w('Status', 'Estado', 'Статус'), w('The English manuscript and layout are complete. Flight tests, family and classroom trials and photography come next.', 'El manuscrito y la maquetación en inglés están terminados. Ahora siguen las pruebas de vuelo, las pruebas con familias y en el aula, y las fotografías.', 'Рукопись и вёрстка на английском готовы. Дальше — лётные испытания, проверка в семьях и классах и фотосъёмка.')],
-    [w('Rights', 'Derechos', 'Права'), w('© Open Flight. The web edition is free to read and print at home and in class. Rights in the printed edition, its new material and its translations are available to license.', '© Open Flight. La edición digital se puede leer e imprimir gratis en casa y en el aula. Los derechos de la edición impresa, de su material nuevo y de sus traducciones están disponibles para licenciar.', '© Open Flight. Веб-издание можно бесплатно читать и печатать дома и в классе. Права на печатное издание, его новые материалы и переводы доступны для лицензирования.')],
+    [w('Rights', 'Derechos', 'Права'), w('© Open Flight. The web edition is free to read and print at home and in class. Rights in the printed edition, its new material and its translations are available to license.', '© Open Flight. La edición digital se puede leer e imprimir gratis en casa y en el aula. Los derechos de la edición impresa, de su material nuevo y de sus traducciones están disponibles para licenciar.', '© Open Flight. Веб-издание можно бесплатно читать и печатать дома и в классе. Права на печатное издание, его новые материалы и переводы свободны.')],
   ],
   write: w('Write to us →', 'Escríbenos →', 'Написать нам →'),
   partners: w(
@@ -232,7 +232,7 @@ const bookWords = {
   ),
   honest: w(
     'Every design in the book will be built, flown and photographed before the book is printed. Until then, each plate says which numbers are estimates.',
-    'Cada modelo del libro se construirá, se volará y se fotografiará antes de imprimirlo. Hasta entonces, cada lámina indica qué números son estimaciones.',
+    'Cada modelo del libro se construirá, se volará y se fotografiará antes de imprimir el libro. Hasta entonces, cada lámina indica qué números son estimaciones.',
     'Перед печатью каждую модель из книги соберут, испытают в полёте и сфотографируют. А пока на каждой таблице отмечено, какие числа являются оценками.',
   ),
   now: w('Print & Play now', 'Imprime y vuela ya', 'Печатайте и запускайте уже сейчас'),
@@ -253,9 +253,9 @@ const partnerWords = {
     w('English manuscript and layout complete', 'Manuscrito y maquetación en inglés terminados', 'Рукопись и вёрстка на английском готовы'),
     w('Free web edition in English, Spanish and Russian', 'Edición web gratuita en inglés, español y ruso', 'Бесплатное веб-издание на английском, испанском и русском'),
     w('Fourteen printable models, each with a 3D view and a step-by-step guide', 'Catorce modelos imprimibles, cada uno con vista en 3D y guía paso a paso', 'Четырнадцать моделей для печати, у каждой 3D-вид и пошаговая инструкция'),
-    w('Rights in the printed edition and its translations available to license', 'Derechos de la edición impresa y de sus traducciones disponibles para licenciar', 'Права на печатное издание и его переводы доступны для лицензирования'),
+    w('Rights in the printed edition and its translations available to license', 'Derechos de la edición impresa y de sus traducciones disponibles para licenciar', 'Права на печатное издание и переводы свободны'),
   ],
-  publishing: w('Write about publishing', 'Escribe sobre la edición', 'Написать об издании'),
+  publishing: w('Write about publishing', 'Escríbenos sobre la edición', 'Написать нам об издании'),
   press: w('Press enquiries', 'Consultas de prensa', 'Запрос для прессы'),
 }
 
@@ -385,7 +385,7 @@ const teacherWords = {
     [w('Launch five more', 'Cinco más', 'Ещё пять'),
       w('Predict again, then fly five more from the same spot.', 'Predecid otra vez y haced otros cinco vuelos desde el mismo sitio.', 'Сделайте новый прогноз и ещё пять запусков с того же места.')],
     [w('Compare', 'Comparad', 'Сравнение'),
-      w('Did the marks move? Ask the class: which mark makes you think so?', '¿Se han movido las marcas? Preguntad a la clase: ¿qué marca os lo hace pensar?', 'Сдвинулись ли отметки? Спросите класс: какая отметка заставляет так думать?')],
+      w('Did the marks move? Ask the class: which mark makes you think so?', '¿Se han movido las marcas? Pregunta a la clase: ¿qué marca os lo hace pensar?', 'Сдвинулись ли отметки? Спросите класс: по какой отметке это видно?')],
   ],
   needTitle: w('What each team needs', 'Qué necesita cada equipo', 'Что нужно каждой команде'),
   need: [
@@ -398,7 +398,7 @@ const teacherWords = {
   agesTitle: w('By age', 'Por edades', 'По возрасту'),
   modelsTitle: w('Good first models for a class', 'Buenos primeros modelos para una clase', 'Модели для первого урока'),
   modelsLede: w('Pick one design for the whole class, so every team runs the same test.',
-    'Elegid un solo modelo para toda la clase, para que todos los equipos hagan la misma prueba.',
+    'Elige un solo modelo para toda la clase, para que todos los equipos hagan la misma prueba.',
     'Выберите одну модель для всего класса, чтобы все команды проводили одинаковый опыт.'),
   models: ['A4', 'F2', 'F1', 'B1'],
   printTitle: w('Print for the class', 'Imprime para la clase', 'Печать для класса'),

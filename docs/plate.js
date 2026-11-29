@@ -1,22 +1,22 @@
 // A design page is a plate of the book: what it is, how to print it, how it
 // flies, how to make, launch and trim it, why it exists and one experiment.
 // Rendered at build time; plate-page.js adds colours, paper and figure controls.
-import { zoomMarkup, zoomWords } from './viewer-zoom.js?v=c010431a095b'
-import { diagrams, instructions } from './assets/atlas/k3-lessons.js?v=c010431a095b'
-import { makePlane } from './assets/planes/core.js?v=c010431a095b'
-import { foldSvg } from './assets/planes/guide.js?v=c010431a095b'
-import { flightObjects } from './assets/objects/activities.js?v=c010431a095b'
-import { fieldModel, studioLink } from './atlas-guide.js?v=c010431a095b'
-import { chapterById, plateFor, plateNeighbours } from './book/catalog.js?v=c010431a095b'
-import { flightNoteLabels, flightNotesFor } from './book/flight-notes.js?v=c010431a095b'
-import { plateContent, plateFigure } from './book/content.js?v=c010431a095b'
-import { sheetIdFor, sheetPath } from './family-sheets.js?v=c010431a095b'
-import { appearanceChoices, specimenPath } from './model-appearance.js?v=c010431a095b'
-import { modelOrigin } from './model-origins.js?v=c010431a095b'
-import { escapeHtml as e, publicPath } from './site-navigation.js?v=c010431a095b'
-import { k3Facts } from './assets/atlas/k3-facts.js?v=c010431a095b'
-import { plateWords } from './plate-words.js?v=c010431a095b'
-import { balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=c010431a095b'
+import { zoomMarkup, zoomWords } from './viewer-zoom.js?v=f7519c58c361'
+import { diagrams, instructions } from './assets/atlas/k3-lessons.js?v=f7519c58c361'
+import { makePlane } from './assets/planes/core.js?v=f7519c58c361'
+import { foldSvg } from './assets/planes/guide.js?v=f7519c58c361'
+import { flightObjects } from './assets/objects/activities.js?v=f7519c58c361'
+import { fieldModel, studioLink } from './atlas-guide.js?v=f7519c58c361'
+import { chapterById, plateFor, plateNeighbours } from './book/catalog.js?v=f7519c58c361'
+import { flightNoteLabels, flightNotesFor } from './book/flight-notes.js?v=f7519c58c361'
+import { plateContent, plateFigure } from './book/content.js?v=f7519c58c361'
+import { sheetIdFor, sheetPath } from './family-sheets.js?v=f7519c58c361'
+import { appearanceChoices, specimenPath } from './model-appearance.js?v=f7519c58c361'
+import { modelOrigin } from './model-origins.js?v=f7519c58c361'
+import { escapeHtml as e, publicPath } from './site-navigation.js?v=f7519c58c361'
+import { k3Facts } from './assets/atlas/k3-facts.js?v=f7519c58c361'
+import { plateWords } from './plate-words.js?v=f7519c58c361'
+import { balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=f7519c58c361'
 
 export { plateWords }
 

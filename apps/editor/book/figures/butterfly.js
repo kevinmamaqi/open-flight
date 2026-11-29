@@ -16,7 +16,7 @@ const names = {
 const words = {
   title: w('Where it balances, where it lifts', 'Dónde se equilibra y dónde la sostiene el aire', 'Где точка равновесия и где подъёмная сила'),
   ruler: w('mm from the nose', 'mm desde el morro', 'мм от носа'),
-  clips: w('Two clips, about 1 g', 'Dos clips, cerca de 1 g', 'Две скрепки, около 1 г'),
+  clips: w('One clip, about 0.5 g', 'Un clip, cerca de 0,5 g', 'Одна скрепка, около 0,5 г'),
   target: w('It should balance here', 'Aquí debe equilibrarse', 'Здесь должно быть равновесие'),
   lift: w('Lift point (estimate)', 'Punto de sustentación (estimación)', 'Точка подъёмной силы (оценка)'),
   margin: w('balance ahead of lift = steady', 'equilibrio delante de la sustentación = estable', 'равновесие впереди подъёмной силы = устойчиво'),
@@ -36,9 +36,9 @@ const words = {
   noseUp: w('nose up', 'el morro sube', 'нос поднимается'),
   tabRule: w('Tabs up: less dive.', 'Aletas arriba: menos picado.', 'Язычки вверх: меньше пикирует.'),
   honesty: w(
-    'Numbers are model estimates for 120 g/m² paper and two 33 mm clips. They have not been measured yet.',
-    'Las cifras son estimaciones del modelo para papel de 120 g/m² y dos clips de 33 mm. Aún no se han medido.',
-    'Числа — оценки модели для бумаги 120 г/м² и двух скрепок по 33 мм. Их ещё не измеряли.',
+    'Numbers are model estimates for 120 g/m² paper and one 33 mm clip. They have not been measured yet.',
+    'Las cifras son estimaciones del modelo para papel de 120 g/m² y un clip de 33 mm. Aún no se han medido.',
+    'Числа — оценки модели для бумаги 120 г/м² и одной скрепки 33 мм. Их ещё не измеряли.',
   ),
 }
 
@@ -128,7 +128,7 @@ function draw(model, lang, printed) {
   }
   art.push(`<path d="${ticks.join('')}" stroke="${c.ink}" stroke-width="1.2"/>`)
 
-  // Clips on the head: the clip box, the two clips and their centre.
+  // The clip on the keel front, seen from above: the clip box, the clip and its centre.
   const [z0, z1] = data.clip_zone_mm
   const yc = at(data.clip_center_mm)
   art.push(`<rect x="${cx - 6}" y="${n(at(z0))}" width="12" height="${n((z1 - z0) * K)}" fill="none" stroke="${c.ink}" stroke-width="1.2" stroke-dasharray="3 2"/>`,
@@ -242,8 +242,8 @@ export function figureText(model, lang = 'en', state = {}) {
   const target = d.dots_mm, lift = Math.round(d.lift_point_mm), name = names[model][lang]
   const v = dec(d.glide_speed_m_s, lang)
   if (lang === 'es')
-    return `Vista desde arriba de la ${name} de papel, a escala, con una regla desde el morro. Dos clips (cerca de 1 g) van en la cabeza, centrados a ${d.clip_center_mm} mm del morro. Debe equilibrarse sobre los puntos con anillo, a ${target} mm del morro. El modelo sitúa el punto de sustentación a ${lift} mm, así que el equilibrio queda ${lift - target} mm por delante: vuelo estable. Con dos clips en papel de 120 g/m², el modelo predice el equilibrio a ${Math.round(d.balance_two_clips_mm)} mm del morro, un margen estático del ${pct(d.static_margin)} % y un planeo de unos ${v} m/s. En el mismo modelo, nuestro primer pliegue se equilibraba detrás de su punto de sustentación (${pct(d.k1_static_margin)} %), lo que predice que sube y se desploma. Tres vistas de lado: con la cola pesada sube, se frena y cae; equilibrada y ajustada planea largo y suave; con el morro pesado cae en picado. Detalle: al doblar las aletas 1–2 mm hacia arriba, el aire empuja la cola hacia abajo, el morro sube y cae menos en picado. ${words.honesty.es}`
+    return `Vista desde arriba de la ${name} de papel, a escala, con una regla desde el morro. Un clip (cerca de 0,5 g) va plano delante en la quilla, centrado a ${d.clip_center_mm} mm del morro. Debe equilibrarse sobre los puntos con anillo, a ${target} mm del morro. El modelo sitúa el punto de sustentación a ${lift} mm, así que el equilibrio queda ${lift - target} mm por delante: vuelo estable. Con un clip en papel de 120 g/m², el modelo predice el equilibrio a ${Math.round(d.balance_one_clip_mm)} mm del morro, un margen estático del ${pct(d.static_margin)} % y un planeo de unos ${v} m/s. En el mismo modelo, nuestro primer pliegue se equilibraba detrás de su punto de sustentación (${pct(d.k1_static_margin)} %), lo que predice que sube y se desploma. Tres vistas de lado: con la cola pesada sube, se frena y cae; equilibrada y ajustada planea largo y suave; con el morro pesado cae en picado. Detalle: al doblar las aletas 1–2 mm hacia arriba, el aire empuja la cola hacia abajo, el morro sube y cae menos en picado. ${words.honesty.es}`
   if (lang === 'ru')
-    return `Вид сверху на бумажную бабочку «${name}» в масштабе, с линейкой от носа. Две скрепки (около 1 г) надеты на голову, их центр в ${d.clip_center_mm} мм от носа. Модель должна балансировать на точках в кружках, в ${target} мм от носа. По модели точка подъёмной силы находится в ${lift} мм от носа, то есть равновесие на ${lift - target} мм впереди неё: полёт устойчивый. С двумя скрепками на бумаге 120 г/м² модель предсказывает равновесие в ${Math.round(d.balance_two_clips_mm)} мм от носа, запас устойчивости ${pct(d.static_margin)} % и скорость планирования около ${v} м/с. В той же модели наш первый вариант балансировал позади своей точки подъёмной силы (${pct(d.k1_static_margin)} %), а это означает взмыв и сваливание. Три вида сбоку: с тяжёлым хвостом модель взмывает, тормозит и падает; сбалансированная и настроенная долго и полого планирует; с тяжёлым носом круто пикирует. Врезка: если отогнуть язычки вверх на 1–2 мм, воздух давит хвост вниз, нос поднимается, и модель меньше пикирует. ${words.honesty.ru}`
-  return `Top view of the paper ${name}, drawn to scale, with a ruler from the nose. Two clips (about 1 g) sit on the head, centred ${d.clip_center_mm} mm behind the nose. It should balance on the ringed dots, ${target} mm behind the nose. The model puts the lift point ${lift} mm behind the nose, so the balance point is ${lift - target} mm ahead of it: steady. With two clips on 120 g/m² paper the model predicts a balance ${Math.round(d.balance_two_clips_mm)} mm behind the nose, a static margin of ${pct(d.static_margin)}% and a glide of about ${v} m/s. In the same model our first fold balanced behind its lift point (${pct(d.k1_static_margin)}%), which predicts a swoop and a stall. Three side views: tail-heavy rises, slows and drops; balanced and trimmed makes a long, shallow glide; nose-heavy dives steeply. Inset: bending the tabs up 1–2 mm makes the air push the tail down, so the nose comes up and it dives less. ${words.honesty.en}`
+    return `Вид сверху на бумажную бабочку «${name}» в масштабе, с линейкой от носа. Одна скрепка (около 0,5 г) надета плашмя на переднюю часть киля, её центр в ${d.clip_center_mm} мм от носа. Модель должна балансировать на точках в кружках, в ${target} мм от носа. По модели точка подъёмной силы находится в ${lift} мм от носа, то есть равновесие на ${lift - target} мм впереди неё: полёт устойчивый. С одной скрепкой на бумаге 120 г/м² модель предсказывает равновесие в ${Math.round(d.balance_one_clip_mm)} мм от носа, запас устойчивости ${pct(d.static_margin)} % и скорость планирования около ${v} м/с. В той же модели наш первый вариант балансировал позади своей точки подъёмной силы (${pct(d.k1_static_margin)} %), а это означает взмыв и сваливание. Три вида сбоку: с тяжёлым хвостом модель взмывает, тормозит и падает; сбалансированная и настроенная долго и полого планирует; с тяжёлым носом круто пикирует. Врезка: если отогнуть язычки вверх на 1–2 мм, воздух давит хвост вниз, нос поднимается, и модель меньше пикирует. ${words.honesty.ru}`
+  return `Top view of the paper ${name}, drawn to scale, with a ruler from the nose. One clip (about 0.5 g) sits flat on the front of the keel, centred ${d.clip_center_mm} mm behind the nose. It should balance on the ringed dots, ${target} mm behind the nose. The model puts the lift point ${lift} mm behind the nose, so the balance point is ${lift - target} mm ahead of it: steady. With one clip on 120 g/m² paper the model predicts a balance ${Math.round(d.balance_one_clip_mm)} mm behind the nose, a static margin of ${pct(d.static_margin)}% and a glide of about ${v} m/s. In the same model our first fold balanced behind its lift point (${pct(d.k1_static_margin)}%), which predicts a swoop and a stall. Three side views: tail-heavy rises, slows and drops; balanced and trimmed makes a long, shallow glide; nose-heavy dives steeply. Inset: bending the tabs up 1–2 mm makes the air push the tail down, so the nose comes up and it dives less. ${words.honesty.en}`
 }

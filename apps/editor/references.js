@@ -37,7 +37,7 @@ const extra = {
   ru: [
     'Следующие шаги ↗',
     'Равновесие и выход из снижения',
-    'Ли и коллеги исследовали планирующие пластины, в том числе в резервуаре с водой. Их результаты показывают связь между распределением массы и аэродинамическими силами. Измерь расстояние от носа готового планера до точки равновесия и понаблюдай за запуском и посадкой.',
+    'Ли и коллеги исследовали планирующие пластины, в том числе в резервуаре с водой. Их результаты показывают связь между распределением массы и аэродинамическими силами. Измерь расстояние от носа готового планёра до точки равновесия и понаблюдай за запуском и посадкой.',
   ],
 }[lang]
 const keelWords={
@@ -58,7 +58,7 @@ const labels = {
   ],
   btitle: ['The butterflies', 'Бабочки'],
   ptitle: ['The aircraft', 'Самолёты'],
-  ftitle: ['Why a glider flies', 'Как летит планер'],
+  ftitle: ['Why a glider flies', 'Как летит планёр'],
   rtitle: ['The powered workshop', 'Планы на моторный полёт'],
   otitle: ['Make it your own', 'Сделайте свою версию'],
   'forces-text': [
@@ -67,7 +67,7 @@ const labels = {
   ],
   road: [
     'Today you can build and tune seven unpowered gliders. Our next question is which folds stay consistent across builders. Once we have repeatable flights, we want to investigate a removable, adult-led motor module and compare its effect on balance. POWERUP 4.0 is a commercial reference for that research.',
-    'Сегодня можно сложить и настроить семь безмоторных планеров. Сначала мы хотим выяснить, какие сгибы дают повторяемый результат у разных людей. Затем планируем вместе со взрослыми исследовать влияние съёмного мотора на баланс. POWERUP 4.0 служит коммерческим примером для этой работы.',
+    'Сегодня можно сложить и настроить семь безмоторных планёров. Сначала мы хотим выяснить, какие сгибы дают повторяемый результат у разных людей. Затем планируем вместе со взрослыми исследовать влияние съёмного мотора на баланс. POWERUP 4.0 служит коммерческим примером для этой работы.',
   ],
   licenses: [
     'The software is shared under Apache 2.0 and the editable geometry under CERN-OHL-W-2.0. Text, illustrations, lessons and printable sheets: © Open Flight. Free to read, print and copy for personal, family and classroom use; all other rights reserved. Material published before 27 November 2026 under CC BY-SA 4.0 keeps that license. Each field photograph links to its photographer and original publication.',

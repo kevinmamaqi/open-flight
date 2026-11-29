@@ -2,7 +2,7 @@ const w = (en, es, ru) => ({ en, es, ru })
 const status = w(
   'Seven unpowered gliders are ready to build. The removable, phone-controlled module is a research proposal. A flyable kit, tested parts list and control app are future work.',
   'Ya puedes construir siete planeadores sin motor. El módulo desmontable controlado desde el móvil está en fase de investigación. Quedan por desarrollar y probar el kit, sus piezas y la aplicación.',
-  'Семь безмоторных планеров уже можно собрать. Съёмный модуль с управлением с телефона пока в разработке концепции. Лётный образец, проверенный список деталей и приложение ещё предстоит создать.',
+  'Семь безмоторных планёров уже можно собрать. Съёмный модуль с управлением с телефона пока в разработке концепции. Лётный образец, проверенный список деталей и приложение ещё предстоит создать.',
 )
 const stages = [
   [

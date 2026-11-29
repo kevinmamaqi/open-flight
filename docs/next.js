@@ -1,5 +1,5 @@
-import { motorRoadmap } from './atlas-roadmap.js?v=c010431a095b'
-import { currentLocale, homeURL, localizedLinks } from './atlas-nav.js?v=c010431a095b'
+import { motorRoadmap } from './atlas-roadmap.js?v=f7519c58c361'
+import { currentLocale, homeURL, localizedLinks } from './atlas-nav.js?v=f7519c58c361'
 const lang = currentLocale(),
   i = { en: 0, es: 1, ru: 2 }[lang],
   t = (...v) => v[i],

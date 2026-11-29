@@ -1,7 +1,7 @@
 // Words on the Print & Play page, in English, Spanish and Russian.
 // Short sentences, no exclamation marks. Spanish uses tú; Russian uses вы.
 // Spanish and Russian need a native read before release.
-import { appendix } from './book/catalog.js?v=c010431a095b'
+import { appendix } from './book/catalog.js?v=f7519c58c361'
 
 const w = (en, es, ru) => ({ en, es, ru })
 
@@ -37,7 +37,7 @@ export const printCopy = {
   designMany5: w('designs', 'modelos', 'моделей'),
   tools: {
     scissors: w('scissors', 'tijeras', 'ножницы'),
-    clips: w('two clips', 'dos clips', 'две скрепки'),
+    clips: w('a clip and a spare', 'un clip y otro de repuesto', 'скрепка и запасная'),
     clip: w('one clip', 'un clip', 'одна скрепка'),
     paper: w('paper only', 'solo papel', 'только бумага'),
   },

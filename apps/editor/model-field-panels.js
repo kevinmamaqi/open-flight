@@ -52,7 +52,7 @@ const sources = {
   ring: [
     'The NASA/JPL classroom glider starts with a rectangle. The two corners become peaks behind the folded rim.',
     'El planeador de NASA/JPL parte de una hoja rectangular. Dos esquinas forman las puntas detrás del borde doblado.',
-    'Для планера NASA/JPL берут прямоугольный лист. За сложенным ободом видны две вершины из уголков бумаги.',
+    'Для планёра NASA/JPL берут прямоугольный лист. За сложенным ободом видны две вершины из уголков бумаги.',
   ],
   samara: [
     'Gregory Vogt’s NASA activity follows a winged maple seed. Look for the heavy seed at the base, where the paper model carries its clip.',
