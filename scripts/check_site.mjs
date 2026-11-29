@@ -5,6 +5,7 @@ import { join, resolve } from 'node:path'
 import { workshopHome } from '../apps/editor/assets/workshop-address.js'
 import { languageAlternates, sitemapRoutes } from '../apps/editor/site-pages.js'
 import { publicPath, siteLocales } from '../apps/editor/site-navigation.js'
+import { balloonGuidePath, balloonRoute } from '../apps/editor/book/chapters/paper-balloons.js'
 
 const output = resolve(process.argv[2] ?? 'dist/site')
 const sitemap = readFileSync(join(output, 'sitemap.xml'), 'utf8')
@@ -70,15 +71,23 @@ for (const route of routes) {
     titles.add(got.title)
     assert.deepEqual(got.alternates, Object.fromEntries(languageAlternates(route)), canonical)
     if (route === 'home') assert.equal(got.agentGuide, workshopHome + 'llms.txt', canonical)
+    if (route === 'home' || route === 'flying-objects')
+      assert.ok(got.resources.some(href => href.endsWith(publicPath(balloonRoute, lang))), canonical + ' needs the paper balloon link')
     assert.ok(sitemapEntries.has(canonical), canonical + ' is missing from the sitemap')
     for (const [locale, href] of languageAlternates(route))
       assert.ok(sitemapEntries.get(canonical).includes(`hreflang="${locale}" href="${href}"`), canonical)
     if (route !== 'home' && route !== 'print') {
       // Every page loads the navigation script; a plate adds its own.
-      assert.equal(got.externalScripts, route === 'contact' ? 3 : route.includes('/') ? 2 : 1, canonical + ' unexpected script count')
-      if (route.includes('/')) {
+      const isPlate = route.includes('/') && route !== balloonRoute
+      assert.equal(got.externalScripts, route === 'contact' ? 3 : isPlate ? 2 : 1, canonical + ' unexpected script count')
+      if (isPlate) {
         assert.ok(document.includes('data-plate-page=') && document.includes('plate-page.js'), canonical)
         assert.ok(got.resources.some(path=>path.includes('.pdf')), canonical+' needs a printable fallback')
+      }
+      if (route === balloonRoute) {
+        assert.equal([...document.matchAll(/class="step-number"/g)].length, 6, canonical + ' must show all folding steps')
+        for (const paper of ['A4', 'US_LETTER'])
+          assert.ok(got.resources.some(path => path.endsWith(balloonGuidePath(paper, lang))), canonical + ' needs its localized printable')
       }
       assert.equal(got.crumbs, 1, canonical)
       const json = document.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)?.[1]

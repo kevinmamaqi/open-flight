@@ -1,5 +1,5 @@
 // Plate B2, Blue morpho. Spanish and Russian need a native read before release.
-import { butterflyFlight, butterflyGlance, butterflyReferences, w } from './B-shared.js?v=4dcc79f5b055'
+import { butterflyFlight, butterflyGlance, butterflyReferences, w } from './B-shared.js?v=13599bfa9c99'
 
 export default {
   id: 'B2', model: 'morpho',

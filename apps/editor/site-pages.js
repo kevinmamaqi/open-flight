@@ -4,6 +4,8 @@ import { specimenPath } from './model-appearance.js'
 import { workshopHome } from './assets/workshop-address.js'
 import { plateMarkup } from './plate.js'
 import { chapterBody as writtenChapter } from './book/render-chapter.js'
+import { balloonArt, balloonRoute, balloonText } from './book/chapters/paper-balloons.js'
+import { balloonBody } from './book/render-paper-balloons.js'
 import { breadcrumbs, escapeHtml as e, navHref, pageLabel, publicPath, siteFooter, siteHeader, siteLabels, siteLocales } from './site-navigation.js'
 
 const w = (en, es, ru) => ({ en, es, ru })
@@ -100,6 +102,7 @@ export const productRoutes = [
   ...familyChapters,
   ...textChapters,
   ...plates.map(plate => plate.chapter + '/' + plate.model),
+  balloonRoute,
 ]
 /** Routes that belong in the sitemap: redirects are left out. */
 export const sitemapRoutes = productRoutes.filter(route => !products[route]?.redirect)
@@ -144,6 +147,15 @@ function plateCard(plate, lang, base) {
   </a></li>`
 }
 
+function balloonCard(lang, base) {
+  const t = balloonText[lang]
+  return `<li><a class="plate-card panel" href="${base}${publicPath(balloonRoute, lang)}">
+    <span class="plate-card-art stage-grid"><img src="${base}${balloonArt}" alt="" loading="lazy" decoding="async"></span>
+    <span class="plate-card-copy"><small>${e(t.name)}</small><strong>${e(t.title)}</strong>
+    <span>${e(t.description)}</span></span>
+  </a></li>`
+}
+
 function chapterPager(chapter, lang, base) {
   const routed = chapters.filter(item => item.route)
   const index = routed.findIndex(item => item.id === chapter.id)
@@ -153,6 +165,7 @@ function chapterPager(chapter, lang, base) {
 }
 
 function chapterBody(chapter, lang, base) {
+  const activityCard = chapter.id === 'flying-objects' ? balloonCard(lang, base) : ''
   return `<header class="chapter-head">
     <p class="eyebrow">${copy.chapter[lang]} ${chapter.n}</p>
     <h1>${e(chapter.title[lang])}</h1>
@@ -160,7 +173,7 @@ function chapterBody(chapter, lang, base) {
     ${(chapterIntros[chapter.id] ?? []).map(p => '<p>' + e(p[lang]) + '</p>').join('')}
   </header>
   <section aria-labelledby="plates-title"><h2 id="plates-title" class="sr-only">${copy.plates[lang]}</h2>
-    <ol class="plate-list">${chapter.plates.map(id => plateCard(plates.find(plate => plate.id === id), lang, base)).join('')}</ol></section>
+    <ol class="plate-list">${chapter.plates.map(id => plateCard(plates.find(plate => plate.id === id), lang, base)).join('')}${activityCard}</ol></section>
   <aside class="chapter-print panel"><div><h2>${copy.print[lang]}</h2><p>${copy.printChapter[lang]}</p></div>
     ${link(base + publicPath('print', lang), copy.print[lang], 'button primary')}</aside>
   ${chapterPager(chapter, lang, base)}`
@@ -189,7 +202,7 @@ const bookWords = {
   edition: w('The edition', 'La edición', 'Издание'),
   facts: [
     [w('Format', 'Formato', 'Формат'), w('210 × 279 mm. It also prints at 100% on A4 and US Letter.', '210 × 279 mm. También se imprime al 100 % en A4 y Carta.', '210 × 279 мм. Печатается в масштабе 100% на A4 и US Letter.')],
-    [w('Pages', 'Páginas', 'Страницы'), w('128 in the current proof, sewn binding planned. The final extent is set with the publisher.', '128 en la prueba actual, con encuadernación cosida prevista. La extensión final se decide con la editorial.', '128 в текущей вёрстке, планируется шитый переплёт. Окончательный объём определяется вместе с издательством.')],
+    [w('Pages', 'Páginas', 'Страницы'), w('136 in the current proof, sewn binding planned. The final extent is set with the publisher.', '136 en la prueba actual, con encuadernación cosida prevista. La extensión final se decide con la editorial.', '136 в текущей вёрстке, планируется шитый переплёт. Окончательный объём определяется вместе с издательством.')],
     [w('Reader', 'Lectores', 'Читатели'), w('Written for ages 8 to 12 reading on their own. Younger children build with a helper, and adults go deeper.', 'Pensado para niños y niñas de 8 a 12 años que leen solos. Los más pequeños construyen con ayuda y los adultos profundizan.', 'Для детей 8–12 лет, которые читают сами. Младшие собирают модели со взрослым, а взрослые узнают больше.')],
     [w('Languages', 'Idiomas', 'Языки'), w('English, Spanish and Russian. The Spanish and Russian texts are drafts awaiting a native-speaker review.', 'Inglés, español y ruso. Los textos en español y ruso son borradores pendientes de revisión por hablantes nativos.', 'Английский, испанский и русский. Испанский и русский тексты — черновики, их ещё проверят носители языка.')],
     [w('Status', 'Estado', 'Статус'), w('The English manuscript and layout are complete. Flight tests, family and classroom trials and photography come next.', 'El manuscrito y la maquetación en inglés están terminados. Ahora siguen las pruebas de vuelo, las pruebas con familias y en el aula, y las fotografías.', 'Рукопись и вёрстка на английском готовы. Дальше — лётные испытания, проверка в семьях и классах и фотосъёмка.')],
@@ -230,7 +243,8 @@ function bookBody(lang, base) {
     <ol class="look-inside">${['toc', 'nature', 'nature-insects', 'game-spot-the-trim', 'plate-A1', 'history-timeline', 'space', 'contests-records', 'index'].map(id => `<li><a href="${base}assets/book/preview/${id}.webp"><img src="${base}assets/book/preview/${id}.webp" alt="" loading="lazy" decoding="async"></a></li>`).join('')}</ol></section>
   <section class="book-inside" aria-labelledby="inside-title"><h2 id="inside-title">${t('inside')}</h2>
     <p>${e(t('insideNote'))}</p>
-    <ol class="book-chapters">${bookWords.printedChapters.map((title, i) => `<li><span class="contents-number">${i + 1}</span><div><strong>${e(title[lang])}</strong></div></li>`).join('')}<li><span class="contents-number">A</span><div><strong>${e(t('annex'))}</strong></div></li></ol></section>
+    <ol class="book-chapters">${bookWords.printedChapters.map((title, i) => `<li><span class="contents-number">${i + 1}</span><div><strong>${e(title[lang])}</strong></div></li>`).join('')}<li><span class="contents-number">A</span><div><strong>${e(t('annex'))}</strong></div></li></ol>
+    <p>${link(base + publicPath(balloonRoute, lang), balloonText[lang].book, 'text-link')}</p></section>
   <section class="book-edition" aria-labelledby="edition-title"><h2 id="edition-title">${t('edition')}</h2>
     <dl class="plate-glance">${bookWords.facts.map(([label, value]) => '<div><dt>' + e(label[lang]) + '</dt><dd>' + e(value[lang]) + '</dd></div>').join('')}</dl>
     <p>${t('honest')}</p>
@@ -331,7 +345,14 @@ export function renderProduct(route, lang, assetKey = '') {
   const plate = model ? plateFor(model) : null
   const trail = [{ label: siteLabels.home[lang], route: 'home' }]
   let title, description, body, styles = ['product.css'], script = null
-  if (plate) {
+  if (route === balloonRoute) {
+    const t = balloonText[lang]
+    trail.push({ label: chapterLabel(chapter, lang), route: category }, { label: t.title, route })
+    title = t.title + ' · Open Flight'
+    description = t.description
+    body = balloonBody(lang, base)
+    styles = ['product.css', 'plate.css', 'chapter.css']
+  } else if (plate) {
     const field = fieldModel(model, lang)
     trail.push({ label: chapterLabel(chapter, lang), route: category }, { label: plate.id + ' ' + field.name, route })
     title = field.name + ', ' + plate.lineage[lang].charAt(0).toLowerCase() + plate.lineage[lang].slice(1) + ' · Open Flight'

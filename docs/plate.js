@@ -1,21 +1,21 @@
 // A design page is a plate of the book: what it is, how to print it, how it
 // flies, how to make, launch and trim it, why it exists and one experiment.
 // Rendered at build time; plate-page.js adds colours, paper and figure controls.
-import { zoomMarkup, zoomWords } from './viewer-zoom.js?v=4dcc79f5b055'
-import { diagrams, instructions } from './assets/atlas/k3-lessons.js?v=4dcc79f5b055'
-import { makePlane } from './assets/planes/core.js?v=4dcc79f5b055'
-import { foldSvg } from './assets/planes/guide.js?v=4dcc79f5b055'
-import { flightObjects } from './assets/objects/activities.js?v=4dcc79f5b055'
-import { fieldModel, studioLink } from './atlas-guide.js?v=4dcc79f5b055'
-import { chapterById, plateFor, plateNeighbours } from './book/catalog.js?v=4dcc79f5b055'
-import { flightNoteLabels, flightNotesFor } from './book/flight-notes.js?v=4dcc79f5b055'
-import { plateContent, plateFigure } from './book/content.js?v=4dcc79f5b055'
-import { sheetIdFor, sheetPath } from './family-sheets.js?v=4dcc79f5b055'
-import { appearanceChoices, specimenPath } from './model-appearance.js?v=4dcc79f5b055'
-import { modelOrigin } from './model-origins.js?v=4dcc79f5b055'
-import { escapeHtml as e, publicPath } from './site-navigation.js?v=4dcc79f5b055'
-import { k3Facts } from './assets/atlas/k3-facts.js?v=4dcc79f5b055'
-import { plateWords } from './plate-words.js?v=4dcc79f5b055'
+import { zoomMarkup, zoomWords } from './viewer-zoom.js?v=13599bfa9c99'
+import { diagrams, instructions } from './assets/atlas/k3-lessons.js?v=13599bfa9c99'
+import { makePlane } from './assets/planes/core.js?v=13599bfa9c99'
+import { foldSvg } from './assets/planes/guide.js?v=13599bfa9c99'
+import { flightObjects } from './assets/objects/activities.js?v=13599bfa9c99'
+import { fieldModel, studioLink } from './atlas-guide.js?v=13599bfa9c99'
+import { chapterById, plateFor, plateNeighbours } from './book/catalog.js?v=13599bfa9c99'
+import { flightNoteLabels, flightNotesFor } from './book/flight-notes.js?v=13599bfa9c99'
+import { plateContent, plateFigure } from './book/content.js?v=13599bfa9c99'
+import { sheetIdFor, sheetPath } from './family-sheets.js?v=13599bfa9c99'
+import { appearanceChoices, specimenPath } from './model-appearance.js?v=13599bfa9c99'
+import { modelOrigin } from './model-origins.js?v=13599bfa9c99'
+import { escapeHtml as e, publicPath } from './site-navigation.js?v=13599bfa9c99'
+import { k3Facts } from './assets/atlas/k3-facts.js?v=13599bfa9c99'
+import { plateWords } from './plate-words.js?v=13599bfa9c99'
 
 export { plateWords }
 

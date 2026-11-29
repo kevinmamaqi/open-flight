@@ -1,6 +1,6 @@
-import { sampleFlight, simulateFlight } from './flight-model.js?v=4dcc79f5b055'
+import { sampleFlight, simulateFlight } from './flight-model.js?v=13599bfa9c99'
 // Paper coordinates are millimetres. Scene Y points up; the nose points towards negative Z.
-import { butterflies } from './flight-butterflies.js?v=4dcc79f5b055'
+import { butterflies } from './flight-butterflies.js?v=13599bfa9c99'
 
 export const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v))
 const radians = (n) => (n * Math.PI) / 180

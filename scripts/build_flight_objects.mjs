@@ -6,6 +6,8 @@ import { PDFDocument } from "pdf-lib";
 import { flightObjects, objectLocales, objectPapers, packetPath } from "../apps/editor/assets/objects/activities.js";
 import { calibrationWords, fontFiles, fontNotice as printFontNotice, print } from "../apps/editor/assets/brand/print.js";
 import { color } from "../apps/editor/assets/brand/tokens.js";
+import { balloonGuidePath, balloonReferences, balloonText } from "../apps/editor/book/chapters/paper-balloons.js";
+import { balloonFigure } from "../apps/editor/book/figures/paper-balloons.js";
 
 import { objectDrawing, objectPalettes, coloredPacket } from '../apps/editor/assets/objects/appearance.js';
 const editor = new URL("../apps/editor/", import.meta.url);
@@ -128,6 +130,18 @@ function linkedText(doc, label, url, x, y) {
   return width;
 }
 
+function drawCalibration(doc, x, y, locale) {
+  doc.setDrawColor(...ink);
+  doc.setLineWidth(0.4);
+  doc.line(x, y, x + print.calibration, y);
+  for (let mm = 0; mm <= print.calibration; mm += 10) {
+    doc.setLineWidth(mm % print.calibration === 0 ? 0.4 : print.line.min);
+    doc.line(x + mm, y, x + mm, y - (mm % print.calibration === 0 ? 3 : 1.6));
+  }
+  textStyle(doc, 9, "bold", ink);
+  doc.text(calibrationWords(locale)[0], x + print.calibration + 2.5, y + 0.4);
+}
+
 function drawRecords(doc, labels, activity, pageWidth, y) {
   y = paragraph(doc, activity.measure, margin, y, pageWidth - 2 * margin, 8.7, "bold", muted) + 1;
   textStyle(doc, 8.4, "normal", muted);
@@ -158,15 +172,7 @@ function drawPage(doc, labels, activity, illustration, pageWidth, pageHeight, lo
   let y = paragraph(doc, activity.title, margin, 24, textWidth, 25, "display") + 0.5;
   y = paragraph(doc, activity.question, margin, y, textWidth, 12.4, "normal", accent) + 2.5;
   // The 50 mm calibration line (DESIGN.md): end stops, 10 mm ticks and its length.
-  doc.setDrawColor(...ink);
-  doc.setLineWidth(0.4);
-  doc.line(rulerX, y, rulerX + print.calibration, y);
-  for (let mm = 0; mm <= print.calibration; mm += 10) {
-    doc.setLineWidth(mm % print.calibration === 0 ? 0.4 : print.line.min);
-    doc.line(rulerX + mm, y, rulerX + mm, y - (mm % print.calibration === 0 ? 3 : 1.6));
-  }
-  textStyle(doc, 9, "bold", ink);
-  doc.text(calibrationWords(locale)[0], rulerX + print.calibration + 2.5, y + 0.4);
+  drawCalibration(doc, rulerX, y, locale);
   y = paragraph(doc, labels.print, margin, y, textWidth - print.calibration - 16, 9, "normal", muted) + 2.3;
   y = paragraph(doc, `${labels.materials}  ${activity.materials}`, margin, y, textWidth, 9.7) + 2.2;
 
@@ -221,6 +227,57 @@ function drawPage(doc, labels, activity, illustration, pageWidth, pageHeight, lo
 
 const attachmentDate = new Date("2026-11-25T00:00:00Z");
 
+async function buildBalloonGuides() {
+  const drawings = await Promise.all(balloonText.en.steps.map(async ({ fig }) => {
+    const svg = balloonFigure(fig).replace("<svg ", '<svg width="1600" height="389" ');
+    const image = await loadImage(Buffer.from(svg));
+    const canvas = createCanvas(image.width, image.height);
+    canvas.getContext("2d").drawImage(image, 0, 0);
+    return canvas.toBuffer("image/png");
+  }));
+  for (const locale of objectLocales) {
+    const t = balloonText[locale];
+    const origin = balloonReferences(locale).references.find(ref => ref.id === "fold");
+    for (const paper of objectPapers) {
+      const [width, height] = paperSizes[paper];
+      const textWidth = width - 2 * margin;
+      const doc = new jsPDF({ format: [width, height], unit: "mm", compress: true, putOnlyUsedFonts: true });
+      doc.setCreationDate("D:20261129000000+00'00'");
+      doc.setFileId(createHash("sha256").update(`paper-balloons:${paper}:${locale}`).digest("hex").slice(0, 32));
+      doc.setProperties({ title: t.foldTitle, author: "Open Flight", subject: t.rights + "\n" + fontNotice });
+      doc.setLanguage(locale);
+      for (const { file, family, style, data } of fonts) {
+        doc.addFileToVFS(file, data);
+        doc.addFont(file, family, style);
+      }
+      for (let page = 0; page < 2; page++) {
+        if (page) doc.addPage();
+        textStyle(doc, 9, "bold", muted);
+        doc.text(`Open Flight · ${t.title}`, margin, 12);
+        doc.text(`${page + 1} / 2`, width - margin, 12, { align: "right" });
+        let y = paragraph(doc, t.foldTitle, margin, 24, textWidth, 21, "display") + 5;
+        drawCalibration(doc, width - margin - print.calibration - 12, y, locale);
+        y = paragraph(doc, t.actualSize, margin, y, textWidth - 70, 9, "normal", muted) + 2;
+        if (!page) y = paragraph(doc, `${t.need}. ${t.foldIntro.replace("[[fold]]", "")}`, margin, y, textWidth, 11) + 3;
+        for (const [index, step] of t.steps.slice(page * 3, page * 3 + 3).entries()) {
+          const number = page * 3 + index;
+          y = paragraph(doc, `${number + 1}. ${step.title}`, margin, y, textWidth, 12, "bold", accent) + 1;
+          doc.addImage(drawings[number], "PNG", (width - 120) / 2, y, 120, 29.2);
+          y += 34;
+          y = paragraph(doc, step.do, margin, y, textWidth, 10.5);
+          y = paragraph(doc, `${t.check}. ${step.check}`, margin, y, textWidth, 10, "normal", muted) + 5;
+        }
+        if (page) y = paragraph(doc, t.helper + " " + t.future.handling, margin, y, textWidth, 10) + 3;
+        if (y > height - 30) throw new Error(`Balloon guide content exceeds page ${page + 1}: ${paper} ${locale}`);
+        textStyle(doc, 9, "normal", muted);
+        linkedText(doc, "American Museum of Natural History · Waterbomb", origin.url, margin, height - 20);
+        paragraph(doc, t.rights, margin, height - 13, textWidth, 9, "normal", muted);
+      }
+      await writeFile(new URL(balloonGuidePath(paper, locale), editor), Buffer.from(doc.output("arraybuffer")));
+    }
+  }
+}
+
 for (const appearance of Object.keys(objectPalettes.ring)) {
   const illustrations = new Map();
   const sources = [];
@@ -273,3 +330,5 @@ for (const locale of objectLocales) {
   }
 }
 }
+
+await buildBalloonGuides();

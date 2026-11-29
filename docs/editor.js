@@ -1,12 +1,12 @@
-import { languageSwitch, localizedLinks } from './atlas-nav.js?v=4dcc79f5b055'
-import { butterflySwatches } from './assets/atlas/swatches.js?v=4dcc79f5b055'
-import { foldArtwork, showFoldStep } from './fold-lesson.js?v=4dcc79f5b055'
-import { keelSteps } from './keel-guide.js?v=4dcc79f5b055'
-import { foldedAddress, foldedExports, foldedSettings } from './studio-folded.js?v=4dcc79f5b055'
-import { flightPhysics,physicsTitle } from './atlas-physics.js?v=4dcc79f5b055'
-import { butterflies } from './flight-butterflies.js?v=4dcc79f5b055'
-import { words } from './editor-i18n.js?v=4dcc79f5b055'
-import { drawGlide, playGlide } from './editor-glide.js?v=4dcc79f5b055'
+import { languageSwitch, localizedLinks } from './atlas-nav.js?v=13599bfa9c99'
+import { butterflySwatches } from './assets/atlas/swatches.js?v=13599bfa9c99'
+import { foldArtwork, showFoldStep } from './fold-lesson.js?v=13599bfa9c99'
+import { keelSteps } from './keel-guide.js?v=13599bfa9c99'
+import { foldedAddress, foldedExports, foldedSettings } from './studio-folded.js?v=13599bfa9c99'
+import { flightPhysics,physicsTitle } from './atlas-physics.js?v=13599bfa9c99'
+import { butterflies } from './flight-butterflies.js?v=13599bfa9c99'
+import { words } from './editor-i18n.js?v=13599bfa9c99'
+import { drawGlide, playGlide } from './editor-glide.js?v=13599bfa9c99'
 
 const $ = (id) => document.getElementById(id)
 let spatial
@@ -14,8 +14,8 @@ let spatialMode = 'fold'
 const svgNS = 'http://www.w3.org/2000/svg'
 const modelIds = ['monarch', 'morpho', 'swallowtail']
 const loopback = location.hostname === '127.0.0.1'
-import { studioOrigins, bookColorAction } from './studio-origins.js?v=4dcc79f5b055'
-import { bookFromStudio } from './model-studio.js?v=4dcc79f5b055'
+import { studioOrigins, bookColorAction } from './studio-origins.js?v=13599bfa9c99'
+import { bookFromStudio } from './model-studio.js?v=13599bfa9c99'
 const updateAtlas = studioOrigins(document.getElementById('origin-atlas'))
 const initial = new URLSearchParams(location.hash.slice(1))
 if (initial.has('grant')) {
@@ -28,7 +28,7 @@ if (initial.has('grant')) {
   )
 }
 const grant = loopback && sessionStorage.getItem('open-flight-grant')
-const portable = grant ? null : import('./browser-workshop.js?v=4dcc79f5b055')
+const portable = grant ? null : import('./browser-workshop.js?v=13599bfa9c99')
 const pageOptions = new URLSearchParams(location.search)
 let foldedDraft
 const foldedCache = new Map()
@@ -427,7 +427,7 @@ async function renderFoldedPreview() {
   $('art-board').setAttribute('aria-busy', 'true')
   foldedLesson = undefined
   try {
-    const api = await (portable ?? import('./browser-workshop.js?v=4dcc79f5b055'))
+    const api = await (portable ?? import('./browser-workshop.js?v=13599bfa9c99'))
     if (!foldedDraft || ticket !== foldedRender) return
     const plan = api.makeFoldedButterfly(foldedDraft, locale)
     foldedLesson = { api, plan }
@@ -901,7 +901,7 @@ async function exportFolded() {
   clearDownloads()
   const printLocale = $('print-locale').value
   const planInput = { ...foldedDraft, paper: $('paper').value }
-  const api = await (portable ?? import('./browser-workshop.js?v=4dcc79f5b055'))
+  const api = await (portable ?? import('./browser-workshop.js?v=13599bfa9c99'))
   const plan = api.makeFoldedButterfly(planInput, printLocale)
   message(t('preparing'), false, $('print-status'))
   await api.prepareFoldedPdf()
@@ -1007,7 +1007,7 @@ async function openSpatial(mode, start) {
     renderStep()
   }
   if (!$('spatial-dialog').open) $('spatial-dialog').showModal()
-  const { mountFlightViewer } = await import('./flight-viewer.js?v=4dcc79f5b055')
+  const { mountFlightViewer } = await import('./flight-viewer.js?v=13599bfa9c99')
   if (!$('spatial-dialog').open) return
   spatial ??= mountFlightViewer($('spatial-surface'))
   refreshSpatial()

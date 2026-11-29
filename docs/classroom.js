@@ -1,8 +1,8 @@
-import { flightObjects } from './assets/objects/activities.js?v=4dcc79f5b055'
-import { currentLocale, localizedLinks } from './atlas-nav.js?v=4dcc79f5b055'
-import { bookFilename, localePaper } from './book-model.js?v=4dcc79f5b055'
-import { classroomPlan } from './classroom-plan.js?v=4dcc79f5b055'
-import { sheetName } from './family-sheets.js?v=4dcc79f5b055'
+import { flightObjects } from './assets/objects/activities.js?v=13599bfa9c99'
+import { currentLocale, localizedLinks } from './atlas-nav.js?v=13599bfa9c99'
+import { bookFilename, localePaper } from './book-model.js?v=13599bfa9c99'
+import { classroomPlan } from './classroom-plan.js?v=13599bfa9c99'
+import { sheetName } from './family-sheets.js?v=13599bfa9c99'
 
 const translations = {
   en: {

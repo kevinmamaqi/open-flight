@@ -7,6 +7,7 @@
 - [English book and activities](https://openflight.design/)
 - [Spanish book and activities](https://openflight.design/es.html)
 - [Russian book and activities](https://openflight.design/ru.html)
+- [The Art of Floating](https://openflight.design/flying-objects/paper-balloons/): Paper balloon traditions, a tabletop experiment and printable folding guides in all three languages.
 - [Sitemap](https://openflight.design/sitemap.xml): Localized chapter and model URLs.
 - [Print manifest](https://openflight.design/print/manifest.json): PDF paths relative to /print/, organized by model or set, paper size and language.
 

@@ -438,6 +438,34 @@
   overflow-wrap: anywhere;
 }
 
+.balloon-lesson .chapter-toc ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.balloon-lesson .chapter-toc a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--size-target);
+}
+.balloon-lesson .plate-steps h3 {
+  margin: 0;
+}
+.balloon-traditions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: var(--space-4);
+}
+.balloon-traditions dt {
+  font-weight: var(--weight-bold);
+}
+.balloon-traditions dd {
+  margin-inline-start: 0;
+}
+
 @media (max-width: 36rem) {
   .chapter-dates li,
   .chapter-game-facts div {

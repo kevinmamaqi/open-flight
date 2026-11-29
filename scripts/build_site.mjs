@@ -1,5 +1,6 @@
 import { languageAlternates, productRoutes, renderProduct, sitemapRoutes } from '../apps/editor/site-pages.js'
 import { renderHome } from '../apps/editor/site-home.js'
+import { balloonRoute } from '../apps/editor/book/chapters/paper-balloons.js'
 import { breadcrumbs, publicPath, siteHeader, siteLabels, toolTrail } from '../apps/editor/site-navigation.js'
 import { monarchTrialSheets } from '../apps/editor/book-model.js'
 import { paperSizes, sheetLocales } from '../apps/editor/family-sheets.js'
@@ -138,6 +139,7 @@ writeFileSync(join(out, 'llms.txt'), `# Open Flight
 - [English book and activities](${domain})
 - [Spanish book and activities](${domain}es.html)
 - [Russian book and activities](${domain}ru.html)
+- [The Art of Floating](${domain}${publicPath(balloonRoute, 'en')}): Paper balloon traditions, a tabletop experiment and printable folding guides in all three languages.
 - [Sitemap](${domain}sitemap.xml): Localized chapter and model URLs.
 - [Print manifest](${domain}print/manifest.json): PDF paths relative to /print/, organized by model or set, paper size and language.
 
