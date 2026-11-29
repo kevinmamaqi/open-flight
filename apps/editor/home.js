@@ -1,16 +1,19 @@
-// The cover turns through the book's plates. Without this script it shows plate B1.
+// The cover turns through the book's plates and its title block names the plate shown.
+// Without this script it shows plate B1 and every model is listed.
 const cover = document.querySelector('[data-cover]')
 if (cover) {
-  const { label, plates } = JSON.parse(cover.querySelector('[data-cover-plates]').textContent)
-  let index = Math.max(0, plates.findIndex(plate => plate.id === 'B1'))
+  const { index: start, plates } = JSON.parse(cover.querySelector('[data-cover-plates]').textContent)
+  let index = start
+  const field = name => cover.querySelector('[data-cover-' + name + ']')
   const show = () => {
     const plate = plates[index]
-    cover.querySelector('[data-cover-image]').src = plate.src
-    cover.querySelector('[data-cover-image]').alt = plate.name
-    cover.querySelector('[data-cover-link]').href = plate.href
-    cover.querySelector('[data-cover-id]').textContent = label + ' ' + plate.id
-    cover.querySelector('[data-cover-name]').textContent = plate.name
-    cover.querySelector('[data-cover-lineage]').textContent = plate.lineage
+    field('image').src = plate.src
+    field('image').alt = plate.name
+    field('link').href = plate.href
+    field('id').textContent = plate.id
+    field('name').textContent = plate.name
+    field('count').textContent = String(index + 1)
+    field('lineage').textContent = plate.lineage
   }
   cover.addEventListener('click', event => {
     const button = event.target.closest('[data-cover-step]')
@@ -20,8 +23,24 @@ if (cover) {
   })
 }
 
+// The fleet can be narrowed to one family: airplanes, butterflies or flying objects.
+const fleet = document.querySelector('[data-fleet]')
+const filter = fleet?.querySelector('[data-fleet-filter]')
+if (filter) {
+  filter.hidden = false
+  filter.addEventListener('click', event => {
+    const chosen = event.target.closest('button[data-family]')
+    if (!chosen) return
+    for (const button of filter.querySelectorAll('button[data-family]'))
+      button.setAttribute('aria-pressed', String(button === chosen))
+    const family = chosen.dataset.family
+    for (const item of fleet.querySelectorAll('[data-fleet-item]'))
+      item.hidden = family !== 'all' && item.dataset.fleetItem !== family
+  })
+}
+
 // Links to the former workshop home keep working: its anchors now live elsewhere.
-const moved = { library: 'print/', designs: '#contents', 'flying-objects': 'flying-objects/', 'family-book': 'flight-book/', learn: '#one-sheet' }
+const moved = { library: 'print/', designs: '#fleet', 'flying-objects': 'flying-objects/', 'family-book': 'flight-book/', learn: '#one-sheet' }
 const target = moved[location.hash.slice(1)]
 if (target) {
   const lang = document.documentElement.lang

@@ -1,6 +1,6 @@
-import { objectPalettes, objectDrawing, coloredPacket } from './appearance.js?v=039b15e74648'
-import { tandem } from './tandem.js?v=039b15e74648'
-import { linkedFlyers } from './references.js?v=039b15e74648'
+import { objectPalettes, objectDrawing, coloredPacket } from './appearance.js?v=c010431a095b'
+import { tandem } from './tandem.js?v=c010431a095b'
+import { linkedFlyers } from './references.js?v=c010431a095b'
 // Open Flight's original field cards. All paths are relative to the workshop root.
 const ringSource = 'https://www.jpl.nasa.gov/edu/resources/project/make-a-paper-glider/'
 const seedSource = 'https://www.grc.nasa.gov/www/k-12/TRC/Aeronautics/Maple_Seed.html'

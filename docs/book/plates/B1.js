@@ -1,5 +1,5 @@
 // Plate B1, Monarch. Spanish and Russian need a native read before release.
-import { butterflyFlight, butterflyGlance, butterflyReferences, w } from './B-shared.js?v=039b15e74648'
+import { butterflyFlight, butterflyGlance, butterflyReferences, w } from './B-shared.js?v=c010431a095b'
 
 export default {
   id: 'B1', model: 'monarch',

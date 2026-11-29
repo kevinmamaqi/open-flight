@@ -1,6 +1,6 @@
-import { objects } from './assets/objects/activities.js?v=039b15e74648'
-import { bookPlan, bookURL, normalizeBook, starterModels } from './book-model.js?v=039b15e74648'
-import { sheetIdFor } from './family-sheets.js?v=039b15e74648'
+import { objects } from './assets/objects/activities.js?v=c010431a095b'
+import { bookPlan, bookURL, normalizeBook, starterModels } from './book-model.js?v=c010431a095b'
+import { sheetIdFor } from './family-sheets.js?v=c010431a095b'
 
 const sheets = starterModels.map(model => sheetIdFor(model))
 

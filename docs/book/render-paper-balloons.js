@@ -1,11 +1,11 @@
 // The paper balloon lesson in Flying objects. It uses the written chapters' layout
 // (render-chapter.js: opener photograph, contents, sections, boxes, sources) and the
 // plates' build steps (plate.js), so it reads as part of the same book.
-import { escapeHtml as e, inline, photoBlock, referencesList, ui } from './render-chapter.js?v=039b15e74648'
-import { chapterById } from './catalog.js?v=039b15e74648'
-import { balloonPhotos, balloonReferences, balloonReview, balloonText, balloonGuidePath } from './chapters/paper-balloons.js?v=039b15e74648'
-import { balloonFigure } from './figures/paper-balloons.js?v=039b15e74648'
-import { plateWords } from '../plate-words.js?v=039b15e74648'
+import { escapeHtml as e, inline, photoBlock, referencesList, ui } from './render-chapter.js?v=c010431a095b'
+import { chapterById } from './catalog.js?v=c010431a095b'
+import { balloonPhotos, balloonReferences, balloonReview, balloonText, balloonGuidePath } from './chapters/paper-balloons.js?v=c010431a095b'
+import { balloonFigure } from './figures/paper-balloons.js?v=c010431a095b'
+import { plateWords } from '../plate-words.js?v=c010431a095b'
 
 export function balloonBody(lang, base) {
   const t = balloonText[lang]

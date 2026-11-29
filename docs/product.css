@@ -584,3 +584,108 @@
 .contact-form textarea { resize: vertical; }
 .contact-trap { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
 .contact-status:empty { display: none; }
+
+/* Teachers: one lesson in five moves, materials, first models and printables. */
+:is(.lesson-moves, .first-models, .partner-band, .teacher-print) h2 {
+  margin: 0 0 var(--space-3);
+  font-size: var(--text-2xl);
+}
+.lesson-moves .lede {
+  margin: 0 0 var(--space-5);
+}
+.moves {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.moves li {
+  display: grid;
+  align-content: start;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  border: var(--line-hair) solid var(--color-rule);
+  border-top: var(--space-1) solid var(--color-text);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-sheet);
+}
+.move-number {
+  color: var(--color-poster);
+  font-family: var(--font-poster);
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-heavy);
+  line-height: var(--leading-poster);
+}
+.moves h3 {
+  margin: 0;
+  font-size: var(--text-lg);
+}
+.moves p {
+  margin: 0;
+  color: var(--color-text-muted);
+  line-height: var(--leading-body);
+}
+.need-list,
+.ready-list {
+  display: grid;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.need-list li,
+.ready-list li {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-3);
+  line-height: var(--leading-body);
+}
+/* A tick drawn like a pencil mark, as on the home page. */
+.need-list li::before,
+.ready-list li::before {
+  content: '';
+  flex: none;
+  width: var(--space-2);
+  height: var(--space-3);
+  border: solid var(--color-poster);
+  border-width: 0 var(--line-strong) var(--line-strong) 0;
+  transform: translateY(-15%) rotate(45deg);
+}
+.teacher-print {
+  padding: var(--space-5);
+}
+.teacher-print p {
+  max-width: var(--measure);
+}
+.teacher-print .actions {
+  margin-block: var(--space-4) var(--space-2);
+}
+
+/* The book: publishers and press. */
+.partner-band {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: var(--space-6);
+  align-items: center;
+  padding: var(--space-6);
+  border-top: var(--space-1) solid var(--color-poster);
+  background: var(--color-surface-birch);
+}
+.partner-band p {
+  max-width: var(--measure);
+  line-height: var(--leading-body);
+}
+.partner-band .actions {
+  margin-top: var(--space-4);
+}
+.ready-list li {
+  font-weight: var(--weight-bold);
+}
+@media (max-width: 680px) {
+  .partner-band {
+    grid-template-columns: minmax(0, 1fr);
+    padding: var(--space-5);
+  }
+}

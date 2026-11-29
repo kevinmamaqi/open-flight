@@ -2,11 +2,11 @@
 // the print export lays it out (packages/print-export/quick-guide.js).
 // Nothing here is a flight or a measurement. Launch and trim lines come from
 // book/flight-notes.js, with its note that they are not yet tested on this design.
-import { resolvePlate, shortURL, designURL } from './print-and-play.js?v=039b15e74648'
-import { flightNoteLabels, flightNotesFor } from './book/flight-notes.js?v=039b15e74648'
-import { baselines } from './assets/atlas/baselines.js?v=039b15e74648'
-import { planeCatalog } from './assets/planes/catalog.js?v=039b15e74648'
-import { objects } from './assets/objects/activities.js?v=039b15e74648'
+import { resolvePlate, shortURL, designURL } from './print-and-play.js?v=c010431a095b'
+import { flightNoteLabels, flightNotesFor } from './book/flight-notes.js?v=c010431a095b'
+import { baselines } from './assets/atlas/baselines.js?v=c010431a095b'
+import { planeCatalog } from './assets/planes/catalog.js?v=c010431a095b'
+import { objects } from './assets/objects/activities.js?v=c010431a095b'
 
 const w = (en, es, ru) => ({ en, es, ru })
 

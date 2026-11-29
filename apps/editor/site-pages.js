@@ -7,6 +7,7 @@ import { chapterBody as writtenChapter } from './book/render-chapter.js'
 import { balloonArt, balloonRoute, balloonText } from './book/chapters/paper-balloons.js'
 import { balloonBody } from './book/render-paper-balloons.js'
 import { breadcrumbs, escapeHtml as e, navHref, pageLabel, publicPath, siteFooter, siteHeader, siteLabels, siteLocales } from './site-navigation.js'
+import { readingTogether } from './site-home.js'
 
 const w = (en, es, ru) => ({ en, es, ru })
 const copy = {
@@ -65,9 +66,9 @@ const products = {
   },
   'flight-book': {
     description: w(
-      'The printed edition of One Sheet: its chapters, format and status. Every model in it can already be printed free at home or in class.',
-      'La edición impresa de Una hoja: sus capítulos, formato y estado. Todos sus modelos ya se pueden imprimir gratis en casa o en el aula.',
-      'Печатное издание книги «Один лист»: главы, формат и состояние работы. Все модели из неё уже можно бесплатно распечатать дома или в классе.',
+      'The printed edition of The Shape of Flight: its chapters, format and status. Every model in it can already be printed free at home or in class.',
+      'La edición impresa de La forma del vuelo: sus capítulos, formato y estado. Todos sus modelos ya se pueden imprimir gratis en casa o en el aula.',
+      'Печатное издание книги «Форма полёта»: главы, формат и состояние работы. Все модели из неё уже можно бесплатно распечатать дома или в классе.',
     ),
   },
   teachers: {
@@ -245,6 +246,28 @@ const bookWords = {
   booklet: w('Download the complete family booklet (A4 PDF)', 'Descarga el cuadernillo familiar completo (PDF A4)', 'Скачать полный семейный буклет (PDF A4)'),
 }
 
+// Publishers and press: what is ready today and the two ways to write.
+const partnerWords = {
+  title: w('For publishers and press', 'Para editoriales y prensa', 'Издательствам и прессе'),
+  ready: [
+    w('English manuscript and layout complete', 'Manuscrito y maquetación en inglés terminados', 'Рукопись и вёрстка на английском готовы'),
+    w('Free web edition in English, Spanish and Russian', 'Edición web gratuita en inglés, español y ruso', 'Бесплатное веб-издание на английском, испанском и русском'),
+    w('Fourteen printable models, each with a 3D view and a step-by-step guide', 'Catorce modelos imprimibles, cada uno con vista en 3D y guía paso a paso', 'Четырнадцать моделей для печати, у каждой 3D-вид и пошаговая инструкция'),
+    w('Rights in the printed edition and its translations available to license', 'Derechos de la edición impresa y de sus traducciones disponibles para licenciar', 'Права на печатное издание и его переводы доступны для лицензирования'),
+  ],
+  publishing: w('Write about publishing', 'Escribe sobre la edición', 'Написать об издании'),
+  press: w('Press enquiries', 'Consultas de prensa', 'Запрос для прессы'),
+}
+
+function partnerBand(lang, base) {
+  const contact = topic => base + publicPath('contact', lang) + '?topic=' + topic
+  return `<section class="partner-band" aria-labelledby="partner-title">
+    <div><h2 id="partner-title">${partnerWords.title[lang]}</h2><p>${e(bookWords.partners[lang])}</p>
+      <div class="actions">${link(contact('publishing'), partnerWords.publishing[lang], 'button secondary')}${link(contact('press'), partnerWords.press[lang], 'button secondary')}</div></div>
+    <ul class="ready-list">${partnerWords.ready.map(item => '<li>' + e(item[lang]) + '</li>').join('')}</ul>
+  </section>`
+}
+
 function bookBody(lang, base) {
   const t = key => bookWords[key][lang]
   return `<section class="product-hero">
@@ -254,6 +277,7 @@ function bookBody(lang, base) {
       ${link(base + publicPath('home', lang) + '#contents', t('read'), 'button primary')}</div>
     <div class="product-art book-cover-art"><img src="${base}assets/book/preview/cover.webp" alt="${e(book.title[lang])}" decoding="async"></div>
   </section>
+  ${partnerBand(lang, base)}
   <section class="book-look" aria-labelledby="look-title"><h2 id="look-title">${t('look')}</h2><p class="hint">${t('lookNote')}</p>
     <ol class="look-inside">${['toc', 'nature', 'nature-insects', 'game-spot-the-trim', 'plate-A1', 'history-timeline', 'space', 'contests-records', 'index'].map(id => `<li><a href="${base}assets/book/preview/${id}.webp"><img src="${base}assets/book/preview/${id}.webp" alt="" loading="lazy" decoding="async"></a></li>`).join('')}</ol></section>
   <section class="book-inside" aria-labelledby="inside-title"><h2 id="inside-title">${t('inside')}</h2>
@@ -262,8 +286,7 @@ function bookBody(lang, base) {
     <p>${link(base + publicPath(balloonRoute, lang), balloonText[lang].book, 'text-link')}</p></section>
   <section class="book-edition" aria-labelledby="edition-title"><h2 id="edition-title">${t('edition')}</h2>
     <dl class="plate-glance">${bookWords.facts.map(([label, value]) => '<div><dt>' + e(label[lang]) + '</dt><dd>' + e(value[lang]) + '</dd></div>').join('')}</dl>
-    <p>${t('honest')}</p>
-    <p>${e(t('partners'))} ${link(base + publicPath('contact', lang), t('write'), 'text-link')}</p></section>
+    <p>${t('honest')}</p></section>
   <section class="book-now" aria-labelledby="now-title"><h2 id="now-title">${t('now')}</h2><p>${t('nowText')}</p>
     <ul class="plate-links"><li>${link(base + publicPath('print', lang), copy.print[lang], 'text-link')}</li>
     <li>${link(base + navHref('book', lang, '').replace(/^\.?\//, ''), siteLabels.book[lang], 'text-link')}</li>
@@ -325,15 +348,83 @@ function contactBody(lang, base) {
   </form>`
 }
 
-function productBody(route, lang, base) {
+function productHero(route, lang, base) {
   const product = products[route]
   const image = typeof product.image === 'function' ? product.image(lang) : product.image
   const next = product.tool ? navHref(product.tool, lang, '') : null
   return `<section class="product-hero${image ? '' : ' product-hero-text'}"><div>
     <h1>${e(pageLabel(route, lang))}</h1><p class="lede">${e(product.description[lang])}</p>
     ${next ? link(base + next, product.action[lang], 'button primary') : ''}
-  </div>${image ? `<div class="product-art"><img src="${base}${e(image)}" alt="" decoding="async"></div>` : ''}</section>
-  <div class="actions">${product.links.map(([label, path]) => link(base + path(lang), label[lang], 'button secondary')).join('')}</div>`
+  </div>${image ? `<div class="product-art"><img src="${base}${e(image)}" alt="" decoding="async"></div>` : ''}</section>`
+}
+
+function productBody(route, lang, base) {
+  const product = products[route]
+  return productHero(route, lang, base) +
+    `<div class="actions">${product.links.map(([label, path]) => link(base + path(lang), label[lang], 'button secondary')).join('')}</div>`
+}
+
+// The teachers page: one fair test in five moves, what a team needs, first models and printables.
+// The moves and materials follow the printable lesson (library/family-lesson-*.html).
+const teacherWords = {
+  lessonTitle: w('One lesson, five moves', 'Una clase en cinco pasos', 'Урок в пять шагов'),
+  lessonLede: w('The same fair test works with any model in the book: predict, launch, change one thing, compare.',
+    'La misma prueba justa sirve para cualquier modelo del libro: predecir, lanzar, cambiar una cosa y comparar.',
+    'Один и тот же честный опыт подходит для любой модели из книги: прогноз, запуск, одно изменение, сравнение.'),
+  moves: [
+    [w('Predict', 'Predecid', 'Прогноз'),
+      w('Each team points to where it thinks the model will land.', 'Cada equipo señala dónde cree que aterrizará el modelo.', 'Каждая команда показывает, где, по её мнению, приземлится модель.')],
+    [w('Launch five', 'Cinco lanzamientos', 'Пять запусков'),
+      w('Release it gently five times from the same line and mark where it first touches the floor.',
+        'Soltadlo con suavidad cinco veces desde la misma línea y marcad dónde toca el suelo por primera vez.',
+        'Мягко запустите модель пять раз с одной линии и отметьте, где она впервые коснулась пола.')],
+    [w('Change one thing', 'Cambiad una cosa', 'Одно изменение'),
+      w('Raise one tab, bend the back edges or add a clip. Keep everything else the same.',
+        'Levantad una aleta, doblad los bordes traseros o añadid un clip. Todo lo demás se queda igual.',
+        'Поднимите один язычок, подогните задние кромки или добавьте скрепку. Всё остальное оставьте как было.')],
+    [w('Launch five more', 'Cinco más', 'Ещё пять'),
+      w('Predict again, then fly five more from the same spot.', 'Predecid otra vez y haced otros cinco vuelos desde el mismo sitio.', 'Сделайте новый прогноз и ещё пять запусков с того же места.')],
+    [w('Compare', 'Comparad', 'Сравнение'),
+      w('Did the marks move? Ask the class: which mark makes you think so?', '¿Se han movido las marcas? Preguntad a la clase: ¿qué marca os lo hace pensar?', 'Сдвинулись ли отметки? Спросите класс: какая отметка заставляет так думать?')],
+  ],
+  needTitle: w('What each team needs', 'Qué necesita cada equipo', 'Что нужно каждой команде'),
+  need: [
+    w('A pattern printed at 100% on A4 or US Letter', 'Un patrón impreso al 100 % en A4 o Carta', 'Шаблон, распечатанный в масштабе 100% на A4 или US Letter'),
+    w('Scissors and a ruler', 'Tijeras y una regla', 'Ножницы и линейка'),
+    w('A small blunt paper clip for a butterfly or the maple seed', 'Un clip pequeño y romo para una mariposa o la semilla de arce', 'Маленькая тупая скрепка для бабочки или крылатки'),
+    w('A pencil and ten slips of paper to mark landings', 'Un lápiz y diez papelitos para marcar los aterrizajes', 'Карандаш и десять бумажек, чтобы отмечать приземления'),
+    w('A clear indoor space and a launch line, such as a seam in the floor', 'Un espacio interior despejado y una línea de lanzamiento, como una junta del suelo', 'Свободное место в помещении и линия запуска, например шов на полу'),
+  ],
+  agesTitle: w('By age', 'Por edades', 'По возрасту'),
+  modelsTitle: w('Good first models for a class', 'Buenos primeros modelos para una clase', 'Модели для первого урока'),
+  modelsLede: w('Pick one design for the whole class, so every team runs the same test.',
+    'Elegid un solo modelo para toda la clase, para que todos los equipos hagan la misma prueba.',
+    'Выберите одну модель для всего класса, чтобы все команды проводили одинаковый опыт.'),
+  models: ['A4', 'F2', 'F1', 'B1'],
+  printTitle: w('Print for the class', 'Imprime para la clase', 'Печать для класса'),
+  printText: w('Every sheet is free to print and copy for your class. Print at 100% and check the 50 mm line before you copy a stack.',
+    'Todas las hojas se pueden imprimir y copiar gratis para tu clase. Imprime al 100 % y comprueba la línea de 50 mm antes de hacer todas las copias.',
+    'Все листы можно бесплатно печатать и копировать для класса. Печатайте в масштабе 100% и проверьте линию 50 мм, прежде чем делать много копий.'),
+  report: w('Tell us how the lesson went', 'Cuéntanos cómo fue la clase', 'Расскажите, как прошёл урок'),
+}
+
+function teachersBody(lang, base) {
+  const t = key => teacherWords[key][lang]
+  const chapterLink = id => link(base + publicPath(id, lang), pageLabel(id, lang), 'button secondary')
+  return `${productHero('teachers', lang, base)}
+  <section class="lesson-moves" aria-labelledby="moves-title">
+    <h2 id="moves-title">${t('lessonTitle')}</h2><p class="lede">${t('lessonLede')}</p>
+    <ol class="moves">${teacherWords.moves.map(([name, text], i) => `<li><span class="move-number">${i + 1}</span><h3>${e(name[lang])}</h3><p>${e(text[lang])}</p></li>`).join('')}</ol>
+  </section>
+  <section class="product-sections">
+    <div><h2>${t('needTitle')}</h2><ul class="need-list">${teacherWords.need.map(item => '<li>' + e(item[lang]) + '</li>').join('')}</ul></div>
+    <div><h2>${t('agesTitle')}</h2><dl class="plate-glance age-bands">${readingTogether.map(([label, text]) => '<div><dt>' + e(label[lang]) + '</dt><dd>' + e(text[lang]) + '</dd></div>').join('')}</dl></div>
+  </section>
+  <section class="first-models" aria-labelledby="models-title"><h2 id="models-title">${t('modelsTitle')}</h2><p>${t('modelsLede')}</p>
+    <ol class="plate-list">${teacherWords.models.map(id => plateCard(plates.find(plate => plate.id === id), lang, base)).join('')}</ol></section>
+  <section class="teacher-print panel" aria-labelledby="print-title"><h2 id="print-title">${t('printTitle')}</h2><p>${t('printText')}</p>
+    <div class="actions">${products.teachers.links.map(([label, path]) => link(base + path(lang), label[lang], 'button secondary')).join('')}${chapterLink('experiments')}${chapterLink('contests')}</div>
+    <p>${link(base + publicPath('contact', lang) + '?topic=school', t('report') + ' →', 'text-link')}</p></section>`
 }
 
 function redirectPage(lang, base) {
@@ -403,7 +494,8 @@ export function renderProduct(route, lang, assetKey = '') {
     trail.push({ label: pageLabel(route, lang), route })
     title = pageLabel(route, lang) + ' · Open Flight'
     description = products[route].description[lang]
-    body = productBody(route, lang, base)
+    body = route === 'teachers' ? teachersBody(lang, base) : productBody(route, lang, base)
+    if (route === 'teachers') styles = ['product.css', 'plate.css']
   }
   const crumbs = trail.map(({ label, route }, index) => index === trail.length - 1
     ? { label } : { label, href: navHref(route, lang, base) })

@@ -1,6 +1,6 @@
 # One Sheet: the book pipeline
 
-*One Sheet* (working title, owner decision K1) is set as HTML and CSS from a fixed flat plan and printed by the Chromium that playwright-core already uses. The site and the book share the same content modules in `apps/editor/book/`.
+*The Shape of Flight* (Open Flight Collection 01; owner decision K1, 29 November 2026) is set as HTML and CSS from a fixed flat plan and printed by the Chromium that playwright-core already uses. The site and the book share the same content modules in `apps/editor/book/`. The package, its scripts and its output files keep the working name `one-sheet`; the printed title, collection number and subtitle come only from `book` in `apps/editor/book/catalog.js`.
 
 | File | Holds |
 | --- | --- |

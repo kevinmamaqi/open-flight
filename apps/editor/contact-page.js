@@ -7,6 +7,10 @@ if (form) {
   const button = form.querySelector('button[type="submit"]')
   const say = text => { status.textContent = text }
   const resetCheck = () => globalThis.turnstile?.reset?.(form.querySelector('.cf-turnstile'))
+  // Links such as contact/?topic=publishing arrive with that topic chosen.
+  const topic = new URLSearchParams(location.search).get('topic')
+  const topics = form.querySelector('#contact-topic')
+  if (topic && [...topics.options].some(option => option.value === topic)) topics.value = topic
   form.addEventListener('submit', async event => {
     event.preventDefault()
     const data = Object.fromEntries(new FormData(form))

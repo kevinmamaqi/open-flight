@@ -165,7 +165,7 @@ export const editorialTemplates = {
     const { lang } = ctx
     const inner = `<svg class="cover-wedge" viewBox="0 0 210 279" preserveAspectRatio="none" aria-hidden="true"><path d="M-4 236 L-4 283 L214 79 L214 32 Z"/></svg>
       <div class="sheet-frame"></div>
-      <div class="cover-title"><p class="eyebrow">Open Flight</p><h1>${e(book.title[lang])}</h1><p class="lineage">${e(book.subtitle[lang])}</p></div>
+      <div class="cover-title"><p class="eyebrow">Open Flight · ${e(book.collection[lang])}</p><h1>${book.titleLines[lang].map(e).join('<br>')}</h1><p class="lineage">${e(book.subtitle[lang])}</p></div>
       <figure class="cover-sheet"><div data-scaled="1:2">${ctx.a1Sheet}</div>${dimension(210, '210 ' + (lang === 'ru' ? 'мм' : 'mm'))}${dimension(297, '297 ' + (lang === 'ru' ? 'мм' : 'mm'), true)}</figure>
       <figure class="cover-plane" aria-label="${e(say(editorialWords.fromSheet, lang))}">${ctx.planeDrawings[0]}</figure>
       ${titleBlock(lang, [['project', book.title[lang]], ['drawing', 'OF-001 · A1 ' + ctx.plateName('A1')], ['scale', '1:2'], ['sheet', '1 / 1'], ['edition', say(editorialWords.editionValue, lang)]])}`
@@ -177,7 +177,7 @@ export const editorialTemplates = {
     const { lang } = ctx
     const strip = ['maple-seeds', 'dragonfly', 'gliding-bird', 'kite', 'glider', 'rocket'].map((id) => photoFigure(id, ctx, 'thumb')).join('')
     const inner = `<svg class="cover-wedge back-wedge" viewBox="0 0 210 279" preserveAspectRatio="none" aria-hidden="true"><path d="M-4 236 L-4 283 L214 79 L214 32 Z"/></svg>
-      <div class="back-text"><p class="eyebrow">Open Flight</p><h2 class="back-title">${e(book.title[lang])}</h2><p class="standfirst">${e(book.promise[lang])}</p>
+      <div class="back-text"><p class="eyebrow">Open Flight · ${e(book.collection[lang])}</p><h2 class="back-title">${book.titleLines[lang].map(e).join('<br>')}</h2><p class="standfirst">${e(book.promise[lang])}</p>
       <p class="back-chapters">${chapters.filter((c) => c.route || c.family).map((c) => e(c.title[lang])).join(' · ')}</p></div>
       <div class="back-strip">${strip}</div>
       <div class="back-foot"><div class="qr-tile">${ctx.qr('https://openflight.design/')}</div><p>${e(say(editorialWords.free, lang))}</p></div>`

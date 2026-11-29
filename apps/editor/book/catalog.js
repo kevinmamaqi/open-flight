@@ -4,10 +4,19 @@
 // takes the next free ID in its family (A5, B4, F4).
 const w = (en, es, ru) => ({ en, es, ru })
 
-/** Working title, chosen in one place until the owner decides (PLAN.md, K1). */
+/**
+ * The book's title, decided by Kevin on 29 November 2026 (PLAN.md, K1; it replaced the
+ * working title One Sheet). Open Flight is the series; each book is a numbered
+ * collection with its own title. A new collection takes the next number, and a new
+ * edition of this book keeps both. `titleLines` is how covers break the title;
+ * `title` is the same words on one line.
+ */
+const titleLines = w(['The Shape', 'of Flight'], ['La forma', 'del vuelo'], ['Форма', 'полёта'])
 export const book = {
-  title: w('One Sheet', 'Una hoja', 'Один лист'),
-  subtitle: w('A field notebook of paper flight', 'Un cuaderno de campo del vuelo en papel', 'Полевой блокнот бумажного полёта'),
+  title: w(titleLines.en.join(' '), titleLines.es.join(' '), titleLines.ru.join(' ')),
+  titleLines,
+  collection: w('Collection 01', 'Colección 01', 'Коллекция 01'),
+  subtitle: w('Paper models, experiments and the science of flight', 'Modelos de papel, experimentos y la ciencia de volar', 'Бумажные модели, опыты и наука о полёте'),
   promise: w(
     'Fourteen flying things, each from one sheet of paper: eight airplanes, three butterflies and three flying objects. How to make them, how they fly and where their ideas come from. Free to read and print.',
     'Catorce cosas que vuelan, cada una de una sola hoja de papel: ocho aviones, tres mariposas y tres objetos voladores. Cómo hacerlas, cómo vuelan y de dónde vienen sus ideas. Gratis para leer e imprimir.',

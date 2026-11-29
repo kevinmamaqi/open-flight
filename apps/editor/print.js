@@ -56,6 +56,13 @@ if (adding) {
   } catch { /* Unknown plate: keep the current set. */ }
   history.replaceState(null, '', location.pathname + location.search)
 }
+// The home page links a ready set as #set=<set id>, for example #set=first-flight: choose it.
+const presetSet = readySetById(new URLSearchParams(location.hash.slice(1)).get('set'))
+if (presetSet) {
+  state.plates = [...presetSet.plates]
+  state.edge = presetSet.edge
+  history.replaceState(null, '', location.pathname + location.search)
+}
 if (state.edge === 'whole' && !readySetFor(state)) state.edge = 'cut'
 const selection = () => ({ plates: [...state.plates], paper: state.paper, edge: state.edge, lang })
 

@@ -1,6 +1,6 @@
 # Open Flight
 
-*One Sheet* is a book about paper flight, and [openflight.design](https://openflight.design/) is its free web edition. It is written for readers aged 8 to 12 and the adults who build with them. It is available in English, [Spanish](README.es.md) and [Russian](README.ru.md).
+*The Shape of Flight* is a book about paper flight, and [openflight.design](https://openflight.design/) is its free web edition. It is written for readers aged 8 to 12 and the adults who build with them. It is available in English, [Spanish](README.es.md) and [Russian](README.ru.md).
 
 Fourteen flyers each start from one sheet of paper:
 

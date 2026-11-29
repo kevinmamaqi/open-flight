@@ -285,7 +285,9 @@ a:hover {
     display: none;
   }
 }
-@media (max-width: 400px) {
+/* Up to 480 px, where the primary links leave, the header is compact: the wordmark, the
+   menu icon and the language switch must fit a 414–430 px phone. */
+@media (max-width: 480px) {
   .mast-in {
     gap: var(--space-2);
   }
@@ -428,7 +430,7 @@ a:hover {
   font-weight: var(--weight-bold);
   box-shadow: inset var(--line-focus) 0 0 var(--color-selected);
 }
-@media (max-width: 400px) {
+@media (max-width: 480px) {
   .workshop-menu summary span {
     position: absolute;
     width: 1px;

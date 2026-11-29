@@ -1,5 +1,6 @@
 // Build the One Sheet book sample from packages/one-sheet/flatplan.json and the content modules.
-//   bun scripts/build_one_sheet.mjs [--lang en,ru] [--spreads id,id|sample|all] [--out dist/one-sheet] [--copy dir] [--no-png]
+//   bun scripts/build_one_sheet.mjs [--edition first] [--lang en,ru] [--spreads id,id|sample|all] [--out dist/one-sheet] [--copy dir] [--no-png]
+// --edition first builds the 96-page first edition (packages/one-sheet/first-edition/) with the same checks.
 // For each language it assembles one HTML document, waits for the self-hosted fonts, fails on
 // any missing font, any overflowing slot or any text below 9 pt, then prints with Chromium at
 // 210 × 279 mm (preferCSSPageSize): a screen PDF, a home print-friendly PDF and a press PDF with
@@ -12,10 +13,10 @@ import { copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from
 import { homedir } from 'node:os'
 import { join, resolve } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
-import { renderSpread } from '../packages/one-sheet/templates.js'
+import { renderSpread as renderSheetSpread } from '../packages/one-sheet/templates.js'
 import { words } from '../packages/one-sheet/content.js'
 import { planeCatalog } from '../apps/editor/assets/planes/catalog.js'
-import { plates } from '../apps/editor/book/catalog.js'
+import { book, plates } from '../apps/editor/book/catalog.js'
 import { makePlane } from '../apps/editor/assets/planes/core.js'
 import { planeSvg } from '../apps/editor/assets/planes/drawing.js'
 import { lineStyle } from '../apps/editor/assets/brand/print.js'
@@ -26,8 +27,16 @@ const arg = (name, fallback) => {
   const i = process.argv.indexOf('--' + name)
   return i > 0 ? process.argv[i + 1] : fallback
 }
-const plan = JSON.parse(readFileSync(join(root, 'packages/one-sheet/flatplan.json'), 'utf8'))
-const out = resolve(root, arg('out', 'dist/one-sheet'))
+const editionArg = (() => { const i = process.argv.indexOf('--edition'); return i > 0 ? process.argv[i + 1] : null })()
+const first = editionArg === 'first'
+if (editionArg && !first) throw new RangeError('Unknown edition ' + editionArg)
+const feDir = join(root, 'packages/one-sheet/first-edition')
+const plan = JSON.parse(readFileSync(join(first ? feDir : join(root, 'packages/one-sheet'), 'flatplan.json'), 'utf8'))
+const fe = first ? await import(pathToFileURL(join(feDir, 'templates.js')).href) : null
+const renderSpread = first ? fe.renderSpread : renderSheetSpread
+const prefix = first ? 'one-sheet-first' : 'one-sheet-sample'
+if (first) plan.sample = { en: ['all'], es: ['all'], ru: ['all'] }
+const out = resolve(root, arg('out', first ? 'dist/one-sheet-first' : 'dist/one-sheet'))
 const langs = arg('lang', Object.keys(plan.sample).filter((l) => plan.sample[l].length).join(',')).split(',')
 const spreadsArg = arg('spreads', 'sample')
 const checkOnly = process.argv.includes('--check')
@@ -57,7 +66,24 @@ const legendLine = (kind) => {
 const scaleBar = (mm, label) => `<span class="scalebar"><svg viewBox="0 0 ${mm} 3" style="width:${mm}mm;height:3mm"><line x1="0" y1="2.6" x2="${mm}" y2="2.6" stroke="currentColor" stroke-width="0.35"/>${Array.from({ length: 11 }, (_, i) => `<line x1="${(i * mm) / 10}" y1="${i % 5 ? 1.6 : 0.4}" x2="${(i * mm) / 10}" y2="2.6" stroke="currentColor" stroke-width="0.3"/>`).join('')}</svg>${label}</span>`
 const planeDrawings = planeCatalog.map((p) => readFileSync(join(editor, `assets/planes/${p.model_id}.svg`), 'utf8').replace(/<\?xml[^>]*>/, ''))
 
+/** First edition: the words of one language, part by part, and the shared interface words. */
+function firstContext(lang) {
+  const parts = {}
+  for (const part of [...new Set(plan.spreads.map((s) => s.part)), 'covers', 'ui']) {
+    const file = join(feDir, 'text', lang, part + '.json')
+    if (existsSync(file)) parts[part] = JSON.parse(readFileSync(file, 'utf8'))
+  }
+  const all = Object.assign({}, ...Object.entries(parts).filter(([k]) => k !== 'ui').map(([, v]) => v))
+  return {
+    lang, plan, qr, asset,
+    ui: parts.ui.words,
+    text: (id) => { if (!all[id]) throw new RangeError(`No ${lang} text for spread ${id}`); return all[id] },
+    chapterTitle: (part) => parts.ui.parts[part] ?? '',
+  }
+}
+
 function contextFor(lang) {
+  if (first) return firstContext(lang)
   const a1 = makePlane({ model_id: 'boeing-747' }, lang)
   const half = a1.dimensions.width_mm / 2
   const xs = a1.wingPolygon.map((p) => p[1])
@@ -111,7 +137,8 @@ const fonts = [
 ].join('\n')
 
 function selectSpreads(lang) {
-  const ids = spreadsArg === 'sample' ? plan.sample[lang] ?? [] : spreadsArg === 'all' ? plan.spreads.map((s) => s.id) : spreadsArg.split(',')
+  const everything = first ? ['cover', ...plan.spreads.map((s) => s.id), 'back-cover'] : plan.spreads.map((s) => s.id)
+  const ids = spreadsArg === 'all' || (first && spreadsArg === 'sample') ? everything : spreadsArg === 'sample' ? plan.sample[lang] ?? [] : spreadsArg.split(',')
   return ids.map((id) => {
     const spread = [...plan.spreads, ...(plan.covers ?? [])].find((s) => s.id === id)
     if (!spread) throw new RangeError('No spread ' + id + ' in the flat plan')
@@ -132,8 +159,8 @@ function documentFor(lang, variant) {
       return existsSync(master) ? pathToFileURL(master).href : m
     })
   }
-  const sheets = ['packages/one-sheet/book.css', 'packages/one-sheet/editorial.css', ...(variant === 'screen' ? [] : [`packages/one-sheet/${variant}.css`])]
-  return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><title>One Sheet · sample · ${lang}</title>
+  const sheets = ['packages/one-sheet/book.css', 'packages/one-sheet/editorial.css', ...(first ? ['packages/one-sheet/first-edition/first-edition.css'] : []), ...(variant === 'screen' ? [] : [`packages/one-sheet/${variant}.css`])]
+  return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><title>${book.title[lang]} · ${first ? 'first edition' : 'sample'} · ${lang}</title>
 <link rel="stylesheet" href="${asset('tokens.css')}">
 ${sheets.map((s) => `<link rel="stylesheet" href="${pathToFileURL(join(root, s)).href}">`).join('\n')}
 <style>${fonts}</style></head><body class="${variant}">${typeset(body, lang)}</body></html>`
@@ -160,6 +187,14 @@ async function inspect(page) {
       if (el instanceof SVGGraphicsElement) px *= el.getScreenCTM()?.a ?? 1
       if (px < 11.9) problems.push(`text below 9 pt (${(px * 0.75).toFixed(1)} pt) p.${el.closest('.page').dataset.page}: ${el.textContent.trim().slice(0, 40)}`)
     }
+    // First-edition figures: every label must sit inside its drawing, or it is clipped in print.
+    for (const t of document.querySelectorAll('svg.fe-svg text')) {
+      const vb = t.ownerSVGElement?.viewBox?.baseVal
+      if (!vb || !vb.width) continue
+      const b = t.getBBox()
+      if (b.x < vb.x - 0.5 || b.y < vb.y - 0.5 || b.x + b.width > vb.x + vb.width + 0.5 || b.y + b.height > vb.y + vb.height + 0.5)
+        problems.push(`figure label outside its drawing p.${t.closest('.page')?.dataset.page}: ${t.textContent.trim().slice(0, 40)}`)
+    }
     return { problems, faces: faces.filter((f) => f.status === 'loaded').map((f) => `${f.family} ${f.weight} ${f.style}`) }
   })
 }
@@ -172,7 +207,7 @@ try {
   for (const lang of langs) {
     if (!selectSpreads(lang).length) continue
     for (const variant of checkOnly ? ['screen'] : ['screen', 'home', 'press']) {
-      const htmlPath = join(out, `one-sheet-sample-${lang}-${variant}.html`)
+      const htmlPath = join(out, `${prefix}-${lang}-${variant}.html`)
       writeFileSync(htmlPath, documentFor(lang, variant))
       const page = await browser.newPage()
       await page.goto(pathToFileURL(htmlPath).href, { waitUntil: 'load' })
@@ -181,7 +216,7 @@ try {
       if (problems.length) failures.push(...problems.map((p) => `${lang} ${variant}: ${p}`))
       if (variant === 'screen') console.log(`${lang}: fonts loaded: ${faces.join(', ')}`)
       if (checkOnly) { await page.close(); continue }
-      const pdfPath = join(out, `one-sheet-sample-${lang}-${variant}.pdf`)
+      const pdfPath = join(out, `${prefix}-${lang}-${variant}.pdf`)
       await page.pdf({ path: pdfPath, preferCSSPageSize: true, printBackground: true, tagged: variant === 'screen', outline: variant === 'screen' })
       if (variant === 'press') {
         const doc = await PDFDocument.load(readFileSync(pdfPath))
@@ -199,7 +234,7 @@ try {
         await page.setViewportSize({ width: 1700, height: 1200 })
         for (const el of await page.$$('.spread')) {
           const id = await el.getAttribute('data-spread')
-          const png = join(out, `one-sheet-sample-${lang}-${id}.png`)
+          const png = join(out, `${prefix}-${lang}-${id}.png`)
           await el.screenshot({ path: png })
           written.push(png)
         }

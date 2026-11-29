@@ -11,11 +11,12 @@
 .cover-title { position: absolute; top: 19mm; left: 18mm; right: 18mm; }
 .cover-title .eyebrow { font-size: 11pt; line-height: 14pt; }
 .cover-title h1 {
-  width: min-content; margin: 2mm 0 4mm;
-  font-family: var(--font-poster); font-weight: var(--weight-ultra); font-size: 80pt; line-height: 72pt;
-  letter-spacing: -0.04em; text-transform: uppercase;
+  /* Two lines from book.titleLines. 64 pt keeps the longer line (THE SHAPE, about 158 mm) inside the 174 mm measure. */
+  width: fit-content; max-width: 100%; margin: 2mm 0 4mm;
+  font-family: var(--font-poster); font-weight: var(--weight-ultra); font-size: 64pt; line-height: 58pt;
+  letter-spacing: -0.04em; word-spacing: 0.12em; text-transform: uppercase;
 }
-.cover-title .lineage { font-size: 15pt; line-height: 20pt; font-style: normal; color: var(--book-ink); max-width: 120mm; }
+.cover-title .lineage { font-size: 15pt; line-height: 20pt; font-style: normal; color: var(--book-ink); max-width: 120mm; text-wrap: balance; }
 .cover-sheet { position: absolute; left: 24mm; top: 113mm; width: 105mm; margin: 0; }
 .cover-sheet > div > svg { display: block; width: 105mm; height: 148.5mm; background: var(--color-surface); outline: 0.25mm solid var(--book-ink); }
 .cover-sheet .dim { position: absolute; left: 0; top: -9.5mm; overflow: visible; }
@@ -32,7 +33,7 @@
 /* ---------- Back cover: the night sky ---------- */
 .back .cover-wedge path { fill: var(--book-accent); }
 .back-text { position: absolute; top: 22mm; left: 20mm; right: 20mm; }
-.back-title { font-family: var(--font-poster); font-weight: var(--weight-ultra); font-size: 40pt; line-height: 42pt; letter-spacing: -0.04em; text-transform: uppercase; margin: 2mm 0 6mm; }
+.back-title { font-family: var(--font-poster); font-weight: var(--weight-ultra); font-size: 40pt; line-height: 42pt; letter-spacing: -0.04em; word-spacing: 0.12em; text-transform: uppercase; margin: 2mm 0 6mm; }
 .back-text .standfirst { max-width: 150mm; }
 .back-chapters { font-family: var(--font-poster); font-weight: var(--weight-medium); font-size: var(--small); line-height: var(--small-lead); letter-spacing: var(--tracking-signage); text-transform: uppercase; color: var(--book-muted); max-width: 160mm; }
 .back-strip { position: absolute; top: 116mm; left: 20mm; right: 20mm; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2mm; }

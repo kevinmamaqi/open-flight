@@ -1,6 +1,6 @@
 # Open Flight
 
-*Una hoja* es un libro sobre el vuelo en papel, y [openflight.design](https://openflight.design/es) es su edición digital gratuita. Está pensado para lectores de 8 a 12 años y para las personas adultas que construyen con ellos. Está disponible en español, [inglés](README.md) y [ruso](README.ru.md).
+*La forma del vuelo* es un libro sobre el vuelo en papel, y [openflight.design](https://openflight.design/es) es su edición digital gratuita. Está pensado para lectores de 8 a 12 años y para las personas adultas que construyen con ellos. Está disponible en español, [inglés](README.md) y [ruso](README.ru.md).
 
 Catorce modelos parten de una sola hoja de papel:
 

@@ -1,4 +1,4 @@
-import { loadBookServices } from './book-support.js?v=039b15e74648'
+import { loadBookServices } from './book-support.js?v=c010431a095b'
 
 export async function recordBookEvent(kind) {
   if (!['home', 'book', 'download'].includes(kind)) return

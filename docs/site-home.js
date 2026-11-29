@@ -1,26 +1,93 @@
-// The home page is the book's cover and contents. Chapter 1, "One sheet",
-// opens it. The header comes from site-navigation.js at build time.
-import { appendix, book, chapterLabel, chapters, plates } from './book/catalog.js?v=039b15e74648'
-import { balloonArt, balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=039b15e74648'
-import { fieldModel } from './atlas-guide.js?v=039b15e74648'
-import { specimenPath } from './model-appearance.js?v=039b15e74648'
-import { workshopHome } from './assets/workshop-address.js?v=039b15e74648'
-import { escapeHtml as e, publicPath, siteFooter, siteLabels, siteLocales } from './site-navigation.js?v=039b15e74648'
+// The home page is the book's cover and front door. It shows the book, how a sheet becomes a
+// flight, where each reader starts (families, teachers, publishers and press, the curious), every
+// model, and the chapters. Chapter 1, "One sheet", is set on the page itself. The header comes
+// from site-navigation.js at build time.
+import { appendix, book, chapterLabel, chapters, plates } from './book/catalog.js?v=c010431a095b'
+import { balloonArt, balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=c010431a095b'
+import { openerPhoto } from './book/render-chapter.js?v=c010431a095b'
+import { photoCredit, photoFor, photoPath } from './book/photos.js?v=c010431a095b'
+import { fieldModel } from './atlas-guide.js?v=c010431a095b'
+import { specimenPath } from './model-appearance.js?v=c010431a095b'
+import { readySetById } from './print-and-play.js?v=c010431a095b'
+import { workshopHome } from './assets/workshop-address.js?v=c010431a095b'
+import { escapeHtml as e, publicPath, siteFooter, siteLabels, siteLocales } from './site-navigation.js?v=c010431a095b'
 
 const w = (en, es, ru) => ({ en, es, ru })
 const copy = {
-  open: w('Open the contents', 'Abrir el índice', 'Открыть содержание'),
-  audience: w(
-    'For anyone curious about flight, from five years old to ninety-five. No account needed.',
-    'Para cualquier persona curiosa por el vuelo, de cinco a noventa y cinco años. Sin cuenta.',
-    'Для всех, кому интересен полёт, — от пяти до девяноста пяти лет. Без регистрации.',
-  ),
-  printHelp: w('Pick up to three designs. One PDF.', 'Elige hasta tres modelos. Un solo PDF.', 'Выберите до трёх моделей. Один PDF.'),
+  // Cover
+  seeAll: w('Meet all fourteen flyers', 'Conoce los catorce modelos', 'Все четырнадцать моделей'),
+  facts: [
+    w('14 flyers, one sheet each', '14 modelos, una hoja cada uno', '14 моделей, каждая из одного листа'),
+    w('Free to print on A4 or US Letter', 'Gratis para imprimir en A4 o Carta', 'Бесплатная печать на A4 или US Letter'),
+    w('Ages 5 to 95, no account', 'De 5 a 95 años, sin cuenta', 'От 5 до 95 лет, без регистрации'),
+    w('English · Español · Русский', 'English · Español · Русский', 'English · Español · Русский'),
+  ],
+  printHelp: w('Pick up to three designs and get one PDF.', 'Elige hasta tres modelos y descarga un solo PDF.', 'Выберите до трёх моделей и получите один PDF.'),
+  project: w('Project', 'Proyecto', 'Проект'),
   plate: w('Plate', 'Lámina', 'Таблица'),
+  sheet: w('Sheet', 'Hoja', 'Лист'),
+  edition: w('Edition', 'Edición', 'Издание'),
+  webEdition: w('Free web edition', 'Edición web gratuita', 'Бесплатное веб-издание'),
   previous: w('Previous plate', 'Lámina anterior', 'Предыдущая таблица'),
   next: w('Next plate', 'Lámina siguiente', 'Следующая таблица'),
+  // From sheet to flight
+  howTitle: w('From one sheet to a flight', 'De una hoja a un vuelo', 'От листа до полёта'),
+  how: [
+    [w('Print', 'Imprime', 'Распечатайте'),
+      w('Print a sheet at 100% on A4 or US Letter. A 50 mm line on the page checks the scale.',
+        'Imprime una hoja al 100 % en A4 o Carta. Una línea de 50 mm en la página sirve para comprobar la escala.',
+        'Распечатайте лист в масштабе 100% на A4 или US Letter. Линия длиной 50 мм на странице поможет проверить масштаб.')],
+    [w('Fold', 'Pliega', 'Сложите'),
+      w('Follow the numbered steps. Fold on the dashed lines and cut only on the solid ones.',
+        'Sigue los pasos numerados. Pliega por las líneas discontinuas y recorta solo por las continuas.',
+        'Следуйте пронумерованным шагам. Сгибайте по пунктирным линиям, режьте только по сплошным.')],
+    [w('Fly', 'Lanza', 'Запустите'),
+      w('Launch it five times from the same spot and mark where each flight lands.',
+        'Lánzalo cinco veces desde el mismo sitio y marca dónde aterriza cada vuelo.',
+        'Запустите модель пять раз с одного места и отметьте, где приземлился каждый полёт.')],
+    [w('Change one thing', 'Cambia una cosa', 'Измените одно'),
+      w('Bend the back edges or add a paper clip, then fly five more. What changed?',
+        'Dobla un poco los bordes traseros o añade un clip y haz otros cinco vuelos. ¿Qué ha cambiado?',
+        'Подогните задние кромки или добавьте скрепку и сделайте ещё пять запусков. Что изменилось?')],
+  ],
+  // Where to start
+  startTitle: w('Where to start', 'Por dónde empezar', 'С чего начать'),
+  families: w('Families', 'Familias', 'Семьи'),
+  familiesTitle: w('Make one this afternoon', 'Haced uno esta tarde', 'Сделайте модель сегодня же'),
+  familiesText: w('Print the First flight set: a butterfly, an airplane and a ring. You need scissors and two paper clips.',
+    'Imprime el juego Primer vuelo: una mariposa, un avión y un anillo. Necesitas tijeras y dos clips.',
+    'Распечатайте набор «Первый полёт»: бабочку, самолёт и кольцо. Понадобятся ножницы и две скрепки.'),
+  familiesAction: w('Print the First flight set', 'Imprime el juego Primer vuelo', 'Распечатать набор «Первый полёт»'),
+  teachersTitle: w('A fair test for the whole class', 'Una prueba justa para toda la clase', 'Честный опыт для всего класса'),
+  teachers: w('Plan copies for your class, print a fair-test sheet and run a contest together.',
+    'Calcula las copias para tu clase, imprime una hoja de prueba justa y organizad juntos una competición.',
+    'Рассчитайте тираж для класса, распечатайте лист честного опыта и устройте соревнование вместе.'),
+  teachersAction: w('Plan a class', 'Planifica una clase', 'Спланировать урок'),
+  publishers: w('Publishers and press', 'Editoriales y prensa', 'Издательства и пресса'),
+  publishersTitle: w('A book looking for its publisher', 'Un libro que busca editorial', 'Книга ищет издателя'),
+  publishersText: w('{title} is being prepared as a printed book for readers aged 8 to 12, in English, Spanish and Russian. Rights in the printed edition and its translations are available.',
+    '{title} se está preparando como libro impreso para lectores de 8 a 12 años, en inglés, español y ruso. Los derechos de la edición impresa y de sus traducciones están disponibles.',
+    '{title} готовится как печатная книга для читателей 8–12 лет на английском, испанском и русском. Права на печатное издание и его переводы доступны.'),
+  curious: w('Curious minds', 'Mentes curiosas', 'Любознательным'),
+  curiousTitle: w('Why does paper fly?', '¿Por qué vuela el papel?', 'Почему бумага летает?'),
+  curiousText: w('Start with lift, weight, balance and drag, then follow flight through nature, history and space.',
+    'Empieza por la sustentación, el peso, el equilibrio y la resistencia, y sigue el vuelo por la naturaleza, la historia y el espacio.',
+    'Начните с подъёмной силы, веса, балансировки и сопротивления, а затем проследите полёт в природе, истории и космосе.'),
+  // The fleet
+  fleetTitle: w('Fourteen flyers, one sheet each', 'Catorce modelos, una hoja cada uno', 'Четырнадцать моделей, каждая из одного листа'),
+  fleetText: w('A slow glider, a classic dart, a butterfly or a spinning seed. Every plate has a 3D view, a printable sheet and step-by-step folds.',
+    'Un planeador lento, un dardo clásico, una mariposa o una semilla que gira. Cada lámina tiene vista en 3D, una hoja para imprimir y los pliegues paso a paso.',
+    'Медленный планёр, классический дротик, бабочка или вращающееся семечко. На каждой таблице есть 3D-вид, лист для печати и пошаговые сгибы.'),
+  show: w('Show', 'Mostrar', 'Показать'),
+  all: w('All', 'Todos', 'Все'),
+  // Contents
+  contentsLede: w('Ten chapters, free to read: from how flight works to flying on Mars.',
+    'Diez capítulos gratuitos: desde cómo funciona el vuelo hasta volar en Marte.',
+    'Десять бесплатных глав: от того, как устроен полёт, до полётов на Марсе.'),
   soon: w('In preparation', 'En preparación', 'Готовится'),
   appendix: w('Appendix', 'Apéndice', 'Приложение'),
+  photos: w('Chapter photographs', 'Fotografías de los capítulos', 'Фотографии глав'),
+  // Chapter 1
   oneSheet: [
     w('Every flyer in this book starts as one sheet of paper. Fold it, launch it, then change one thing and launch it again. That is the whole method, and it works at the kitchen table and in a classroom.',
       'Cada modelo de este libro empieza siendo una hoja de papel. Plégala, lánzala, cambia una sola cosa y vuelve a lanzarla. Ese es todo el método, y funciona en la mesa de la cocina y en el aula.',
@@ -29,6 +96,7 @@ const copy = {
       'Te contamos lo que sabemos y lo que no. Los números marcados como «estimación» salen de la geometría. Cuéntanos cómo vuelan los tuyos.',
       'Мы говорим, что знаем и чего не знаем. Числа с пометкой «оценка» получены из геометрии. Расскажите, как летают ваши.'),
   ],
+  report: w('Tell us how yours flew', 'Cuéntanos cómo voló el tuyo', 'Расскажите, как летала ваша модель'),
   together: [
     [w('Ages 5–7 · make it together', 'De 5 a 7 años · en compañía', '5–7 лет · делаем вместе'),
       w('Choose a design and its colors. Two pairs of hands make the tricky folds and cuts easier. Point to where you think it will land.',
@@ -43,60 +111,162 @@ const copy = {
         'Abre «Más a fondo» en cada lámina: la física de verdad, los números y de dónde salen. Después pregunta qué podría enseñaros el próximo vuelo y deja que quien construye elija el siguiente cambio.',
         'Откройте раздел «Копнём глубже» на каждой таблице: настоящая физика, цифры и откуда они взялись. Потом спросите, что может показать следующий полёт, и дайте конструктору выбрать следующее изменение.')],
   ],
-  teachers: w('Plan copies for your class, print a fair-test sheet and run a contest together.',
-    'Calcula las copias para tu clase, imprime una hoja de prueba justa y organizad juntos una competición.',
-    'Рассчитайте тираж для класса, распечатайте лист честного опыта и устройте соревнование вместе.'),
-  teachersAction: w('Plan a class', 'Planifica una clase', 'Спланировать урок'),
-  bookText: w('We are preparing One Sheet as a printed book for readers aged 8 to 12. The current proof has 136 pages with seven chapters, an annex with every model and a section on paper balloons. The chapters on this site are its free web edition.',
-    'Estamos preparando Una hoja como libro impreso para lectores de 8 a 12 años. La prueba actual tiene 136 páginas con siete capítulos, un anexo con todos los modelos y una sección sobre globos de papel. Los capítulos de esta web son su edición digital gratuita.',
-    'Мы готовим «Один лист» как печатную книгу для читателей 8–12 лет. В текущей версии 136 страниц, семь глав, приложение со всеми моделями и раздел о бумажных шарах. Главы на этом сайте составляют её бесплатное веб-издание.'),
+  // The printed book
+  bookEyebrow: w('The printed edition · in preparation', 'La edición impresa · en preparación', 'Печатное издание · готовится'),
+  bookTitle: w('On its way to print', 'Camino de la imprenta', 'На пути к печати'),
+  bookText: w('We are preparing The Shape of Flight, the first Open Flight collection, as a printed book for readers aged 8 to 12. The current proof has 136 pages with seven chapters, an annex with every model and a section on paper balloons. The chapters on this site are its free web edition.',
+    'Estamos preparando La forma del vuelo, la primera colección de Open Flight, como libro impreso para lectores de 8 a 12 años. La prueba actual tiene 136 páginas con siete capítulos, un anexo con todos los modelos y una sección sobre globos de papel. Los capítulos de esta web son su edición digital gratuita.',
+    'Мы готовим «Форму полёта», первую коллекцию Open Flight, как печатную книгу для читателей 8–12 лет. В текущей версии 136 страниц, семь глав, приложение со всеми моделями и раздел о бумажных шарах. Главы на этом сайте составляют её бесплатное веб-издание.'),
+  bookFacts: [
+    [w('Pages in the proof', 'Páginas en la prueba', 'Страниц в вёрстке'), '136'],
+    [w('Reader ages', 'Edad lectora', 'Возраст читателей'), '8–12'],
+    [w('Models', 'Modelos', 'Моделей'), '14'],
+    [w('Languages', 'Idiomas', 'Языки'), 'EN · ES · RU'],
+  ],
   bookAction: w('About the book', 'Sobre el libro', 'О книге'),
+  bookWrite: w('Write to us about the book', 'Escríbenos sobre el libro', 'Написать нам о книге'),
+  spreads: w('Pages from an earlier English preview.', 'Páginas de una vista previa anterior en inglés.', 'Страницы раннего пробного выпуска на английском.'),
 }
 const ogLocale = { en: 'en_US', es: 'es_ES', ru: 'ru_RU' }
+/** Reading together by age, shared with the teachers page: [label, advice] pairs. */
+export const readingTogether = copy.together
 
-function plateCard(plate, lang) {
-  const name = fieldModel(plate.model, lang).name
-  return `<li><a class="contents-plate" href="./${publicPath(plate.chapter + '/' + plate.model, lang)}">
-    <img src="./${specimenPath(plate.model)}" alt="" loading="lazy" decoding="async">
-    <span><small>${plate.id}</small> ${e(name)}</span></a></li>`
+/** What each contents card shows: the chapter's own opening photograph, or three of its plates. */
+const chapterArt = {
+  'one-sheet': { photo: 'folding-hands' },
+  'how-it-flies': { photo: 'paper-plane-forest' },
+  nature: { photo: 'maple-samara' },
+  airplanes: { plates: ['A1', 'A4', 'A6'] },
+  butterflies: { plates: ['B1', 'B2', 'B3'] },
+  'flying-objects': { plates: ['F1', 'F2', 'F3'] },
+  history: { photo: 'biplanes' },
+  space: { photo: openerPhoto('space', 'dragon-over-earth') },
+  contests: { photo: 'paper-plane-throw' },
+  experiments: { photo: 'paper-plane' },
+}
+
+const familyOf = { airplanes: 'airplanes', butterflies: 'butterflies', 'flying-objects': 'flying-objects' }
+const plateHref = (plate, lang) => './' + publicPath(plate.chapter + '/' + plate.model, lang)
+const titleMarkup = lang => lang === 'ru' ? '«' + e(book.title[lang]) + '»' : '<i>' + e(book.title[lang]) + '</i>'
+// The title as the covers set it: one line per entry in book.titleLines.
+const titleStack = lang => book.titleLines[lang].map(e).join('<br>')
+
+// Pictograms for the four steps, drawn in fold notation: a cut is solid, a fold dashed.
+const pictograms = [
+  `<svg viewBox="0 0 120 90" aria-hidden="true" focusable="false"><rect class="pg-sheet" x="32" y="6" width="56" height="74"/>
+    <path class="pg-fold" d="M60 14 L44 58 M60 14 L76 58 M60 14 V66"/><path class="pg-cut" d="M44 72 H70 M44 68 V76 M70 68 V76"/></svg>`,
+  `<svg viewBox="0 0 120 90" aria-hidden="true" focusable="false"><path class="pg-sheet" d="M28 10 H92 V82 H28 Z"/>
+    <path class="pg-moving" d="M60 10 H92 V42 Z"/><path class="pg-fold" d="M60 10 L92 42"/>
+    <path class="pg-arrow" d="M48 52 C40 36 50 22 64 22"/><path class="pg-arrow-head" d="M58 16 L66 22 L58 28"/></svg>`,
+  `<svg viewBox="0 0 120 90" aria-hidden="true" focusable="false"><path class="pg-ground" d="M6 78 H114"/>
+    <path class="pg-path" d="M12 34 C40 14 76 22 98 70"/><path class="pg-plane" d="M8 30 L26 34 L12 40 Z"/>
+    <path class="pg-mark" d="M94 72 L102 80 M102 72 L94 80"/></svg>`,
+  `<svg viewBox="0 0 120 90" aria-hidden="true" focusable="false"><path class="pg-ground" d="M6 78 H114"/>
+    <path class="pg-path pg-a" d="M12 30 C34 14 58 24 70 74"/><path class="pg-path pg-b" d="M12 30 C44 10 84 20 104 74"/>
+    <text class="pg-label pg-a" x="60" y="68">A</text><text class="pg-label pg-b" x="94" y="68">B</text></svg>`,
+]
+
+function cover(lang) {
+  const items = plates.map(plate => ({
+    id: plate.id,
+    name: fieldModel(plate.model, lang).name,
+    lineage: plate.lineage[lang],
+    src: './' + specimenPath(plate.model),
+    href: plateHref(plate, lang),
+  }))
+  const index = Math.max(0, items.findIndex(item => item.id === 'B1'))
+  const first = items[index]
+  const row = (label, value, data) => `<div><dt>${e(label)}</dt><dd${data ? ' ' + data : ''}>${value}</dd></div>`
+  return `<figure class="book-stage" data-cover>
+      <div class="book-object">
+        <div class="book-face">
+          <p class="book-face-brand" aria-hidden="true">Open Flight · ${e(book.collection[lang])}</p>
+          <p class="book-face-title" aria-hidden="true">${titleStack(lang)}</p>
+          <p class="book-face-sub" aria-hidden="true">${e(book.subtitle[lang])}</p>
+          <a class="book-face-art" href="${first.href}" data-cover-link><img src="${first.src}" alt="${e(first.name)}" width="440" height="245" fetchpriority="high" data-cover-image></a>
+          <dl class="title-block">
+            ${row(copy.project[lang], e(book.title[lang]))}
+            ${row(copy.plate[lang], `<span data-cover-id>${first.id}</span> <strong data-cover-name>${e(first.name)}</strong>`)}
+            ${row(copy.sheet[lang], `<span data-cover-count>${index + 1}</span> / ${items.length}`)}
+            ${row(copy.edition[lang], e(copy.webEdition[lang]))}
+          </dl>
+        </div>
+      </div>
+      <figcaption><i data-cover-lineage>${e(first.lineage)}</i>
+        <span class="turn"><button type="button" data-cover-step="-1" aria-label="${copy.previous[lang]}">←</button><button type="button" data-cover-step="1" aria-label="${copy.next[lang]}">→</button></span></figcaption>
+      <script type="application/json" data-cover-plates>${JSON.stringify({ index, plates: items }).replaceAll('<', '\\u003c')}</script>
+    </figure>`
+}
+
+function doors(lang) {
+  const first = readySetById('first-flight')
+  const door = (who, title, text, links) => `<li class="door"><p class="eyebrow">${e(who)}</p><h3>${e(title)}</h3><p>${text}</p>
+      <p class="door-links">${links.map(([href, label]) => `<a class="text-link" href="${href}">${e(label)} →</a>`).join('')}</p></li>`
+  return [
+    door(copy.families[lang], copy.familiesTitle[lang], e(copy.familiesText[lang]),
+      [['./' + publicPath('print', lang) + '#set=' + first.id, copy.familiesAction[lang]]]),
+    door(siteLabels.teachers[lang], copy.teachersTitle[lang], e(copy.teachers[lang]),
+      [['./' + publicPath('teachers', lang), copy.teachersAction[lang]]]),
+    door(copy.publishers[lang], copy.publishersTitle[lang], e(copy.publishersText[lang]).replace('{title}', titleMarkup(lang)),
+      [['./' + publicPath('flight-book', lang), copy.bookAction[lang]], ['./' + publicPath('contact', lang) + '?topic=publishing', copy.bookWrite[lang]]]),
+    door(copy.curious[lang], copy.curiousTitle[lang], e(copy.curiousText[lang]),
+      [['./' + publicPath('how-it-flies', lang), chapterLabel(chapters[1], lang)]]),
+  ].join('')
+}
+
+function fleet(lang) {
+  const card = (family, href, art, id, name, lineage, kind) => `<li data-fleet-item="${family}"><a class="fleet-card" href="${href}">
+      <span class="fleet-art stage-grid"><img src="./${art}" alt="" loading="lazy" decoding="async"></span>
+      <span class="fleet-copy"><small>${e(id)}</small><strong>${e(name)}</strong><span>${e(lineage)}</span><span class="chip">${e(kind)}</span></span></a></li>`
+  const cards = plates.map(plate => card(familyOf[plate.chapter], plateHref(plate, lang), specimenPath(plate.model),
+    plate.id, fieldModel(plate.model, lang).name, plate.lineage[lang], plate.kind[lang]))
+  const t = balloonText[lang]
+  cards.push(card('flying-objects', './' + publicPath(balloonRoute, lang), balloonArt, t.name, t.title, t.description, t.kind))
+  const families = chapters.filter(chapter => familyOf[chapter.id])
+  const count = id => cards.filter(markup => markup.includes(`data-fleet-item="${id}"`)).length
+  const filter = `<div class="fleet-filter" data-fleet-filter hidden><span class="fleet-filter-label">${copy.show[lang]}</span>
+      <div class="segmented" role="group" aria-label="${copy.show[lang]}">
+        <button type="button" aria-pressed="true" data-family="all">${copy.all[lang]} <span>${cards.length}</span></button>
+        ${families.map(chapter => `<button type="button" aria-pressed="false" data-family="${chapter.id}">${e(chapter.title[lang])} <span>${count(chapter.id)}</span></button>`).join('')}
+      </div></div>`
+  return filter + `<ol class="fleet-list">${cards.join('')}</ol>`
+}
+
+function chapterVisual(chapter) {
+  const art = chapterArt[chapter.id] ?? {}
+  if (art.plates) return `<span class="chapter-card-art chapter-card-plates stage-grid">${art.plates.map(id => {
+    const plate = plates.find(item => item.id === id)
+    return `<img src="./${specimenPath(plate.model)}" alt="" loading="lazy" decoding="async">`
+  }).join('')}</span>`
+  if (art.photo && photoFor(art.photo)) return `<span class="chapter-card-art"><img src="./${photoPath(art.photo)}" alt="" loading="lazy" decoding="async"></span>`
+  return '<span class="chapter-card-art stage-grid"></span>'
 }
 
 function contents(lang) {
-  const rows = chapters.map(chapter => {
+  const cards = chapters.map(chapter => {
     const href = chapter.route ? './' + publicPath(chapter.route, lang) : chapter.id === 'one-sheet' ? '#one-sheet' : null
-    const title = href ? `<a href="${href}">${e(chapter.title[lang])}</a>` : e(chapter.title[lang])
-    const cards = plates.filter(plate => plate.chapter === chapter.id).map(plate => plateCard(plate, lang))
-    if (chapter.id === 'flying-objects') {
-      cards.push(`<li><a class="contents-plate" href="./${publicPath(balloonRoute, lang)}">
-        <img src="./${balloonArt}" alt="" loading="lazy" decoding="async"><span>${e(balloonText[lang].name)}</span></a></li>`)
-    }
-    return `<li class="contents-chapter" id="chapter-${chapter.id}">
-      <span class="contents-number">${String(chapter.n).padStart(2, '0')}</span>
-      <div><h3>${title}${chapter.status ? ' <span class="chip">' + copy.soon[lang] + '</span>' : ''}</h3>
-      <p>${e(chapter.standfirst[lang])}</p>
-      ${cards.length ? '<ul class="contents-plates">' + cards.join('') + '</ul>' : ''}</div>
-    </li>`
+    const inner = `${chapterVisual(chapter)}<span class="chapter-card-copy"><span class="contents-number">${String(chapter.n).padStart(2, '0')}</span>
+        <span class="chapter-card-title">${e(chapter.title[lang])}${chapter.status ? ' <span class="chip">' + copy.soon[lang] + '</span>' : ''}</span>
+        <span class="chapter-card-text">${e(chapter.standfirst[lang])}</span></span>`
+    return `<li id="chapter-${chapter.id}">${href ? `<a class="chapter-card" href="${href}">${inner}</a>` : `<div class="chapter-card">${inner}</div>`}</li>`
   })
   const back = appendix.map(item => {
     const href = item.id === 'references' ? './references.html?lang=' + lang : './' + publicPath(item.route, lang)
-    return `<a href="${href}">${e(item.title[lang])}</a>`
-  }).join(' · ')
-  return rows.join('') + `<li class="contents-chapter"><span class="contents-number">A</span>
-    <div><h3>${copy.appendix[lang]}</h3><p>${back}</p></div></li>`
+    return `<a class="text-link" href="${href}">${e(item.title[lang])}</a>`
+  }).join('')
+  const credited = [...new Set(Object.values(chapterArt).map(art => art.photo).filter(id => id && photoFor(id)))]
+  // "Photo: joa70 · Pixabay" becomes "joa70 · Pixabay" under one label.
+  const credits = credited.map(id => `<a href="${e(photoFor(id).url)}" rel="noopener">${e(photoCredit(id, lang).replace(/^[^:]+:\s*/, ''))}</a>`).join('; ')
+  return `<ol class="chapter-grid">${cards.join('')}</ol>
+    <p class="contents-appendix"><span class="eyebrow">${copy.appendix[lang]}</span>${back}</p>
+    <p class="hint photo-credits">${copy.photos[lang]}: ${credits}</p>`
 }
 
 export function renderHome(lang) {
   if (!siteLocales.includes(lang)) throw new RangeError('Unknown language')
   const canonical = workshopHome + publicPath('home', lang)
   const title = book.title[lang] + ' · Open Flight'
-  const cover = plates.map(plate => ({
-    id: plate.id,
-    name: fieldModel(plate.model, lang).name,
-    lineage: plate.lineage[lang],
-    src: './' + specimenPath(plate.model),
-    href: './' + publicPath(plate.chapter + '/' + plate.model, lang),
-  }))
-  const first = cover.find(item => item.id === 'B1')
+  const spreads = ['toc', 'nature', 'plate-A1']
   return `<!doctype html>
 <html lang="${lang}">
 <head>
@@ -130,41 +300,63 @@ export function renderHome(lang) {
   <script type="module" src="./home.js"></script>
 </head>
 <body>
-  <a class="skip-link" href="#contents" data-site-skip>${siteLabels.skip[lang]}</a>
+  <a class="skip-link" href="#main" data-site-skip>${siteLabels.skip[lang]}</a>
   <header class="mast" data-site-page="home"></header>
-  <main>
-    <section class="book-hero wrap" aria-labelledby="book-title">
-      <div class="book-hero-copy">
-        <p class="eyebrow">Open Flight · ${e(book.subtitle[lang])}</p>
-        <h1 id="book-title">${e(book.title[lang])}</h1>
-        <p class="lede">${e(book.promise[lang])}</p>
-        <div class="actions"><a class="button primary" href="./${publicPath('print', lang)}">${siteLabels.print[lang]}</a>
-          <a class="text-link" href="#contents">${copy.open[lang]} ↓</a></div>
-        <p class="hint">${copy.printHelp[lang]} ${copy.audience[lang]}</p>
+  <main id="main">
+    <section class="hero stage-grid" aria-labelledby="book-title">
+      <svg class="hero-path" viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M-20 594 C 380 598 560 560 690 380 S 860 70 1020 40"/></svg>
+      <div class="hero-in wrap">
+        <div class="hero-copy">
+          <p class="eyebrow">Open Flight · ${e(book.collection[lang])}</p>
+          <h1 id="book-title">${titleStack(lang)}</h1>
+          <p class="lede">${e(book.promise[lang])}</p>
+          <div class="actions"><a class="button primary" href="./${publicPath('print', lang)}">${siteLabels.print[lang]}</a>
+            <a class="text-link" href="#fleet">${copy.seeAll[lang]} ↓</a></div>
+          <p class="hint">${copy.printHelp[lang]}</p>
+          <ul class="hero-facts">${copy.facts.map(fact => '<li>' + e(fact[lang]) + '</li>').join('')}</ul>
+        </div>
+        ${cover(lang)}
       </div>
-      <figure class="book-cover stage-grid" data-cover>
-        <p class="book-cover-title" aria-hidden="true">${e(book.title[lang])}</p>
-        <a class="book-cover-art" href="${first.href}" data-cover-link><img src="${first.src}" alt="${e(first.name)}" width="440" height="245" fetchpriority="high" data-cover-image></a>
-        <figcaption><span><small data-cover-id>${copy.plate[lang]} ${first.id}</small> <strong data-cover-name>${e(first.name)}</strong><i data-cover-lineage>${e(first.lineage)}</i></span>
-          <span class="turn"><button type="button" data-cover-step="-1" aria-label="${copy.previous[lang]}">←</button><button type="button" data-cover-step="1" aria-label="${copy.next[lang]}">→</button></span></figcaption>
-        <script type="application/json" data-cover-plates>${JSON.stringify({ label: copy.plate[lang], plates: cover }).replaceAll('<', '\\u003c')}</script>
-      </figure>
+    </section>
+    <section class="how wrap" aria-labelledby="how-title">
+      <h2 id="how-title" class="sr-only">${copy.howTitle[lang]}</h2>
+      <ol class="how-steps">${copy.how.map(([name, text], i) => `<li><span class="how-art">${pictograms[i]}</span>
+        <span class="how-number">${i + 1}</span><h3>${e(name[lang])}</h3><p>${e(text[lang])}</p></li>`).join('')}</ol>
+    </section>
+    <section class="start wrap" id="start" aria-labelledby="start-title">
+      <h2 id="start-title">${copy.startTitle[lang]}</h2>
+      <ul class="doors">${doors(lang)}</ul>
+    </section>
+    <section class="fleet wrap" id="fleet" aria-labelledby="fleet-title" data-fleet>
+      <div class="section-head"><h2 id="fleet-title">${copy.fleetTitle[lang]}</h2><p class="lede">${copy.fleetText[lang]}</p></div>
+      ${fleet(lang)}
     </section>
     <section class="contents wrap" id="contents" aria-labelledby="contents-title">
-      <h2 id="contents-title">${siteLabels.contents[lang]}</h2>
-      <ol class="contents-list">${contents(lang)}</ol>
+      <div class="section-head"><h2 id="contents-title">${siteLabels.contents[lang]}</h2><p class="lede">${copy.contentsLede[lang]}</p></div>
+      ${contents(lang)}
     </section>
     <section class="one-sheet wrap" id="one-sheet" aria-labelledby="one-sheet-title">
       <div><p class="eyebrow">${chapterLabel(chapters[0], lang)}</p>
         <h2 id="one-sheet-title">${e(chapters[0].title[lang])}</h2>
-        ${copy.oneSheet.map(p => '<p>' + e(p[lang]) + '</p>').join('')}</div>
+        ${copy.oneSheet.map(p => '<p>' + e(p[lang]) + '</p>').join('')}
+        <a class="text-link" href="./${publicPath('contact', lang)}?topic=flight">${copy.report[lang]} →</a></div>
       <dl class="reading-together">${copy.together.map(([term, text]) => '<div><dt>' + e(term[lang]) + '</dt><dd>' + e(text[lang]) + '</dd></div>').join('')}</dl>
     </section>
-    <section class="home-notes wrap">
-      <div><h2>${siteLabels.teachers[lang]}</h2><p>${copy.teachers[lang]}</p>
-        <a class="text-link" href="./${publicPath('teachers', lang)}">${copy.teachersAction[lang]} →</a></div>
-      <div><h2>${siteLabels['flight-book'][lang]}</h2><p>${copy.bookText[lang]}</p>
-        <a class="text-link" href="./${publicPath('flight-book', lang)}">${copy.bookAction[lang]} →</a></div>
+    <section class="book-band" id="book" aria-labelledby="book-band-title">
+      <div class="book-band-in wrap">
+        <div class="book-band-copy">
+          <p class="eyebrow">${copy.bookEyebrow[lang]}</p>
+          <h2 id="book-band-title">${copy.bookTitle[lang]}</h2>
+          <p>${e(copy.bookText[lang])}</p>
+          <dl class="book-facts">${copy.bookFacts.map(([label, value]) => `<div><dt>${e(label[lang])}</dt><dd>${e(value)}</dd></div>`).join('')}</dl>
+          <p class="door-links"><a class="text-link" href="./${publicPath('flight-book', lang)}">${copy.bookAction[lang]} →</a>
+            <a class="text-link" href="./${publicPath('contact', lang)}?topic=publishing">${copy.bookWrite[lang]} →</a></p>
+        </div>
+        <figure class="spreads">
+          <a class="spreads-pages" href="./${publicPath('flight-book', lang)}" aria-label="${copy.bookAction[lang]}">${spreads.map(id => `<img src="./assets/book/preview/${id}.webp" alt="" loading="lazy" decoding="async">`).join('')}</a>
+          <figcaption class="hint">${copy.spreads[lang]}</figcaption>
+        </figure>
+      </div>
     </section>
   </main>
   <footer class="site-footer wrap">${siteFooter(lang, './')}</footer>
@@ -172,4 +364,3 @@ export function renderHome(lang) {
 </html>
 `
 }
-
