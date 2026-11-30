@@ -2,15 +2,15 @@
 // flight, where each reader starts (families, teachers, publishers and press, the curious), every
 // model, and the chapters. Chapter 1, "One sheet", is set on the page itself. The header comes
 // from site-navigation.js at build time.
-import { appendix, book, chapterLabel, chapters, plates } from './book/catalog.js?v=25b9c5139f7c'
-import { balloonArt, balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=25b9c5139f7c'
-import { openerPhoto } from './book/render-chapter.js?v=25b9c5139f7c'
-import { photoCredit, photoFor, photoPath } from './book/photos.js?v=25b9c5139f7c'
-import { fieldModel } from './atlas-guide.js?v=25b9c5139f7c'
-import { specimenPath } from './model-appearance.js?v=25b9c5139f7c'
-import { readySetById } from './print-and-play.js?v=25b9c5139f7c'
-import { workshopHome } from './assets/workshop-address.js?v=25b9c5139f7c'
-import { escapeHtml as e, publicPath, siteFooter, siteLabels, siteLocales } from './site-navigation.js?v=25b9c5139f7c'
+import { appendix, book, chapterLabel, chapters, plates } from './book/catalog.js?v=56ed043f4432'
+import { balloonArt, balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=56ed043f4432'
+import { openerPhoto } from './book/render-chapter.js?v=56ed043f4432'
+import { photoCredit, photoFor, photoPath } from './book/photos.js?v=56ed043f4432'
+import { fieldModel } from './atlas-guide.js?v=56ed043f4432'
+import { specimenPath } from './model-appearance.js?v=56ed043f4432'
+import { readySetById } from './print-and-play.js?v=56ed043f4432'
+import { workshopHome } from './assets/workshop-address.js?v=56ed043f4432'
+import { escapeHtml as e, publicPath, siteFooter, siteLabels, siteLocales } from './site-navigation.js?v=56ed043f4432'
 
 const w = (en, es, ru) => ({ en, es, ru })
 const copy = {

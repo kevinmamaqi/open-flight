@@ -1,4 +1,4 @@
-import { appendix, chapterLabel, chapters } from './book/catalog.js?v=25b9c5139f7c'
+import { appendix, chapterLabel, chapters } from './book/catalog.js?v=56ed043f4432'
 
 export const siteLocales = ['en', 'es', 'ru']
 const words = (en, es, ru) => ({ en, es, ru })
@@ -148,6 +148,7 @@ export function siteFooter(lang, base = './') {
     link(navHref('flight-book', lang, base), siteLabels['flight-book'][lang]) +
     link(navHref('teachers', lang, base), siteLabels.teachers[lang]) +
     link(navHref('use', lang, base), siteLabels.use[lang]) +
+    link('/agents/', {en:'Make with your AI',es:'Crea con tu IA',ru:'Создайте с ИИ'}[lang]) +
     link(navHref('references', lang, base), siteLabels.references[lang]) +
     link(navHref('contact', lang, base), siteLabels.contact[lang]) +
     link(repository, siteLabels.source[lang] + ' ↗') +

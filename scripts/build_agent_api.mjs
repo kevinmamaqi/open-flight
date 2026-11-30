@@ -287,6 +287,10 @@ Also: [The Art of Floating](${domain}${publicPath(balloonRoute, 'en')}), a paper
 - [Butterfly lab](${domain}costa.html): \`costa.html?species=monarch|morpho|swallowtail&lang=…&span=150–180 (even mm)&colors=<id>&paper=…\`.
 - [Print & Play](${domain}print/): up to three designs in one PDF. \`/print/#add=A4\` adds a plate. Ready-made PDFs are listed in the [print manifest](${domain}print/manifest.json).
 
+## Make a flyer with your assistant
+
+Connect a Streamable HTTP client to \`${domain}mcp\`. [Setup, privacy and sample kit](${domain}agents/). For a local session, see the maker guide in the source repository.
+
 ## Browser tools
 
 On every page, \`window.openflight\` lists and runs tools: \`await openflight.call('openflight_get_model', { model: 'A4' })\`. Browsers with WebMCP (\`document.modelContext\`) get the same tools. They call the same functions as the page's buttons, so what you change is what a person sees, and the page address updates to a link that reopens the design. Tools return JSON; a problem comes back as \`{ error }\` with the allowed values.

@@ -1,6 +1,6 @@
 // Plate F2, Maple spinner (after Gregory Vogt's NASA Glenn activity). Spanish and Russian
 // need a native read.
-import { objectData } from '../figures/object-data.js?v=25b9c5139f7c'
+import { objectData } from '../figures/object-data.js?v=56ed043f4432'
 
 const w = (en, es, ru) => ({ en, es, ru })
 const s = objectData.samara

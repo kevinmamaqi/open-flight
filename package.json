@@ -10,6 +10,7 @@
   "scripts": {
     "studio": "bun apps/api/server.ts",
     "editor": "node apps/api/server.ts",
+    "maker": "bun apps/maker-agent/local.mjs",
     "mcp": "node apps/mcp-server/server.ts",
     "test": "bun test --timeout 120000 tests",
     "typecheck": "bun --bun tsc --noEmit",
@@ -33,10 +34,12 @@
     "@modelcontextprotocol/server": "2.4.0",
     "ajv": "8.20.0",
     "dejavu-fonts-ttf": "2.37.3",
+    "fflate": "0.8.3",
     "jspdf": "4.2.1",
     "pdf-lib": "1.17.1",
     "pdfjs-dist": "5.4.624",
-    "qrcode-generator": "2.0.4"
+    "qrcode-generator": "2.0.4",
+    "zod": "4.6.7"
   },
   "devDependencies": {
     "@napi-rs/canvas": "0.1.100",

@@ -14,6 +14,8 @@ Each has a printable sheet, an illustrated guide, a 3D view and a page that expl
 
 Print at actual size (100%) and measure the 50 mm line on each sheet. Performance figures come from the geometry and are marked as estimates until a recorded flight replaces them.
 
+Make a paper flyer with your own AI. [Connect Open Flight](https://openflight.design/agents/) · [Maker guide](guides/maker-agent.md) · [Portable skills](agent-plugin/skills/)
+
 ## Terms
 
 **Use our designs.** From 30 November 2026 the fourteen model designs (A1–A8, B1–B3, F1–F3) are licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): their printable sheets and guides, drawings, build steps, colour schemes and lab settings files. Print, share, adapt and translate them for any non-commercial purpose, and credit Open Flight with the credit line on each model page. Commercial use needs permission. [How to credit](https://openflight.design/use/)

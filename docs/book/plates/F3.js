@@ -1,6 +1,6 @@
 // Plate F3, Williams tandem glider (Archibald Williams, Things To Make, 1918, Model B).
 // Quotations are from the public-domain text. Spanish and Russian need a native read.
-import { objectData } from '../figures/object-data.js?v=25b9c5139f7c'
+import { objectData } from '../figures/object-data.js?v=56ed043f4432'
 
 const w = (en, es, ru) => ({ en, es, ru })
 const t = objectData.tandem

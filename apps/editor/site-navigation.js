@@ -148,6 +148,7 @@ export function siteFooter(lang, base = './') {
     link(navHref('flight-book', lang, base), siteLabels['flight-book'][lang]) +
     link(navHref('teachers', lang, base), siteLabels.teachers[lang]) +
     link(navHref('use', lang, base), siteLabels.use[lang]) +
+    link('/agents/', {en:'Make with your AI',es:'Crea con tu IA',ru:'Создайте с ИИ'}[lang]) +
     link(navHref('references', lang, base), siteLabels.references[lang]) +
     link(navHref('contact', lang, base), siteLabels.contact[lang]) +
     link(repository, siteLabels.source[lang] + ' ↗') +

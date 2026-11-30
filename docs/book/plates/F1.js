@@ -1,5 +1,5 @@
 // Plate F1, Ring glider (NASA/JPL classroom design). Spanish and Russian need a native read.
-import { objectData } from '../figures/object-data.js?v=25b9c5139f7c'
+import { objectData } from '../figures/object-data.js?v=56ed043f4432'
 
 const w = (en, es, ru) => ({ en, es, ru })
 const r = objectData.ring.letter
