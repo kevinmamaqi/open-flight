@@ -23,6 +23,10 @@ mcp_servers:
 
 A browser GET on the MCP endpoint can return 405. Use the setup page for people and an MCP client for discovery. A hosted account needs the public HTTPS URL. A loopback URL works for clients running on the same machine. If a managed account hides the custom-server action, its administrator controls that setting. To disconnect, remove Open Flight in the same client configuration. Existing downloads still open offline.
 
+## Verified clients
+
+On 30 November 2026 the production endpoint passed both the MCP 2025-11-25 handshake and the 2026-07-28 client journey. ChatGPT used an attached PNG to generate a whole-sheet Letter Delta Comet with three reference colors and the matching first fold. Claude’s hosted connector and the upstream Hermes Agent HTTP client each returned the Spanish A4 Maple spinner PDF. Claude Code 2.1.332 and OpenCode 2.0.16 each reported a connected production server. The stdio profile returned the Russian Blue morpho sheet. The downloaded custom Letter airplane printed in Chrome as two 612 × 792 point pages. Physical launch performance still calls for a measured real-world trial.
+
 ## What to say
 
 - “I drew a blue and gold manta ray. Make me a paper airplane inspired by it on US Letter. I have no scissors.” Expect a whole-sheet delta, colors drawn from the reference and a front and reverse at 215.9 × 279.4 mm. Look for the matching guide and keep the ZIP.
@@ -38,7 +42,7 @@ For a butterfly or flying object, open the published PDF and the illustrated mod
 
 ## Install the skills
 
-Download the [portable plugin ZIP](https://openflight.design/agents/open-flight-plugin.zip). It contains a root `plugin.json`, a Streamable HTTP `mcp.json` and two skill folders. Use the source folder itself in hosts that import portable plugins. For file-based skill discovery, copy the individual skill folders with their references intact into a supported skills directory, then connect the MCP endpoint separately. Claude Code supports project `.claude/skills/`; OpenCode supports project `.opencode/skills/`. Hosts may prefix MCP tool names with the connection name. Use the names that the client discovers. Hosted ChatGPT custom-server setup discovers the tools and coaching instructions directly.
+Download the [portable plugin ZIP](https://openflight.design/agents/open-flight-plugin.zip). It contains a root `plugin.json`, a Streamable HTTP `mcp.json` and two skill folders. Use the source folder itself in hosts that import portable plugins. For file-based skill discovery, copy the individual skill folders with their references intact into a supported skills directory, then connect the MCP endpoint separately. Claude Code supports project `.claude/skills/`; OpenCode supports project `.opencode/skills/`. Hosts may prefix MCP tool names with the connection name. Use the names that the client discovers. Hosted ChatGPT custom-server setup discovers the tools and coaching instructions directly. After creation, select **Connect Open Flight**, then **Try in chat**. Claude detects **No sign-in** before you add the connector. In manual permission mode, it may ask for each tool the first time you use it. **Allow once** works for the current call.
 
 The [maker skill](../agent-plugin/skills/open-flight-maker/SKILL.md) handles visual briefs, supplies, accessible coaching, supported adjustments and print exports. The [trials skill](../agent-plugin/skills/open-flight-trials/SKILL.md) handles measured observations, failures, comparisons and a next experiment. The portable manifest declares the public server. A public directory listing is a separate distribution action.
 

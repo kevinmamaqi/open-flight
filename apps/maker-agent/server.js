@@ -3,7 +3,7 @@ import { z } from "zod";
 import { operations } from "./operations.js";
 
 export const coaching =
-  "Help a maker turn a description or picture into hand-launched paper flight. Interpret the image in the host. Send only supported design choices, never the photo, names, raw prompts or image URLs. For a broad first airplane use A4 (Delta Comet), whole sheet. B1–B3 are K3 dart butterflies; F2 drops and spins. Offer one sheet, its matching guide and the first fold. Preserve the recipe, paper size, actual-size calibration, credit and evidence. Ask what happened before suggesting a single trim change. Only compare reported observations.";
+  "Help a maker turn a description or picture into hand-launched paper flight. Interpret the image in the host. Send only supported design choices, never the photo, names, raw prompts or image URLs. For a broad first airplane use A4 (Delta Comet), whole sheet. B1–B3 are K3 dart butterflies; F2 drops and spins. Offer one sheet, its matching guide and the first fold. Preserve the recipe, paper size, actual-size calibration, credit and evidence. Ask what happened before suggesting a single trim change. Only compare reported observations. Describe evidence precisely: Open Flight has informal builder experience and no measured flight record for this configuration. Keep the scope of that statement when translating.";
 const feedbackSchema = z.strictObject({
   family: z.enum(["airplane", "butterfly", "object"]),
   outcome: z.enum(["printed", "fold_unclear", "launched", "print_problem"]),

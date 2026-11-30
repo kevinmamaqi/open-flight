@@ -3,14 +3,7 @@
   "mcpServers": {
     "openflight": {
       "type": "streamable-http",
-      "url": "https://openflight.design/mcp",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "none"
-          }
-        }
-      }
+      "url": "https://openflight.design/mcp"
     }
   }
 }

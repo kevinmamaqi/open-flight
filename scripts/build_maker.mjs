@@ -1,5 +1,5 @@
-import { mkdirSync, writeFileSync, cpSync } from "node:fs";
-import { execFileSync } from "node:child_process";
+import { mkdirSync, writeFileSync, cpSync, readFileSync } from "node:fs";
+import { zipSync } from "fflate";
 import { makeKit, artifact } from "../apps/maker-agent/maker.js";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -56,10 +56,12 @@ export async function buildMaker(out) {
     "skills/open-flight-maker/references/visual-briefs.md",
     "skills/open-flight-trials/SKILL.md",
   ];
-  execFileSync(
-    "zip",
-    ["-q", "-X", join(out, "agents/open-flight-plugin.zip"), ...files],
-    { cwd: plugin },
+  const entries = Object.fromEntries(
+    files.map((name) => [name, readFileSync(join(plugin, name))]),
+  );
+  writeFileSync(
+    join(out, "agents/open-flight-plugin.zip"),
+    zipSync(entries, { level: 6, mtime: new Date(2000, 0, 1) }),
   );
   const example = makeKit(
     {

@@ -23,7 +23,7 @@ export const operations = [
     name: "make_flyer",
     title: "Make a printable flyer",
     description:
-      "Generate an exact kit from the model ID, paper and language. Airplanes also accept shape adjustments and three ink colors. Returns print links, recipe, first fold and launch.",
+      "Generate an exact kit from the model ID, paper and language. Airplanes also accept shape adjustments and three ink colors. Returns print links, recipe, first fold and launch. Preserve the evidence wording: informal builds exist, and this configuration has no recorded flight test.",
     schema: recipeSchema,
     run: makeKit,
   },
