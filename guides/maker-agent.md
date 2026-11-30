@@ -61,6 +61,8 @@ All four operations also accept HTTP JSON POSTs at `/api/maker/v1/<operation>`. 
 curl --json '{"model":"A4","paper":"US_LETTER","language":"es","edge":"whole","palette":["#17385d","#c6973e","#70acc1"]}' https://openflight.design/api/maker/v1/make_flyer
 ```
 
+For a normal download, present the returned ZIP link immediately. The file already exists on demand. A host file library may be unable to fetch a URL that opens normally in the maker’s browser. For an explicit airplane attachment, send `delivery: "inline_zip"` with the same recipe. MCP returns a binary embedded resource and JSON with its filename, length and SHA-256. Plain HTTP returns the same data as a Base64 blob in `attachment.blob`. Hosts that support binary tool results can save it without contacting the download URL. Rendering a binary result as a chat attachment depends on the host. Published PDFs for butterflies and flying objects use their catalog links.
+
 Keep the complete recipe from the result, including its revision, when asking for another fold or saving a trial. Links encode the design choices. People you share a link with can reproduce the design. Each source change affecting the edition can retire a revision. Download the ZIP for an enduring copy. Reopening a stale link reports the change. Requesting a new kit gives you the current edition.
 
 The photo and its metadata stay with the host you gave them to. Tool inputs have closed, bounded schemas. The application has no maker accounts, cookies, request-body logs, model calls or persistent trial records. Hosting and assistant providers apply their own policies. Compare locally if you want numeric results to stay on your device. Production feedback storage is off.

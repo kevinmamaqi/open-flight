@@ -1,6 +1,7 @@
 import { z } from "zod";
 import {
   makeKit,
+  artifact,
   recipeSchema,
   foldStep,
   stepSchema,
@@ -9,6 +10,53 @@ import {
   compareFlights,
   compareSchema,
 } from "./maker.js";
+
+const deliverySchema = recipeSchema.extend({
+  delivery: z
+    .enum(["links", "inline_zip"])
+    .default("links")
+    .describe(
+      "Use links for ordinary downloads. Request inline_zip only to receive an airplane ZIP as bytes in this tool call.",
+    ),
+});
+
+async function deliverKit({ delivery, ...args }, base) {
+  const kit = makeKit(args, base);
+  if (delivery !== "inline_zip") return kit;
+  const uri = kit.files["kit.zip"];
+  if (!uri)
+    throw new RangeError(
+      "Inline ZIP delivery is available for the eight airplanes. Use the PDF link for this activity.",
+    );
+  const response = artifact(new Request(uri));
+  if (!response.ok) throw Error("Kit render failed.");
+  const bytes = new Uint8Array(await response.arrayBuffer());
+  let binary = "";
+  for (let offset = 0; offset < bytes.length; offset += 8192)
+    binary += String.fromCharCode(...bytes.subarray(offset, offset + 8192));
+  const digest = new Uint8Array(await crypto.subtle.digest("SHA-256", bytes));
+  const sha256 = Array.from(digest, (n) =>
+    n.toString(16).padStart(2, "0"),
+  ).join("");
+  return {
+    ...kit,
+    attachment: {
+      uri,
+      mimeType: "application/zip",
+      filename:
+        "open-flight-" +
+        kit.recipe.model +
+        "-" +
+        kit.recipe.paper +
+        "-" +
+        kit.recipe.language +
+        ".zip",
+      byteLength: bytes.length,
+      sha256,
+      blob: btoa(binary),
+    },
+  };
+}
 
 export const operations = [
   {
@@ -23,9 +71,9 @@ export const operations = [
     name: "make_flyer",
     title: "Make a printable flyer",
     description:
-      "Generate an exact kit from the model ID, paper and language. Airplanes also accept shape adjustments and three ink colors. Returns print links, recipe, first fold and launch. Preserve the evidence wording: informal builds exist, and this configuration has no recorded flight test.",
-    schema: recipeSchema,
-    run: makeKit,
+      "Generate an exact kit from the model ID, paper and language. Airplanes also accept shape adjustments and three ink colors. Return the kit.zip and print links directly to the maker. They are ready to open. For an explicitly requested attachment use delivery=inline_zip. Preserve the evidence wording: informal builds exist, and this configuration has no recorded flight test.",
+    schema: deliverySchema,
+    run: deliverKit,
   },
   {
     name: "get_fold",
@@ -106,7 +154,7 @@ export async function makerApi(request) {
     }
     chunks.push(decoder.decode());
     const args = operation.schema.parse(JSON.parse(chunks.join("")));
-    return Response.json(operation.run(args, url.origin), {
+    return Response.json(await operation.run(args, url.origin), {
       headers: { "Cache-Control": "no-store" },
     });
   } catch (error) {

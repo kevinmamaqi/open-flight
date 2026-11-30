@@ -1,5 +1,6 @@
 // Black-box acceptance. Reads the public interface only. Trial numbers are synthetic.
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
 import { unzipSync, strFromU8 } from "fflate";
 import {
   Client,
@@ -68,6 +69,32 @@ for (const protocol of ["2025-11-25", "2026-07-28"]) {
     assert.deepEqual(JSON.parse(contents["recipe.json"]).recipe, recipe);
     assert.match(contents["guide.html"], /<html lang="es"/);
     assert.match(contents.diagram, /<svg/);
+    const inline = await client.callTool({
+      name: "make_flyer",
+      arguments: { ...recipe, delivery: "inline_zip" },
+    });
+    const embedded = inline.content.find((part) => part.type === "resource");
+    assert.equal(embedded.resource.mimeType, "application/zip");
+    const blob = Buffer.from(embedded.resource.blob, "base64");
+    const download = Buffer.from(
+      await (await fetch(kit.files["kit.zip"])).arrayBuffer(),
+    );
+    assert.deepEqual(blob, download);
+    const metadata = JSON.parse(inline.content[0].text).attachment;
+    assert.equal(metadata.byteLength, blob.length);
+    assert.equal(
+      metadata.sha256,
+      createHash("sha256").update(blob).digest("hex"),
+    );
+    const inlineApi = await fetch(new URL("/api/maker/v1/make_flyer", base), {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ ...recipe, delivery: "inline_zip" }),
+    });
+    assert.equal(
+      (await inlineApi.json()).attachment.blob,
+      embedded.resource.blob,
+    );
     const invalid = await client.callTool({
       name: "make_flyer",
       arguments: { model: "F2", palette: ["#000000", "#444444", "#cccccc"] },
