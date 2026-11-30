@@ -1,0 +1,476 @@
+{
+  "name": "Open Flight design catalog",
+  "version": 1,
+  "description": "Fourteen paper models that fly, each from one sheet: eight airplanes, three butterflies and three flying objects. Free to print. Designs licensed CC BY-NC 4.0.",
+  "site": "https://openflight.design/",
+  "book": {
+    "title": {
+      "en": "The Shape of Flight",
+      "es": "La forma del vuelo",
+      "ru": "Форма полёта"
+    },
+    "collection": {
+      "en": "Collection 01",
+      "es": "Colección 01",
+      "ru": "Коллекция 01"
+    },
+    "subtitle": {
+      "en": "Paper models, experiments and the science of flight",
+      "es": "Modelos de papel, experimentos y la ciencia de volar",
+      "ru": "Бумажные модели, опыты и наука о полёте"
+    }
+  },
+  "languages": [
+    "en",
+    "es",
+    "ru"
+  ],
+  "models": "https://openflight.design/api/v1/models.json",
+  "model": "https://openflight.design/api/v1/models/{slug}.json",
+  "openapi": "https://openflight.design/api/v1/openapi.json",
+  "guide": "https://openflight.design/llms.txt",
+  "fullText": "https://openflight.design/llms-full.txt",
+  "printManifest": "https://openflight.design/print/manifest.json",
+  "sitemap": "https://openflight.design/sitemap.xml",
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "short": "CC BY-NC 4.0",
+    "name": "Creative Commons Attribution-NonCommercial 4.0 International",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "legalcode": "https://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "holder": "Open Flight",
+    "holderUrl": "https://openflight.design/",
+    "since": "2026-11-30",
+    "covers": {
+      "en": "The printable sheets and guides for models A1–A8, B1–B3 and F1–F3, their fold, cut and build drawings and steps, the model drawings and colour schemes, and the settings files the labs export.",
+      "es": "Las hojas y guías imprimibles de los modelos A1–A8, B1–B3 y F1–F3, sus dibujos y pasos de plegado, corte y montaje, los dibujos de los modelos y sus combinaciones de colores, y los archivos de ajustes que exportan los laboratorios.",
+      "ru": "Листы и инструкции для печати моделей A1–A8, B1–B3 и F1–F3, их схемы и шаги сгибания, вырезания и сборки, рисунки моделей и их раскраски, а также файлы настроек, которые сохраняют лаборатории."
+    },
+    "excludes": {
+      "en": "The book’s chapters and other text stay © Open Flight, free to read and print at home and in class. Photographs and other third-party images keep their own licences and credits. The licence gives no rights to the Open Flight name or logo. The software is Apache-2.0 and the editable geometry source is CERN-OHL-W-2.0.",
+      "es": "Los capítulos del libro y el resto de los textos siguen siendo © Open Flight y se pueden leer e imprimir gratis en casa y en el aula. Las fotografías y demás imágenes de terceros conservan sus propias licencias y créditos. La licencia no da derechos sobre el nombre ni el logotipo de Open Flight. El software es Apache-2.0 y el código editable de la geometría, CERN-OHL-W-2.0.",
+      "ru": "Главы книги и остальные тексты остаются © Open Flight: их можно бесплатно читать и печатать дома и в классе. Фотографии и другие чужие изображения сохраняют свои лицензии и подписи. Лицензия не даёт прав на название и логотип Open Flight. Программы распространяются по Apache-2.0, а редактируемый исходный код геометрии — по CERN-OHL-W-2.0."
+    },
+    "summary": {
+      "en": "Print it, share it, adapt it or translate it for any non-commercial purpose, as long as you credit Open Flight. Selling it or using it commercially needs our permission.",
+      "es": "Puedes imprimirlo, compartirlo, adaptarlo o traducirlo con cualquier fin no comercial, siempre que cites a Open Flight. Para venderlo o usarlo con fines comerciales, necesitas nuestro permiso.",
+      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение."
+    },
+    "howToCredit": {
+      "en": "https://openflight.design/use/",
+      "es": "https://openflight.design/es/use/",
+      "ru": "https://openflight.design/ru/use/"
+    }
+  },
+  "labs": [
+    {
+      "id": "planes",
+      "name": "Airplane lab",
+      "url": "https://openflight.design/planes.html",
+      "families": [
+        "airplane"
+      ],
+      "note": "Change paper, sheet edge, keel depth, wingtips and livery; export PDF, SVG, guide or settings. Parameters per design are in each model file (labDetails)."
+    },
+    {
+      "id": "costa",
+      "name": "Butterfly lab",
+      "url": "https://openflight.design/costa.html",
+      "families": [
+        "butterfly"
+      ],
+      "note": "Change species, wingspan, colours and paper; export the three-page PDF."
+    },
+    {
+      "id": "print",
+      "name": "Print & Play",
+      "url": {
+        "en": "https://openflight.design/print/",
+        "es": "https://openflight.design/es/print/",
+        "ru": "https://openflight.design/ru/print/"
+      },
+      "note": "Combine up to three designs in one PDF. #add=A1 adds a plate; #m=…&paper=a4 opens a selection."
+    }
+  ],
+  "browserTools": {
+    "how": "Every page offers its tools on window.openflight (await openflight.call(name, args); openflight.tools() lists them) and, where the browser supports WebMCP, through document.modelContext. Tools return JSON; a problem comes back as { error } with the allowed values.",
+    "everyPage": [
+      {
+        "name": "openflight_list_models",
+        "description": "List the fourteen Open Flight paper models (airplanes, butterflies and flying objects) with their pages, printable PDFs, labs and credit lines.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "family": {
+              "type": "string",
+              "enum": [
+                "airplane",
+                "butterfly",
+                "object"
+              ],
+              "description": "Only this family."
+            },
+            "lang": {
+              "type": "string",
+              "enum": [
+                "en",
+                "es",
+                "ru"
+              ],
+              "description": "Language of the returned text. Defaults to the page language."
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        },
+        "annotations": {
+          "readOnlyHint": true
+        }
+      },
+      {
+        "name": "openflight_get_model",
+        "description": "Get one design: materials, build steps, launch and trim notes, the experiment to try, lab parameters with their ranges, printable files, licence and credit line.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "model": {
+              "type": "string",
+              "description": "A design: its plate ID (A1–A8, B1–B3, F1–F3) or its slug (for example tupolev-tu144, monarch, ring)."
+            },
+            "lang": {
+              "type": "string",
+              "enum": [
+                "en",
+                "es",
+                "ru"
+              ],
+              "description": "Language of the returned text. Defaults to the page language."
+            }
+          },
+          "required": [
+            "model"
+          ],
+          "additionalProperties": false
+        },
+        "annotations": {
+          "readOnlyHint": true
+        }
+      },
+      {
+        "name": "openflight_credit_line",
+        "description": "The credit line to use when sharing or adapting a design (licence CC BY-NC 4.0: non-commercial use with credit to Open Flight).",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "model": {
+              "type": "string",
+              "description": "A design: its plate ID (A1–A8, B1–B3, F1–F3) or its slug (for example tupolev-tu144, monarch, ring)."
+            },
+            "lang": {
+              "type": "string",
+              "enum": [
+                "en",
+                "es",
+                "ru"
+              ],
+              "description": "Language of the returned text. Defaults to the page language."
+            },
+            "format": {
+              "type": "string",
+              "enum": [
+                "text",
+                "html"
+              ],
+              "description": "Plain text for print and video, or HTML with links."
+            }
+          },
+          "required": [
+            "model"
+          ],
+          "additionalProperties": false
+        },
+        "annotations": {
+          "readOnlyHint": true
+        }
+      }
+    ],
+    "modelPages": [
+      {
+        "name": "openflight_page_get_design",
+        "description": "Read the design shown on this page: its colours and paper size, the printable PDF link, the build steps and the credit line.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {},
+          "required": [],
+          "additionalProperties": false
+        },
+        "annotations": {
+          "readOnlyHint": true
+        }
+      },
+      {
+        "name": "openflight_page_set_options",
+        "description": "Choose the colours and paper size on this page, exactly as the colour buttons and paper menu do. Returns the updated print link.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "colors": {
+              "type": "string",
+              "description": "A colour scheme ID from openflight_page_get_design (colorOptions)."
+            },
+            "paper": {
+              "type": "string",
+              "enum": [
+                "A4",
+                "US_LETTER"
+              ],
+              "description": "Paper size. Print at 100% (actual size)."
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "openflight_page_print",
+        "description": "Get the printable PDF with the chosen colours and paper. Default colours use the published PDF; other colours are drawn in the browser.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "deliver": {
+              "type": "string",
+              "enum": [
+                "download",
+                "return"
+              ],
+              "description": "download saves the file in the browser like the page button; return gives the text or a temporary blob URL."
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        }
+      }
+    ],
+    "airplaneLab": [
+      {
+        "name": "openflight_plane_get_design",
+        "description": "Read the airplane open in the lab: model, paper, sheet edge, keel depth and wingtip fold in mm, livery, the allowed ranges for this model, the current fold step and a link that reopens this exact design.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {},
+          "required": [],
+          "additionalProperties": false
+        },
+        "annotations": {
+          "readOnlyHint": true
+        }
+      },
+      {
+        "name": "openflight_plane_set_design",
+        "description": "Change the airplane through the same controls a person uses. Choosing another model resets keel and wingtips to that model’s defaults unless you pass them. Values outside the model’s range are refused with the allowed range.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "model": {
+              "type": "string",
+              "description": "A design: its plate ID (A1–A8, B1–B3, F1–F3) or its slug (for example tupolev-tu144, monarch, ring)."
+            },
+            "paper": {
+              "type": "string",
+              "enum": [
+                "A4",
+                "US_LETTER"
+              ],
+              "description": "Paper size. Print at 100% (actual size)."
+            },
+            "edge": {
+              "type": "string",
+              "enum": [
+                "cut",
+                "whole"
+              ],
+              "description": "cut prints a border 7 mm inside the sheet to cut along; whole folds the entire sheet with no cutting."
+            },
+            "keel": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 40,
+              "description": "Keel (body) depth in mm. Each model has its own range, see openflight_plane_get_design."
+            },
+            "tips": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 40,
+              "description": "Wingtip fold or fin height in mm. Each model has its own range."
+            },
+            "livery": {
+              "type": "string",
+              "enum": [
+                "heritage",
+                "festival",
+                "pencil",
+                "airshow"
+              ],
+              "description": "Printed colour scheme."
+            },
+            "view": {
+              "type": "string",
+              "enum": [
+                "guide",
+                "fold",
+                "flight"
+              ],
+              "description": "Fold diagrams, 3D folds or the flight path."
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "openflight_plane_get_steps",
+        "description": "The fold steps for the airplane in the lab, in the page language.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {},
+          "required": [],
+          "additionalProperties": false
+        },
+        "annotations": {
+          "readOnlyHint": true
+        }
+      },
+      {
+        "name": "openflight_plane_go_to_step",
+        "description": "Show one fold step in the lab’s guide (1 is the first step).",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "step": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 40
+            }
+          },
+          "required": [
+            "step"
+          ],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "openflight_plane_export",
+        "description": "Export the airplane in the lab as the build PDF, the cut-and-fold SVG, the illustrated HTML guide or the settings file that reopens it (format open-flight-plane).",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "format": {
+              "type": "string",
+              "enum": [
+                "pdf",
+                "svg",
+                "guide",
+                "settings"
+              ]
+            },
+            "deliver": {
+              "type": "string",
+              "enum": [
+                "download",
+                "return"
+              ],
+              "description": "download saves the file in the browser like the page button; return gives the text or a temporary blob URL."
+            }
+          },
+          "required": [
+            "format"
+          ],
+          "additionalProperties": false
+        }
+      }
+    ],
+    "butterflyLab": [
+      {
+        "name": "openflight_butterfly_get_design",
+        "description": "Read the dart butterfly open in the lab: species, finished wingspan in mm, colours, paper, the model’s balance estimates and a link that reopens this exact design.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {},
+          "required": [],
+          "additionalProperties": false
+        },
+        "annotations": {
+          "readOnlyHint": true
+        }
+      },
+      {
+        "name": "openflight_butterfly_set_design",
+        "description": "Change the butterfly through the lab’s controls. The wingspan is 150–180 mm in steps of 2.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "species": {
+              "type": "string",
+              "enum": [
+                "monarch",
+                "morpho",
+                "swallowtail"
+              ]
+            },
+            "span": {
+              "type": "integer",
+              "minimum": 150,
+              "maximum": 180,
+              "multipleOf": 2,
+              "description": "Finished wingspan in mm."
+            },
+            "colors": {
+              "type": "string",
+              "description": "A colour scheme ID from openflight_butterfly_get_design (colorOptions)."
+            },
+            "paper": {
+              "type": "string",
+              "enum": [
+                "A4",
+                "US_LETTER"
+              ],
+              "description": "Paper size. Print at 100% (actual size)."
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "openflight_butterfly_export",
+        "description": "Make the three-page PDF (cut sheet, its back and the build steps) for the butterfly in the lab.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "deliver": {
+              "type": "string",
+              "enum": [
+                "download",
+                "return"
+              ],
+              "description": "download saves the file in the browser like the page button; return gives the text or a temporary blob URL."
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        }
+      }
+    ]
+  },
+  "localAgent": {
+    "note": "For revisions, forks and durable export jobs, run the local HTTP API or the MCP server (stdio) from the source. No account is needed.",
+    "source": "https://github.com/kevinmamaqi/open-flight#run-it-yourself",
+    "openapi": "https://github.com/kevinmamaqi/open-flight/blob/main/api/openapi.json",
+    "mcpTools": "https://github.com/kevinmamaqi/open-flight/blob/main/api/mcp-tools.json"
+  },
+  "evidence": {
+    "en": "No Open Flight design has a recorded test flight yet. Performance figures are model estimates. Build it, launch it and record what happens before you describe how it flies.",
+    "es": "Ningún diseño de Open Flight tiene todavía un vuelo de prueba registrado. Las cifras de rendimiento son estimaciones del modelo. Constrúyelo, lánzalo y anota lo que pasa antes de describir cómo vuela.",
+    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает."
+  }
+}

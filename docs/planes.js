@@ -1,9 +1,11 @@
-import { foldArtwork, showFoldStep } from './fold-lesson.js?v=f7519c58c361'
-import { makePlane, planeCatalog, planeSource, sheetSizes, liveries, sheetEdges, revision } from './assets/planes/core.js?v=f7519c58c361'
-import { planeSvg, planeSpecimen, esc, stripes } from './assets/planes/drawing.js?v=f7519c58c361'
-import { foldSvg, planeGuide } from './assets/planes/guide.js?v=f7519c58c361'
-import { planeBrowserPdf } from './assets/planes/print.js?v=f7519c58c361'
-import { appearanceChoices } from './model-appearance.js?v=f7519c58c361'
+import { foldArtwork, showFoldStep } from './fold-lesson.js?v=25b9c5139f7c'
+import { makePlane, planeCatalog, planeSource, sheetSizes, liveries, sheetEdges, revision } from './assets/planes/core.js?v=25b9c5139f7c'
+import { planeSvg, planeSpecimen, esc, stripes } from './assets/planes/drawing.js?v=25b9c5139f7c'
+import { foldSvg, planeGuide } from './assets/planes/guide.js?v=25b9c5139f7c'
+import { planeBrowserPdf } from './assets/planes/print.js?v=25b9c5139f7c'
+import { appearanceChoices } from './model-appearance.js?v=25b9c5139f7c'
+import { deliverFile, exposeTools } from './agent-tools.js?v=25b9c5139f7c'
+import { plateById, plateFor } from './book/catalog.js?v=25b9c5139f7c'
 
 const words = {
   fieldTitle: ['From aircraft to paper', 'От самолёта к бумаге', 'Del avión real al papel'],
@@ -186,10 +188,10 @@ function copyFor(plan) {
       el.textContent = tr(el.dataset.copy)
     })
 }
-import { flightPhysics,physicsTitle } from './atlas-physics.js?v=f7519c58c361'
-import { currentLocale, languageSwitch, localizedLinks } from './atlas-nav.js?v=f7519c58c361'
-import { studioOrigins, bookColorAction } from './studio-origins.js?v=f7519c58c361'
-import { bookFromStudio } from './model-studio.js?v=f7519c58c361'
+import { flightPhysics,physicsTitle } from './atlas-physics.js?v=25b9c5139f7c'
+import { currentLocale, languageSwitch, localizedLinks } from './atlas-nav.js?v=25b9c5139f7c'
+import { studioOrigins, bookColorAction } from './studio-origins.js?v=25b9c5139f7c'
+import { bookFromStudio } from './model-studio.js?v=25b9c5139f7c'
 const $ = (id) => document.getElementById(id)
 const updateAtlas = studioOrigins($('origin-atlas'))
 const params = new URLSearchParams(location.search)
@@ -457,7 +459,7 @@ function renderStep() {
 }
 async function updateViewer() {
   try {
-    loadingViewer ??= import('./flight-viewer.js?v=f7519c58c361')
+    loadingViewer ??= import('./flight-viewer.js?v=25b9c5139f7c')
       .then(({ mountFlightViewer }) => mountFlightViewer($('three')))
       .catch((error) => {
         loadingViewer = undefined
@@ -667,6 +669,65 @@ document.querySelectorAll('.pdf').forEach((el) => {
 })
 window.addEventListener('pagehide', (e) => {
   if (!e.persisted) viewer?.destroy()
+})
+
+// Agent tools. They change the design through acceptDesign and renderStep, like the controls, so
+// the page, its address and the exports always show what an agent set.
+function planeState() {
+  const model = planeCatalog.find((m) => m.model_id === plan.model_id)
+  const [keelMin, keelMax] = keelRange(model), [tipsMin, tipsMax] = tipsRange(model)
+  return {
+    id: plateFor(plan.model_id)?.id ?? null, model: plan.model_id, name: plan.name, inspiration: plan.inspiration,
+    lang: locale, paper: plan.paper, edge: plan.edge, keel: plan.keel_mm, tips: plan.winglet_mm, livery: plan.livery,
+    view: mode, step: stage + 1, steps: plan.steps.length,
+    ranges: { keel: { minimum: keelMin, maximum: keelMax, unit: 'mm' }, tips: { minimum: tipsMin, maximum: tipsMax, unit: 'mm' } },
+    models: planeCatalog.map((m) => ({ id: plateFor(m.model_id)?.id ?? null, model: m.model_id, name: m.name[locale] })),
+    liveries: appearanceChoices(plan.model_id, locale).map(({ id, label }) => ({ id, label })),
+    settings: JSON.parse(planeSource(plan)),
+    url: urlForPlan().href,
+    evidence: 'Fold geometry only. No Open Flight airplane has a recorded test flight yet; record your own launches.',
+  }
+}
+exposeTools({
+  openflight_plane_get_design: planeState,
+  openflight_plane_set_design: ({ model: wanted, paper, edge, keel, tips, livery, view }) => {
+    const id = wanted === undefined ? plan.model_id : (plateById(String(wanted).toUpperCase())?.model ?? String(wanted).toLowerCase())
+    const model = planeCatalog.find((m) => m.model_id === id)
+    if (!model) return { error: 'model must be an airplane: ' + planeCatalog.map((m) => (plateFor(m.model_id)?.id ?? '') + ' ' + m.model_id).join(', ') + '.' }
+    for (const [name, value, [lo, hi]] of [['keel', keel, keelRange(model)], ['tips', tips, tipsRange(model)]])
+      if (value !== undefined && (value < lo || value > hi)) return { error: name + ' for ' + model.model_id + ' must be ' + lo + '–' + hi + ' mm.' }
+    const changing = model.model_id !== plan.model_id
+    const source = changing ? { model_id: model.model_id, paper: plan.paper, edge: plan.edge, livery: plan.livery } : { ...plan.source }
+    if (paper) source.paper = paper
+    if (edge) Object.assign(source, { edge, revision })
+    if (livery) source.livery = livery
+    if (keel !== undefined) source.keel_mm = keel
+    if (tips !== undefined) source.winglet_mm = tips
+    if (view) mode = view
+    acceptDesign(source, changing)
+    return planeState()
+  },
+  openflight_plane_get_steps: () => ({
+    model: plan.model_id, lang: locale,
+    steps: plan.steps.map((step, i) => ({ step: i + 1, title: step.title, instruction: step.instruction })),
+  }),
+  openflight_plane_go_to_step: ({ step }) => {
+    if (step > plan.steps.length) return { error: 'step must be 1–' + plan.steps.length + ' for ' + plan.model_id + '.' }
+    mode = 'guide'
+    stage = step - 1
+    syncAddress()
+    renderStep()
+    const current = plan.steps[stage]
+    return { step, steps: plan.steps.length, title: current.title, instruction: current.instruction }
+  },
+  openflight_plane_export: async ({ format, deliver = 'download' }) => {
+    const name = (suffix, ext) => plan.model_id + '-' + plan.paper.toLowerCase() + '-' + plan.locale + suffix + '.' + ext
+    if (format === 'svg') return deliverFile(planeSvg(plan), 'image/svg+xml', name('', 'svg'), deliver)
+    if (format === 'guide') return deliverFile(planeGuide(plan), 'text/html;charset=utf-8', name('-guide', 'html'), deliver)
+    if (format === 'settings') return deliverFile(planeSource(plan), 'application/json', name('', 'json'), deliver)
+    const copy = plan
+    return deliverFile(new Blob([await planeBrowserPdf(copy)], { type: 'application/pdf' }), 'application/pdf', name('', 'pdf'), deliver)
+  },
 })
 translate()
 renderModels()

@@ -1,0 +1,822 @@
+{
+  "id": "A6",
+  "slug": "shaheen-shin",
+  "family": "airplane",
+  "chapter": "airplanes",
+  "name": {
+    "en": "Sky Raft",
+    "es": "Balsa del cielo",
+    "ru": "Небесный плот"
+  },
+  "summary": {
+    "en": "A square airtime glider, after the Shaheen Shin by Shin Moo Joon",
+    "es": "Un planeador cuadrado de tiempo, basado en el Shaheen Shin de Shin Moo Joon",
+    "ru": "Квадратный планёр на время по мотивам Shaheen Shin Шин Му Джуна"
+  },
+  "flight": {
+    "en": "Airtime glider · steep throw",
+    "es": "Planeador de tiempo · lanzamiento empinado",
+    "ru": "Планёр на время · крутой бросок"
+  },
+  "provenance": {
+    "en": "Based on a record design",
+    "es": "Basado en un diseño récord",
+    "ru": "По мотивам рекордной модели"
+  },
+  "basedOn": {
+    "en": "based on the Shaheen Shin by Shin Moo Joon",
+    "es": "basado en el Shaheen Shin de Shin Moo Joon",
+    "ru": "по мотивам Shaheen Shin Шин Му Джуна"
+  },
+  "page": {
+    "en": "https://openflight.design/airplanes/shaheen-shin/",
+    "es": "https://openflight.design/es/airplanes/shaheen-shin/",
+    "ru": "https://openflight.design/ru/airplanes/shaheen-shin/"
+  },
+  "detail": "https://openflight.design/api/v1/models/shaheen-shin.json",
+  "image": "https://openflight.design/assets/viewer/shaheen-shin-heritage.webp",
+  "printable": {
+    "A4": {
+      "en": "https://openflight.design/library/shaheen-shin-A4-en.pdf",
+      "es": "https://openflight.design/library/shaheen-shin-A4-es.pdf",
+      "ru": "https://openflight.design/library/shaheen-shin-A4-ru.pdf"
+    },
+    "US_LETTER": {
+      "en": "https://openflight.design/library/shaheen-shin-US_LETTER-en.pdf",
+      "es": "https://openflight.design/library/shaheen-shin-US_LETTER-es.pdf",
+      "ru": "https://openflight.design/library/shaheen-shin-US_LETTER-ru.pdf"
+    }
+  },
+  "lab": {
+    "en": "https://openflight.design/planes.html?lang=en&model=shaheen-shin",
+    "es": "https://openflight.design/planes.html?lang=es&model=shaheen-shin",
+    "ru": "https://openflight.design/planes.html?lang=ru&model=shaheen-shin"
+  },
+  "license": "CC-BY-NC-4.0",
+  "credit": {
+    "en": "Sky Raft (A6) by Open Flight, based on the Shaheen Shin by Shin Moo Joon. openflight.design/airplanes/shaheen-shin/ · CC BY-NC 4.0",
+    "es": "«Balsa del cielo» (A6), de Open Flight, basado en el Shaheen Shin de Shin Moo Joon. openflight.design/es/airplanes/shaheen-shin/ · CC BY-NC 4.0",
+    "ru": "«Небесный плот» (A6), Open Flight, по мотивам Shaheen Shin Шин Му Джуна. openflight.design/ru/airplanes/shaheen-shin/ · CC BY-NC 4.0"
+  },
+  "materials": {
+    "en": "One rectangular sheet and a ruler. You can start with plain paper.",
+    "es": "Una hoja rectangular y una regla. Puedes usar papel sin imprimir.",
+    "ru": "Прямоугольный лист и линейка. Подойдёт обычная бумага без рисунка."
+  },
+  "steps": {
+    "en": [
+      {
+        "step": 1,
+        "title": "Find the centre",
+        "action": "Cut out the sheet along the thick border. Print side up, short edge at the top. Fold in half lengthwise, press the middle crease and open the sheet again."
+      },
+      {
+        "step": 2,
+        "title": "Corners in, 1 mm short",
+        "action": "Fold each top corner down so its edge stops 1 mm short of the centre crease. A 2 mm gap stays between them."
+      },
+      {
+        "step": 3,
+        "title": "Point down",
+        "action": "Fold the top point down to where the two corner tips meet. The fold runs 48.5 mm below the old top edge."
+      },
+      {
+        "step": 4,
+        "title": "Fold the edge down twice",
+        "action": "Divide the distance from the top edge to the point into thirds. Fold the top edge down on the first third, then fold the band over once more along its lower edge."
+      },
+      {
+        "step": 5,
+        "title": "Open everything",
+        "action": "Unfold the sheet completely. The band has left short creases across the corner flaps; the innermost pair is about 18 mm either side of the centre."
+      },
+      {
+        "step": 6,
+        "title": "Pre-crease the wing roots",
+        "action": "Fold a long crease 18 mm either side of the centre, parallel to it, for the full length of the sheet. Fold each one behind, then open."
+      },
+      {
+        "step": 7,
+        "title": "Refold the nose",
+        "action": "Repeat the corners, the point and the two band folds on the creases you already have."
+      },
+      {
+        "step": 8,
+        "title": "Start rolling",
+        "action": "Mark 104.8 mm up from the bottom edge on both sides. Roll the whole nose down tightly, keeping the root creases of every layer lined up."
+      },
+      {
+        "step": 9,
+        "title": "Roll to the mark",
+        "action": "Keep rolling. The last roll must land exactly on the marks: five rolls in all. A 104.8 mm deep wing is left, with a thick bar along its front."
+      },
+      {
+        "step": 10,
+        "title": "Chamfer the tips",
+        "action": "Mark 25.2 mm in from each front corner along the bar and 14.9 mm down the side. Fold each corner in on the line between the marks."
+      },
+      {
+        "step": 11,
+        "title": "Fold in half",
+        "action": "Fold the right half over onto the left along the centre crease, the bar inside."
+      },
+      {
+        "step": 12,
+        "title": "Wings out",
+        "action": "Fold the upper wing back out on its root crease, 18 mm from the centre fold, through the nose layers. Turn over and fold the other wing to match."
+      },
+      {
+        "step": 13,
+        "title": "Fold the fins",
+        "action": "Fold the outer 15 mm of each wing up into a fin, over the folded corner, against a ruler so it is straight. Give the wings a slight V and curl the back edges up a little."
+      }
+    ],
+    "es": [
+      {
+        "step": 1,
+        "title": "Marca el centro",
+        "action": "Recorta la hoja por el borde grueso. Cara impresa hacia arriba y un borde corto lejos de ti. Dobla la hoja por la mitad a lo largo, marca el doblez y vuelve a abrirla."
+      },
+      {
+        "step": 2,
+        "title": "Esquinas al centro, a 1 mm",
+        "action": "Dobla las dos esquinas de arriba para que su borde quede a 1 mm del doblez central. Entre ellas queda un hueco de 2 mm."
+      },
+      {
+        "step": 3,
+        "title": "Baja la punta",
+        "action": "Baja la punta hasta donde se juntan las puntas de las esquinas. El doblez queda a 48.5 mm del antiguo borde de arriba."
+      },
+      {
+        "step": 4,
+        "title": "Dobla el borde dos veces",
+        "action": "Divide en tres la distancia del borde de arriba a la punta. Dobla el borde hasta el primer tercio y luego vuelve a doblar la tira por su borde inferior."
+      },
+      {
+        "step": 5,
+        "title": "Ábrelo todo",
+        "action": "Despliega la hoja del todo. La tira ha dejado dobleces cortos sobre las esquinas; el par más interior queda a unos 18 mm a cada lado del centro."
+      },
+      {
+        "step": 6,
+        "title": "Marca la base de las alas",
+        "action": "Marca un doblez largo a 18 mm a cada lado del centro, paralelo a él, a lo largo de toda la hoja. Dóblalos hacia atrás y vuelve a abrir."
+      },
+      {
+        "step": 7,
+        "title": "Vuelve a doblar la punta",
+        "action": "Repite las esquinas, la punta y los dos dobleces de la tira por las marcas que ya tienes."
+      },
+      {
+        "step": 8,
+        "title": "Empieza a enrollar",
+        "action": "Marca 104.8 mm desde el borde de abajo en los dos lados. Enrolla toda la punta hacia abajo, bien apretada, con las marcas de la base alineadas en todas las capas."
+      },
+      {
+        "step": 9,
+        "title": "Enrolla hasta la marca",
+        "action": "Sigue enrollando. La última vuelta debe caer justo en las marcas: cinco vueltas en total. Queda un ala de 104.8 mm de fondo con una barra gruesa delante."
+      },
+      {
+        "step": 10,
+        "title": "Achaflana las puntas",
+        "action": "Marca 25.2 mm desde cada esquina delantera a lo largo de la barra y 14.9 mm hacia abajo por el lado. Dobla cada esquina por la línea entre las marcas."
+      },
+      {
+        "step": 11,
+        "title": "Dobla por la mitad",
+        "action": "Dobla la mitad derecha sobre la izquierda por el doblez central, con la barra por dentro."
+      },
+      {
+        "step": 12,
+        "title": "Abre las alas",
+        "action": "Vuelve a abrir el ala de arriba por su marca de la base, a 18 mm del doblez central, con todas las capas de la punta. Dale la vuelta y dobla la otra igual."
+      },
+      {
+        "step": 13,
+        "title": "Levanta las aletas",
+        "action": "Dobla hacia arriba los 15 mm exteriores de cada ala para hacer una aleta, sobre la esquina doblada y con una regla para que quede recta. Dale a las alas una V ligera y levanta un poco los bordes de atrás."
+      }
+    ],
+    "ru": [
+      {
+        "step": 1,
+        "title": "Наметьте середину",
+        "action": "Вырежьте лист по толстой рамке. Печатью вверх, короткой стороной от себя. Сложите лист пополам вдоль, прогладьте сгиб и раскройте."
+      },
+      {
+        "step": 2,
+        "title": "Углы к середине, не доходя 1 мм",
+        "action": "Загните оба верхних угла так, чтобы их кромки не доходили до среднего сгиба на 1 мм. Между ними останется зазор 2 мм."
+      },
+      {
+        "step": 3,
+        "title": "Опустите кончик",
+        "action": "Опустите верхний кончик туда, где сходятся концы углов. Сгиб пройдёт в 48,5 мм от прежнего верхнего края."
+      },
+      {
+        "step": 4,
+        "title": "Дважды подогните край",
+        "action": "Разделите расстояние от верхнего края до кончика на три части. Опустите верхний край на первую треть, затем ещё раз перегните полосу по её нижнему краю."
+      },
+      {
+        "step": 5,
+        "title": "Раскройте всё",
+        "action": "Полностью раскройте лист. Полоса оставила короткие сгибы на угловых клапанах; самая внутренняя пара — примерно в 18 мм по обе стороны от середины."
+      },
+      {
+        "step": 6,
+        "title": "Наметьте основания крыльев",
+        "action": "Наметьте два длинных сгиба в 18 мм по обе стороны от середины, параллельно ей, по всей длине листа. Сгибайте назад и раскройте."
+      },
+      {
+        "step": 7,
+        "title": "Снова сложите нос",
+        "action": "Повторите углы, кончик и два подгиба полосы по уже намеченным сгибам."
+      },
+      {
+        "step": 8,
+        "title": "Начните скатывать",
+        "action": "Отметьте 104,8 мм от нижнего края с обеих сторон. Плотно скатайте весь нос вниз, совмещая сгибы оснований на всех слоях."
+      },
+      {
+        "step": 9,
+        "title": "Скатайте до отметки",
+        "action": "Продолжайте скатывать. Последний оборот должен лечь точно на отметки: всего пять оборотов. Останется крыло глубиной 104,8 мм с толстым валиком спереди."
+      },
+      {
+        "step": 10,
+        "title": "Срежьте уголки",
+        "action": "Отметьте 25,2 мм от каждого переднего угла вдоль валика и 14,9 мм вниз по боку. Загните каждый угол по линии между отметками."
+      },
+      {
+        "step": 11,
+        "title": "Сложите пополам",
+        "action": "Сложите правую половину на левую по среднему сгибу, валиком внутрь."
+      },
+      {
+        "step": 12,
+        "title": "Раскройте крылья",
+        "action": "Отогните верхнее крыло обратно по сгибу основания, в 18 мм от среднего сгиба, через все слои носа. Переверните и так же сложите второе."
+      },
+      {
+        "step": 13,
+        "title": "Поднимите кили",
+        "action": "Поднимите внешние 15 мм каждого крыла вверх, поверх загнутого уголка, по линейке, чтобы кили были ровными. Придайте крыльям лёгкую букву V и чуть подогните задние кромки вверх."
+      }
+    ]
+  },
+  "launch": {
+    "en": "Start with gentle throws at about 45°. Once it glides well, throw harder and steeper.",
+    "es": "Empieza con lanzamientos suaves a unos 45°. Cuando planee bien, lánzalo más fuerte y más alto.",
+    "ru": "Начните с мягких бросков под 45°. Когда планирует хорошо, бросайте сильнее и круче."
+  },
+  "trim": {
+    "en": {
+      "rows": [
+        {
+          "see": "Dives after the climb",
+          "fix": "Curl the back edge up 1 mm, then 2 mm. Stand the fins straight."
+        },
+        {
+          "see": "Turns left",
+          "fix": "Look from behind and make both wings, both tips and the V match. Then bend the back edge of the right wing up 1 mm."
+        },
+        {
+          "see": "Turns right",
+          "fix": "Make both sides match. Then bend the back edge of the left wing up 1 mm."
+        }
+      ],
+      "note": "What to try. These fixes follow how paper gliders behave. They have not yet been tested on this design."
+    },
+    "es": {
+      "rows": [
+        {
+          "see": "Cae tras subir",
+          "fix": "Levanta el borde trasero 1 mm, luego 2 mm. Endereza las aletas."
+        },
+        {
+          "see": "Gira a la izquierda",
+          "fix": "Míralo desde atrás e iguala las dos alas, las dos puntas y la V. Después dobla 1 mm hacia arriba el borde trasero del ala derecha."
+        },
+        {
+          "see": "Gira a la derecha",
+          "fix": "Iguala los dos lados. Después dobla 1 mm hacia arriba el borde trasero del ala izquierda."
+        }
+      ],
+      "note": "Qué probar. Estos ajustes siguen cómo se comportan los planeadores de papel. Aún no se han probado en este modelo."
+    },
+    "ru": {
+      "rows": [
+        {
+          "see": "Пикирует после подъёма",
+          "fix": "Подогните заднюю кромку на 1–2 мм. Поставьте кили ровно."
+        },
+        {
+          "see": "Поворачивает влево",
+          "fix": "Посмотрите сзади: оба крыла, обе законцовки и угол V должны совпадать. Затем отогните вверх на 1 мм заднюю кромку правого крыла."
+        },
+        {
+          "see": "Поворачивает вправо",
+          "fix": "Сделайте обе стороны одинаковыми. Затем отогните вверх на 1 мм заднюю кромку левого крыла."
+        }
+      ],
+      "note": "Что попробовать. Эти советы основаны на поведении бумажных планёров. На этой модели их ещё не проверяли."
+    }
+  },
+  "howItFlies": {
+    "en": {
+      "lead": "Sky Raft has two jobs: shoot up like a stick when you throw it, then float down like a raft on a slow river.",
+      "body": [
+        "Almost half of the sheet is rolled into a thick bar along the front edge. That puts the weight at the front, so a hard throw sends it up straight instead of looping.",
+        "Behind the bar is a short, wide, nearly square wing with a fin at each tip. Light for its size, it sinks slowly. The fins work like a tail and keep it pointing into the air.",
+        "Folded on A4, it should balance about 26 mm behind the front edge. Our estimate puts that close to its limit, so keep a paper clip ready. If it climbs, stalls and drops, clip the middle of the bar. Our version is untested. Tell us how long it stayed up."
+      ],
+      "grownUps": [
+        "Sky Raft is 130 mm across and 105 mm deep on A4, an aspect ratio of 1.25, with 136 cm² of wing for 4.4 g of paper: about 330 g per square metre, which predicts a glide of 3–4 m/s. The rolled bar stacks up to 11 layers near the centre. A flat-wing model puts the neutral point 20 mm behind the front edge; the side-edge vortices of a short wing move the real centre of lift back towards the area centroid at 53 mm (Polhamus; Torres and Mueller). The balance at 26 mm lies inside that range, near its front end, so the plane may be barely stable: a clip moves it to about 25 mm, two clips to 23 mm. These figures are estimates from the fold geometry.",
+        "Time aloft is roughly launch height divided by sink rate. An airtime plane therefore needs two opposite things: compact and nose-heavy for the climb, light and broad for the descent. A slight V from behind and a small upward curl at the back edge help it settle into a wide, gentle circle."
+      ]
+    },
+    "es": {
+      "lead": "Balsa del cielo tiene dos tareas: subir como un palo cuando la lanzas y luego bajar flotando como una balsa en un río lento.",
+      "body": [
+        "Casi la mitad de la hoja se enrolla en una barra gruesa a lo largo del borde delantero. Así el peso queda delante, y un lanzamiento fuerte la hace subir recta en lugar de dar una vuelta.",
+        "Detrás de la barra hay un ala corta, ancha, casi cuadrada, con una aleta en cada punta. Es ligera para su tamaño y baja despacio. Las aletas hacen de cola y la mantienen de cara al aire.",
+        "Plegada con una hoja A4, debería equilibrarse a unos 26 mm del borde delantero. Según nuestra estimación, eso está cerca de su límite, así que ten un clip a mano. Si sube, se frena y cae, pon el clip en el centro de la barra. Nuestra versión no se ha probado. Cuéntanos cuánto tiempo se mantuvo en el aire."
+      ],
+      "grownUps": [
+        "Balsa del cielo mide 130 mm de ancho y 105 mm de fondo en A4, un alargamiento de 1,25, con 136 cm² de ala para 4,4 g de papel: unos 330 g por metro cuadrado, lo que predice un planeo de 3–4 m/s. La barra enrollada acumula hasta 11 capas cerca del centro. Un modelo de ala plana sitúa el punto neutro a 20 mm del borde delantero; los remolinos de los bordes laterales de un ala corta llevan el centro de sustentación real hacia el centroide del ala, a 53 mm (Polhamus; Torres y Mueller). El equilibrio, a 26 mm, queda dentro de ese margen, cerca de su extremo delantero, así que puede ser apenas estable: un clip lo lleva a unos 25 mm y dos clips a 23 mm. Son estimaciones a partir de la geometría de los pliegues.",
+        "El tiempo en el aire es más o menos la altura del lanzamiento dividida por la velocidad de descenso. Un avión de tiempo necesita dos cosas opuestas: compacto y pesado delante para subir, ligero y ancho para bajar. Una V ligera vista desde atrás y una pequeña curva hacia arriba en el borde trasero le ayudan a describir un círculo amplio y suave."
+      ]
+    },
+    "ru": {
+      "lead": "У «Небесного плота» две задачи: после броска взлететь вверх, как палка, а потом плыть вниз, как плот по медленной реке.",
+      "body": [
+        "Почти половина листа скатана в толстый валик вдоль передней кромки. Вес оказывается спереди, и после сильного броска самолёт идёт прямо вверх, а не делает петлю.",
+        "За валиком — короткое широкое, почти квадратное крыло с килем на каждом конце. Для своего размера оно лёгкое и снижается медленно. Кили работают как хвост и держат самолёт носом к потоку.",
+        "Если сложить его из листа A4, он должен балансировать примерно в 26 мм от передней кромки. По нашей оценке, это близко к пределу, поэтому держите скрепку наготове. Если самолёт взмывает, теряет скорость и падает, наденьте скрепку на середину валика. Наша версия ещё не испытана. Расскажите, сколько он продержался в воздухе."
+      ],
+      "grownUps": [
+        "На листе A4 «Небесный плот» имеет размах 130 мм и глубину 105 мм, удлинение 1,25, и 136 см² крыла на 4,4 г бумаги: около 330 г на квадратный метр, что даёт скорость планирования 3–4 м/с. Скатанный валик собирает до 11 слоёв у середины. Модель плоского крыла ставит нейтральную точку в 20 мм от передней кромки; вихри у боковых кромок короткого крыла смещают настоящий центр подъёмной силы назад, к центру площади крыла в 53 мм (Полхамус; Торрес и Мюллер). Точка равновесия в 26 мм лежит внутри этого диапазона, у его переднего края, так что самолёт может быть едва устойчив: одна скрепка сдвигает её примерно к 25 мм, две — к 23 мм. Это оценки по геометрии сгибов.",
+        "Время полёта примерно равно высоте броска, делённой на скорость снижения. Поэтому самолёту на время нужны две противоположные вещи: компактность и тяжёлый нос для подъёма, лёгкость и широкое крыло для спуска. Лёгкая буква V сзади и небольшой изгиб задней кромки вверх помогают ему перейти в широкий плавный круг."
+      ]
+    }
+  },
+  "tryThis": {
+    "en": {
+      "question": "Does a curled back edge keep it up longer?",
+      "prediction": "Predict first: will a 2 mm curl at the back edge make it glide longer, or make it stall?",
+      "steps": [
+        "Fold one Sky Raft.",
+        "Launch it five times, gently and level, from the same height. Count the seconds to landing.",
+        "Curl the back edge up by 2 mm along its whole width.",
+        "Launch it five more times the same way and count again.",
+        "Compare the middle time of each set of five."
+      ],
+      "lookFor": "Look for a flatter, longer glide with the curl, and for bobbing or stalls if the curl is too big."
+    },
+    "es": {
+      "question": "¿Un borde trasero curvado lo mantiene más tiempo en el aire?",
+      "prediction": "Predice primero: ¿una curva de 2 mm en el borde trasero alargará el planeo o hará que se desplome?",
+      "steps": [
+        "Pliega una Balsa del cielo.",
+        "Lánzala cinco veces, suave y a nivel, desde la misma altura. Cuenta los segundos hasta que aterriza.",
+        "Curva hacia arriba 2 mm el borde trasero a lo ancho.",
+        "Lánzala cinco veces más igual y vuelve a contar.",
+        "Compara el tiempo del medio de cada serie de cinco."
+      ],
+      "lookFor": "Fíjate si con la curva planea más largo y más recto, o si sube y baja o se desploma cuando la curva es demasiado grande."
+    },
+    "ru": {
+      "question": "Продлевает ли полёт подогнутая задняя кромка?",
+      "prediction": "Сначала предскажите: изгиб задней кромки на 2 мм удлинит планирование или приведёт к сваливанию?",
+      "steps": [
+        "Сложите один «Небесный плот».",
+        "Запустите его пять раз мягко и горизонтально с одной высоты. Считайте секунды до посадки.",
+        "Подогните заднюю кромку вверх на 2 мм по всей ширине.",
+        "Запустите ещё пять раз так же и снова посчитайте.",
+        "Сравните среднее (серединное) время каждой пятёрки."
+      ],
+      "lookFor": "Смотрите, становится ли планирование ровнее и дольше с изгибом и не начинает ли самолёт клевать или сваливаться, если изгиб слишком большой."
+    }
+  },
+  "why": {
+    "en": {
+      "title": "Where it comes from",
+      "body": [
+        "Rana Muhammad Usman Saeed from Pakistan won the airtime final of Red Bull Paper Wings in May 2022 with a square glider: 14.86 s. His 16.39 s throw the day before is the championship’s Guinness record, not the overall time-aloft record. Foldable Flight credits the design to Shin Moo Joon, inspired by Ken Blackburn’s glider, and calls it the “Shaheen Shin”; we found no other source for the name.",
+        "Sky Raft is Open Flight’s version of it. The fold sequence is derived from that design; the diagrams, text and art are our own, drawn from the fold geometry. Nothing is copied from the videos. Red Bull and Guinness appear only as facts; there is no endorsement."
+      ],
+      "borrows": "It borrows the rolled front bar, the square wing and the tip fins of the Shaheen Shin."
+    },
+    "es": {
+      "title": "De dónde viene",
+      "body": [
+        "Rana Muhammad Usman Saeed, de Pakistán, ganó la final de tiempo de vuelo de Red Bull Paper Wings en mayo de 2022 con un planeador cuadrado: 14,86 s. Su lanzamiento de 16,39 s del día anterior es el récord Guinness del campeonato, no el récord absoluto de tiempo en el aire. Foldable Flight atribuye el diseño a Shin Moo Joon, inspirado en el planeador de Ken Blackburn, y lo llama «Shaheen Shin»; no encontramos otra fuente para ese nombre.",
+        "Balsa del cielo es la versión de Open Flight. La secuencia de dobleces deriva de ese diseño; los esquemas, textos e ilustraciones son nuestros, hechos a partir de la geometría de los dobleces. No se copia nada de los vídeos. Red Bull y Guinness aparecen solo como datos; no implican respaldo."
+      ],
+      "borrows": "Toma del Shaheen Shin la barra enrollada delantera, el ala cuadrada y las aletas de las puntas."
+    },
+    "ru": {
+      "title": "Откуда эта модель",
+      "body": [
+        "Рана Мухаммад Усман Саид из Пакистана выиграл финал Red Bull Paper Wings на время полёта в мае 2022 года с квадратным планёром: 14,86 с. Его бросок на 16,39 с накануне — рекорд Guinness этого чемпионата, а не общий рекорд времени полёта. Foldable Flight называет автором модели Шин Му Джуна, вдохновлённого планёром Кена Блэкберна, и даёт ей имя Shaheen Shin; других источников этого названия мы не нашли.",
+        "«Небесный плот» — версия Open Flight. Порядок сгибов взят из этой модели; схемы, тексты и рисунки — наши, по геометрии сгибов. Из видео ничего не скопировано. Red Bull и Guinness упомянуты только как факты; это не означает их одобрения."
+      ],
+      "borrows": "Модель берёт у Shaheen Shin скатанный передний валик, квадратное крыло и кили на концах."
+    }
+  },
+  "facts": {
+    "en": [
+      {
+        "label": "Build time",
+        "value": "20–30 min · 13 steps",
+        "evidence": "estimate"
+      },
+      {
+        "label": "You need",
+        "value": "1 sheet of A4 or US Letter · a ruler · 1 paper clip",
+        "evidence": null
+      },
+      {
+        "label": "Balance point",
+        "value": "26 mm behind the front edge (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Span",
+        "value": "130 mm on a 105 mm chord (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Original",
+        "value": "Shaheen Shin by Shin Moo Joon · flown to 14.86 s, Red Bull Paper Wings 2022",
+        "evidence": null
+      },
+      {
+        "label": "Expected flight",
+        "value": "Airtime glider · steep throw · our version untested",
+        "evidence": "estimate"
+      }
+    ],
+    "es": [
+      {
+        "label": "Tiempo",
+        "value": "20–30 min · 13 pasos",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Necesitas",
+        "value": "1 hoja A4 o Carta · una regla · 1 clip",
+        "evidence": null
+      },
+      {
+        "label": "Punto de equilibrio",
+        "value": "a 26 mm del borde delantero (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Envergadura",
+        "value": "130 mm con 105 mm de fondo (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Original",
+        "value": "Shaheen Shin de Shin Moo Joon · 14,86 s, Red Bull Paper Wings 2022",
+        "evidence": null
+      },
+      {
+        "label": "Vuelo esperado",
+        "value": "Planeador de tiempo · lanzamiento empinado · nuestra versión sin probar",
+        "evidence": "estimate"
+      }
+    ],
+    "ru": [
+      {
+        "label": "Время",
+        "value": "20–30 мин · 13 шагов",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Понадобится",
+        "value": "1 лист A4 или US Letter · линейка · 1 скрепка",
+        "evidence": null
+      },
+      {
+        "label": "Точка равновесия",
+        "value": "26 мм от передней кромки (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Размах",
+        "value": "130 мм при глубине 105 мм (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Оригинал",
+        "value": "Shaheen Shin Шин Му Джуна · 14,86 с, Red Bull Paper Wings 2022",
+        "evidence": null
+      },
+      {
+        "label": "Ожидаемый полёт",
+        "value": "Планёр на время · крутой бросок · наша версия не испытана",
+        "evidence": "estimate"
+      }
+    ]
+  },
+  "references": [
+    {
+      "label": "NASA Glenn Research Center · Beginner’s Guide to Aeronautics: Four forces on an airplane",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
+      "note": {
+        "en": "Weight, lift, drag and thrust.",
+        "es": "Peso, sustentación, resistencia y empuje.",
+        "ru": "Вес, подъёмная сила, сопротивление и тяга."
+      }
+    },
+    {
+      "label": "NASA Glenn Research Center · Beginner’s Guide to Aeronautics: Aircraft center of gravity",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-center-of-gravity/",
+      "note": {
+        "en": "Where the weight acts, and how to find it.",
+        "es": "Dónde actúa el peso y cómo encontrarlo.",
+        "ru": "Где действует вес и как его найти."
+      }
+    },
+    {
+      "label": "NASA Glenn Research Center · Beginner’s Guide to Aeronautics: Aircraft elevator",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-elevator-interactive/",
+      "note": {
+        "en": "How a raised back edge pitches the nose up.",
+        "es": "Cómo un borde trasero levantado sube el morro.",
+        "ru": "Как поднятая задняя кромка поднимает нос."
+      }
+    },
+    {
+      "label": "NASA Glenn Research Center · Beginner’s Guide to Aeronautics: Gliders",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/gliders/",
+      "note": {
+        "en": "Flight with no engine: weight against drag.",
+        "es": "Vuelo sin motor: el peso contra la resistencia.",
+        "ru": "Полёт без двигателя: вес против сопротивления."
+      }
+    },
+    {
+      "label": "G. E. Torres and T. J. Mueller (2004), Low-aspect-ratio wing aerodynamics at low Reynolds numbers, AIAA Journal 42(5)",
+      "url": "https://doi.org/10.2514/1.439",
+      "note": {
+        "en": "Measured lift and centre of pressure of short, broad wings at paper-plane speeds.",
+        "es": "Sustentación y centro de presiones medidos en alas cortas y anchas a velocidades de avión de papel.",
+        "ru": "Измеренные подъёмная сила и центр давления коротких широких крыльев на скоростях бумажных самолётов."
+      }
+    },
+    {
+      "label": "E. C. Polhamus (1966), A concept of the vortex lift of sharp-edge delta wings based on a leading-edge-suction analogy, NASA TN D-3767",
+      "url": "https://ntrs.nasa.gov/citations/19670003842",
+      "note": {
+        "en": "Extra lift from the vortices over sharp edges.",
+        "es": "La sustentación extra de los vórtices sobre bordes afilados.",
+        "ru": "Дополнительная подъёмная сила вихрей над острыми кромками."
+      }
+    },
+    {
+      "label": "Guinness World Records · Longest time aloft at the Red Bull Paper Wings Championship",
+      "url": "https://www.guinnessworldrecords.com/world-records/729617-longest-time-aloft-at-the-red-bull-paper-wings-championship",
+      "note": {
+        "en": "Saeed, 16.39 s on 13 May 2022; 14.86 s in the final.",
+        "es": "Saeed, 16,39 s el 13 de mayo de 2022; 14,86 s en la final.",
+        "ru": "Саид, 16,39 с 13 мая 2022 года; 14,86 с в финале."
+      }
+    },
+    {
+      "label": "Foldable Flight · Shaheen Shin tutorial (2022)",
+      "url": "https://www.youtube.com/watch?v=lIBeQDtJLf4",
+      "note": {
+        "en": "The fold sequence our diagrams are derived from, and the design credit.",
+        "es": "La secuencia de dobleces de la que derivan nuestros esquemas, y la autoría del diseño.",
+        "ru": "Последовательность сгибов, по которой построены наши схемы, и авторство модели."
+      }
+    }
+  ],
+  "pageParameters": {
+    "urlTemplate": {
+      "en": "https://openflight.design/airplanes/shaheen-shin/{?colors,paper}",
+      "es": "https://openflight.design/es/airplanes/shaheen-shin/{?colors,paper}",
+      "ru": "https://openflight.design/ru/airplanes/shaheen-shin/{?colors,paper}"
+    },
+    "parameters": [
+      {
+        "name": "colors",
+        "type": "string",
+        "enum": [
+          "heritage",
+          "festival",
+          "pencil",
+          "airshow"
+        ],
+        "default": "heritage",
+        "description": "Colour scheme for the picture and the printed sheet. Default colours print the published PDF; others are drawn in the browser.",
+        "labels": {
+          "en": {
+            "heritage": "Heritage stripes",
+            "festival": "Festival colors",
+            "pencil": "Graphite",
+            "airshow": "Airshow"
+          },
+          "es": {
+            "heritage": "Franjas clásicas",
+            "festival": "Colores vivos",
+            "pencil": "Grafito",
+            "airshow": "Exhibición aérea"
+          },
+          "ru": {
+            "heritage": "Классические полосы",
+            "festival": "Праздничные цвета",
+            "pencil": "Графит",
+            "airshow": "Авиашоу"
+          }
+        }
+      },
+      {
+        "name": "paper",
+        "type": "string",
+        "enum": [
+          "A4",
+          "US_LETTER"
+        ],
+        "default": "A4",
+        "description": "Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm."
+      }
+    ],
+    "tools": [
+      "openflight_page_get_design",
+      "openflight_page_set_options",
+      "openflight_page_print"
+    ]
+  },
+  "labDetails": {
+    "name": "Airplane lab",
+    "url": {
+      "en": "https://openflight.design/planes.html?lang=en&model=shaheen-shin",
+      "es": "https://openflight.design/planes.html?lang=es&model=shaheen-shin",
+      "ru": "https://openflight.design/planes.html?lang=ru&model=shaheen-shin"
+    },
+    "urlTemplate": "https://openflight.design/planes.html?model=shaheen-shin{&lang,paper,edge,keel,tips,livery,view}",
+    "parameters": [
+      {
+        "name": "lang",
+        "type": "string",
+        "enum": [
+          "en",
+          "es",
+          "ru"
+        ],
+        "default": "en",
+        "description": "Language of the page, steps and printed sheet."
+      },
+      {
+        "name": "paper",
+        "type": "string",
+        "enum": [
+          "A4",
+          "US_LETTER"
+        ],
+        "default": "A4",
+        "description": "Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm."
+      },
+      {
+        "name": "edge",
+        "type": "string",
+        "enum": [
+          "cut",
+          "whole"
+        ],
+        "default": "cut",
+        "description": "cut prints a border 7 mm inside the sheet to cut along; whole folds the entire sheet with no cutting."
+      },
+      {
+        "name": "keel",
+        "type": "integer",
+        "unit": "mm",
+        "minimum": 14,
+        "maximum": 24,
+        "default": 18,
+        "description": "Keel (body) depth. A deeper keel leaves less paper in each wing."
+      },
+      {
+        "name": "tips",
+        "type": "integer",
+        "unit": "mm",
+        "minimum": 10,
+        "maximum": 20,
+        "default": 15,
+        "description": "Wingtip fold or fin height."
+      },
+      {
+        "name": "livery",
+        "type": "string",
+        "enum": [
+          "heritage",
+          "festival",
+          "pencil",
+          "airshow"
+        ],
+        "default": "heritage",
+        "description": "Printed colour scheme.",
+        "labels": {
+          "en": {
+            "heritage": "Heritage stripes",
+            "festival": "Festival colors",
+            "pencil": "Graphite",
+            "airshow": "Airshow"
+          },
+          "es": {
+            "heritage": "Franjas clásicas",
+            "festival": "Colores vivos",
+            "pencil": "Grafito",
+            "airshow": "Exhibición aérea"
+          },
+          "ru": {
+            "heritage": "Классические полосы",
+            "festival": "Праздничные цвета",
+            "pencil": "Графит",
+            "airshow": "Авиашоу"
+          }
+        }
+      },
+      {
+        "name": "view",
+        "type": "string",
+        "enum": [
+          "guide",
+          "fold",
+          "flight"
+        ],
+        "default": "guide",
+        "description": "Fold diagrams, 3D folds or the flight path."
+      }
+    ],
+    "exports": [
+      "Build PDF",
+      "Cut-and-fold SVG",
+      "Illustrated HTML guide",
+      "Settings JSON (format open-flight-plane)"
+    ],
+    "tools": [
+      "openflight_plane_get_design",
+      "openflight_plane_set_design",
+      "openflight_plane_get_steps",
+      "openflight_plane_go_to_step",
+      "openflight_plane_export"
+    ]
+  },
+  "printAndPlay": {
+    "page": {
+      "en": "https://openflight.design/print/#m=shaheen-shin&paper=a4",
+      "es": "https://openflight.design/es/print/#m=shaheen-shin&paper=a4",
+      "ru": "https://openflight.design/ru/print/#m=shaheen-shin&paper=a4"
+    },
+    "single": {
+      "A4": {
+        "en": "https://openflight.design/print/singles/A6-a4-en.pdf",
+        "es": "https://openflight.design/print/singles/A6-a4-es.pdf",
+        "ru": "https://openflight.design/print/singles/A6-a4-ru.pdf"
+      },
+      "US_LETTER": {
+        "en": "https://openflight.design/print/singles/A6-letter-en.pdf",
+        "es": "https://openflight.design/print/singles/A6-letter-es.pdf",
+        "ru": "https://openflight.design/print/singles/A6-letter-ru.pdf"
+      }
+    }
+  },
+  "licenseTerms": {
+    "spdx": "CC-BY-NC-4.0",
+    "short": "CC BY-NC 4.0",
+    "name": "Creative Commons Attribution-NonCommercial 4.0 International",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "legalcode": "https://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "holder": "Open Flight",
+    "holderUrl": "https://openflight.design/",
+    "since": "2026-11-30",
+    "scope": {
+      "en": "The printable sheets and guides for models A1–A8, B1–B3 and F1–F3, their fold, cut and build drawings and steps, the model drawings and colour schemes, and the settings files the labs export.",
+      "es": "Las hojas y guías imprimibles de los modelos A1–A8, B1–B3 y F1–F3, sus dibujos y pasos de plegado, corte y montaje, los dibujos de los modelos y sus combinaciones de colores, y los archivos de ajustes que exportan los laboratorios.",
+      "ru": "Листы и инструкции для печати моделей A1–A8, B1–B3 и F1–F3, их схемы и шаги сгибания, вырезания и сборки, рисунки моделей и их раскраски, а также файлы настроек, которые сохраняют лаборатории."
+    },
+    "summary": {
+      "en": "Print it, share it, adapt it or translate it for any non-commercial purpose, as long as you credit Open Flight. Selling it or using it commercially needs our permission.",
+      "es": "Puedes imprimirlo, compartirlo, adaptarlo o traducirlo con cualquier fin no comercial, siempre que cites a Open Flight. Para venderlo o usarlo con fines comerciales, necesitas nuestro permiso.",
+      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение."
+    }
+  },
+  "creditHtml": {
+    "en": "<a href=\"https://openflight.design/airplanes/shaheen-shin/\">Sky Raft</a> (A6) by <a href=\"https://openflight.design/\">Open Flight</a>, based on the Shaheen Shin by Shin Moo Joon · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "es": "<a href=\"https://openflight.design/es/airplanes/shaheen-shin/\">«Balsa del cielo»</a> (A6), de <a href=\"https://openflight.design/\">Open Flight</a>, basado en el Shaheen Shin de Shin Moo Joon · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "ru": "<a href=\"https://openflight.design/ru/airplanes/shaheen-shin/\">«Небесный плот»</a> (A6), <a href=\"https://openflight.design/\">Open Flight</a>, по мотивам Shaheen Shin Шин Му Джуна · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
+  },
+  "evidence": {
+    "en": "No Open Flight design has a recorded test flight yet. Performance figures are model estimates. Build it, launch it and record what happens before you describe how it flies.",
+    "es": "Ningún diseño de Open Flight tiene todavía un vuelo de prueba registrado. Las cifras de rendimiento son estimaciones del modelo. Constrúyelo, lánzalo y anota lo que pasa antes de describir cómo vuela.",
+    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает."
+  }
+}

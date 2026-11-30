@@ -388,9 +388,8 @@
 .print-actions .button {
   width: 100%;
 }
-.stage-status:empty {
-  display: none;
-}
+/* Empty live regions stay in the page (hidden visually) so screen readers announce later messages. */
+.stage-status:empty { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .sketch-board {
   width: 100%;
   padding: var(--space-3);
@@ -582,8 +581,11 @@
 .contact-form input:not([type='hidden']), .contact-form select, .contact-form textarea { width: 100%; }
 .contact-form input[type='email'] { min-height: var(--size-target); padding: var(--space-2) var(--space-3); border: var(--line-hair) solid var(--color-border); border-radius: var(--radius-sm); background-color: var(--color-surface); font-size: var(--text-sm); }
 .contact-form textarea { resize: vertical; }
+.contact-form .field-error { color: var(--color-text-danger); font-size: var(--text-sm); font-weight: var(--weight-bold); }
+.contact-form .field-error[hidden] { display: none; }
 .contact-trap { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
-.contact-status:empty { display: none; }
+/* Empty live regions stay in the page (hidden visually) so screen readers announce later messages. */
+.contact-status:empty { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 
 /* Teachers: one lesson in five moves, materials, first models and printables. */
 :is(.lesson-moves, .first-models, .partner-band, .teacher-print) h2 {

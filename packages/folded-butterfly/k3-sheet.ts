@@ -502,7 +502,7 @@ const boxed = (lines: Line[], x: number, y: number, w: number, h: number): Line[
 // ---------------------------------------------------------------------------------------
 // Pages.
 
-const footer = 'Open Flight  /  CERN-OHL-W-2.0  /  © Open Flight · personal and classroom use  /  K3'
+const footer = 'Open Flight  /  CERN-OHL-W-2.0  /  © Open Flight · CC BY-NC 4.0  /  K3'
 
 // Two crosses at the same physical spots on both faces of a double-sided print.
 function registrationCrosses(width: number, back: boolean): Line[] {
@@ -789,7 +789,7 @@ function writePdf(pages: Drawing[], plan: K3Plan, title: string): Buffer {
   doc.setCreationDate("D:20000101000000+00'00'")
   doc.setFileId(sha256(JSON.stringify(pages)).slice(0, 32))
   doc.setLanguage(plan.locale)
-  doc.setProperties({ title, author: 'Open Flight contributors', subject: 'Original design: CERN-OHL-W-2.0. Artwork and text: © Open Flight, free for personal and classroom use; all other rights reserved. ' + fontNotice })
+  doc.setProperties({ title, author: 'Open Flight contributors', subject: 'Original design: CERN-OHL-W-2.0. Artwork and text: © Open Flight, CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/): free for non-commercial use with credit to Open Flight, openflight.design. ' + fontNotice })
   registerFonts(doc, printFonts())
   doc.viewerPreferences({ PrintScaling: 'None' })
   for (const [index, pg] of pages.entries()) {

@@ -1,17 +1,18 @@
 // Brings a plate to life: colors and paper update the picture and the print
 // link, figure controls redraw the "How it flies" figure, and the fold diagrams
 // follow the paper size. Everything works as plain links without this script.
-import { appearanceChoices, specimenPath } from './model-appearance.js?v=f7519c58c361'
-import { flightObjects } from './assets/objects/activities.js?v=f7519c58c361'
-import { coloredPacket, objectIds } from './assets/objects/appearance.js?v=f7519c58c361'
-import { sheetIdFor, sheetPath } from './family-sheets.js?v=f7519c58c361'
-import { plateWords } from './plate-words.js?v=f7519c58c361'
-import { mountZoom } from './viewer-zoom.js?v=f7519c58c361'
+import { appearanceChoices, specimenPath } from './model-appearance.js?v=25b9c5139f7c'
+import { flightObjects } from './assets/objects/activities.js?v=25b9c5139f7c'
+import { coloredPacket, objectIds } from './assets/objects/appearance.js?v=25b9c5139f7c'
+import { sheetIdFor, sheetPath } from './family-sheets.js?v=25b9c5139f7c'
+import { plateWords } from './plate-words.js?v=25b9c5139f7c'
+import { mountZoom } from './viewer-zoom.js?v=25b9c5139f7c'
+import { deliverFile, exposeTools } from './agent-tools.js?v=25b9c5139f7c'
 
 const figureModules = {
-  airplane: () => import('./book/figures/airplane.js?v=f7519c58c361'),
-  butterfly: () => import('./book/figures/butterfly.js?v=f7519c58c361'),
-  object: () => import('./book/figures/object.js?v=f7519c58c361'),
+  airplane: () => import('./book/figures/airplane.js?v=25b9c5139f7c'),
+  butterfly: () => import('./book/figures/butterfly.js?v=25b9c5139f7c'),
+  object: () => import('./book/figures/object.js?v=25b9c5139f7c'),
 }
 
 // A CAD-style view gizmo: an orbit ring and three named axes that follow the
@@ -161,14 +162,18 @@ function mountTurntable(root, model, lang, settings) {
     }
     glide = requestAnimationFrame(step)
   }
-  // A slow orbit shows that the model is 3D. It stops for good at the first touch
-  // and never runs for people who ask for reduced motion or while off screen.
+  // A slow orbit shows that the model is 3D. It stops for good at the first touch or after five
+  // seconds on screen (WCAG 2.2.2), and never runs for people who ask for reduced motion.
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches
-  let orbiting = !calm, onScreen = true, spin = 0, last = 0
+  let orbiting = !calm, onScreen = true, spin = 0, last = 0, ran = 0
   function orbit(now) {
     spin = 0
     if (!orbiting || !onScreen || !viewer) return
-    if (last) yaw = (yaw + (now - last) * 0.012) % 360
+    if (last) {
+      yaw = (yaw + (now - last) * 0.012) % 360
+      ran += now - last
+    }
+    if (ran > 5000) return stopOrbit()
     last = now
     view()
     spin = requestAnimationFrame(orbit)
@@ -190,7 +195,7 @@ function mountTurntable(root, model, lang, settings) {
   async function load() {
     const { paint, paper } = settings()
     try {
-      opening ??= import('./model-viewer.js?v=f7519c58c361').then(({ createViewer }) => createViewer(slot, model, lang, () => {}))
+      opening ??= import('./model-viewer.js?v=25b9c5139f7c').then(({ createViewer }) => createViewer(slot, model, lang, () => {}))
       viewer = await opening
       await viewer.setModel(paint, paper)
       if (!shown) gizmo?.show()
@@ -282,7 +287,7 @@ export function mountPlate(root) {
   async function syncSteps() {
     if (family !== 'airplane' || lessonPaper === paper.value) return
     const requested = paper.value
-    const [{ makePlane }, { foldSvg }] = await Promise.all([import('./assets/planes/core.js?v=f7519c58c361'), import('./assets/planes/guide.js?v=f7519c58c361')])
+    const [{ makePlane }, { foldSvg }] = await Promise.all([import('./assets/planes/core.js?v=25b9c5139f7c'), import('./assets/planes/guide.js?v=25b9c5139f7c')])
     if (paper.value !== requested) return
     const plan = makePlane({ model_id: model, paper: requested }, lang)
     for (const [i, item] of root.querySelectorAll('.plate-steps li').entries()) {
@@ -325,25 +330,80 @@ export function mountPlate(root) {
   paper.onchange = () => sync(true)
 
   // Default colors print the static sheet; other colors are drawn in the browser.
+  const drawnInBrowser = () => !object && !!paint && paint !== choices[0].id
+  const sheetFile = () => [sheet, paint, paper.value, lang].join('-') + '.pdf'
+  async function drawSheet() {
+    const { loadAppearanceSheet } = await import('./appearance-sheet-browser.js?v=25b9c5139f7c')
+    return loadAppearanceSheet(sheet, paper.value, lang, paint)
+  }
   const download = async event => {
-    if (object || !paint || paint === choices[0].id) return
+    if (!drawnInBrowser()) return
     event.preventDefault()
     status.textContent = plateWords.preparing[lang]
     try {
-      const { loadAppearanceSheet } = await import('./appearance-sheet-browser.js?v=f7519c58c361')
-      const bytes = await loadAppearanceSheet(sheet, paper.value, lang, paint)
-      const href = URL.createObjectURL(new Blob([bytes], { type: 'application/pdf' }))
-      const a = document.createElement('a')
-      a.download = [sheet, paint, paper.value, lang].join('-') + '.pdf'
-      a.href = href
-      a.click()
-      setTimeout(() => URL.revokeObjectURL(href), 60000)
+      deliverFile(new Blob([await drawSheet()], { type: 'application/pdf' }), 'application/pdf', sheetFile())
       status.textContent = ''
     } catch {
       status.textContent = plateWords.failed[lang]
     }
   }
   for (const print of prints) print.onclick = download
+
+  // The credit line is plain text; the button copies it, or selects it where copying is blocked.
+  const credit = $('[data-credit-text]'), copyCredit = $('[data-copy-credit]'), copyStatus = $('[data-copy-status]')
+  if (credit && copyCredit) {
+    copyCredit.hidden = false
+    copyCredit.onclick = async () => {
+      try {
+        await navigator.clipboard.writeText(credit.textContent.trim())
+        copyStatus.textContent = plateWords.copied[lang]
+      } catch {
+        const range = document.createRange()
+        range.selectNodeContents(credit)
+        getSelection().removeAllRanges()
+        getSelection().addRange(range)
+        copyStatus.textContent = plateWords.copyManually[lang]
+      }
+    }
+  }
+
+  // Agent tools: the same choices as the colour buttons, the paper menu and the print button.
+  const design = () => ({
+    id: root.dataset.plateId, slug: model, family, lang, name: $('h1').textContent,
+    colors: paint ?? null, colorOptions: choices.map(({ id, label }) => ({ id, label })),
+    paper: paper.value, paperOptions: ['A4', 'US_LETTER'],
+    print: { url: new URL(prints[0].getAttribute('href'), location.href).href, drawnInBrowser: drawnInBrowser() },
+    steps: [...root.querySelectorAll('.plate-steps li')].map((item, i) => ({
+      step: i + 1, title: item.querySelector('h3')?.textContent ?? null, action: item.querySelector('div > p')?.textContent ?? '',
+    })),
+    credit: credit?.textContent.trim() ?? null,
+    license: 'CC BY-NC 4.0',
+    data: new URL(base + 'api/v1/models/' + model + '.json', location.href).href,
+    url: location.href,
+  })
+  exposeTools({
+    openflight_page_get_design: design,
+    openflight_page_set_options: ({ colors, paper: size }) => {
+      if (colors !== undefined && !choices.some(choice => choice.id === colors))
+        return { error: 'colors must be one of: ' + (choices.map(choice => choice.id).join(', ') || 'none for this design') + '.' }
+      if (colors !== undefined) paint = colors
+      if (size) paper.value = size
+      sync(true)
+      return design()
+    },
+    openflight_page_print: async ({ deliver = 'download' }) => {
+      if (!drawnInBrowser()) {
+        const url = design().print.url
+        if (deliver === 'return') return { url, type: 'application/pdf', note: 'A published PDF. Print at 100% (actual size).' }
+        const link = Object.assign(document.createElement('a'), { href: url, download: '' })
+        document.body.append(link)
+        link.click()
+        link.remove()
+        return { url, delivered: 'download' }
+      }
+      return deliverFile(new Blob([await drawSheet()], { type: 'application/pdf' }), 'application/pdf', sheetFile(), deliver)
+    },
+  })
 
   // The figure redraws from the same pure module that drew it at build time.
   const figure = $('[data-plate-figure]')

@@ -26,24 +26,21 @@
   <link rel="apple-touch-icon" href="./assets/brand/apple-touch-icon.png">
   <link rel="manifest" href="./site.webmanifest">
   <link rel="preload" href="./assets/fonts/OpenFlightText-Regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="./tokens.css?v=f7519c58c361">
-  <link rel="stylesheet" href="./system.css?v=f7519c58c361">
-  <link rel="stylesheet" href="./home.css?v=f7519c58c361">
-  <script type="module" src="./atlas-nav.js?v=f7519c58c361"></script>
-  <script type="module" src="./home.js?v=f7519c58c361"></script>
+  <link rel="stylesheet" href="./tokens.css?v=25b9c5139f7c">
+  <link rel="stylesheet" href="./system.css?v=25b9c5139f7c">
+  <link rel="stylesheet" href="./home.css?v=25b9c5139f7c">
+  <script type="module" src="./atlas-nav.js?v=25b9c5139f7c"></script>
+  <script type="module" src="./home.js?v=25b9c5139f7c"></script>
 </head>
 <body>
   <a class="skip-link" href="#main" data-site-skip>Перейти к содержанию</a>
   <header class="mast" data-site-page="home"><div class="mast-in">
     <a class="wordmark" href="./ru.html" aria-current="page"><img src="./assets/brand/logo.svg" width="245" height="59" alt="Open Flight"></a>
     <nav class="primary-links" aria-label="Главная навигация"><a href="./ru/print/">Печать</a><a href="./ru/teachers/">Для учителей</a><a href="./ru/flight-book/">Книга</a></nav>
-    <details class="workshop-menu"><summary aria-label="Содержание"><span>Содержание</span></summary>
-      <div class="workshop-links"><p class="menu-group">Главы</p><a href="./ru/how-it-flies/">2 · Как устроен полёт</a><a href="./ru/nature/">3 · Летуны природы</a><a href="./ru/airplanes/">4 · Самолёты</a><a href="./ru/butterflies/">5 · Бабочки</a><a href="./ru/flying-objects/">6 · Летающие модели</a><a href="./ru/history/">7 · Краткая история полёта</a><a href="./ru/space/">8 · За пределами неба</a><a href="./ru/contests/">9 · Соревнования и рекорды</a><a href="./ru/experiments/">10 · Лётная лаборатория</a><p class="menu-group">Печать, чтение и уроки</p><a href="./ru/print/">Распечатать и запустить</a><a href="./ru/flight-book/">Книга</a><a href="./ru/teachers/">Для учителей</a><a href="./references.html?lang=ru">Источники и авторы</a><a href="./ru/motor-lab/">За пределами бумаги</a><a href="./ru/contact/">Контакты</a></div>
+    <details class="workshop-menu"><summary><span>Содержание</span></summary>
+      <nav class="workshop-links" aria-label="Содержание"><p class="menu-group">Главы</p><a href="./ru/how-it-flies/">2 · Как устроен полёт</a><a href="./ru/nature/">3 · Летуны природы</a><a href="./ru/airplanes/">4 · Самолёты</a><a href="./ru/butterflies/">5 · Бабочки</a><a href="./ru/flying-objects/">6 · Летающие модели</a><a href="./ru/history/">7 · Краткая история полёта</a><a href="./ru/space/">8 · За пределами неба</a><a href="./ru/contests/">9 · Соревнования и рекорды</a><a href="./ru/experiments/">10 · Лётная лаборатория</a><p class="menu-group">Печать, чтение и уроки</p><a href="./ru/print/">Распечатать и запустить</a><a href="./ru/flight-book/">Книга</a><a href="./ru/teachers/">Для учителей</a><a href="./ru/use/">Используйте наши модели</a><a href="./references.html?lang=ru">Источники и авторы</a><a href="./ru/motor-lab/">За пределами бумаги</a><a href="./ru/contact/">Контакты</a></nav>
     </details>
-    <nav class="lang" aria-label="Язык"><a id="en" lang="en" hreflang="en" href="./"
-      aria-label="English">EN</a><a id="es" lang="es" hreflang="es" href="./es.html"
-      aria-label="Español">ES</a><a id="ru" lang="ru" hreflang="ru" href="./ru.html"
-      aria-label="Русский" aria-current="true">RU</a></nav>
+    <nav class="lang" aria-label="Язык"><a id="en" lang="en" hreflang="en" href="./">EN<span class="sr-only"> · English</span></a><a id="es" lang="es" hreflang="es" href="./es.html">ES<span class="sr-only"> · Español</span></a><a id="ru" lang="ru" hreflang="ru" href="./ru.html" aria-current="true">RU<span class="sr-only"> · Русский</span></a></nav>
   </div></header>
   <main id="main">
     <section class="hero stage-grid" aria-labelledby="book-title">
@@ -74,7 +71,8 @@
         </div>
       </div>
       <figcaption><i data-cover-lineage>Бумажный планёр с крыльями монарха</i>
-        <span class="turn"><button type="button" data-cover-step="-1" aria-label="Предыдущая таблица">←</button><button type="button" data-cover-step="1" aria-label="Следующая таблица">→</button></span></figcaption>
+        <span class="turn"><button type="button" data-cover-step="-1" aria-label="Предыдущая таблица">←</button><button type="button" data-cover-step="1" aria-label="Следующая таблица">→</button></span>
+        <span class="sr-only" role="status" data-cover-status></span></figcaption>
       <script type="application/json" data-cover-plates>{"index":8,"plates":[{"id":"A1","name":"Две палубы","lineage":"Широкий бумажный планёр по мотивам Boeing 747","src":"./assets/viewer/boeing-747-heritage.webp","href":"./ru/airplanes/boeing-747/"},{"id":"A2","name":"Луговой планёр","lineage":"Медленный ширококрылый планёр по мотивам Douglas DC-3","src":"./assets/viewer/douglas-dc3-heritage.webp","href":"./ru/airplanes/douglas-dc3/"},{"id":"A3","name":"Попутный ветер","lineage":"Устойчивый самолёт со стреловидным крылом по мотивам Ил-62","src":"./assets/viewer/ilyushin-il62-heritage.webp","href":"./ru/airplanes/ilyushin-il62/"},{"id":"A4","name":"Дельта-комета","lineage":"Классический бумажный дротик по мотивам Ту-144","src":"./assets/viewer/tupolev-tu144-heritage.webp","href":"./ru/airplanes/tupolev-tu144/"},{"id":"A5","name":"Игла","lineage":"Дротик на дальность с обёрнутой сердцевиной по мотивам Red Dart Лазара Крстича","src":"./assets/viewer/red-dart-heritage.webp","href":"./ru/airplanes/red-dart/"},{"id":"A6","name":"Небесный плот","lineage":"Квадратный планёр на время по мотивам Shaheen Shin Шин Му Джуна","src":"./assets/viewer/shaheen-shin-heritage.webp","href":"./ru/airplanes/shaheen-shin/"},{"id":"A7","name":"Возвращение","lineage":"Возвращающийся самолёт по мотивам Crescent Boomerang Сынхуна Ли","src":"./assets/viewer/crescent-boomerang-heritage.webp","href":"./ru/airplanes/crescent-boomerang/"},{"id":"A8","name":"Курносик","lineage":"Планёр с тупым носом по мотивам Sky King Такуо Тоды","src":"./assets/viewer/sky-king-heritage.webp","href":"./ru/airplanes/sky-king/"},{"id":"B1","name":"Монарх","lineage":"Бумажный планёр с крыльями монарха","src":"./assets/atlas/monarch-k3-natural.svg","href":"./ru/butterflies/monarch/"},{"id":"B2","name":"Голубой морфо","lineage":"Бумажный планёр с крыльями голубой морфо","src":"./assets/atlas/morpho-k3-natural.svg","href":"./ru/butterflies/morpho/"},{"id":"B3","name":"Махаон","lineage":"Бумажный планёр с крыльями махаона","src":"./assets/atlas/swallowtail-k3-natural.svg","href":"./ru/butterflies/swallowtail/"},{"id":"F1","name":"Кольцеплан","lineage":"Кольцевое крыло из одного листа","src":"./assets/viewer/ring-field.webp","href":"./ru/flying-objects/ring/"},{"id":"F2","name":"Кленовая крылатка","lineage":"Бумажная крылатка клёна, которая вращается при падении","src":"./assets/viewer/samara-field.webp","href":"./ru/flying-objects/samara/"},{"id":"F3","name":"Планёр-тандем Уильямса","lineage":"Двукрылый планёр из книги 1918 года","src":"./assets/viewer/tandem-field.webp","href":"./ru/flying-objects/tandem/"}]}</script>
     </figure>
       </div>
@@ -190,6 +188,6 @@
       </div>
     </section>
   </main>
-  <footer class="site-footer wrap"><a class="wordmark" href="./ru.html"><img src="./assets/brand/logo.svg" width="245" height="59" alt="Open Flight"></a><span>Бесплатно читать и печатать дома и в классе. Без регистрации.</span><a href="./ru/print/">Распечатать и запустить</a><a href="./ru/flight-book/">Книга</a><a href="./ru/teachers/">Для учителей</a><a href="./references.html?lang=ru">Источники и авторы</a><a href="./ru/contact/">Контакты</a><a href="https://github.com/kevinmamaqi/open-flight">Исходный код ↗</a><a href="https://github.com/kevinmamaqi/open-flight/issues/new?template=flight-report.yml">Поделиться наблюдением ↗</a></footer>
+  <footer class="site-footer wrap"><a class="wordmark" href="./ru.html"><img src="./assets/brand/logo.svg" width="245" height="59" alt="Open Flight"></a><span>Бесплатно читать и печатать дома и в классе. Без регистрации.</span><a href="./ru/print/">Распечатать и запустить</a><a href="./ru/flight-book/">Книга</a><a href="./ru/teachers/">Для учителей</a><a href="./ru/use/">Используйте наши модели</a><a href="./references.html?lang=ru">Источники и авторы</a><a href="./ru/contact/">Контакты</a><a href="https://github.com/kevinmamaqi/open-flight">Исходный код ↗</a><a href="https://github.com/kevinmamaqi/open-flight/issues/new?template=flight-report.yml">Поделиться наблюдением ↗</a></footer>
 </body>
 </html>

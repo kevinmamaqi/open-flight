@@ -418,6 +418,9 @@ export function mountFlightViewer(host) {
     el.count.textContent = lang.stage + ' ' + (state.stage + 1) + ' ' + lang.stageOf + ' ' + count
     el.back.disabled = state.stage <= 0 || (!butter && !state.onStage)
     el.forward.disabled = state.stage >= count - 1 || (!butter && !state.onStage)
+    // A button that becomes disabled under the keyboard hands focus to its partner.
+    if (el.forward.disabled && document.activeElement === el.forward && !el.back.disabled) el.back.focus()
+    if (el.back.disabled && document.activeElement === el.back && !el.forward.disabled) el.forward.focus()
     el.title.textContent = flight
       ? gate.name
       : state.title || (butter ? lang.phases[state.stage] : state.name) || lang.folded

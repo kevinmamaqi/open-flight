@@ -26,24 +26,21 @@
   <link rel="apple-touch-icon" href="./assets/brand/apple-touch-icon.png">
   <link rel="manifest" href="./site.webmanifest">
   <link rel="preload" href="./assets/fonts/OpenFlightText-Regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="./tokens.css?v=f7519c58c361">
-  <link rel="stylesheet" href="./system.css?v=f7519c58c361">
-  <link rel="stylesheet" href="./home.css?v=f7519c58c361">
-  <script type="module" src="./atlas-nav.js?v=f7519c58c361"></script>
-  <script type="module" src="./home.js?v=f7519c58c361"></script>
+  <link rel="stylesheet" href="./tokens.css?v=25b9c5139f7c">
+  <link rel="stylesheet" href="./system.css?v=25b9c5139f7c">
+  <link rel="stylesheet" href="./home.css?v=25b9c5139f7c">
+  <script type="module" src="./atlas-nav.js?v=25b9c5139f7c"></script>
+  <script type="module" src="./home.js?v=25b9c5139f7c"></script>
 </head>
 <body>
   <a class="skip-link" href="#main" data-site-skip>Skip to content</a>
   <header class="mast" data-site-page="home"><div class="mast-in">
     <a class="wordmark" href="./" aria-current="page"><img src="./assets/brand/logo.svg" width="245" height="59" alt="Open Flight"></a>
     <nav class="primary-links" aria-label="Main navigation"><a href="./print/">Print &amp; Play</a><a href="./teachers/">For teachers</a><a href="./flight-book/">The book</a></nav>
-    <details class="workshop-menu"><summary aria-label="Contents"><span>Contents</span></summary>
-      <div class="workshop-links"><p class="menu-group">Chapters</p><a href="./how-it-flies/">2 · How flight works</a><a href="./nature/">3 · Nature’s flyers</a><a href="./airplanes/">4 · Airplanes</a><a href="./butterflies/">5 · Butterflies</a><a href="./flying-objects/">6 · Flying objects</a><a href="./history/">7 · A short history of flight</a><a href="./space/">8 · Beyond the sky</a><a href="./contests/">9 · Contests and records</a><a href="./experiments/">10 · The flight lab</a><p class="menu-group">Print, read and teach</p><a href="./print/">Print &amp; Play</a><a href="./flight-book/">The book</a><a href="./teachers/">For teachers</a><a href="./references.html?lang=en">Sources and credits</a><a href="./motor-lab/">Beyond paper</a><a href="./contact/">Contact</a></div>
+    <details class="workshop-menu"><summary><span>Contents</span></summary>
+      <nav class="workshop-links" aria-label="Contents"><p class="menu-group">Chapters</p><a href="./how-it-flies/">2 · How flight works</a><a href="./nature/">3 · Nature’s flyers</a><a href="./airplanes/">4 · Airplanes</a><a href="./butterflies/">5 · Butterflies</a><a href="./flying-objects/">6 · Flying objects</a><a href="./history/">7 · A short history of flight</a><a href="./space/">8 · Beyond the sky</a><a href="./contests/">9 · Contests and records</a><a href="./experiments/">10 · The flight lab</a><p class="menu-group">Print, read and teach</p><a href="./print/">Print &amp; Play</a><a href="./flight-book/">The book</a><a href="./teachers/">For teachers</a><a href="./use/">Use our designs</a><a href="./references.html?lang=en">Sources and credits</a><a href="./motor-lab/">Beyond paper</a><a href="./contact/">Contact</a></nav>
     </details>
-    <nav class="lang" aria-label="Language"><a id="en" lang="en" hreflang="en" href="./"
-      aria-label="English" aria-current="true">EN</a><a id="es" lang="es" hreflang="es" href="./es.html"
-      aria-label="Español">ES</a><a id="ru" lang="ru" hreflang="ru" href="./ru.html"
-      aria-label="Русский">RU</a></nav>
+    <nav class="lang" aria-label="Language"><a id="en" lang="en" hreflang="en" href="./" aria-current="true">EN<span class="sr-only"> · English</span></a><a id="es" lang="es" hreflang="es" href="./es.html">ES<span class="sr-only"> · Español</span></a><a id="ru" lang="ru" hreflang="ru" href="./ru.html">RU<span class="sr-only"> · Русский</span></a></nav>
   </div></header>
   <main id="main">
     <section class="hero stage-grid" aria-labelledby="book-title">
@@ -74,7 +71,8 @@
         </div>
       </div>
       <figcaption><i data-cover-lineage>A paper glider with a monarch’s wings</i>
-        <span class="turn"><button type="button" data-cover-step="-1" aria-label="Previous plate">←</button><button type="button" data-cover-step="1" aria-label="Next plate">→</button></span></figcaption>
+        <span class="turn"><button type="button" data-cover-step="-1" aria-label="Previous plate">←</button><button type="button" data-cover-step="1" aria-label="Next plate">→</button></span>
+        <span class="sr-only" role="status" data-cover-status></span></figcaption>
       <script type="application/json" data-cover-plates>{"index":8,"plates":[{"id":"A1","name":"Upper Deck","lineage":"A broad paper glider after the Boeing 747","src":"./assets/viewer/boeing-747-heritage.webp","href":"./airplanes/boeing-747/"},{"id":"A2","name":"Prairie Skipper","lineage":"A slow, broad-winged glider after the Douglas DC-3","src":"./assets/viewer/douglas-dc3-heritage.webp","href":"./airplanes/douglas-dc3/"},{"id":"A3","name":"Tailwind","lineage":"A swept, steady flyer after the Ilyushin Il-62","src":"./assets/viewer/ilyushin-il62-heritage.webp","href":"./airplanes/ilyushin-il62/"},{"id":"A4","name":"Delta Comet","lineage":"The classic paper dart, after the Tupolev Tu-144","src":"./assets/viewer/tupolev-tu144-heritage.webp","href":"./airplanes/tupolev-tu144/"},{"id":"A5","name":"Needle","lineage":"A wrapped distance dart, after the Red Dart by Lazar Krstić","src":"./assets/viewer/red-dart-heritage.webp","href":"./airplanes/red-dart/"},{"id":"A6","name":"Sky Raft","lineage":"A square airtime glider, after the Shaheen Shin by Shin Moo Joon","src":"./assets/viewer/shaheen-shin-heritage.webp","href":"./airplanes/shaheen-shin/"},{"id":"A7","name":"Homecoming","lineage":"A returning plane, after the Crescent Boomerang flown by Seunghoon Lee","src":"./assets/viewer/crescent-boomerang-heritage.webp","href":"./airplanes/crescent-boomerang/"},{"id":"A8","name":"Snub Nose","lineage":"A blunt-nosed glider, after the Sky King by Takuo Toda","src":"./assets/viewer/sky-king-heritage.webp","href":"./airplanes/sky-king/"},{"id":"B1","name":"Monarch","lineage":"A paper glider with a monarch’s wings","src":"./assets/atlas/monarch-k3-natural.svg","href":"./butterflies/monarch/"},{"id":"B2","name":"Blue morpho","lineage":"A paper glider with a blue morpho’s wings","src":"./assets/atlas/morpho-k3-natural.svg","href":"./butterflies/morpho/"},{"id":"B3","name":"Old World swallowtail","lineage":"A paper glider with a swallowtail’s wings","src":"./assets/atlas/swallowtail-k3-natural.svg","href":"./butterflies/swallowtail/"},{"id":"F1","name":"Ring glider","lineage":"A ring wing rolled from one sheet","src":"./assets/viewer/ring-field.webp","href":"./flying-objects/ring/"},{"id":"F2","name":"Maple spinner","lineage":"A paper maple seed that spins as it falls","src":"./assets/viewer/samara-field.webp","href":"./flying-objects/samara/"},{"id":"F3","name":"Williams tandem glider","lineage":"A two-winged glider from a 1918 book","src":"./assets/viewer/tandem-field.webp","href":"./flying-objects/tandem/"}]}</script>
     </figure>
       </div>
@@ -190,6 +188,6 @@
       </div>
     </section>
   </main>
-  <footer class="site-footer wrap"><a class="wordmark" href="./"><img src="./assets/brand/logo.svg" width="245" height="59" alt="Open Flight"></a><span>Free to read and print at home and in class. No account.</span><a href="./print/">Print &amp; Play</a><a href="./flight-book/">The book</a><a href="./teachers/">For teachers</a><a href="./references.html?lang=en">Sources and credits</a><a href="./contact/">Contact</a><a href="https://github.com/kevinmamaqi/open-flight">Source code ↗</a><a href="https://github.com/kevinmamaqi/open-flight/issues/new?template=flight-report.yml">Share a flight observation ↗</a></footer>
+  <footer class="site-footer wrap"><a class="wordmark" href="./"><img src="./assets/brand/logo.svg" width="245" height="59" alt="Open Flight"></a><span>Free to read and print at home and in class. No account.</span><a href="./print/">Print &amp; Play</a><a href="./flight-book/">The book</a><a href="./teachers/">For teachers</a><a href="./use/">Use our designs</a><a href="./references.html?lang=en">Sources and credits</a><a href="./contact/">Contact</a><a href="https://github.com/kevinmamaqi/open-flight">Source code ↗</a><a href="https://github.com/kevinmamaqi/open-flight/issues/new?template=flight-report.yml">Share a flight observation ↗</a></footer>
 </body>
 </html>

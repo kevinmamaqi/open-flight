@@ -21,7 +21,7 @@ const minPt = print.text.min;
 const margin = 12;
 const fontLicense = "https://openfontlicense.org/open-font-license-official-text/";
 const geometryLicense = "https://spdx.org/licenses/CERN-OHL-W-2.0.html";
-const worksheetLicense = "https://openflight.design/references.html#licenses";
+const worksheetLicense = "https://openflight.design/use/";
 const fontNotice = printFontNotice;
 
 const copy = {
@@ -36,6 +36,7 @@ const copy = {
     source: "Reference",
     geometry: "Geometry",
     worksheet: "Guide and art",
+    fonts: "Fonts",
     editable: "SVG attached",
     series: {
       ring: ["Diameter ____ mm", "Diameter ____ mm"],
@@ -54,6 +55,7 @@ const copy = {
     source: "Referencia",
     geometry: "Geometría",
     worksheet: "Guía y arte",
+    fonts: "Fuentes",
     editable: "SVG adjunto",
     series: {
       ring: ["Diámetro ____ mm", "Diámetro ____ mm"],
@@ -72,6 +74,7 @@ const copy = {
     source: "Источник",
     geometry: "Геометрия",
     worksheet: "Инструкция и рисунки",
+    fonts: "Шрифты",
     editable: "SVG во вложении",
     series: {
       ring: ["Диаметр ____ мм", "Диаметр ____ мм"],
@@ -213,11 +216,12 @@ function drawPage(doc, labels, activity, illustration, pageWidth, pageHeight, lo
   }
   linkedText(doc, referenceText, activity.source.url, margin, pageHeight - 17);
   doc.text(labels.editable, editableX, pageHeight - 17);
-  const credits = [[`${labels.worksheet} · © Open Flight`, worksheetLicense]];
+  const credits = [[`${labels.worksheet} · © Open Flight · CC BY-NC 4.0`, worksheetLicense]];
   if (activity.sheet !== "whole-rectangle") {
     credits.push([`${labels.geometry} · CERN-OHL-W-2.0`, geometryLicense]);
   }
-  credits.push(["Open Flight Text, Alegreya · SIL OFL 1.1", fontLicense]);
+  // The font names and their notice are in the PDF metadata (fontNotice); the footer keeps the licence.
+  credits.push([`${labels.fonts} · SIL OFL 1.1`, fontLicense]);
   let creditX = margin;
   for (const [label, url] of credits) {
     creditX += linkedText(doc, label, url, creditX, pageHeight - 11.8) + 6;
@@ -309,7 +313,7 @@ for (const locale of objectLocales) {
       title: labels.lab,
       author: "Open Flight contributors",
       creator: "Open Flight",
-      subject: "Open Flight geometry: CERN-OHL-W-2.0. Open Flight guides and illustrations: © Open Flight, free for personal and classroom use; all other rights reserved. Embedded font notice:\n" + fontNotice,
+      subject: "Open Flight geometry: CERN-OHL-W-2.0. Open Flight guides and illustrations: © Open Flight, CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/): free for non-commercial use with credit to Open Flight, openflight.design. Embedded font notice:\n" + fontNotice,
     });
     doc.setLanguage(locale);
     for (const { file, family, style, data } of fonts) {

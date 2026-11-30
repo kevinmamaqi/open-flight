@@ -20,6 +20,9 @@ if (cover) {
     if (!button) return
     index = (index + Number(button.dataset.coverStep) + plates.length) % plates.length
     show()
+    // Say which plate is now on the cover; the title block changed without moving focus.
+    const plate = plates[index]
+    field('status').textContent = plate.id + ' ' + plate.name + ' · ' + (index + 1) + ' / ' + plates.length
   })
 }
 

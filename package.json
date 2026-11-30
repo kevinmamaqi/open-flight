@@ -21,6 +21,7 @@
     "check:design": "bun scripts/build_tokens.mjs --check && bun scripts/check_design.mjs",
     "check:print": "bun scripts/check_print_design.mjs",
     "check:ui": "bun scripts/check_ui.mjs",
+    "check:agents": "bun scripts/check_agent_tools.mjs",
     "build:tokens": "bun scripts/build_tokens.mjs",
     "test:compat": "node --test --test-name-pattern \"checked-in airplane specimens\" tests/plane-atlas.test.ts",
     "check:site": "bun scripts/check_site.mjs",

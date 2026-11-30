@@ -187,7 +187,7 @@
   margin: 0;
   padding: 0;
   border: 0;
-  height: 20px;
+  height: 24px; /* WCAG 2.5.8: at least 24 px to touch */
   min-width: 0;
   width: 100%;
   display: block;
@@ -197,12 +197,13 @@
   align-items: center;
   gap: var(--space-1);
   margin: 0;
+  min-height: 24px;
   font-size: var(--text-xs);
   cursor: pointer;
 }
 .ofv-marks input {
-  width: 16px;
-  height: 16px;
+  width: 20px;
+  height: 20px;
   accent-color: var(--v-accent);
   margin: 0;
 }
@@ -225,7 +226,7 @@
 }
 .ofv-step-nav button {
   padding: 0;
-  min-width: 34px;
+  min-width: var(--size-target);
   min-height: var(--size-target);
   font-size: var(--text-md);
 }

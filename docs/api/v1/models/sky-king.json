@@ -1,0 +1,834 @@
+{
+  "id": "A8",
+  "slug": "sky-king",
+  "family": "airplane",
+  "chapter": "airplanes",
+  "name": {
+    "en": "Snub Nose",
+    "es": "Nariz chata",
+    "ru": "Курносик"
+  },
+  "summary": {
+    "en": "A blunt-nosed glider, after the Sky King by Takuo Toda",
+    "es": "Un planeador de punta roma, basado en el Sky King de Takuo Toda",
+    "ru": "Планёр с тупым носом по мотивам Sky King Такуо Тоды"
+  },
+  "flight": {
+    "en": "Glider · gentle or steep throw",
+    "es": "Planeador · lanzamiento suave o empinado",
+    "ru": "Планёр · мягкий или крутой бросок"
+  },
+  "provenance": {
+    "en": "Based on a record design",
+    "es": "Basado en un diseño récord",
+    "ru": "По мотивам рекордной модели"
+  },
+  "basedOn": {
+    "en": "based on the Sky King by Takuo Toda",
+    "es": "basado en el Sky King de Takuo Toda",
+    "ru": "по мотивам Sky King Такуо Тоды"
+  },
+  "page": {
+    "en": "https://openflight.design/airplanes/sky-king/",
+    "es": "https://openflight.design/es/airplanes/sky-king/",
+    "ru": "https://openflight.design/ru/airplanes/sky-king/"
+  },
+  "detail": "https://openflight.design/api/v1/models/sky-king.json",
+  "image": "https://openflight.design/assets/viewer/sky-king-heritage.webp",
+  "printable": {
+    "A4": {
+      "en": "https://openflight.design/library/sky-king-A4-en.pdf",
+      "es": "https://openflight.design/library/sky-king-A4-es.pdf",
+      "ru": "https://openflight.design/library/sky-king-A4-ru.pdf"
+    },
+    "US_LETTER": {
+      "en": "https://openflight.design/library/sky-king-US_LETTER-en.pdf",
+      "es": "https://openflight.design/library/sky-king-US_LETTER-es.pdf",
+      "ru": "https://openflight.design/library/sky-king-US_LETTER-ru.pdf"
+    }
+  },
+  "lab": {
+    "en": "https://openflight.design/planes.html?lang=en&model=sky-king",
+    "es": "https://openflight.design/planes.html?lang=es&model=sky-king",
+    "ru": "https://openflight.design/planes.html?lang=ru&model=sky-king"
+  },
+  "license": "CC-BY-NC-4.0",
+  "credit": {
+    "en": "Snub Nose (A8) by Open Flight, based on the Sky King by Takuo Toda. openflight.design/airplanes/sky-king/ · CC BY-NC 4.0",
+    "es": "«Nariz chata» (A8), de Open Flight, basado en el Sky King de Takuo Toda. openflight.design/es/airplanes/sky-king/ · CC BY-NC 4.0",
+    "ru": "«Курносик» (A8), Open Flight, по мотивам Sky King Такуо Тоды. openflight.design/ru/airplanes/sky-king/ · CC BY-NC 4.0"
+  },
+  "materials": {
+    "en": "One rectangular sheet and a ruler. You can start with plain paper.",
+    "es": "Una hoja rectangular y una regla. Puedes usar papel sin imprimir.",
+    "ru": "Прямоугольный лист и линейка. Подойдёт обычная бумага без рисунка."
+  },
+  "steps": {
+    "en": [
+      {
+        "step": 1,
+        "title": "Find the centre",
+        "action": "Cut out the sheet along the thick border. Print side down, short edge at the top. Fold in half lengthwise, press the middle crease and open the sheet again."
+      },
+      {
+        "step": 2,
+        "title": "Bring the corners to the centre",
+        "action": "Fold both top corners in so their edges meet on the centre crease."
+      },
+      {
+        "step": 3,
+        "title": "Point down",
+        "action": "Fold the point down so its tip stops 23.8 mm above the bottom edge."
+      },
+      {
+        "step": 4,
+        "title": "Corners in, then open",
+        "action": "Fold the new top corners in to the centre through all layers, crease well and open them again."
+      },
+      {
+        "step": 5,
+        "title": "Sides to the creases",
+        "action": "Fold each side edge in so it lies along the crease you just made."
+      },
+      {
+        "step": 6,
+        "title": "Corners in again",
+        "action": "Refold the corners on the creases from step 4, carrying the side flaps inside. The two flap edges meet in a slit along the centre."
+      },
+      {
+        "step": 7,
+        "title": "Mark the nose",
+        "action": "Fold the nose tip down to the end of the slit, crease and open again."
+      },
+      {
+        "step": 8,
+        "title": "Turn over",
+        "action": "Turn the model over, left to right, so the print faces up. The nose still points away."
+      },
+      {
+        "step": 9,
+        "title": "Fold in half",
+        "action": "Fold the right half behind the left along the centre. The flaps end up outside."
+      },
+      {
+        "step": 10,
+        "title": "Blunt the nose",
+        "action": "Fold the tip back 14.4 mm, crease, open, and push it inside between the layers (an inside reverse fold). The front is now blunt."
+      },
+      {
+        "step": 11,
+        "title": "Squash the nose",
+        "action": "Open the reversed tip into a pocket and squash it flat into a small square on the front. Pull the square’s tip down halfway and flatten it again. Its top edge marks where the wings fold."
+      },
+      {
+        "step": 12,
+        "title": "Fold one wing, then match its twin",
+        "action": "Fold the upper wing down along the top of the square, parallel to the keel and 15 mm from it. Turn over and fold the other wing to match."
+      },
+      {
+        "step": 13,
+        "title": "Fins and elevator",
+        "action": "Fold the outer 13 mm of each wing up into a fin, parallel to the centre line. From behind: a shallow V, fins upright. Curl the back edges up slightly."
+      }
+    ],
+    "es": [
+      {
+        "step": 1,
+        "title": "Marca el centro",
+        "action": "Recorta la hoja por el borde grueso. Cara impresa hacia abajo y un borde corto lejos de ti. Dobla la hoja por la mitad a lo largo, marca el doblez y vuelve a abrirla."
+      },
+      {
+        "step": 2,
+        "title": "Lleva las esquinas al centro",
+        "action": "Dobla las dos esquinas de arriba para que sus bordes se junten en el doblez central."
+      },
+      {
+        "step": 3,
+        "title": "Baja la punta",
+        "action": "Baja la punta hasta que quede a 23.8 mm del borde de abajo."
+      },
+      {
+        "step": 4,
+        "title": "Esquinas al centro y abre",
+        "action": "Lleva al centro las esquinas nuevas de arriba con todas las capas, marca bien y vuelve a abrirlas."
+      },
+      {
+        "step": 5,
+        "title": "Los lados hasta las marcas",
+        "action": "Dobla cada borde lateral hasta que quede sobre la marca que acabas de hacer."
+      },
+      {
+        "step": 6,
+        "title": "Vuelve a doblar las esquinas",
+        "action": "Vuelve a doblar las esquinas por las marcas del paso 4, con las solapas laterales por dentro. Sus bordes se juntan en una ranura en el centro."
+      },
+      {
+        "step": 7,
+        "title": "Marca la punta",
+        "action": "Baja la punta hasta el final de la ranura, marca y vuelve a abrir."
+      },
+      {
+        "step": 8,
+        "title": "Dale la vuelta",
+        "action": "Dale la vuelta de izquierda a derecha, con la cara impresa hacia arriba. La punta sigue lejos de ti."
+      },
+      {
+        "step": 9,
+        "title": "Dobla por la mitad",
+        "action": "Dobla la mitad derecha por detrás de la izquierda por el centro. Las solapas quedan por fuera."
+      },
+      {
+        "step": 10,
+        "title": "Achata la punta",
+        "action": "Dobla la punta 14.4 mm hacia atrás, marca, abre y empújala hacia dentro entre las capas (un doblez invertido). La punta queda roma."
+      },
+      {
+        "step": 11,
+        "title": "Aplasta la punta",
+        "action": "Abre la punta invertida como un bolsillo y aplástala en un cuadradito delante. Baja la punta del cuadrado hasta la mitad y vuelve a aplanarla. Su borde de arriba marca dónde doblar las alas."
+      },
+      {
+        "step": 12,
+        "title": "Dobla un ala y luego la otra",
+        "action": "Dobla el ala de arriba por el borde superior del cuadrado, paralela a la quilla y a 15 mm de ella. Dale la vuelta y dobla la otra igual."
+      },
+      {
+        "step": 13,
+        "title": "Aletas y timón",
+        "action": "Dobla hacia arriba los 13 mm exteriores de cada ala, en paralelo al centro. Desde atrás: una V suave y las aletas rectas. Levanta un poco los bordes de atrás."
+      }
+    ],
+    "ru": [
+      {
+        "step": 1,
+        "title": "Наметьте середину",
+        "action": "Вырежьте лист по толстой рамке. Печатью вниз, короткой стороной от себя. Сложите лист пополам вдоль, прогладьте сгиб и раскройте."
+      },
+      {
+        "step": 2,
+        "title": "Сведите углы к середине",
+        "action": "Загните оба верхних угла так, чтобы их кромки встретились на среднем сгибе."
+      },
+      {
+        "step": 3,
+        "title": "Опустите кончик",
+        "action": "Опустите кончик так, чтобы он не доходил до нижнего края на 23,8 мм."
+      },
+      {
+        "step": 4,
+        "title": "Углы к середине и раскройте",
+        "action": "Загните новые верхние углы к середине через все слои, хорошо прогладьте и раскройте."
+      },
+      {
+        "step": 5,
+        "title": "Бока к сгибам",
+        "action": "Загните каждый боковой край так, чтобы он лёг вдоль только что намеченного сгиба."
+      },
+      {
+        "step": 6,
+        "title": "Снова загните углы",
+        "action": "Снова загните углы по сгибам из шага 4, убирая боковые клапаны внутрь. Кромки клапанов сойдутся щелью по середине."
+      },
+      {
+        "step": 7,
+        "title": "Наметьте нос",
+        "action": "Опустите кончик носа до конца щели, прогладьте и раскройте."
+      },
+      {
+        "step": 8,
+        "title": "Переверните",
+        "action": "Переверните модель слева направо, печатью вверх. Нос по-прежнему от вас."
+      },
+      {
+        "step": 9,
+        "title": "Сложите пополам",
+        "action": "Отогните правую половину назад под левую по середине. Клапаны окажутся снаружи."
+      },
+      {
+        "step": 10,
+        "title": "Затупите нос",
+        "action": "Отогните кончик назад на 14,4 мм, прогладьте, раскройте и вдавите его внутрь между слоями (обратная складка). Нос стал тупым."
+      },
+      {
+        "step": 11,
+        "title": "Расплющите нос",
+        "action": "Раскройте вывернутый кончик кармашком и расплющите его в маленький квадрат спереди. Опустите кончик квадрата до половины и снова прижмите. Верхний край квадрата показывает, где сгибать крылья."
+      },
+      {
+        "step": 12,
+        "title": "Сложите крылья по очереди",
+        "action": "Отогните верхнее крыло по верху квадрата, параллельно килю, в 15 мм от него. Переверните и так же сложите второе."
+      },
+      {
+        "step": 13,
+        "title": "Кили и руль высоты",
+        "action": "Поднимите внешние 13 мм каждого крыла вверх, параллельно середине. Сзади — неглубокая буква V и вертикальные кили. Слегка подогните задние кромки вверх."
+      }
+    ]
+  },
+  "launch": {
+    "en": "Practise with a gentle, level push. For time, throw hard nearly straight up.",
+    "es": "Practica con un empujón suave y a nivel. Para buscar tiempo, lánzalo fuerte casi en vertical.",
+    "ru": "Тренируйтесь мягким ровным запуском. На время бросайте сильно почти вертикально."
+  },
+  "trim": {
+    "en": {
+      "rows": [
+        {
+          "see": "Dives",
+          "fix": "Curl both back edges up a little."
+        },
+        {
+          "see": "Climbs, stalls and drops",
+          "fix": "Flatten the back edges a little."
+        },
+        {
+          "see": "Turns left",
+          "fix": "Look from behind and make both wings, both tips and the V match. Then bend the back edge of the right wing up 1 mm."
+        },
+        {
+          "see": "Turns right",
+          "fix": "Make both sides match. Then bend the back edge of the left wing up 1 mm."
+        }
+      ],
+      "note": "What to try. These fixes follow how paper gliders behave. They have not yet been tested on this design."
+    },
+    "es": {
+      "rows": [
+        {
+          "see": "Cae en picado",
+          "fix": "Levanta un poco los dos bordes traseros."
+        },
+        {
+          "see": "Sube, se frena y cae",
+          "fix": "Aplana un poco los bordes traseros."
+        },
+        {
+          "see": "Gira a la izquierda",
+          "fix": "Míralo desde atrás e iguala las dos alas, las dos puntas y la V. Después dobla 1 mm hacia arriba el borde trasero del ala derecha."
+        },
+        {
+          "see": "Gira a la derecha",
+          "fix": "Iguala los dos lados. Después dobla 1 mm hacia arriba el borde trasero del ala izquierda."
+        }
+      ],
+      "note": "Qué probar. Estos ajustes siguen cómo se comportan los planeadores de papel. Aún no se han probado en este modelo."
+    },
+    "ru": {
+      "rows": [
+        {
+          "see": "Пикирует",
+          "fix": "Чуть подогните обе задние кромки вверх."
+        },
+        {
+          "see": "Задирает нос и падает",
+          "fix": "Немного выпрямите задние кромки."
+        },
+        {
+          "see": "Поворачивает влево",
+          "fix": "Посмотрите сзади: оба крыла, обе законцовки и угол V должны совпадать. Затем отогните вверх на 1 мм заднюю кромку правого крыла."
+        },
+        {
+          "see": "Поворачивает вправо",
+          "fix": "Сделайте обе стороны одинаковыми. Затем отогните вверх на 1 мм заднюю кромку левого крыла."
+        }
+      ],
+      "note": "Что попробовать. Эти советы основаны на поведении бумажных планёров. На этой модели их ещё не проверяли."
+    }
+  },
+  "howItFlies": {
+    "en": {
+      "lead": "Snub Nose has a short, squashed nose and two little fins at the back. Throw it up high and it turns into a slow, floating glider.",
+      "body": [
+        "The tip of the nose is folded back inside and squashed flat. That packs layers of paper at the front, where the weight is needed, and gives a blunt nose that survives bumps. Folded on A4, it should balance about 60 mm behind the nose.",
+        "Behind the nose the wing spreads out in a wide triangle. The two fins at the back of the wing tips are its tail: they keep the nose pointing into the air.",
+        "Curl the back edges up a little and the nose stays up, so it glides instead of diving. Too much and it climbs, stalls and drops. Our version is untested. Tell us how long it stayed up."
+      ],
+      "grownUps": [
+        "Snub Nose is 139 mm long and 140 mm across, an aspect ratio of 1.35, with 145 cm² of wing for 4.4 g of paper: about 310 g per square metre, which predicts a glide of 3–4 m/s. The squashed nose stacks eight layers in the first 14 mm. Its leading edges are swept back 45°. The balance point (60 mm) sits just behind the flat-wing neutral point (54 mm) and well ahead of the wing-area centroid (85 mm), so it may be only just stable: one clip moves it to about 55 mm. These figures are estimates from the fold geometry.",
+        "For time aloft, Takuo Toda throws nearly straight up and lets the plane level off at the top. Time aloft is roughly the height reached divided by the sink rate, so a plane that climbs straight and then sinks slowly does best."
+      ]
+    },
+    "es": {
+      "lead": "Nariz chata tiene una punta corta y aplastada y dos aletas pequeñas atrás. Lánzala bien alto y se convierte en un planeador lento que flota.",
+      "body": [
+        "La punta se dobla hacia dentro y se aplasta. Así se acumulan capas de papel delante, donde hace falta el peso, y queda una punta roma que aguanta los golpes. Plegada con una hoja A4, debería equilibrarse a unos 60 mm de la punta.",
+        "Detrás de la punta, el ala se abre en un triángulo ancho. Las dos aletas de atrás, en las puntas de las alas, son su cola: mantienen la punta de cara al aire.",
+        "Levanta un poco los bordes de atrás y la punta se mantiene arriba, así que planea en vez de caer en picado. Si te pasas, sube, se frena y cae. Nuestra versión no se ha probado. Cuéntanos cuánto tiempo se mantuvo en el aire."
+      ],
+      "grownUps": [
+        "Nariz chata mide 139 mm de largo y 140 mm de envergadura, un alargamiento de 1,35, con 145 cm² de ala para 4,4 g de papel: unos 310 g por metro cuadrado, lo que predice un planeo de 3–4 m/s. La punta aplastada acumula ocho capas en los primeros 14 mm. Sus bordes delanteros están inclinados 45° hacia atrás. El equilibrio (60 mm) queda justo detrás del punto neutro del ala plana (54 mm) y bastante por delante del centroide del ala (85 mm), así que puede ser apenas estable: un clip lo adelanta a unos 55 mm. Son estimaciones a partir de la geometría de los pliegues.",
+        "Para buscar tiempo en el aire, Takuo Toda lanza casi en vertical y deja que el avión se enderece arriba. El tiempo en el aire es más o menos la altura alcanzada dividida por la velocidad de descenso, así que gana el avión que sube recto y luego baja despacio."
+      ]
+    },
+    "ru": {
+      "lead": "У «Курносика» короткий расплющенный нос и два маленьких киля сзади. Бросьте его высоко, и он превратится в медленный парящий планёр.",
+      "body": [
+        "Кончик носа завёрнут внутрь и расплющен. Так спереди, где нужен вес, собираются слои бумаги, а тупой нос выдерживает удары. Если сложить его из листа A4, он должен балансировать примерно в 60 мм от носа.",
+        "За носом крыло расходится широким треугольником. Два киля на задних концах крыльев — это его хвост: они держат нос против потока.",
+        "Слегка подогните задние кромки вверх, и нос не будет опускаться: самолёт планирует, а не пикирует. Если перестараться, он задирает нос, теряет скорость и падает. Наша версия ещё не испытана. Расскажите, сколько он продержался в воздухе."
+      ],
+      "grownUps": [
+        "Длина «Курносика» 139 мм, размах 140 мм, удлинение 1,35; 145 см² крыла на 4,4 г бумаги — около 310 г на квадратный метр, что даёт скорость планирования 3–4 м/с. Расплющенный нос собирает восемь слоёв на первых 14 мм. Передние кромки отклонены назад на 45°. Точка равновесия (60 мм) лежит чуть позади нейтральной точки плоского крыла (54 мм) и намного впереди центра площади крыла (85 мм), поэтому самолёт может быть лишь едва устойчив: одна скрепка сдвигает её примерно к 55 мм. Это оценки по геометрии сгибов.",
+        "Чтобы продержаться в воздухе дольше, Такуо Тода бросает почти вертикально вверх и даёт самолёту выровняться наверху. Время полёта примерно равно набранной высоте, делённой на скорость снижения, поэтому выигрывает самолёт, который ровно взлетает и медленно опускается."
+      ]
+    }
+  },
+  "tryThis": {
+    "en": {
+      "question": "How much curl does the back edge need?",
+      "prediction": "Predict first: flat, slightly curled or strongly curled — which stays up longest?",
+      "steps": [
+        "Fold one Snub Nose with flat back edges.",
+        "Launch it five times, gently and level, from the same height. Count the seconds to landing.",
+        "Curl both back edges up slightly and launch five more times.",
+        "Curl them more and launch five more times.",
+        "Compare the middle time of each set of five."
+      ],
+      "lookFor": "Look for dives with flat edges, a long glide with a slight curl, and climbs and stalls with too much."
+    },
+    "es": {
+      "question": "¿Cuánto hay que curvar el borde de atrás?",
+      "prediction": "Predice primero: plano, un poco curvado o muy curvado, ¿con cuál se mantiene más tiempo?",
+      "steps": [
+        "Pliega una Nariz chata con los bordes de atrás planos.",
+        "Lánzala cinco veces, suave y a nivel, desde la misma altura. Cuenta los segundos hasta que aterriza.",
+        "Curva un poco hacia arriba los dos bordes de atrás y lánzala cinco veces más.",
+        "Cúrvalos más y lánzala otras cinco veces.",
+        "Compara el tiempo del medio de cada serie de cinco."
+      ],
+      "lookFor": "Fíjate si cae en picado con los bordes planos, planea largo con una curva ligera y sube y se desploma si te pasas."
+    },
+    "ru": {
+      "question": "Насколько подгибать заднюю кромку?",
+      "prediction": "Сначала предскажите: ровная, чуть подогнутая или сильно подогнутая — с какой кромкой полёт дольше?",
+      "steps": [
+        "Сложите «Курносика» с ровными задними кромками.",
+        "Запустите его пять раз мягко и горизонтально с одной высоты. Считайте секунды до посадки.",
+        "Чуть подогните обе задние кромки вверх и запустите ещё пять раз.",
+        "Подогните их сильнее и запустите ещё пять раз.",
+        "Сравните серединное время каждой пятёрки."
+      ],
+      "lookFor": "Смотрите, пикирует ли самолёт с ровными кромками, долго ли планирует с лёгким изгибом и не взмывает ли со сваливанием, если перестараться."
+    }
+  },
+  "why": {
+    "en": {
+      "title": "Where it comes from",
+      "body": [
+        "Takuo Toda of the Japan Origami Airplane Association designs planes folded from one uncut sheet. In 2009 a modified Sky King stayed up for 27.9 s, a Guinness record; his 2010 record of 29.2 s used a newer design, the Sky King Zero Fighter, folded from A5. The current record, 31.2 s from 2026, belongs to another team. Most airtime finalists at Red Bull Paper Wings 2022 flew the Sky King.",
+        "Snub Nose is Open Flight’s version of the A4 Sky King. The fold sequence is derived from Toda’s design; the diagrams, text and art are our own, drawn from the fold geometry. Nothing is copied from the videos or books. Guinness and Red Bull appear only as facts; there is no endorsement."
+      ],
+      "borrows": "It borrows the squashed nose, the swept wing and the tail fins of the Sky King."
+    },
+    "es": {
+      "title": "De dónde viene",
+      "body": [
+        "Takuo Toda, de la Asociación Japonesa de Aviones de Origami, diseña aviones plegados con una hoja sin cortes. En 2009 un Sky King modificado se mantuvo 27,9 s en el aire, un récord Guinness; su récord de 2010, 29,2 s, usó un diseño más nuevo, el Sky King Zero Fighter, plegado en A5. El récord actual, 31,2 s desde 2026, es de otro equipo. La mayoría de finalistas de tiempo de vuelo de Red Bull Paper Wings 2022 usaron el Sky King.",
+        "Nariz chata es la versión de Open Flight del Sky King en A4. La secuencia de dobleces deriva del diseño de Toda; los esquemas, textos e ilustraciones son nuestros, hechos a partir de la geometría de los dobleces. No se copia nada de los vídeos ni de los libros. Guinness y Red Bull aparecen solo como datos; no implican respaldo."
+      ],
+      "borrows": "Toma del Sky King la punta aplastada, el ala en flecha y las aletas de cola."
+    },
+    "ru": {
+      "title": "Откуда эта модель",
+      "body": [
+        "Такуо Тода из Японской ассоциации оригами-самолётов складывает модели из одного неразрезанного листа. В 2009 году доработанный Sky King продержался в воздухе 27,9 с — рекорд Guinness; рекорд 2010 года, 29,2 с, поставлен с более новой моделью — Sky King Zero Fighter из листа A5. Нынешний рекорд, 31,2 с с 2026 года, принадлежит другой команде. На Red Bull Paper Wings 2022 большинство финалистов в категории «время полёта» летали на Sky King.",
+        "«Курносик» — версия Open Flight классического Sky King из листа A4. Порядок сгибов взят из модели Тоды; схемы, тексты и рисунки — наши, по геометрии сгибов. Из видео и книг ничего не скопировано. Guinness и Red Bull упомянуты только как факты; это не означает их одобрения."
+      ],
+      "borrows": "Модель берёт у Sky King расплющенный нос, стреловидное крыло и хвостовые кили."
+    }
+  },
+  "facts": {
+    "en": [
+      {
+        "label": "Build time",
+        "value": "20–25 min · 13 steps",
+        "evidence": "estimate"
+      },
+      {
+        "label": "You need",
+        "value": "1 sheet of A4 or US Letter · a ruler",
+        "evidence": null
+      },
+      {
+        "label": "Balance point",
+        "value": "60 mm behind the nose (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Span",
+        "value": "140 mm on a 139 mm body (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Original",
+        "value": "Sky King by Takuo Toda · design family of the 2009 time-aloft record",
+        "evidence": null
+      },
+      {
+        "label": "Expected flight",
+        "value": "Glider · gentle or steep throw · our version untested",
+        "evidence": "estimate"
+      }
+    ],
+    "es": [
+      {
+        "label": "Tiempo",
+        "value": "20–25 min · 13 pasos",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Necesitas",
+        "value": "1 hoja A4 o Carta · una regla",
+        "evidence": null
+      },
+      {
+        "label": "Punto de equilibrio",
+        "value": "a 60 mm de la punta (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Envergadura",
+        "value": "140 mm en un cuerpo de 139 mm (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Original",
+        "value": "Sky King de Takuo Toda · familia del récord de tiempo en el aire de 2009",
+        "evidence": null
+      },
+      {
+        "label": "Vuelo esperado",
+        "value": "Planeador · lanzamiento suave o empinado · nuestra versión sin probar",
+        "evidence": "estimate"
+      }
+    ],
+    "ru": [
+      {
+        "label": "Время",
+        "value": "20–25 мин · 13 шагов",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Понадобится",
+        "value": "1 лист A4 или US Letter · линейка",
+        "evidence": null
+      },
+      {
+        "label": "Точка равновесия",
+        "value": "60 мм от носа (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Размах",
+        "value": "140 мм при длине 139 мм (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Оригинал",
+        "value": "Sky King Такуо Тоды · семейство рекорда времени полёта 2009 года",
+        "evidence": null
+      },
+      {
+        "label": "Ожидаемый полёт",
+        "value": "Планёр · мягкий или крутой бросок · наша версия не испытана",
+        "evidence": "estimate"
+      }
+    ]
+  },
+  "references": [
+    {
+      "label": "NASA Glenn Research Center · Beginner’s Guide to Aeronautics: Four forces on an airplane",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
+      "note": {
+        "en": "Weight, lift, drag and thrust.",
+        "es": "Peso, sustentación, resistencia y empuje.",
+        "ru": "Вес, подъёмная сила, сопротивление и тяга."
+      }
+    },
+    {
+      "label": "NASA Glenn Research Center · Beginner’s Guide to Aeronautics: Aircraft center of gravity",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-center-of-gravity/",
+      "note": {
+        "en": "Where the weight acts, and how to find it.",
+        "es": "Dónde actúa el peso y cómo encontrarlo.",
+        "ru": "Где действует вес и как его найти."
+      }
+    },
+    {
+      "label": "NASA Glenn Research Center · Beginner’s Guide to Aeronautics: Aircraft elevator",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-elevator-interactive/",
+      "note": {
+        "en": "How a raised back edge pitches the nose up.",
+        "es": "Cómo un borde trasero levantado sube el morro.",
+        "ru": "Как поднятая задняя кромка поднимает нос."
+      }
+    },
+    {
+      "label": "NASA Glenn Research Center · Beginner’s Guide to Aeronautics: Gliders",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/gliders/",
+      "note": {
+        "en": "Flight with no engine: weight against drag.",
+        "es": "Vuelo sin motor: el peso contra la resistencia.",
+        "ru": "Полёт без двигателя: вес против сопротивления."
+      }
+    },
+    {
+      "label": "NASA Glenn Research Center · Beginner’s Guide to Aeronautics: Wing geometry",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/wing-geometry/",
+      "note": {
+        "en": "Span, area, aspect ratio and dihedral.",
+        "es": "Envergadura, superficie, alargamiento y diedro.",
+        "ru": "Размах, площадь, удлинение и поперечное V."
+      }
+    },
+    {
+      "label": "WIRED (2009) · Takuo Toda folds the Sky King",
+      "url": "https://www.youtube.com/watch?v=c1fXWVhd6dU",
+      "note": {
+        "en": "Toda’s own narrated fold; a modified Sky King set the 2009 record.",
+        "es": "Toda pliega y explica el modelo; un Sky King modificado logró el récord de 2009.",
+        "ru": "Тода сам складывает и объясняет модель; доработанный Sky King установил рекорд 2009 года."
+      }
+    },
+    {
+      "label": "Guinness World Records · Longest time flying a paper aircraft",
+      "url": "https://www.guinnessworldrecords.com/world-records/longest-time-flying-a-paper-aircraft.html",
+      "note": {
+        "en": "The current record: 31.2 s, 2026.",
+        "es": "El récord actual: 31,2 s, 2026.",
+        "ru": "Нынешний рекорд: 31,2 с, 2026 год."
+      }
+    },
+    {
+      "label": "PPO · Sky King tutorial on A4 (2020)",
+      "url": "https://www.youtube.com/watch?v=JV2aMbGtmZE",
+      "note": {
+        "en": "The fold sequence our diagrams are derived from.",
+        "es": "La secuencia de dobleces de la que derivan nuestros esquemas.",
+        "ru": "Последовательность сгибов, по которой построены наши схемы."
+      }
+    }
+  ],
+  "pageParameters": {
+    "urlTemplate": {
+      "en": "https://openflight.design/airplanes/sky-king/{?colors,paper}",
+      "es": "https://openflight.design/es/airplanes/sky-king/{?colors,paper}",
+      "ru": "https://openflight.design/ru/airplanes/sky-king/{?colors,paper}"
+    },
+    "parameters": [
+      {
+        "name": "colors",
+        "type": "string",
+        "enum": [
+          "heritage",
+          "festival",
+          "pencil",
+          "airshow"
+        ],
+        "default": "heritage",
+        "description": "Colour scheme for the picture and the printed sheet. Default colours print the published PDF; others are drawn in the browser.",
+        "labels": {
+          "en": {
+            "heritage": "Heritage stripes",
+            "festival": "Festival colors",
+            "pencil": "Graphite",
+            "airshow": "Airshow"
+          },
+          "es": {
+            "heritage": "Franjas clásicas",
+            "festival": "Colores vivos",
+            "pencil": "Grafito",
+            "airshow": "Exhibición aérea"
+          },
+          "ru": {
+            "heritage": "Классические полосы",
+            "festival": "Праздничные цвета",
+            "pencil": "Графит",
+            "airshow": "Авиашоу"
+          }
+        }
+      },
+      {
+        "name": "paper",
+        "type": "string",
+        "enum": [
+          "A4",
+          "US_LETTER"
+        ],
+        "default": "A4",
+        "description": "Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm."
+      }
+    ],
+    "tools": [
+      "openflight_page_get_design",
+      "openflight_page_set_options",
+      "openflight_page_print"
+    ]
+  },
+  "labDetails": {
+    "name": "Airplane lab",
+    "url": {
+      "en": "https://openflight.design/planes.html?lang=en&model=sky-king",
+      "es": "https://openflight.design/planes.html?lang=es&model=sky-king",
+      "ru": "https://openflight.design/planes.html?lang=ru&model=sky-king"
+    },
+    "urlTemplate": "https://openflight.design/planes.html?model=sky-king{&lang,paper,edge,keel,tips,livery,view}",
+    "parameters": [
+      {
+        "name": "lang",
+        "type": "string",
+        "enum": [
+          "en",
+          "es",
+          "ru"
+        ],
+        "default": "en",
+        "description": "Language of the page, steps and printed sheet."
+      },
+      {
+        "name": "paper",
+        "type": "string",
+        "enum": [
+          "A4",
+          "US_LETTER"
+        ],
+        "default": "A4",
+        "description": "Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm."
+      },
+      {
+        "name": "edge",
+        "type": "string",
+        "enum": [
+          "cut",
+          "whole"
+        ],
+        "default": "cut",
+        "description": "cut prints a border 7 mm inside the sheet to cut along; whole folds the entire sheet with no cutting."
+      },
+      {
+        "name": "keel",
+        "type": "integer",
+        "unit": "mm",
+        "minimum": 11,
+        "maximum": 20,
+        "default": 15,
+        "description": "Keel (body) depth. A deeper keel leaves less paper in each wing."
+      },
+      {
+        "name": "tips",
+        "type": "integer",
+        "unit": "mm",
+        "minimum": 8,
+        "maximum": 18,
+        "default": 13,
+        "description": "Wingtip fold or fin height."
+      },
+      {
+        "name": "livery",
+        "type": "string",
+        "enum": [
+          "heritage",
+          "festival",
+          "pencil",
+          "airshow"
+        ],
+        "default": "heritage",
+        "description": "Printed colour scheme.",
+        "labels": {
+          "en": {
+            "heritage": "Heritage stripes",
+            "festival": "Festival colors",
+            "pencil": "Graphite",
+            "airshow": "Airshow"
+          },
+          "es": {
+            "heritage": "Franjas clásicas",
+            "festival": "Colores vivos",
+            "pencil": "Grafito",
+            "airshow": "Exhibición aérea"
+          },
+          "ru": {
+            "heritage": "Классические полосы",
+            "festival": "Праздничные цвета",
+            "pencil": "Графит",
+            "airshow": "Авиашоу"
+          }
+        }
+      },
+      {
+        "name": "view",
+        "type": "string",
+        "enum": [
+          "guide",
+          "fold",
+          "flight"
+        ],
+        "default": "guide",
+        "description": "Fold diagrams, 3D folds or the flight path."
+      }
+    ],
+    "exports": [
+      "Build PDF",
+      "Cut-and-fold SVG",
+      "Illustrated HTML guide",
+      "Settings JSON (format open-flight-plane)"
+    ],
+    "tools": [
+      "openflight_plane_get_design",
+      "openflight_plane_set_design",
+      "openflight_plane_get_steps",
+      "openflight_plane_go_to_step",
+      "openflight_plane_export"
+    ]
+  },
+  "printAndPlay": {
+    "page": {
+      "en": "https://openflight.design/print/#m=sky-king&paper=a4",
+      "es": "https://openflight.design/es/print/#m=sky-king&paper=a4",
+      "ru": "https://openflight.design/ru/print/#m=sky-king&paper=a4"
+    },
+    "single": {
+      "A4": {
+        "en": "https://openflight.design/print/singles/A8-a4-en.pdf",
+        "es": "https://openflight.design/print/singles/A8-a4-es.pdf",
+        "ru": "https://openflight.design/print/singles/A8-a4-ru.pdf"
+      },
+      "US_LETTER": {
+        "en": "https://openflight.design/print/singles/A8-letter-en.pdf",
+        "es": "https://openflight.design/print/singles/A8-letter-es.pdf",
+        "ru": "https://openflight.design/print/singles/A8-letter-ru.pdf"
+      }
+    }
+  },
+  "licenseTerms": {
+    "spdx": "CC-BY-NC-4.0",
+    "short": "CC BY-NC 4.0",
+    "name": "Creative Commons Attribution-NonCommercial 4.0 International",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "legalcode": "https://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "holder": "Open Flight",
+    "holderUrl": "https://openflight.design/",
+    "since": "2026-11-30",
+    "scope": {
+      "en": "The printable sheets and guides for models A1–A8, B1–B3 and F1–F3, their fold, cut and build drawings and steps, the model drawings and colour schemes, and the settings files the labs export.",
+      "es": "Las hojas y guías imprimibles de los modelos A1–A8, B1–B3 y F1–F3, sus dibujos y pasos de plegado, corte y montaje, los dibujos de los modelos y sus combinaciones de colores, y los archivos de ajustes que exportan los laboratorios.",
+      "ru": "Листы и инструкции для печати моделей A1–A8, B1–B3 и F1–F3, их схемы и шаги сгибания, вырезания и сборки, рисунки моделей и их раскраски, а также файлы настроек, которые сохраняют лаборатории."
+    },
+    "summary": {
+      "en": "Print it, share it, adapt it or translate it for any non-commercial purpose, as long as you credit Open Flight. Selling it or using it commercially needs our permission.",
+      "es": "Puedes imprimirlo, compartirlo, adaptarlo o traducirlo con cualquier fin no comercial, siempre que cites a Open Flight. Para venderlo o usarlo con fines comerciales, necesitas nuestro permiso.",
+      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение."
+    }
+  },
+  "creditHtml": {
+    "en": "<a href=\"https://openflight.design/airplanes/sky-king/\">Snub Nose</a> (A8) by <a href=\"https://openflight.design/\">Open Flight</a>, based on the Sky King by Takuo Toda · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "es": "<a href=\"https://openflight.design/es/airplanes/sky-king/\">«Nariz chata»</a> (A8), de <a href=\"https://openflight.design/\">Open Flight</a>, basado en el Sky King de Takuo Toda · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "ru": "<a href=\"https://openflight.design/ru/airplanes/sky-king/\">«Курносик»</a> (A8), <a href=\"https://openflight.design/\">Open Flight</a>, по мотивам Sky King Такуо Тоды · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
+  },
+  "evidence": {
+    "en": "No Open Flight design has a recorded test flight yet. Performance figures are model estimates. Build it, launch it and record what happens before you describe how it flies.",
+    "es": "Ningún diseño de Open Flight tiene todavía un vuelo de prueba registrado. Las cifras de rendimiento son estimaciones del modelo. Constrúyelo, lánzalo y anota lo que pasa antes de describir cómo vuela.",
+    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает."
+  }
+}

@@ -16,7 +16,7 @@ export function balloonBody(lang, base) {
   const paragraphs = texts => texts.map(text => paragraph(text)).join('')
   const photo = id => photoBlock(id, lang, base)
   const figure = (id, caption) => `<figure class="chapter-figure">
-    <div class="chapter-figure-frame stage-grid">${balloonFigure(id, lang)}</div><figcaption>${e(caption)}</figcaption>
+    <div class="chapter-figure-frame stage-grid" tabindex="0" role="region" aria-label="${e(caption)}">${balloonFigure(id, lang)}</div><figcaption>${e(caption)}</figcaption>
   </figure>`
   const tryBox = (title, body) => `<aside class="chapter-box chapter-try"><h3>${e(ui.tryIt[lang])}${title ? ': ' + e(title) : ''}</h3>${body}</aside>`
   const safety = text => `<p class="chapter-safety"><strong>${e(ui.safety[lang])}:</strong> ${e(text)}</p>`

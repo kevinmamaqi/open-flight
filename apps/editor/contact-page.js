@@ -14,9 +14,21 @@ if (form) {
   form.addEventListener('submit', async event => {
     event.preventDefault()
     const data = Object.fromEntries(new FormData(form))
-    const emailOk = /^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]{2,}$/.test(String(data.email).trim())
-    form.querySelector('#contact-email').setAttribute('aria-invalid', String(!emailOk))
-    if (!String(data.name).trim() || !emailOk || String(data.message).trim().length < 10) return say(form.dataset.invalid)
+    // Mark each wrong field, show its own error and move focus to the first one.
+    const checks = {
+      name: String(data.name).trim().length > 0,
+      email: /^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]{2,}$/.test(String(data.email).trim()),
+      message: String(data.message).trim().length >= 10,
+    }
+    for (const [name, ok] of Object.entries(checks)) {
+      form.querySelector('#contact-' + name).setAttribute('aria-invalid', String(!ok))
+      form.querySelector('#contact-' + name + '-error').hidden = ok
+    }
+    const wrong = Object.keys(checks).find(name => !checks[name])
+    if (wrong) {
+      form.querySelector('#contact-' + wrong).focus()
+      return say(form.dataset.invalid)
+    }
     if (!data['cf-turnstile-response']) return say(form.dataset.challenge)
     button.disabled = true
     say(form.dataset.sending)

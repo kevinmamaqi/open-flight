@@ -1,0 +1,36 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://openflight.design/.well-known/api-catalog",
+      "item": [
+        {
+          "href": "https://openflight.design/api/v1/index.json"
+        }
+      ]
+    },
+    {
+      "anchor": "https://openflight.design/api/v1/index.json",
+      "service-desc": [
+        {
+          "href": "https://openflight.design/api/v1/openapi.json",
+          "type": "application/vnd.oai.openapi+json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://openflight.design/llms.txt",
+          "type": "text/plain"
+        },
+        {
+          "href": "https://openflight.design/use/",
+          "type": "text/html"
+        }
+      ],
+      "license": [
+        {
+          "href": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      ]
+    }
+  ]
+}

@@ -13,7 +13,8 @@ mkdirSync(output, {recursive: true})
 // JavaScript modules (catalog.js, content.js, ...), which every page imports.
 for (const entry of readdirSync(source, {withFileTypes: true})) {
   // Functions are bundled by Pages from <root>/functions and must not be served as files.
-  if (entry.name.startsWith('.') || entry.name === 'functions') continue
+  // .well-known holds the API catalog for agents; other dot files are build leftovers.
+  if ((entry.name.startsWith('.') && entry.name !== '.well-known') || entry.name === 'functions') continue
   const alias = entry.isDirectory() && aliases.includes(entry.name)
   if (alias && readdirSync(join(source, entry.name)).every(name => name === 'index.html')) continue
   cpSync(join(source, entry.name), join(output, entry.name), {

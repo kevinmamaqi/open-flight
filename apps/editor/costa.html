@@ -26,7 +26,7 @@
         Wings swept back like a paper dart, a doubled front edge, and a folded body with a head that holds two
         paper clips. It balances before it flies.
       </p>
-      <noscript>This page needs JavaScript. · Esta página necesita JavaScript. · Для этой страницы нужен JavaScript.</noscript>
+      <noscript><p>This lab needs JavaScript. The butterflies are ready to print on their pages: <a href="./butterflies/">Butterflies</a> · <a href="./es/butterflies/" lang="es">Mariposas</a> · <a href="./ru/butterflies/" lang="ru">Бабочки</a>. Agents can read every design as JSON: <a href="./api/v1/models.json">design catalog</a>, <a href="./llms.txt">llms.txt</a>.</p></noscript>
       <section class="costa-grid">
         <figure class="costa-finished">
           <div id="finished" aria-hidden="true"></div>
@@ -35,8 +35,8 @@
         <form class="costa-controls" id="controls">
           <label for="species" data-word="species">Butterfly</label>
           <select id="species" name="species"></select>
-          <label for="span"><span data-word="span">Finished wingspan</span> <output id="span-value" for="span"></output></label>
-          <input id="span" name="span" type="range" />
+          <label for="span"><span id="span-name" data-word="span">Finished wingspan</span> <output id="span-value" for="span"></output></label>
+          <input id="span" name="span" type="range" aria-labelledby="span-name" />
           <label for="colors" data-word="colors">Wing colors</label>
           <select id="colors" name="colors"></select>
           <label for="paper" data-word="paper">Paper size</label>

@@ -35,9 +35,13 @@ export function mountZoom({ stage, box, viewer, onUse = () => {} }) {
     if (Math.abs(level - 1) < 0.02) level = 1
     viewer()?.zoom?.(level)
     if (!box) return
-    box.querySelector('[data-zoom-step="in"]').disabled = level >= ZOOM_MAX
-    box.querySelector('[data-zoom-step="out"]').disabled = level <= ZOOM_MIN
-    box.querySelector('[data-zoom-step="reset"]').hidden = level === 1
+    // aria-disabled, not disabled: a button that reaches its limit keeps keyboard focus.
+    const button = name => box.querySelector('[data-zoom-step="' + name + '"]')
+    button('in').setAttribute('aria-disabled', String(level >= ZOOM_MAX))
+    button('out').setAttribute('aria-disabled', String(level <= ZOOM_MIN))
+    const reset = button('reset')
+    if (level === 1 && document.activeElement === reset) button('in').focus()
+    reset.hidden = level === 1
   }
   const by = (factor) => { onUse(); set(level * factor) }
   box?.addEventListener('click', (event) => {

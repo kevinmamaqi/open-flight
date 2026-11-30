@@ -136,18 +136,18 @@ export function workbenchMarkup(id, lang, base, details = {}) {
       <div class="specimen-head"><div><${heading}>${e(title)}</${heading}>${details.subtitle ? '<p class="specimen-subtitle">' + e(details.subtitle) + '</p>' : ''}</div>
       <div class="segmented specimen-modes" role="group" aria-label="${t[12]}">
         <button class="specimen-mode" aria-pressed="true">${icon('wings')}${b[0]}</button><button class="path-mode" aria-pressed="false">${icon('flight')}${b[1]}</button></div></div>
-      <div class="model-stage stage-grid" data-family="${facts ? 'butterfly' : object ? 'object' : 'airplane'}"><img class="model-poster" src="${e(art)}" alt="${e(title)}" fetchpriority="high"><div class="model-canvas" hidden tabindex="0" aria-label="${e(title)} · 3D. ${e(zoomWords.hint[lang])}"></div>${zoomMarkup(lang)}
+      <div class="model-stage stage-grid" data-family="${facts ? 'butterfly' : object ? 'object' : 'airplane'}"><img class="model-poster" src="${e(art)}" alt="${e(title)}" fetchpriority="high"><div class="model-canvas" hidden tabindex="0" role="group" aria-label="${e(title)} · 3D. ${e(zoomWords.hint[lang])}"></div>${zoomMarkup(lang)}
       ${sketchMarkup(id, lang, e(art))}</div>
       <div class="stage-actions"><button type="button" class="button secondary explore">${icon('angles')}${t[1]}</button>
       <span class="specimen-scale">${facts ? '<span data-stage-span>' + facts.span + ' mm</span>' : ''}</span></div>
-      <div class="orbit-controls" hidden><label>${t[5]}<input class="orbit" type="range" min="-180" max="180" value="32"></label>
+      <div class="orbit-controls" hidden><label>${t[5]}<input class="orbit" type="range" min="-180" max="180" value="32" aria-valuetext="32°"></label>
       <label>${t[12]}<select class="angle"><option value="36">${t[9]}</option><option value="82">${t[10]}</option><option value="8">${t[11]}</option></select></label>
-      <button class="play button secondary" type="button">${t[6]}</button><label>${t[24]}<input class="flight-position" type="range" min="0" max="100" value="0"></label><small>${t[8]}</small></div>
+      <button class="play button secondary" type="button">${t[6]}</button><label>${t[24]}<input class="flight-position" type="range" min="0" max="100" value="0" aria-valuetext="0 %"></label><small>${t[8]}</small></div>
       ${details.description ? '<p class="specimen-note">' + e(details.description) + '</p>' : ''}
     </section>
     <section class="bench-panel controls-panel"><h2>${icon('sliders')}${b[2]}</h2>
     <fieldset class="model-palette"><legend>${t[0]}</legend><div class="paint-grid">${choices.map(({ id, label, colors }, i) => `<button type="button" data-paint="${e(id)}" aria-pressed="${i === 0}"><span class="palette-chip" aria-hidden="true" style="background:linear-gradient(120deg,${colors[0]} 48%,${colors[1]} 48% 76%,${colors[2]} 76%)"></span>${e(label)}</button>`).join('')}</div></fieldset>
-    ${facts ? '<label class="bench-span" for="model-span">' + b[3] + '<output for="model-span">' + facts.span + ' mm</output></label><input id="model-span" class="span-range" type="range" min="' + k3SpanRange.minimum + '" max="' + k3SpanRange.maximum + '" step="' + k3SpanRange.step + '" value="' + facts.span + '">' : ''}
+    ${facts ? '<label class="bench-span" for="model-span"><span id="model-span-name">' + b[3] + '</span><output for="model-span">' + facts.span + ' mm</output></label><input id="model-span" class="span-range" aria-labelledby="model-span-name" aria-valuetext="' + facts.span + ' mm" type="range" min="' + k3SpanRange.minimum + '" max="' + k3SpanRange.maximum + '" step="' + k3SpanRange.step + '" value="' + facts.span + '">' : ''}
     ${details.metrics ? '<dl class="model-facts">' + details.metrics + '</dl>' : ''}
     <div class="model-tools">${setting ? `<label>${t[17]}<select class="setting"><option value="0">${t[setting]}</option><option value="1">${t[setting + 1]}</option></select></label>` : ''}
     <label>${t[2]}<select class="size"><option>A4</option><option value="US_LETTER">${lang === 'es' ? 'Carta' : 'US Letter'}</option></select></label></div>
@@ -210,7 +210,10 @@ export function mountWorkbench(root) {
     $('.model-canvas').hidden = next !== 'orbit'
     $('.orbit-controls').hidden = next !== 'orbit'
     $('.sketch-board').hidden = next !== 'path'
+    // The explore button hides once the 3D view is open; move focus into the view, not the void.
+    const exploring = document.activeElement === $('.explore')
     $('.explore').hidden = next === 'orbit'
+    if (exploring && next === 'orbit') $('.model-canvas').focus()
     $('.specimen-mode').setAttribute('aria-pressed', String(next !== 'path'))
     $('.path-mode').setAttribute('aria-pressed', String(next === 'path'))
     if (next !== 'path') stopSketch?.()
@@ -283,6 +286,7 @@ export function mountWorkbench(root) {
       opening ??= import('./model-viewer.js').then(({ createViewer }) =>
         createViewer($('.model-canvas'), id, lang, (fraction, active) => {
           slider.value = Math.round(fraction * 100)
+          slider.setAttribute('aria-valuetext', slider.value + ' %')
           playing(active)
         }),
       )
@@ -325,6 +329,7 @@ export function mountWorkbench(root) {
     if (span) {
       const measure = span.value + ' mm'
       $('.bench-span output').textContent = $('[data-stage-span]').textContent = measure
+      span.setAttribute('aria-valuetext', measure)
       $('.book-span').hidden = !customSpan()
       const tip = $('[data-tip-height]')
       if (tip)
@@ -375,10 +380,16 @@ export function mountWorkbench(root) {
   paper.onchange = () => sync(true)
   if (setting) setting.onchange = () => sync(true)
   $('.explore').onclick = show
-  $('.orbit').oninput = () => viewer?.view(+$('.orbit').value, +$('.angle').value)
+  $('.orbit').oninput = () => {
+    $('.orbit').setAttribute('aria-valuetext', $('.orbit').value + '°')
+    viewer?.view(+$('.orbit').value, +$('.angle').value)
+  }
   $('.angle').onchange = $('.orbit').oninput
   play.onclick = () => viewer?.toggle()
-  slider.oninput = () => viewer?.seek(Number(slider.value) / 100)
+  slider.oninput = () => {
+    slider.setAttribute('aria-valuetext', slider.value + ' %')
+    viewer?.seek(Number(slider.value) / 100)
+  }
   $('.model-print').onclick = async (event) => {
     if (object || (paint === choices[0].id && !customSpan())) return
     event.preventDefault()

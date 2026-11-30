@@ -1,11 +1,11 @@
 // The paper balloon lesson in Flying objects. It uses the written chapters' layout
 // (render-chapter.js: opener photograph, contents, sections, boxes, sources) and the
 // plates' build steps (plate.js), so it reads as part of the same book.
-import { escapeHtml as e, inline, photoBlock, referencesList, ui } from './render-chapter.js?v=f7519c58c361'
-import { chapterById } from './catalog.js?v=f7519c58c361'
-import { balloonPhotos, balloonReferences, balloonReview, balloonText, balloonGuidePath } from './chapters/paper-balloons.js?v=f7519c58c361'
-import { balloonFigure } from './figures/paper-balloons.js?v=f7519c58c361'
-import { plateWords } from '../plate-words.js?v=f7519c58c361'
+import { escapeHtml as e, inline, photoBlock, referencesList, ui } from './render-chapter.js?v=25b9c5139f7c'
+import { chapterById } from './catalog.js?v=25b9c5139f7c'
+import { balloonPhotos, balloonReferences, balloonReview, balloonText, balloonGuidePath } from './chapters/paper-balloons.js?v=25b9c5139f7c'
+import { balloonFigure } from './figures/paper-balloons.js?v=25b9c5139f7c'
+import { plateWords } from '../plate-words.js?v=25b9c5139f7c'
 
 export function balloonBody(lang, base) {
   const t = balloonText[lang]
@@ -16,7 +16,7 @@ export function balloonBody(lang, base) {
   const paragraphs = texts => texts.map(text => paragraph(text)).join('')
   const photo = id => photoBlock(id, lang, base)
   const figure = (id, caption) => `<figure class="chapter-figure">
-    <div class="chapter-figure-frame stage-grid">${balloonFigure(id, lang)}</div><figcaption>${e(caption)}</figcaption>
+    <div class="chapter-figure-frame stage-grid" tabindex="0" role="region" aria-label="${e(caption)}">${balloonFigure(id, lang)}</div><figcaption>${e(caption)}</figcaption>
   </figure>`
   const tryBox = (title, body) => `<aside class="chapter-box chapter-try"><h3>${e(ui.tryIt[lang])}${title ? ': ' + e(title) : ''}</h3>${body}</aside>`
   const safety = text => `<p class="chapter-safety"><strong>${e(ui.safety[lang])}:</strong> ${e(text)}</p>`

@@ -1,0 +1,838 @@
+{
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "short": "CC BY-NC 4.0",
+    "name": "Creative Commons Attribution-NonCommercial 4.0 International",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "legalcode": "https://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "holder": "Open Flight",
+    "holderUrl": "https://openflight.design/",
+    "since": "2026-11-30",
+    "summary": {
+      "en": "Print it, share it, adapt it or translate it for any non-commercial purpose, as long as you credit Open Flight. Selling it or using it commercially needs our permission.",
+      "es": "Puedes imprimirlo, compartirlo, adaptarlo o traducirlo con cualquier fin no comercial, siempre que cites a Open Flight. Para venderlo o usarlo con fines comerciales, necesitas nuestro permiso.",
+      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение."
+    }
+  },
+  "evidence": {
+    "en": "No Open Flight design has a recorded test flight yet. Performance figures are model estimates. Build it, launch it and record what happens before you describe how it flies.",
+    "es": "Ningún diseño de Open Flight tiene todavía un vuelo de prueba registrado. Las cifras de rendimiento son estimaciones del modelo. Constrúyelo, lánzalo y anota lo que pasa antes de describir cómo vuela.",
+    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает."
+  },
+  "models": [
+    {
+      "id": "A1",
+      "slug": "boeing-747",
+      "family": "airplane",
+      "chapter": "airplanes",
+      "name": {
+        "en": "Upper Deck",
+        "es": "Dos pisos",
+        "ru": "Две палубы"
+      },
+      "summary": {
+        "en": "A broad paper glider after the Boeing 747",
+        "es": "Planeador de papel de alas anchas inspirado en el Boeing 747",
+        "ru": "Широкий бумажный планёр по мотивам Boeing 747"
+      },
+      "flight": {
+        "en": "Glider · gentle throw",
+        "es": "Planeador · lanzamiento suave",
+        "ru": "Планёр · мягкий бросок"
+      },
+      "provenance": {
+        "en": "Open Flight fold",
+        "es": "Pliegue de Open Flight",
+        "ru": "Сгиб Open Flight"
+      },
+      "basedOn": null,
+      "page": {
+        "en": "https://openflight.design/airplanes/boeing-747/",
+        "es": "https://openflight.design/es/airplanes/boeing-747/",
+        "ru": "https://openflight.design/ru/airplanes/boeing-747/"
+      },
+      "detail": "https://openflight.design/api/v1/models/boeing-747.json",
+      "image": "https://openflight.design/assets/viewer/boeing-747-heritage.webp",
+      "printable": {
+        "A4": {
+          "en": "https://openflight.design/library/boeing-747-A4-en.pdf",
+          "es": "https://openflight.design/library/boeing-747-A4-es.pdf",
+          "ru": "https://openflight.design/library/boeing-747-A4-ru.pdf"
+        },
+        "US_LETTER": {
+          "en": "https://openflight.design/library/boeing-747-US_LETTER-en.pdf",
+          "es": "https://openflight.design/library/boeing-747-US_LETTER-es.pdf",
+          "ru": "https://openflight.design/library/boeing-747-US_LETTER-ru.pdf"
+        }
+      },
+      "lab": {
+        "en": "https://openflight.design/planes.html?lang=en&model=boeing-747",
+        "es": "https://openflight.design/planes.html?lang=es&model=boeing-747",
+        "ru": "https://openflight.design/planes.html?lang=ru&model=boeing-747"
+      },
+      "license": "CC-BY-NC-4.0",
+      "credit": {
+        "en": "Upper Deck (A1) by Open Flight. openflight.design/airplanes/boeing-747/ · CC BY-NC 4.0",
+        "es": "«Dos pisos» (A1), de Open Flight. openflight.design/es/airplanes/boeing-747/ · CC BY-NC 4.0",
+        "ru": "«Две палубы» (A1), Open Flight. openflight.design/ru/airplanes/boeing-747/ · CC BY-NC 4.0"
+      }
+    },
+    {
+      "id": "A2",
+      "slug": "douglas-dc3",
+      "family": "airplane",
+      "chapter": "airplanes",
+      "name": {
+        "en": "Prairie Skipper",
+        "es": "Planeador de la pradera",
+        "ru": "Луговой планёр"
+      },
+      "summary": {
+        "en": "A slow, broad-winged glider after the Douglas DC-3",
+        "es": "Planeador lento de alas anchas inspirado en el Douglas DC-3",
+        "ru": "Медленный ширококрылый планёр по мотивам Douglas DC-3"
+      },
+      "flight": {
+        "en": "Slow glider · gentle throw",
+        "es": "Planeador lento · lanzamiento suave",
+        "ru": "Медленный планёр · мягкий бросок"
+      },
+      "provenance": {
+        "en": "Open Flight fold",
+        "es": "Pliegue de Open Flight",
+        "ru": "Сгиб Open Flight"
+      },
+      "basedOn": null,
+      "page": {
+        "en": "https://openflight.design/airplanes/douglas-dc3/",
+        "es": "https://openflight.design/es/airplanes/douglas-dc3/",
+        "ru": "https://openflight.design/ru/airplanes/douglas-dc3/"
+      },
+      "detail": "https://openflight.design/api/v1/models/douglas-dc3.json",
+      "image": "https://openflight.design/assets/viewer/douglas-dc3-heritage.webp",
+      "printable": {
+        "A4": {
+          "en": "https://openflight.design/library/douglas-dc3-A4-en.pdf",
+          "es": "https://openflight.design/library/douglas-dc3-A4-es.pdf",
+          "ru": "https://openflight.design/library/douglas-dc3-A4-ru.pdf"
+        },
+        "US_LETTER": {
+          "en": "https://openflight.design/library/douglas-dc3-US_LETTER-en.pdf",
+          "es": "https://openflight.design/library/douglas-dc3-US_LETTER-es.pdf",
+          "ru": "https://openflight.design/library/douglas-dc3-US_LETTER-ru.pdf"
+        }
+      },
+      "lab": {
+        "en": "https://openflight.design/planes.html?lang=en&model=douglas-dc3",
+        "es": "https://openflight.design/planes.html?lang=es&model=douglas-dc3",
+        "ru": "https://openflight.design/planes.html?lang=ru&model=douglas-dc3"
+      },
+      "license": "CC-BY-NC-4.0",
+      "credit": {
+        "en": "Prairie Skipper (A2) by Open Flight. openflight.design/airplanes/douglas-dc3/ · CC BY-NC 4.0",
+        "es": "«Planeador de la pradera» (A2), de Open Flight. openflight.design/es/airplanes/douglas-dc3/ · CC BY-NC 4.0",
+        "ru": "«Луговой планёр» (A2), Open Flight. openflight.design/ru/airplanes/douglas-dc3/ · CC BY-NC 4.0"
+      }
+    },
+    {
+      "id": "A3",
+      "slug": "ilyushin-il62",
+      "family": "airplane",
+      "chapter": "airplanes",
+      "name": {
+        "en": "Tailwind",
+        "es": "Viento de cola",
+        "ru": "Попутный ветер"
+      },
+      "summary": {
+        "en": "A swept, steady flyer after the Ilyushin Il-62",
+        "es": "Avión de alas en flecha y vuelo estable inspirado en el Ilyushin Il-62",
+        "ru": "Устойчивый самолёт со стреловидным крылом по мотивам Ил-62"
+      },
+      "flight": {
+        "en": "Straight flyer · steady throw",
+        "es": "Vuelo recto · lanzamiento firme",
+        "ru": "Прямой полёт · ровный бросок"
+      },
+      "provenance": {
+        "en": "Open Flight fold",
+        "es": "Pliegue de Open Flight",
+        "ru": "Сгиб Open Flight"
+      },
+      "basedOn": null,
+      "page": {
+        "en": "https://openflight.design/airplanes/ilyushin-il62/",
+        "es": "https://openflight.design/es/airplanes/ilyushin-il62/",
+        "ru": "https://openflight.design/ru/airplanes/ilyushin-il62/"
+      },
+      "detail": "https://openflight.design/api/v1/models/ilyushin-il62.json",
+      "image": "https://openflight.design/assets/viewer/ilyushin-il62-heritage.webp",
+      "printable": {
+        "A4": {
+          "en": "https://openflight.design/library/ilyushin-il62-A4-en.pdf",
+          "es": "https://openflight.design/library/ilyushin-il62-A4-es.pdf",
+          "ru": "https://openflight.design/library/ilyushin-il62-A4-ru.pdf"
+        },
+        "US_LETTER": {
+          "en": "https://openflight.design/library/ilyushin-il62-US_LETTER-en.pdf",
+          "es": "https://openflight.design/library/ilyushin-il62-US_LETTER-es.pdf",
+          "ru": "https://openflight.design/library/ilyushin-il62-US_LETTER-ru.pdf"
+        }
+      },
+      "lab": {
+        "en": "https://openflight.design/planes.html?lang=en&model=ilyushin-il62",
+        "es": "https://openflight.design/planes.html?lang=es&model=ilyushin-il62",
+        "ru": "https://openflight.design/planes.html?lang=ru&model=ilyushin-il62"
+      },
+      "license": "CC-BY-NC-4.0",
+      "credit": {
+        "en": "Tailwind (A3) by Open Flight. openflight.design/airplanes/ilyushin-il62/ · CC BY-NC 4.0",
+        "es": "«Viento de cola» (A3), de Open Flight. openflight.design/es/airplanes/ilyushin-il62/ · CC BY-NC 4.0",
+        "ru": "«Попутный ветер» (A3), Open Flight. openflight.design/ru/airplanes/ilyushin-il62/ · CC BY-NC 4.0"
+      }
+    },
+    {
+      "id": "A4",
+      "slug": "tupolev-tu144",
+      "family": "airplane",
+      "chapter": "airplanes",
+      "name": {
+        "en": "Delta Comet",
+        "es": "Cometa delta",
+        "ru": "Дельта-комета"
+      },
+      "summary": {
+        "en": "The classic paper dart, after the Tupolev Tu-144",
+        "es": "El clásico dardo de papel, inspirado en el Tupolev Tu-144",
+        "ru": "Классический бумажный дротик по мотивам Ту-144"
+      },
+      "flight": {
+        "en": "Dart · gentle, level launch",
+        "es": "Dardo · lanzamiento suave y horizontal",
+        "ru": "Дротик · плавный горизонтальный запуск"
+      },
+      "provenance": {
+        "en": "Traditional dart",
+        "es": "Dardo tradicional",
+        "ru": "Традиционный дротик"
+      },
+      "basedOn": null,
+      "page": {
+        "en": "https://openflight.design/airplanes/tupolev-tu144/",
+        "es": "https://openflight.design/es/airplanes/tupolev-tu144/",
+        "ru": "https://openflight.design/ru/airplanes/tupolev-tu144/"
+      },
+      "detail": "https://openflight.design/api/v1/models/tupolev-tu144.json",
+      "image": "https://openflight.design/assets/viewer/tupolev-tu144-heritage.webp",
+      "printable": {
+        "A4": {
+          "en": "https://openflight.design/library/tupolev-tu144-A4-en.pdf",
+          "es": "https://openflight.design/library/tupolev-tu144-A4-es.pdf",
+          "ru": "https://openflight.design/library/tupolev-tu144-A4-ru.pdf"
+        },
+        "US_LETTER": {
+          "en": "https://openflight.design/library/tupolev-tu144-US_LETTER-en.pdf",
+          "es": "https://openflight.design/library/tupolev-tu144-US_LETTER-es.pdf",
+          "ru": "https://openflight.design/library/tupolev-tu144-US_LETTER-ru.pdf"
+        }
+      },
+      "lab": {
+        "en": "https://openflight.design/planes.html?lang=en&model=tupolev-tu144",
+        "es": "https://openflight.design/planes.html?lang=es&model=tupolev-tu144",
+        "ru": "https://openflight.design/planes.html?lang=ru&model=tupolev-tu144"
+      },
+      "license": "CC-BY-NC-4.0",
+      "credit": {
+        "en": "Delta Comet (A4) by Open Flight. openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
+        "es": "«Cometa delta» (A4), de Open Flight. openflight.design/es/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
+        "ru": "«Дельта-комета» (A4), Open Flight. openflight.design/ru/airplanes/tupolev-tu144/ · CC BY-NC 4.0"
+      }
+    },
+    {
+      "id": "A5",
+      "slug": "red-dart",
+      "family": "airplane",
+      "chapter": "airplanes",
+      "name": {
+        "en": "Needle",
+        "es": "Aguja",
+        "ru": "Игла"
+      },
+      "summary": {
+        "en": "A wrapped distance dart, after the Red Dart by Lazar Krstić",
+        "es": "Un dardo de distancia de núcleo envuelto, basado en el Red Dart de Lazar Krstić",
+        "ru": "Дротик на дальность с обёрнутой сердцевиной по мотивам Red Dart Лазара Крстича"
+      },
+      "flight": {
+        "en": "Distance dart · hard, level throw",
+        "es": "Dardo de distancia · lanzamiento fuerte y a nivel",
+        "ru": "Дротик на дальность · сильный ровный бросок"
+      },
+      "provenance": {
+        "en": "Based on a record design",
+        "es": "Basado en un diseño récord",
+        "ru": "По мотивам рекордной модели"
+      },
+      "basedOn": {
+        "en": "based on the Red Dart by Lazar Krstić",
+        "es": "basado en el Red Dart de Lazar Krstić",
+        "ru": "по мотивам Red Dart Лазара Крстича"
+      },
+      "page": {
+        "en": "https://openflight.design/airplanes/red-dart/",
+        "es": "https://openflight.design/es/airplanes/red-dart/",
+        "ru": "https://openflight.design/ru/airplanes/red-dart/"
+      },
+      "detail": "https://openflight.design/api/v1/models/red-dart.json",
+      "image": "https://openflight.design/assets/viewer/red-dart-heritage.webp",
+      "printable": {
+        "A4": {
+          "en": "https://openflight.design/library/red-dart-A4-en.pdf",
+          "es": "https://openflight.design/library/red-dart-A4-es.pdf",
+          "ru": "https://openflight.design/library/red-dart-A4-ru.pdf"
+        },
+        "US_LETTER": {
+          "en": "https://openflight.design/library/red-dart-US_LETTER-en.pdf",
+          "es": "https://openflight.design/library/red-dart-US_LETTER-es.pdf",
+          "ru": "https://openflight.design/library/red-dart-US_LETTER-ru.pdf"
+        }
+      },
+      "lab": {
+        "en": "https://openflight.design/planes.html?lang=en&model=red-dart",
+        "es": "https://openflight.design/planes.html?lang=es&model=red-dart",
+        "ru": "https://openflight.design/planes.html?lang=ru&model=red-dart"
+      },
+      "license": "CC-BY-NC-4.0",
+      "credit": {
+        "en": "Needle (A5) by Open Flight, based on the Red Dart by Lazar Krstić. openflight.design/airplanes/red-dart/ · CC BY-NC 4.0",
+        "es": "«Aguja» (A5), de Open Flight, basado en el Red Dart de Lazar Krstić. openflight.design/es/airplanes/red-dart/ · CC BY-NC 4.0",
+        "ru": "«Игла» (A5), Open Flight, по мотивам Red Dart Лазара Крстича. openflight.design/ru/airplanes/red-dart/ · CC BY-NC 4.0"
+      }
+    },
+    {
+      "id": "A6",
+      "slug": "shaheen-shin",
+      "family": "airplane",
+      "chapter": "airplanes",
+      "name": {
+        "en": "Sky Raft",
+        "es": "Balsa del cielo",
+        "ru": "Небесный плот"
+      },
+      "summary": {
+        "en": "A square airtime glider, after the Shaheen Shin by Shin Moo Joon",
+        "es": "Un planeador cuadrado de tiempo, basado en el Shaheen Shin de Shin Moo Joon",
+        "ru": "Квадратный планёр на время по мотивам Shaheen Shin Шин Му Джуна"
+      },
+      "flight": {
+        "en": "Airtime glider · steep throw",
+        "es": "Planeador de tiempo · lanzamiento empinado",
+        "ru": "Планёр на время · крутой бросок"
+      },
+      "provenance": {
+        "en": "Based on a record design",
+        "es": "Basado en un diseño récord",
+        "ru": "По мотивам рекордной модели"
+      },
+      "basedOn": {
+        "en": "based on the Shaheen Shin by Shin Moo Joon",
+        "es": "basado en el Shaheen Shin de Shin Moo Joon",
+        "ru": "по мотивам Shaheen Shin Шин Му Джуна"
+      },
+      "page": {
+        "en": "https://openflight.design/airplanes/shaheen-shin/",
+        "es": "https://openflight.design/es/airplanes/shaheen-shin/",
+        "ru": "https://openflight.design/ru/airplanes/shaheen-shin/"
+      },
+      "detail": "https://openflight.design/api/v1/models/shaheen-shin.json",
+      "image": "https://openflight.design/assets/viewer/shaheen-shin-heritage.webp",
+      "printable": {
+        "A4": {
+          "en": "https://openflight.design/library/shaheen-shin-A4-en.pdf",
+          "es": "https://openflight.design/library/shaheen-shin-A4-es.pdf",
+          "ru": "https://openflight.design/library/shaheen-shin-A4-ru.pdf"
+        },
+        "US_LETTER": {
+          "en": "https://openflight.design/library/shaheen-shin-US_LETTER-en.pdf",
+          "es": "https://openflight.design/library/shaheen-shin-US_LETTER-es.pdf",
+          "ru": "https://openflight.design/library/shaheen-shin-US_LETTER-ru.pdf"
+        }
+      },
+      "lab": {
+        "en": "https://openflight.design/planes.html?lang=en&model=shaheen-shin",
+        "es": "https://openflight.design/planes.html?lang=es&model=shaheen-shin",
+        "ru": "https://openflight.design/planes.html?lang=ru&model=shaheen-shin"
+      },
+      "license": "CC-BY-NC-4.0",
+      "credit": {
+        "en": "Sky Raft (A6) by Open Flight, based on the Shaheen Shin by Shin Moo Joon. openflight.design/airplanes/shaheen-shin/ · CC BY-NC 4.0",
+        "es": "«Balsa del cielo» (A6), de Open Flight, basado en el Shaheen Shin de Shin Moo Joon. openflight.design/es/airplanes/shaheen-shin/ · CC BY-NC 4.0",
+        "ru": "«Небесный плот» (A6), Open Flight, по мотивам Shaheen Shin Шин Му Джуна. openflight.design/ru/airplanes/shaheen-shin/ · CC BY-NC 4.0"
+      }
+    },
+    {
+      "id": "A7",
+      "slug": "crescent-boomerang",
+      "family": "airplane",
+      "chapter": "airplanes",
+      "name": {
+        "en": "Homecoming",
+        "es": "Regreso",
+        "ru": "Возвращение"
+      },
+      "summary": {
+        "en": "A returning plane, after the Crescent Boomerang flown by Seunghoon Lee",
+        "es": "Un avión que vuelve, basado en el Crescent Boomerang que lanzó Seunghoon Lee",
+        "ru": "Возвращающийся самолёт по мотивам Crescent Boomerang Сынхуна Ли"
+      },
+      "flight": {
+        "en": "Boomerang · sideways throw",
+        "es": "Bumerán · lanzamiento de lado",
+        "ru": "Бумеранг · бросок вбок"
+      },
+      "provenance": {
+        "en": "Based on a record design",
+        "es": "Basado en un diseño récord",
+        "ru": "По мотивам рекордной модели"
+      },
+      "basedOn": {
+        "en": "based on the Crescent Boomerang flown by Seunghoon Lee",
+        "es": "basado en el Crescent Boomerang que lanzó Seunghoon Lee",
+        "ru": "по мотивам Crescent Boomerang, с которым выступал Сынхун Ли"
+      },
+      "page": {
+        "en": "https://openflight.design/airplanes/crescent-boomerang/",
+        "es": "https://openflight.design/es/airplanes/crescent-boomerang/",
+        "ru": "https://openflight.design/ru/airplanes/crescent-boomerang/"
+      },
+      "detail": "https://openflight.design/api/v1/models/crescent-boomerang.json",
+      "image": "https://openflight.design/assets/viewer/crescent-boomerang-heritage.webp",
+      "printable": {
+        "A4": {
+          "en": "https://openflight.design/library/crescent-boomerang-A4-en.pdf",
+          "es": "https://openflight.design/library/crescent-boomerang-A4-es.pdf",
+          "ru": "https://openflight.design/library/crescent-boomerang-A4-ru.pdf"
+        },
+        "US_LETTER": {
+          "en": "https://openflight.design/library/crescent-boomerang-US_LETTER-en.pdf",
+          "es": "https://openflight.design/library/crescent-boomerang-US_LETTER-es.pdf",
+          "ru": "https://openflight.design/library/crescent-boomerang-US_LETTER-ru.pdf"
+        }
+      },
+      "lab": {
+        "en": "https://openflight.design/planes.html?lang=en&model=crescent-boomerang",
+        "es": "https://openflight.design/planes.html?lang=es&model=crescent-boomerang",
+        "ru": "https://openflight.design/planes.html?lang=ru&model=crescent-boomerang"
+      },
+      "license": "CC-BY-NC-4.0",
+      "credit": {
+        "en": "Homecoming (A7) by Open Flight, based on the Crescent Boomerang flown by Seunghoon Lee. openflight.design/airplanes/crescent-boomerang/ · CC BY-NC 4.0",
+        "es": "«Regreso» (A7), de Open Flight, basado en el Crescent Boomerang que lanzó Seunghoon Lee. openflight.design/es/airplanes/crescent-boomerang/ · CC BY-NC 4.0",
+        "ru": "«Возвращение» (A7), Open Flight, по мотивам Crescent Boomerang, с которым выступал Сынхун Ли. openflight.design/ru/airplanes/crescent-boomerang/ · CC BY-NC 4.0"
+      }
+    },
+    {
+      "id": "A8",
+      "slug": "sky-king",
+      "family": "airplane",
+      "chapter": "airplanes",
+      "name": {
+        "en": "Snub Nose",
+        "es": "Nariz chata",
+        "ru": "Курносик"
+      },
+      "summary": {
+        "en": "A blunt-nosed glider, after the Sky King by Takuo Toda",
+        "es": "Un planeador de punta roma, basado en el Sky King de Takuo Toda",
+        "ru": "Планёр с тупым носом по мотивам Sky King Такуо Тоды"
+      },
+      "flight": {
+        "en": "Glider · gentle or steep throw",
+        "es": "Planeador · lanzamiento suave o empinado",
+        "ru": "Планёр · мягкий или крутой бросок"
+      },
+      "provenance": {
+        "en": "Based on a record design",
+        "es": "Basado en un diseño récord",
+        "ru": "По мотивам рекордной модели"
+      },
+      "basedOn": {
+        "en": "based on the Sky King by Takuo Toda",
+        "es": "basado en el Sky King de Takuo Toda",
+        "ru": "по мотивам Sky King Такуо Тоды"
+      },
+      "page": {
+        "en": "https://openflight.design/airplanes/sky-king/",
+        "es": "https://openflight.design/es/airplanes/sky-king/",
+        "ru": "https://openflight.design/ru/airplanes/sky-king/"
+      },
+      "detail": "https://openflight.design/api/v1/models/sky-king.json",
+      "image": "https://openflight.design/assets/viewer/sky-king-heritage.webp",
+      "printable": {
+        "A4": {
+          "en": "https://openflight.design/library/sky-king-A4-en.pdf",
+          "es": "https://openflight.design/library/sky-king-A4-es.pdf",
+          "ru": "https://openflight.design/library/sky-king-A4-ru.pdf"
+        },
+        "US_LETTER": {
+          "en": "https://openflight.design/library/sky-king-US_LETTER-en.pdf",
+          "es": "https://openflight.design/library/sky-king-US_LETTER-es.pdf",
+          "ru": "https://openflight.design/library/sky-king-US_LETTER-ru.pdf"
+        }
+      },
+      "lab": {
+        "en": "https://openflight.design/planes.html?lang=en&model=sky-king",
+        "es": "https://openflight.design/planes.html?lang=es&model=sky-king",
+        "ru": "https://openflight.design/planes.html?lang=ru&model=sky-king"
+      },
+      "license": "CC-BY-NC-4.0",
+      "credit": {
+        "en": "Snub Nose (A8) by Open Flight, based on the Sky King by Takuo Toda. openflight.design/airplanes/sky-king/ · CC BY-NC 4.0",
+        "es": "«Nariz chata» (A8), de Open Flight, basado en el Sky King de Takuo Toda. openflight.design/es/airplanes/sky-king/ · CC BY-NC 4.0",
+        "ru": "«Курносик» (A8), Open Flight, по мотивам Sky King Такуо Тоды. openflight.design/ru/airplanes/sky-king/ · CC BY-NC 4.0"
+      }
+    },
+    {
+      "id": "B1",
+      "slug": "monarch",
+      "family": "butterfly",
+      "chapter": "butterflies",
+      "name": {
+        "en": "Monarch",
+        "es": "Monarca",
+        "ru": "Монарх"
+      },
+      "summary": {
+        "en": "A paper glider with a monarch’s wings",
+        "es": "Planeador de papel con alas de monarca",
+        "ru": "Бумажный планёр с крыльями монарха"
+      },
+      "flight": {
+        "en": "Glider · smooth push",
+        "es": "Planeador · empuje suave",
+        "ru": "Планёр · плавный толчок"
+      },
+      "provenance": {
+        "en": "Paper glider",
+        "es": "Planeador de papel",
+        "ru": "Бумажный планёр"
+      },
+      "basedOn": null,
+      "page": {
+        "en": "https://openflight.design/butterflies/monarch/",
+        "es": "https://openflight.design/es/butterflies/monarch/",
+        "ru": "https://openflight.design/ru/butterflies/monarch/"
+      },
+      "detail": "https://openflight.design/api/v1/models/monarch.json",
+      "image": "https://openflight.design/assets/atlas/monarch-k3-natural.svg",
+      "printable": {
+        "A4": {
+          "en": "https://openflight.design/library/monarch-k3-A4-en.pdf",
+          "es": "https://openflight.design/library/monarch-k3-A4-es.pdf",
+          "ru": "https://openflight.design/library/monarch-k3-A4-ru.pdf"
+        },
+        "US_LETTER": {
+          "en": "https://openflight.design/library/monarch-k3-US_LETTER-en.pdf",
+          "es": "https://openflight.design/library/monarch-k3-US_LETTER-es.pdf",
+          "ru": "https://openflight.design/library/monarch-k3-US_LETTER-ru.pdf"
+        }
+      },
+      "lab": {
+        "en": "https://openflight.design/costa.html?lang=en&species=monarch",
+        "es": "https://openflight.design/costa.html?lang=es&species=monarch",
+        "ru": "https://openflight.design/costa.html?lang=ru&species=monarch"
+      },
+      "license": "CC-BY-NC-4.0",
+      "credit": {
+        "en": "Monarch (B1) by Open Flight. openflight.design/butterflies/monarch/ · CC BY-NC 4.0",
+        "es": "«Monarca» (B1), de Open Flight. openflight.design/es/butterflies/monarch/ · CC BY-NC 4.0",
+        "ru": "«Монарх» (B1), Open Flight. openflight.design/ru/butterflies/monarch/ · CC BY-NC 4.0"
+      }
+    },
+    {
+      "id": "B2",
+      "slug": "morpho",
+      "family": "butterfly",
+      "chapter": "butterflies",
+      "name": {
+        "en": "Blue morpho",
+        "es": "Morfo azul",
+        "ru": "Голубой морфо"
+      },
+      "summary": {
+        "en": "A paper glider with a blue morpho’s wings",
+        "es": "Planeador de papel con alas de morfo azul",
+        "ru": "Бумажный планёр с крыльями голубой морфо"
+      },
+      "flight": {
+        "en": "Glider · smooth push",
+        "es": "Planeador · empuje suave",
+        "ru": "Планёр · плавный толчок"
+      },
+      "provenance": {
+        "en": "Paper glider",
+        "es": "Planeador de papel",
+        "ru": "Бумажный планёр"
+      },
+      "basedOn": null,
+      "page": {
+        "en": "https://openflight.design/butterflies/morpho/",
+        "es": "https://openflight.design/es/butterflies/morpho/",
+        "ru": "https://openflight.design/ru/butterflies/morpho/"
+      },
+      "detail": "https://openflight.design/api/v1/models/morpho.json",
+      "image": "https://openflight.design/assets/atlas/morpho-k3-natural.svg",
+      "printable": {
+        "A4": {
+          "en": "https://openflight.design/library/morpho-k3-A4-en.pdf",
+          "es": "https://openflight.design/library/morpho-k3-A4-es.pdf",
+          "ru": "https://openflight.design/library/morpho-k3-A4-ru.pdf"
+        },
+        "US_LETTER": {
+          "en": "https://openflight.design/library/morpho-k3-US_LETTER-en.pdf",
+          "es": "https://openflight.design/library/morpho-k3-US_LETTER-es.pdf",
+          "ru": "https://openflight.design/library/morpho-k3-US_LETTER-ru.pdf"
+        }
+      },
+      "lab": {
+        "en": "https://openflight.design/costa.html?lang=en&species=morpho",
+        "es": "https://openflight.design/costa.html?lang=es&species=morpho",
+        "ru": "https://openflight.design/costa.html?lang=ru&species=morpho"
+      },
+      "license": "CC-BY-NC-4.0",
+      "credit": {
+        "en": "Blue morpho (B2) by Open Flight. openflight.design/butterflies/morpho/ · CC BY-NC 4.0",
+        "es": "«Morfo azul» (B2), de Open Flight. openflight.design/es/butterflies/morpho/ · CC BY-NC 4.0",
+        "ru": "«Голубой морфо» (B2), Open Flight. openflight.design/ru/butterflies/morpho/ · CC BY-NC 4.0"
+      }
+    },
+    {
+      "id": "B3",
+      "slug": "swallowtail",
+      "family": "butterfly",
+      "chapter": "butterflies",
+      "name": {
+        "en": "Old World swallowtail",
+        "es": "Macaón",
+        "ru": "Махаон"
+      },
+      "summary": {
+        "en": "A paper glider with a swallowtail’s wings",
+        "es": "Planeador de papel con alas de macaón",
+        "ru": "Бумажный планёр с крыльями махаона"
+      },
+      "flight": {
+        "en": "Glider · smooth push",
+        "es": "Planeador · empuje suave",
+        "ru": "Планёр · плавный толчок"
+      },
+      "provenance": {
+        "en": "Paper glider",
+        "es": "Planeador de papel",
+        "ru": "Бумажный планёр"
+      },
+      "basedOn": null,
+      "page": {
+        "en": "https://openflight.design/butterflies/swallowtail/",
+        "es": "https://openflight.design/es/butterflies/swallowtail/",
+        "ru": "https://openflight.design/ru/butterflies/swallowtail/"
+      },
+      "detail": "https://openflight.design/api/v1/models/swallowtail.json",
+      "image": "https://openflight.design/assets/atlas/swallowtail-k3-natural.svg",
+      "printable": {
+        "A4": {
+          "en": "https://openflight.design/library/swallowtail-k3-A4-en.pdf",
+          "es": "https://openflight.design/library/swallowtail-k3-A4-es.pdf",
+          "ru": "https://openflight.design/library/swallowtail-k3-A4-ru.pdf"
+        },
+        "US_LETTER": {
+          "en": "https://openflight.design/library/swallowtail-k3-US_LETTER-en.pdf",
+          "es": "https://openflight.design/library/swallowtail-k3-US_LETTER-es.pdf",
+          "ru": "https://openflight.design/library/swallowtail-k3-US_LETTER-ru.pdf"
+        }
+      },
+      "lab": {
+        "en": "https://openflight.design/costa.html?lang=en&species=swallowtail",
+        "es": "https://openflight.design/costa.html?lang=es&species=swallowtail",
+        "ru": "https://openflight.design/costa.html?lang=ru&species=swallowtail"
+      },
+      "license": "CC-BY-NC-4.0",
+      "credit": {
+        "en": "Old World swallowtail (B3) by Open Flight. openflight.design/butterflies/swallowtail/ · CC BY-NC 4.0",
+        "es": "«Macaón» (B3), de Open Flight. openflight.design/es/butterflies/swallowtail/ · CC BY-NC 4.0",
+        "ru": "«Махаон» (B3), Open Flight. openflight.design/ru/butterflies/swallowtail/ · CC BY-NC 4.0"
+      }
+    },
+    {
+      "id": "F1",
+      "slug": "ring",
+      "family": "object",
+      "chapter": "flying-objects",
+      "name": {
+        "en": "Ring glider",
+        "es": "Planeador de anillo",
+        "ru": "Кольцеплан"
+      },
+      "summary": {
+        "en": "A ring wing rolled from one sheet",
+        "es": "Un ala en anillo hecha con una sola hoja",
+        "ru": "Кольцевое крыло из одного листа"
+      },
+      "flight": {
+        "en": "Ring wing · overarm release",
+        "es": "Ala en anillo · lanzamiento por encima del hombro",
+        "ru": "Кольцевое крыло · запуск из-за плеча"
+      },
+      "provenance": {
+        "en": "Classic design",
+        "es": "Diseño clásico",
+        "ru": "Классическая модель"
+      },
+      "basedOn": {
+        "en": "after the ring glider activity by NASA/JPL Education",
+        "es": "basado en la actividad del planeador de anillo de NASA/JPL Education",
+        "ru": "по мотивам занятия NASA/JPL Education о кольцевом планёре"
+      },
+      "page": {
+        "en": "https://openflight.design/flying-objects/ring/",
+        "es": "https://openflight.design/es/flying-objects/ring/",
+        "ru": "https://openflight.design/ru/flying-objects/ring/"
+      },
+      "detail": "https://openflight.design/api/v1/models/ring.json",
+      "image": "https://openflight.design/assets/viewer/ring-field.webp",
+      "printable": {
+        "A4": {
+          "en": "https://openflight.design/assets/objects/flight-lab-A4-en.pdf#page=1",
+          "es": "https://openflight.design/assets/objects/flight-lab-A4-es.pdf#page=1",
+          "ru": "https://openflight.design/assets/objects/flight-lab-A4-ru.pdf#page=1"
+        },
+        "US_LETTER": {
+          "en": "https://openflight.design/assets/objects/flight-lab-US_LETTER-en.pdf#page=1",
+          "es": "https://openflight.design/assets/objects/flight-lab-US_LETTER-es.pdf#page=1",
+          "ru": "https://openflight.design/assets/objects/flight-lab-US_LETTER-ru.pdf#page=1"
+        }
+      },
+      "lab": null,
+      "license": "CC-BY-NC-4.0",
+      "credit": {
+        "en": "Ring glider (F1) by Open Flight, after the ring glider activity by NASA/JPL Education. openflight.design/flying-objects/ring/ · CC BY-NC 4.0",
+        "es": "«Planeador de anillo» (F1), de Open Flight, basado en la actividad del planeador de anillo de NASA/JPL Education. openflight.design/es/flying-objects/ring/ · CC BY-NC 4.0",
+        "ru": "«Кольцеплан» (F1), Open Flight, по мотивам занятия NASA/JPL Education о кольцевом планёре. openflight.design/ru/flying-objects/ring/ · CC BY-NC 4.0"
+      }
+    },
+    {
+      "id": "F2",
+      "slug": "samara",
+      "family": "object",
+      "chapter": "flying-objects",
+      "name": {
+        "en": "Maple spinner",
+        "es": "Semilla giratoria",
+        "ru": "Кленовая крылатка"
+      },
+      "summary": {
+        "en": "A paper maple seed that spins as it falls",
+        "es": "Una semilla de arce de papel que gira al caer",
+        "ru": "Бумажная крылатка клёна, которая вращается при падении"
+      },
+      "flight": {
+        "en": "Spinner · drop from high",
+        "es": "Semilla giratoria · suéltala desde lo alto",
+        "ru": "Крылатка · отпустить с высоты"
+      },
+      "provenance": {
+        "en": "Classic design",
+        "es": "Diseño clásico",
+        "ru": "Классическая модель"
+      },
+      "basedOn": {
+        "en": "after the maple seed activity by Gregory Vogt, NASA Glenn",
+        "es": "basado en la actividad de la semilla de arce de Gregory Vogt, NASA Glenn",
+        "ru": "по мотивам занятия Грегори Вогта (NASA Glenn) о крылатке клёна"
+      },
+      "page": {
+        "en": "https://openflight.design/flying-objects/samara/",
+        "es": "https://openflight.design/es/flying-objects/samara/",
+        "ru": "https://openflight.design/ru/flying-objects/samara/"
+      },
+      "detail": "https://openflight.design/api/v1/models/samara.json",
+      "image": "https://openflight.design/assets/viewer/samara-field.webp",
+      "printable": {
+        "A4": {
+          "en": "https://openflight.design/assets/objects/flight-lab-A4-en.pdf#page=2",
+          "es": "https://openflight.design/assets/objects/flight-lab-A4-es.pdf#page=2",
+          "ru": "https://openflight.design/assets/objects/flight-lab-A4-ru.pdf#page=2"
+        },
+        "US_LETTER": {
+          "en": "https://openflight.design/assets/objects/flight-lab-US_LETTER-en.pdf#page=2",
+          "es": "https://openflight.design/assets/objects/flight-lab-US_LETTER-es.pdf#page=2",
+          "ru": "https://openflight.design/assets/objects/flight-lab-US_LETTER-ru.pdf#page=2"
+        }
+      },
+      "lab": null,
+      "license": "CC-BY-NC-4.0",
+      "credit": {
+        "en": "Maple spinner (F2) by Open Flight, after the maple seed activity by Gregory Vogt, NASA Glenn. openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
+        "es": "«Semilla giratoria» (F2), de Open Flight, basado en la actividad de la semilla de arce de Gregory Vogt, NASA Glenn. openflight.design/es/flying-objects/samara/ · CC BY-NC 4.0",
+        "ru": "«Кленовая крылатка» (F2), Open Flight, по мотивам занятия Грегори Вогта (NASA Glenn) о крылатке клёна. openflight.design/ru/flying-objects/samara/ · CC BY-NC 4.0"
+      }
+    },
+    {
+      "id": "F3",
+      "slug": "tandem",
+      "family": "object",
+      "chapter": "flying-objects",
+      "name": {
+        "en": "Williams tandem glider",
+        "es": "Planeador tándem de Williams",
+        "ru": "Планёр-тандем Уильямса"
+      },
+      "summary": {
+        "en": "A two-winged glider from a 1918 book",
+        "es": "Un planeador de dos alas de un libro de 1918",
+        "ru": "Двукрылый планёр из книги 1918 года"
+      },
+      "flight": {
+        "en": "Tandem glider · gentle push",
+        "es": "Planeador tándem · empuje suave",
+        "ru": "Тандемный планёр · мягкий толчок"
+      },
+      "provenance": {
+        "en": "From a 1918 book",
+        "es": "De un libro de 1918",
+        "ru": "Из книги 1918 года"
+      },
+      "basedOn": {
+        "en": "after Model B in Archibald Williams’s Things To Make (1918)",
+        "es": "basado en el modelo B de «Things To Make», de Archibald Williams (1918)",
+        "ru": "по мотивам модели B из книги Арчибальда Уильямса «Things To Make» (1918)"
+      },
+      "page": {
+        "en": "https://openflight.design/flying-objects/tandem/",
+        "es": "https://openflight.design/es/flying-objects/tandem/",
+        "ru": "https://openflight.design/ru/flying-objects/tandem/"
+      },
+      "detail": "https://openflight.design/api/v1/models/tandem.json",
+      "image": "https://openflight.design/assets/viewer/tandem-field.webp",
+      "printable": {
+        "A4": {
+          "en": "https://openflight.design/assets/objects/flight-lab-A4-en.pdf#page=3",
+          "es": "https://openflight.design/assets/objects/flight-lab-A4-es.pdf#page=3",
+          "ru": "https://openflight.design/assets/objects/flight-lab-A4-ru.pdf#page=3"
+        },
+        "US_LETTER": {
+          "en": "https://openflight.design/assets/objects/flight-lab-US_LETTER-en.pdf#page=3",
+          "es": "https://openflight.design/assets/objects/flight-lab-US_LETTER-es.pdf#page=3",
+          "ru": "https://openflight.design/assets/objects/flight-lab-US_LETTER-ru.pdf#page=3"
+        }
+      },
+      "lab": null,
+      "license": "CC-BY-NC-4.0",
+      "credit": {
+        "en": "Williams tandem glider (F3) by Open Flight, after Model B in Archibald Williams’s Things To Make (1918). openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
+        "es": "«Planeador tándem de Williams» (F3), de Open Flight, basado en el modelo B de «Things To Make», de Archibald Williams (1918). openflight.design/es/flying-objects/tandem/ · CC BY-NC 4.0",
+        "ru": "«Планёр-тандем Уильямса» (F3), Open Flight, по мотивам модели B из книги Арчибальда Уильямса «Things To Make» (1918). openflight.design/ru/flying-objects/tandem/ · CC BY-NC 4.0"
+      }
+    }
+  ]
+}

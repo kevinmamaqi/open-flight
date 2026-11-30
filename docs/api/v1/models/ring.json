@@ -1,0 +1,516 @@
+{
+  "id": "F1",
+  "slug": "ring",
+  "family": "object",
+  "chapter": "flying-objects",
+  "name": {
+    "en": "Ring glider",
+    "es": "Planeador de anillo",
+    "ru": "Кольцеплан"
+  },
+  "summary": {
+    "en": "A ring wing rolled from one sheet",
+    "es": "Un ala en anillo hecha con una sola hoja",
+    "ru": "Кольцевое крыло из одного листа"
+  },
+  "flight": {
+    "en": "Ring wing · overarm release",
+    "es": "Ala en anillo · lanzamiento por encima del hombro",
+    "ru": "Кольцевое крыло · запуск из-за плеча"
+  },
+  "provenance": {
+    "en": "Classic design",
+    "es": "Diseño clásico",
+    "ru": "Классическая модель"
+  },
+  "basedOn": {
+    "en": "after the ring glider activity by NASA/JPL Education",
+    "es": "basado en la actividad del planeador de anillo de NASA/JPL Education",
+    "ru": "по мотивам занятия NASA/JPL Education о кольцевом планёре"
+  },
+  "page": {
+    "en": "https://openflight.design/flying-objects/ring/",
+    "es": "https://openflight.design/es/flying-objects/ring/",
+    "ru": "https://openflight.design/ru/flying-objects/ring/"
+  },
+  "detail": "https://openflight.design/api/v1/models/ring.json",
+  "image": "https://openflight.design/assets/viewer/ring-field.webp",
+  "printable": {
+    "A4": {
+      "en": "https://openflight.design/assets/objects/flight-lab-A4-en.pdf#page=1",
+      "es": "https://openflight.design/assets/objects/flight-lab-A4-es.pdf#page=1",
+      "ru": "https://openflight.design/assets/objects/flight-lab-A4-ru.pdf#page=1"
+    },
+    "US_LETTER": {
+      "en": "https://openflight.design/assets/objects/flight-lab-US_LETTER-en.pdf#page=1",
+      "es": "https://openflight.design/assets/objects/flight-lab-US_LETTER-es.pdf#page=1",
+      "ru": "https://openflight.design/assets/objects/flight-lab-US_LETTER-ru.pdf#page=1"
+    }
+  },
+  "lab": null,
+  "license": "CC-BY-NC-4.0",
+  "credit": {
+    "en": "Ring glider (F1) by Open Flight, after the ring glider activity by NASA/JPL Education. openflight.design/flying-objects/ring/ · CC BY-NC 4.0",
+    "es": "«Planeador de anillo» (F1), de Open Flight, basado en la actividad del planeador de anillo de NASA/JPL Education. openflight.design/es/flying-objects/ring/ · CC BY-NC 4.0",
+    "ru": "«Кольцеплан» (F1), Open Flight, по мотивам занятия NASA/JPL Education о кольцевом планёре. openflight.design/ru/flying-objects/ring/ · CC BY-NC 4.0"
+  },
+  "materials": {
+    "en": "No printing needed: one plain A4 or US Letter sheet (write down which) and a ruler. A small piece of tape is optional.",
+    "es": "No hace falta imprimir: una hoja normal A4 o Carta (apunta cuál) y una regla. Un trocito de cinta adhesiva es opcional.",
+    "ru": "Печатать не нужно: чистый лист A4 или US Letter (запишите, какой) и линейка. Кусочек скотча по желанию."
+  },
+  "steps": {
+    "en": [
+      {
+        "step": 1,
+        "action": "Lay the sheet sideways. Fold along the diagonal between opposite corners. The other two corners form two separate peaks."
+      },
+      {
+        "step": 2,
+        "action": "Fold the long folded edge over by about 13 mm, then once more by the same width. NASA/JPL folds it once; the second fold adds weight at the front."
+      },
+      {
+        "step": 3,
+        "action": "Bend that thick edge into a ring with the folded strip on the inside. Tuck one end into the fold of the other, or add a small piece of tape."
+      },
+      {
+        "step": 4,
+        "action": "Hold the ring at the bottom of the V between the peaks, two fingers inside and your thumb outside, rim forward. Reach your arm back, swing it up and let go gently beside your ear."
+      }
+    ],
+    "es": [
+      {
+        "step": 1,
+        "action": "Coloca la hoja en horizontal. Dóblala por la diagonal que une dos esquinas opuestas. Las otras dos esquinas forman dos picos separados."
+      },
+      {
+        "step": 2,
+        "action": "Dobla el borde largo doblado unos 13 mm y vuelve a doblarlo con el mismo ancho. NASA/JPL lo dobla una vez; el segundo pliegue añade peso delante."
+      },
+      {
+        "step": 3,
+        "action": "Curva el borde grueso en un anillo, con la franja doblada por dentro. Mete un extremo en el pliegue del otro o pon un trocito de cinta."
+      },
+      {
+        "step": 4,
+        "action": "Sujeta el anillo por el fondo de la V entre los picos, dos dedos dentro y el pulgar fuera, con el borde delante. Lleva el brazo atrás, súbelo y suéltalo con suavidad junto a la oreja."
+      }
+    ],
+    "ru": [
+      {
+        "step": 1,
+        "action": "Положи лист горизонтально. Сложи его по диагонали между двумя противоположными углами. Два других угла станут отдельными вершинами."
+      },
+      {
+        "step": 2,
+        "action": "Загните длинный сгиб примерно на 13 мм, затем ещё раз на ту же ширину. У NASA/JPL сгиб один; второй утяжеляет перёд."
+      },
+      {
+        "step": 3,
+        "action": "Сверните плотный край в кольцо, загнутой полоской внутрь. Вставьте один конец в сгиб другого или подклейте кусочком скотча."
+      },
+      {
+        "step": 4,
+        "action": "Возьмите кольцо за дно V между вершинами: два пальца внутри, большой снаружи, обод впереди. Отведите руку назад, поднимите её и мягко отпустите кольцо у уха."
+      }
+    ]
+  },
+  "launch": {
+    "en": "Find the V between the two peaks. Hold the ring at the bottom of the V, two fingers inside and your thumb outside, with the rolled rim forward. Reach your arm back, swing it up and let go gently when your hand is beside your ear.",
+    "es": "Busca la V entre los dos picos. Sujeta el anillo por el fondo de la V, con dos dedos dentro y el pulgar fuera, y el borde enrollado hacia delante. Lleva el brazo atrás, súbelo y suéltalo con suavidad cuando la mano pase junto a la oreja.",
+    "ru": "Найдите V между двумя выступами. Возьмите кольцо за дно V: два пальца внутри, большой снаружи, свёрнутый обод смотрит вперёд. Отведите руку назад, поднимите её и мягко отпустите кольцо, когда кисть окажется у уха."
+  },
+  "trim": {
+    "en": {
+      "rows": [
+        {
+          "see": "Dives",
+          "fix": "The front is too heavy. Unroll one rim fold."
+        },
+        {
+          "see": "Climbs, slows and falls back",
+          "fix": "Launch more gently. Add a rim fold."
+        },
+        {
+          "see": "Wobbles or turns",
+          "fix": "Make the ring round. Smooth the tuck so nothing sticks out."
+        },
+        {
+          "see": "The ring opens",
+          "fix": "Tuck deeper, or add one small piece of tape."
+        }
+      ],
+      "note": "What to try. These fixes follow how paper gliders behave. They have not yet been tested on this design."
+    },
+    "es": {
+      "rows": [
+        {
+          "see": "Se clava hacia abajo",
+          "fix": "El frente pesa demasiado. Desenrolla un pliegue del borde."
+        },
+        {
+          "see": "Sube, se frena y cae hacia atrás",
+          "fix": "Lánzalo con más suavidad. Añade un pliegue al borde."
+        },
+        {
+          "see": "Se tambalea o gira",
+          "fix": "Haz que el anillo quede redondo. Alisa el encaje para que nada sobresalga."
+        },
+        {
+          "see": "El anillo se abre",
+          "fix": "Mete más el extremo o pon un trocito de cinta adhesiva."
+        }
+      ],
+      "note": "Qué probar. Estos ajustes siguen cómo se comportan los planeadores de papel. Aún no se han probado en este modelo."
+    },
+    "ru": {
+      "rows": [
+        {
+          "see": "Пикирует",
+          "fix": "Перёд слишком тяжёлый. Разверните один сгиб обода."
+        },
+        {
+          "see": "Набирает высоту, тормозит и падает назад",
+          "fix": "Запускайте мягче. Добавьте один сгиб обода."
+        },
+        {
+          "see": "Виляет или поворачивает",
+          "fix": "Сделайте кольцо круглым. Разгладьте место стыка, чтобы ничего не торчало."
+        },
+        {
+          "see": "Кольцо раскрывается",
+          "fix": "Вставьте конец глубже или подклейте маленький кусочек скотча."
+        }
+      ],
+      "note": "Что попробовать. Эти советы основаны на поведении бумажных планёров. На этой модели их ещё не проверяли."
+    }
+  },
+  "howItFlies": {
+    "en": {
+      "lead": "The ring glider is a wing bent into a loop. The rolled rim makes the front heavier, and the paper behind it steers like the feathers of a shuttlecock.",
+      "body": [
+        "The rolled rim at the front is the thickest part, so the ring balances near the front. The paper trailing behind works like the feathers of a badminton shuttlecock: if the nose tips up, down or sideways, the air pushes on the tail and lines it up again.",
+        "As it flies a little nose-up, the top and bottom of the ring push air down, and the air pushes the ring up. The sides act like fins and keep it straight."
+      ],
+      "grownUps": [
+        "Folded on its diagonal, a US Letter sheet makes a rim about 353 mm long with the two peaks 132 and 221 mm along it. Rolled into a ring about 95–100 mm across, the peaks sit about 106° apart and trail up to 145 mm behind the rim. Two 13 mm rim folds hold about 28% of the paper; our estimate puts the balance point about 46 mm behind the front edge. These are geometry estimates, not measurements.",
+        "The paper ring is stable in pitch and yaw because the air force on its long tail acts behind its balance point, like an arrow’s fletching. A perfectly round ring has no preferred roll angle; the two peaks break that symmetry. For the same span and lift, a closed wing can have less induced drag than a single flat wing (Prandtl, 1924), but it adds surface and friction drag, which matters a lot at paper-glider speeds."
+      ]
+    },
+    "es": {
+      "lead": "El planeador de anillo es un ala doblada en forma de aro. El borde enrollado hace más pesado el frente, y el papel de detrás lo guía como las plumas de un volante de bádminton.",
+      "body": [
+        "El borde enrollado del frente es la parte más gruesa, así que el anillo se equilibra cerca del frente. El papel de detrás funciona como las plumas de un volante de bádminton: si el morro se inclina hacia arriba, hacia abajo o de lado, el aire empuja la cola y lo vuelve a alinear.",
+        "Como vuela con el morro un poco hacia arriba, la parte de arriba y la de abajo del anillo empujan el aire hacia abajo, y el aire empuja el anillo hacia arriba. Los lados hacen de aletas y lo mantienen recto."
+      ],
+      "grownUps": [
+        "Doblada por la diagonal, una hoja Carta da un borde de unos 353 mm con los dos picos a 132 y 221 mm. Enrollada en un anillo de unos 95–100 mm, los picos quedan a unos 106° y se extienden hasta 145 mm detrás del borde. Dos pliegues de 13 mm reúnen cerca del 28 % del papel; estimamos el equilibrio a unos 46 mm del borde delantero. Son estimaciones geométricas, no medidas.",
+        "El anillo de papel es estable en cabeceo y guiñada porque la fuerza del aire sobre su cola larga actúa detrás del punto de equilibrio, como las plumas de una flecha. Un anillo perfectamente redondo no tiene un ángulo de alabeo preferido; los dos picos rompen esa simetría. Con la misma envergadura y sustentación, un ala cerrada puede tener menos resistencia inducida que un ala plana (Prandtl, 1924), pero añade superficie y rozamiento, algo que pesa mucho a la velocidad de un planeador de papel."
+      ]
+    },
+    "ru": {
+      "lead": "Кольцеплан — это крыло, свёрнутое в кольцо. Свёрнутый обод утяжеляет перёд, а бумага позади направляет полёт, как перья волана.",
+      "body": [
+        "Свёрнутый обод впереди — самая толстая часть, поэтому кольцо балансирует ближе к переду. Бумага позади работает как перья волана для бадминтона: если нос отклонится вверх, вниз или вбок, воздух надавит на хвост и вернёт кольцо на курс.",
+        "Кольцо летит, чуть задрав нос, поэтому его верх и низ отбрасывают воздух вниз, а воздух толкает кольцо вверх. Боковые стороны работают как кили и держат его прямо."
+      ],
+      "grownUps": [
+        "Сложенный по диагонали лист US Letter даёт обод длиной около 353 мм, на котором два выступа находятся в 132 и 221 мм. В кольце диаметром около 95–100 мм выступы расположены примерно в 106° друг от друга и уходят назад до 145 мм за обод. В двух сгибах обода по 13 мм около 28 % бумаги; по нашей оценке, точка равновесия примерно в 46 мм от передней кромки. Это геометрические оценки, а не измерения.",
+        "Бумажное кольцо устойчиво по тангажу и рысканию, потому что сила воздуха на длинном хвосте приложена позади точки равновесия, как у оперения стрелы. У идеально круглого кольца нет предпочтительного угла крена; два выступа нарушают эту симметрию. При том же размахе и подъёмной силе замкнутое крыло может иметь меньшее индуктивное сопротивление, чем одно плоское (Прандтль, 1924), но у него больше поверхность и трение, а на скоростях бумажного планёра это важно."
+      ]
+    }
+  },
+  "tryThis": {
+    "en": {
+      "question": "Does a smaller ring fly farther?",
+      "prediction": "Which flies farther: a ring about 100 mm across or one about 70 mm across? The small ring has the same paper in a shorter loop, so it is heavier for its size and flies faster.",
+      "steps": [
+        "Make two rings from the same paper. Tuck one deeper so its opening is about 70 mm.",
+        "Measure both openings and write them down.",
+        "Launch each five times from the same line, with the same swing.",
+        "Mark every first touchdown."
+      ],
+      "lookFor": "Which set of marks lands farther, and which one flies straighter."
+    },
+    "es": {
+      "question": "¿Un anillo más pequeño llega más lejos?",
+      "prediction": "¿Cuál llega más lejos: un anillo de unos 100 mm de diámetro o uno de unos 70 mm? El pequeño tiene el mismo papel en un aro más corto, así que pesa más para su tamaño y vuela más rápido.",
+      "steps": [
+        "Haz dos anillos con el mismo papel. Encaja más uno de ellos para que la abertura mida unos 70 mm.",
+        "Mide las dos aberturas y apúntalas.",
+        "Lanza cada uno cinco veces desde la misma línea, con el mismo movimiento.",
+        "Marca cada primer contacto con el suelo."
+      ],
+      "lookFor": "Qué grupo de marcas llega más lejos y cuál vuela más recto."
+    },
+    "ru": {
+      "question": "Маленькое кольцо летит дальше?",
+      "prediction": "Что улетит дальше: кольцо диаметром около 100 мм или около 70 мм? В маленьком столько же бумаги на более короткой окружности, поэтому оно тяжелее для своего размера и летит быстрее.",
+      "steps": [
+        "Сделайте два кольца из одинаковой бумаги. Одно вставьте глубже, чтобы отверстие было около 70 мм.",
+        "Измерьте оба отверстия и запишите.",
+        "Запустите каждое пять раз с одной линии одинаковым движением.",
+        "Отмечайте каждое первое касание пола."
+      ],
+      "lookFor": "Какая группа отметок дальше и какое кольцо летит прямее."
+    }
+  },
+  "why": {
+    "en": {
+      "title": "A classroom classic",
+      "body": [
+        "The ring glider is a classroom classic. NASA’s Jet Propulsion Laboratory uses it to ask whether a ring with a smaller or larger opening flies farther. A 1990 teachers’ guide, Of Wings and Things, already had a ring-wing activity.",
+        "Spinning ring toys such as the X-Zylo are steadied by spin. Your ring has no spin, so its tail does that job."
+      ],
+      "borrows": "Our ring follows the JPL fold and launch, with a second rim fold to try."
+    },
+    "es": {
+      "title": "Un clásico de las aulas",
+      "body": [
+        "El planeador de anillo es un clásico de las aulas. El Jet Propulsion Laboratory de la NASA lo usa para preguntar si un anillo con la abertura más pequeña o más grande llega más lejos. Una guía para docentes de 1990, Of Wings and Things, ya tenía una actividad con un ala en anillo.",
+        "Los anillos giratorios de juguete, como el X-Zylo, se estabilizan girando. Tu anillo no gira, así que su cola hace ese trabajo."
+      ],
+      "borrows": "Nuestro anillo sigue el pliegue y el lanzamiento de JPL, con un segundo pliegue del borde para probar."
+    },
+    "ru": {
+      "title": "Классика школьных уроков",
+      "body": [
+        "Кольцеплан — классика школьных уроков. Лаборатория реактивного движения NASA (JPL) предлагает с ним выяснить, дальше ли летит кольцо с меньшим или с большим отверстием. Задание с кольцевым крылом было уже в пособии для учителей 1990 года Of Wings and Things.",
+        "Вращающиеся игрушечные кольца вроде X-Zylo держатся устойчиво благодаря вращению. Ваше кольцо не вращается, эту работу делает его хвост."
+      ],
+      "borrows": "Наше кольцо складывается и запускается как у JPL, а второй сгиб обода можно попробовать отдельно."
+    }
+  },
+  "facts": {
+    "en": [
+      {
+        "label": "Paper",
+        "value": "One plain A4 or US Letter sheet. No printing needed.",
+        "evidence": null
+      },
+      {
+        "label": "Rim",
+        "value": "Two 13 mm folds (NASA/JPL uses one)",
+        "evidence": null
+      },
+      {
+        "label": "Ring across",
+        "value": "about 95–100 mm on Letter",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Balance point",
+        "value": "about 46 mm behind the front edge",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Recorded flights",
+        "value": "None yet for our version",
+        "evidence": "not-yet-measured"
+      }
+    ],
+    "es": [
+      {
+        "label": "Papel",
+        "value": "Una hoja normal A4 o Carta. No hace falta imprimir.",
+        "evidence": null
+      },
+      {
+        "label": "Borde",
+        "value": "Dos pliegues de 13 mm (NASA/JPL usa uno)",
+        "evidence": null
+      },
+      {
+        "label": "Diámetro",
+        "value": "unos 95–100 mm con Carta",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Punto de equilibrio",
+        "value": "a unos 46 mm del borde delantero",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Vuelos registrados",
+        "value": "Ninguno aún de nuestra versión",
+        "evidence": "not-yet-measured"
+      }
+    ],
+    "ru": [
+      {
+        "label": "Бумага",
+        "value": "Один чистый лист A4 или US Letter. Печатать не нужно.",
+        "evidence": null
+      },
+      {
+        "label": "Обод",
+        "value": "Два сгиба по 13 мм (у NASA/JPL один)",
+        "evidence": null
+      },
+      {
+        "label": "Диаметр",
+        "value": "около 95–100 мм на Letter",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Точка равновесия",
+        "value": "около 46 мм от передней кромки",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Записанные полёты",
+        "value": "Нашей версии — пока нет",
+        "evidence": "not-yet-measured"
+      }
+    ]
+  },
+  "references": [
+    {
+      "label": "NASA/JPL Education, Make a paper glider (ring wing)",
+      "url": "https://www.jpl.nasa.gov/edu/resources/project/make-a-paper-glider/",
+      "note": {
+        "en": "Build, grip and launch, and the diameter experiment. Paraphrased with credit; no images copied.",
+        "es": "Construcción, agarre, lanzamiento y el experimento del diámetro. Parafraseado con crédito; sin copiar imágenes.",
+        "ru": "Сборка, хват, запуск и опыт с диаметром. Пересказ со ссылкой, без копирования рисунков."
+      }
+    },
+    {
+      "label": "NASA/JPL Education, The Ring Wing Glider (lesson)",
+      "url": "https://www.jpl.nasa.gov/edu/resources/lesson-plan/the-ring-wing-glider/",
+      "note": {
+        "en": "Classroom lesson. Linked; its printable template stays link-only.",
+        "es": "Lección para el aula. Enlazada; su plantilla imprimible solo se enlaza.",
+        "ru": "Урок для класса. Только ссылка, включая шаблон для печати."
+      }
+    },
+    {
+      "label": "Of Wings and Things (1990), a teachers’ guide (ERIC ED360170)",
+      "url": "https://files.eric.ed.gov/fulltext/ED360170.pdf",
+      "note": {
+        "en": "An early ring-wing activity for teachers. Linked.",
+        "es": "Una actividad temprana de ala en anillo para docentes. Enlazado.",
+        "ru": "Раннее задание с кольцевым крылом для учителей. Ссылка."
+      }
+    },
+    {
+      "label": "Prandtl, L. (1924). Induced drag of multiplanes. NACA TN 182",
+      "url": "https://ntrs.nasa.gov/citations/19930080964",
+      "note": {
+        "en": "Closed and box wings and induced drag. Public NASA record.",
+        "es": "Alas cerradas y en caja, y la resistencia inducida. Registro público de la NASA.",
+        "ru": "Замкнутые и коробчатые крылья и индуктивное сопротивление. Открытый архив NASA."
+      }
+    },
+    {
+      "label": "Wagner (2021). Theoretical and experimental investigation into the flight of an X-Zylo. arXiv:2102.02647",
+      "url": "https://arxiv.org/abs/2102.02647",
+      "note": {
+        "en": "A spinning ring wing, modelled and tested. CC BY 4.0.",
+        "es": "Un ala en anillo que gira, modelada y probada. CC BY 4.0.",
+        "ru": "Вращающееся кольцевое крыло: модель и опыты. CC BY 4.0."
+      }
+    }
+  ],
+  "pageParameters": {
+    "urlTemplate": {
+      "en": "https://openflight.design/flying-objects/ring/{?colors,paper}",
+      "es": "https://openflight.design/es/flying-objects/ring/{?colors,paper}",
+      "ru": "https://openflight.design/ru/flying-objects/ring/{?colors,paper}"
+    },
+    "parameters": [
+      {
+        "name": "colors",
+        "type": "string",
+        "enum": [
+          "field",
+          "sunset",
+          "indigo"
+        ],
+        "default": "field",
+        "description": "Colour scheme for the picture and the printed sheet. Default colours print the published PDF; others are drawn in the browser.",
+        "labels": {
+          "en": {
+            "field": "Original colors",
+            "sunset": "Sunset",
+            "indigo": "Indigo"
+          },
+          "es": {
+            "field": "Colores originales",
+            "sunset": "Atardecer",
+            "indigo": "Índigo"
+          },
+          "ru": {
+            "field": "Исходные цвета",
+            "sunset": "Закат",
+            "indigo": "Индиго"
+          }
+        }
+      },
+      {
+        "name": "paper",
+        "type": "string",
+        "enum": [
+          "A4",
+          "US_LETTER"
+        ],
+        "default": "A4",
+        "description": "Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm."
+      }
+    ],
+    "tools": [
+      "openflight_page_get_design",
+      "openflight_page_set_options",
+      "openflight_page_print"
+    ]
+  },
+  "labDetails": null,
+  "printAndPlay": {
+    "page": {
+      "en": "https://openflight.design/print/#m=&activities=ring&paper=a4",
+      "es": "https://openflight.design/es/print/#m=&activities=ring&paper=a4",
+      "ru": "https://openflight.design/ru/print/#m=&activities=ring&paper=a4"
+    },
+    "single": {
+      "A4": {
+        "en": "https://openflight.design/print/singles/F1-a4-en.pdf",
+        "es": "https://openflight.design/print/singles/F1-a4-es.pdf",
+        "ru": "https://openflight.design/print/singles/F1-a4-ru.pdf"
+      },
+      "US_LETTER": {
+        "en": "https://openflight.design/print/singles/F1-letter-en.pdf",
+        "es": "https://openflight.design/print/singles/F1-letter-es.pdf",
+        "ru": "https://openflight.design/print/singles/F1-letter-ru.pdf"
+      }
+    }
+  },
+  "licenseTerms": {
+    "spdx": "CC-BY-NC-4.0",
+    "short": "CC BY-NC 4.0",
+    "name": "Creative Commons Attribution-NonCommercial 4.0 International",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "legalcode": "https://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "holder": "Open Flight",
+    "holderUrl": "https://openflight.design/",
+    "since": "2026-11-30",
+    "scope": {
+      "en": "The printable sheets and guides for models A1–A8, B1–B3 and F1–F3, their fold, cut and build drawings and steps, the model drawings and colour schemes, and the settings files the labs export.",
+      "es": "Las hojas y guías imprimibles de los modelos A1–A8, B1–B3 y F1–F3, sus dibujos y pasos de plegado, corte y montaje, los dibujos de los modelos y sus combinaciones de colores, y los archivos de ajustes que exportan los laboratorios.",
+      "ru": "Листы и инструкции для печати моделей A1–A8, B1–B3 и F1–F3, их схемы и шаги сгибания, вырезания и сборки, рисунки моделей и их раскраски, а также файлы настроек, которые сохраняют лаборатории."
+    },
+    "summary": {
+      "en": "Print it, share it, adapt it or translate it for any non-commercial purpose, as long as you credit Open Flight. Selling it or using it commercially needs our permission.",
+      "es": "Puedes imprimirlo, compartirlo, adaptarlo o traducirlo con cualquier fin no comercial, siempre que cites a Open Flight. Para venderlo o usarlo con fines comerciales, necesitas nuestro permiso.",
+      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение."
+    }
+  },
+  "creditHtml": {
+    "en": "<a href=\"https://openflight.design/flying-objects/ring/\">Ring glider</a> (F1) by <a href=\"https://openflight.design/\">Open Flight</a>, after the ring glider activity by NASA/JPL Education · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "es": "<a href=\"https://openflight.design/es/flying-objects/ring/\">«Planeador de anillo»</a> (F1), de <a href=\"https://openflight.design/\">Open Flight</a>, basado en la actividad del planeador de anillo de NASA/JPL Education · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "ru": "<a href=\"https://openflight.design/ru/flying-objects/ring/\">«Кольцеплан»</a> (F1), <a href=\"https://openflight.design/\">Open Flight</a>, по мотивам занятия NASA/JPL Education о кольцевом планёре · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
+  },
+  "evidence": {
+    "en": "No Open Flight design has a recorded test flight yet. Performance figures are model estimates. Build it, launch it and record what happens before you describe how it flies.",
+    "es": "Ningún diseño de Open Flight tiene todavía un vuelo de prueba registrado. Las cifras de rendimiento son estimaciones del modelo. Constrúyelo, lánzalo y anota lo que pasa antes de describir cómo vuela.",
+    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает."
+  }
+}

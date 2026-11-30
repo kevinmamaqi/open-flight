@@ -16,7 +16,9 @@ Imprime a tamaño real (100 %) y mide la línea de 50 mm de cada hoja. Las cifra
 
 ## Condiciones
 
-Desde el 27 de noviembre de 2026, los textos, ilustraciones, lecciones, traducciones y hojas imprimibles de Open Flight son © Open Flight. Se pueden leer, imprimir y copiar gratis para uso personal, familiar y en el aula, y se reservan los demás derechos. Las versiones publicadas antes de esa fecha siguen disponibles bajo CC BY-SA 4.0 para quien las recibió. El software es Apache-2.0 y la geometría editable es CERN-OHL-W-2.0. Las fotografías y las fuentes de terceros conservan sus propias condiciones. [Licencias y créditos](NOTICES.md)
+**Usa nuestros diseños.** Desde el 30 de noviembre de 2026, los catorce diseños de modelos (A1–A8, B1–B3, F1–F3) tienen licencia [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es): sus hojas y guías imprimibles, dibujos, pasos de montaje, combinaciones de colores y archivos de ajustes de los laboratorios. Puedes imprimirlos, compartirlos, adaptarlos y traducirlos con cualquier fin no comercial, citando a Open Flight con el texto de atribución de cada página de modelo. El uso comercial necesita permiso. [Cómo citarnos](https://openflight.design/es/use/)
+
+Los capítulos, las lecciones y el resto de los textos del libro son © Open Flight (desde el 27 de noviembre de 2026): se pueden leer, imprimir y copiar gratis para uso personal, familiar y en el aula, y se reservan los demás derechos. Las versiones publicadas antes del 27 de noviembre de 2026 siguen disponibles bajo CC BY-SA 4.0 para quien las recibió. El software es Apache-2.0 y la geometría editable es CERN-OHL-W-2.0. Las fotografías y las fuentes de terceros conservan sus propias condiciones. [Licencias y créditos](NOTICES.md)
 
 Para edición, traducción o uso en escuelas y museos, usa el [formulario de contacto](https://openflight.design/es/contact/).
 

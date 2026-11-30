@@ -1,0 +1,13 @@
+# Let apps and agents on other sites read the design catalog.
+/api/v1/*
+  Access-Control-Allow-Origin: *
+  X-Content-Type-Options: nosniff
+/print/manifest.json
+  Access-Control-Allow-Origin: *
+/llms.txt
+  Access-Control-Allow-Origin: *
+/llms-full.txt
+  Access-Control-Allow-Origin: *
+/.well-known/api-catalog
+  Access-Control-Allow-Origin: *
+  Content-Type: application/linkset+json

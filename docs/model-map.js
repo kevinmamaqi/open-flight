@@ -1,5 +1,5 @@
-import {modelOrigin, originModelIds, pilotStories} from './model-origins.js?v=f7519c58c361';
-import {planeCatalog} from './assets/planes/catalog.js?v=f7519c58c361';
+import {modelOrigin, originModelIds, pilotStories} from './model-origins.js?v=25b9c5139f7c';
+import {planeCatalog} from './assets/planes/catalog.js?v=25b9c5139f7c';
 
 // Offset the labels to keep their touch targets readable. Lines lead to the sites.
 const labelPositions = {

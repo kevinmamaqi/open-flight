@@ -100,4 +100,24 @@ for (const route of routes) {
     for (const resource of got.resources) checkLocalResource(resource, canonical, route !== 'home')
   }
 }
-console.log(`${sitemapEntries.size} localised indexable pages have matching metadata, crawlable navigation and valid release links`)
+// The design catalog for agents and apps (scripts/build_agent_api.mjs): parseable, licensed,
+// credited, and linking only to files in this build.
+const readJson = path => JSON.parse(readFileSync(join(output, path), 'utf8'))
+const { models } = readJson('api/v1/models.json')
+assert.equal(models.length, 14)
+assert.ok(agentGuide.includes(workshopHome + 'api/v1/models.json'), 'llms.txt must point at the design catalog')
+for (const item of models) {
+  const detail = readJson('api/v1/models/' + item.slug + '.json')
+  assert.equal(detail.license, 'CC-BY-NC-4.0', item.slug)
+  for (const lang of siteLocales) {
+    assert.ok(detail.credit[lang].includes('Open Flight') && detail.credit[lang].includes('CC BY-NC 4.0'), item.slug + ' credit ' + lang)
+    for (const url of [detail.page[lang], detail.printable.A4[lang], detail.printable.US_LETTER[lang], detail.printAndPlay.single.A4[lang], detail.image])
+      checkLocalResource(url, workshopHome, false)
+  }
+  const page = readFileSync(join(output, publicPath(item.chapter + '/' + item.slug, 'en') + 'index.html'), 'utf8')
+  assert.ok(page.includes('"@type":"HowTo"') && page.includes('rel="license"') && page.includes('data-credit-text'), item.slug + ' needs its licence and credit')
+}
+for (const path of ['api/v1/index.json', 'api/v1/openapi.json', '.well-known/api-catalog']) readJson(path)
+assert.match(readFileSync(join(output, '_headers'), 'utf8'), /\/api\/v1\/\*\n\s+Access-Control-Allow-Origin: \*/)
+assert.match(readFileSync(join(output, 'llms-full.txt'), 'utf8'), /^## A1 /m)
+console.log(`${sitemapEntries.size} localised indexable pages have matching metadata, crawlable navigation and valid release links; the design catalog lists ${models.length} licensed designs`)

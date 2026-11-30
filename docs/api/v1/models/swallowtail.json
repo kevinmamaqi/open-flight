@@ -1,0 +1,756 @@
+{
+  "id": "B3",
+  "slug": "swallowtail",
+  "family": "butterfly",
+  "chapter": "butterflies",
+  "name": {
+    "en": "Old World swallowtail",
+    "es": "Macaón",
+    "ru": "Махаон"
+  },
+  "summary": {
+    "en": "A paper glider with a swallowtail’s wings",
+    "es": "Planeador de papel con alas de macaón",
+    "ru": "Бумажный планёр с крыльями махаона"
+  },
+  "flight": {
+    "en": "Glider · smooth push",
+    "es": "Planeador · empuje suave",
+    "ru": "Планёр · плавный толчок"
+  },
+  "provenance": {
+    "en": "Paper glider",
+    "es": "Planeador de papel",
+    "ru": "Бумажный планёр"
+  },
+  "basedOn": null,
+  "page": {
+    "en": "https://openflight.design/butterflies/swallowtail/",
+    "es": "https://openflight.design/es/butterflies/swallowtail/",
+    "ru": "https://openflight.design/ru/butterflies/swallowtail/"
+  },
+  "detail": "https://openflight.design/api/v1/models/swallowtail.json",
+  "image": "https://openflight.design/assets/atlas/swallowtail-k3-natural.svg",
+  "printable": {
+    "A4": {
+      "en": "https://openflight.design/library/swallowtail-k3-A4-en.pdf",
+      "es": "https://openflight.design/library/swallowtail-k3-A4-es.pdf",
+      "ru": "https://openflight.design/library/swallowtail-k3-A4-ru.pdf"
+    },
+    "US_LETTER": {
+      "en": "https://openflight.design/library/swallowtail-k3-US_LETTER-en.pdf",
+      "es": "https://openflight.design/library/swallowtail-k3-US_LETTER-es.pdf",
+      "ru": "https://openflight.design/library/swallowtail-k3-US_LETTER-ru.pdf"
+    }
+  },
+  "lab": {
+    "en": "https://openflight.design/costa.html?lang=en&species=swallowtail",
+    "es": "https://openflight.design/costa.html?lang=es&species=swallowtail",
+    "ru": "https://openflight.design/costa.html?lang=ru&species=swallowtail"
+  },
+  "license": "CC-BY-NC-4.0",
+  "credit": {
+    "en": "Old World swallowtail (B3) by Open Flight. openflight.design/butterflies/swallowtail/ · CC BY-NC 4.0",
+    "es": "«Macaón» (B3), de Open Flight. openflight.design/es/butterflies/swallowtail/ · CC BY-NC 4.0",
+    "ru": "«Махаон» (B3), Open Flight. openflight.design/ru/butterflies/swallowtail/ · CC BY-NC 4.0"
+  },
+  "materials": {
+    "en": "120 g/m² paper, scissors, ruler, one 33 mm clip and a spare, and a glue stick",
+    "es": "Papel de 120 g/m², tijeras, regla, un clip de 33 mm y otro de repuesto, y pegamento de barra",
+    "ru": "Бумага 120 г/м², ножницы, линейка, скрепка 33 мм и запасная, клей-карандаш"
+  },
+  "steps": {
+    "en": [
+      {
+        "step": 1,
+        "title": "Cut",
+        "action": "Cut the solid outline. Cut the V between each antenna and the dark nose flap, and the four short slits at the back of the hindwings.",
+        "check": "One piece. The nose flap is free from both antennae."
+      },
+      {
+        "step": 2,
+        "title": "Score",
+        "action": "Lay a ruler on every dashed line and press along it with an empty ballpoint pen.",
+        "check": "Each fold line shows a groove."
+      },
+      {
+        "step": 3,
+        "title": "Fold the front edges",
+        "action": "Fold each tan strip (3) under its forewing on the dash-dot line. A glue stick under the strip makes the wing stiffer.",
+        "check": "The front edge runs straight from the head to the wingtip, doubled."
+      },
+      {
+        "step": 4,
+        "title": "Tuck the nose flap",
+        "action": "Fold the dark nose flap (4) under, behind the head, on its dash-dot line. Press hard.",
+        "check": "The flap lies flat behind the head. Its eyes face down."
+      },
+      {
+        "step": 5,
+        "title": "Fold the body",
+        "action": "Fold in half on the dashed centre line (5), colors inside. The nose flap wraps round the front of the body.",
+        "check": "The eyes now show on both sides of the head."
+      },
+      {
+        "step": 6,
+        "title": "Open the wings",
+        "action": "Fold each wing back out on its dash-dot root line (6). Set a shallow V with the tip-height strip.",
+        "check": "The body is deep at the head and shallow at the tail. Both wingtips are the same height."
+      },
+      {
+        "step": 7,
+        "title": "Clip and balance",
+        "action": "Slide one clip flat onto the outside of the keel at its front, under the wings, over the nose flap. Nothing on the head or wings. Rest the wings on two fingertips under the green dots.",
+        "check": "It stays level. Tail drops: push the clip fully on. Still drops, or flips up in flight: slide a second clip over the first. Nose drops: slide the clip back 2 mm."
+      },
+      {
+        "step": 8,
+        "title": "Launch and trim",
+        "action": "Push it smoothly forward, nose level, about as fast as a jog. Dives: bend both hindwing tabs up 1–2 mm. Climbs and stalls: flatten them.",
+        "check": "Turns left: lift the right tab a little (seen from the tail). Turns right: the left tab."
+      }
+    ],
+    "es": [
+      {
+        "step": 1,
+        "title": "Recorta",
+        "action": "Recorta la línea continua. Corta la V entre cada antena y la solapa oscura de la punta, y las cuatro ranuras cortas de las alas traseras.",
+        "check": "Es una sola pieza. La solapa de la punta queda libre de las dos antenas."
+      },
+      {
+        "step": 2,
+        "title": "Marca los dobleces",
+        "action": "Apoya una regla en cada línea discontinua y repásala con un bolígrafo sin tinta.",
+        "check": "Cada línea de doblez tiene un surco."
+      },
+      {
+        "step": 3,
+        "title": "Dobla los bordes delanteros",
+        "action": "Dobla cada tira beige (3) debajo de su ala delantera por la línea de trazo y punto. Con pegamento de barra debajo, el ala queda más rígida.",
+        "check": "El borde delantero va recto y doble desde la cabeza hasta la punta del ala."
+      },
+      {
+        "step": 4,
+        "title": "Mete la solapa de la punta",
+        "action": "Dobla la solapa oscura (4) hacia abajo, detrás de la cabeza, por su línea de trazo y punto. Presiona fuerte.",
+        "check": "La solapa queda plana detrás de la cabeza, con los ojos hacia abajo."
+      },
+      {
+        "step": 5,
+        "title": "Dobla el cuerpo",
+        "action": "Dobla por la mitad en la línea central discontinua (5), con los colores dentro. La solapa abraza la parte delantera del cuerpo.",
+        "check": "Ahora se ven los ojos a los dos lados de la cabeza."
+      },
+      {
+        "step": 6,
+        "title": "Abre las alas",
+        "action": "Dobla cada ala hacia fuera por su línea de trazo y punto junto al cuerpo (6). Forma una V suave con la tira de altura.",
+        "check": "El cuerpo es alto en la cabeza y bajo en la cola. Las dos puntas están a la misma altura."
+      },
+      {
+        "step": 7,
+        "title": "Clip y equilibrio",
+        "action": "Desliza un clip plano por fuera de la quilla, en su parte delantera, bajo las alas, sobre la solapa. Nada en la cabeza ni en las alas. Apoya las alas en dos dedos bajo los puntos verdes.",
+        "check": "Se queda horizontal. Si cae la cola, mete bien el clip. Si sigue cayendo, o se encabrita al volar, pon un segundo clip sobre el primero. Si cae la cabeza, retrasa 2 mm el clip."
+      },
+      {
+        "step": 8,
+        "title": "Lanza y ajusta",
+        "action": "Empújala con suavidad hacia delante, con la punta recta, a la velocidad de un trote. Si cae en picado, sube 1–2 mm las dos aletas traseras. Si sube y se frena, aplánalas.",
+        "check": "Gira a la izquierda: sube un poco la aleta derecha (mirando desde la cola). Gira a la derecha: la izquierda."
+      }
+    ],
+    "ru": [
+      {
+        "step": 1,
+        "title": "Вырежи",
+        "action": "Вырежи по сплошной линии. Прорежь V между каждым усиком и тёмным носовым клапаном и четыре коротких надреза сзади на задних крыльях.",
+        "check": "Одна деталь. Носовой клапан не соединён с усиками."
+      },
+      {
+        "step": 2,
+        "title": "Продави сгибы",
+        "action": "Приложи линейку к каждой пунктирной линии и проведи по ней пустой шариковой ручкой.",
+        "check": "На каждой линии сгиба есть бороздка."
+      },
+      {
+        "step": 3,
+        "title": "Подогни передние кромки",
+        "action": "Загни каждую бежевую полоску (3) под переднее крыло по штрихпунктирной линии. Клей-карандаш под полоской сделает крыло жёстче.",
+        "check": "Передняя кромка идёт прямо от головы до кончика крыла, в два слоя."
+      },
+      {
+        "step": 4,
+        "title": "Заправь носовой клапан",
+        "action": "Загни тёмный клапан (4) вниз, за голову, по его штрихпунктирной линии. Сильно прижми.",
+        "check": "Клапан лежит плоско за головой, глазами вниз."
+      },
+      {
+        "step": 5,
+        "title": "Согни корпус",
+        "action": "Согни пополам по центральной пунктирной линии (5), цветом внутрь. Клапан обхватит переднюю часть корпуса.",
+        "check": "Теперь глаза видны с обеих сторон головы."
+      },
+      {
+        "step": 6,
+        "title": "Раскрой крылья",
+        "action": "Отогни каждое крыло наружу по штрихпунктирной линии у корпуса (6). Задай неглубокую V по полоске высоты.",
+        "check": "Корпус высокий у головы и низкий у хвоста. Оба кончика на одной высоте."
+      },
+      {
+        "step": 7,
+        "title": "Скрепка и баланс",
+        "action": "Надень одну скрепку плашмя снаружи на переднюю часть киля под крыльями, поверх клапана. На голову и крылья ничего не надевай. Положи крылья на два пальца под зелёными точками.",
+        "check": "Бабочка держится ровно. Хвост опускается — надень скрепку до упора. Всё ещё опускается или в полёте задирает нос — надень вторую скрепку поверх первой. Нос опускается — сдвинь скрепку назад на 2 мм."
+      },
+      {
+        "step": 8,
+        "title": "Запуск и настройка",
+        "action": "Плавно толкни её вперёд, нос ровно, примерно со скоростью лёгкого бега. Пикирует — подними оба задних язычка на 1–2 мм. Взмывает и зависает — выпрями их.",
+        "check": "Поворачивает влево — чуть подними правый язычок (если смотреть с хвоста). Вправо — левый."
+      }
+    ]
+  },
+  "launch": {
+    "en": "Hold the body under the wings between finger and thumb, nose level. Stand still in a room without draughts. Push forward smoothly, about as fast as a jog, and let go. Do not throw it upward. Mark where it first touches the floor.",
+    "es": "Sujeta el cuerpo por debajo de las alas entre el índice y el pulgar, con el morro recto. Quédate quieto en una sala sin corrientes. Empújala hacia delante con suavidad, a la velocidad de un trote, y suéltala. No la lances hacia arriba. Marca dónde toca el suelo por primera vez.",
+    "ru": "Держите корпус под крыльями большим и указательным пальцами, нос горизонтально. Встаньте неподвижно в комнате без сквозняков. Плавно толкните модель вперёд, примерно со скоростью лёгкого бега, и отпустите. Не бросайте вверх. Отметьте место первого касания пола."
+  },
+  "trim": {
+    "en": {
+      "rows": [
+        {
+          "see": "Dives into the floor",
+          "fix": "Bend both tabs up 1–2 mm. Still diving: slide one clip back a little. It must still balance on the dots."
+        },
+        {
+          "see": "Swoops up, slows, then drops",
+          "fix": "Flatten both tabs. Check that it balances on the dots."
+        },
+        {
+          "see": "Turns to one side",
+          "fix": "Bend the tab on the outside of the turn up a little: the right tab for a left turn, the left tab for a right turn."
+        },
+        {
+          "see": "Drops straight after launch",
+          "fix": "Push a little faster. Then check the tabs."
+        },
+        {
+          "see": "Rolls over or spirals",
+          "fix": "Check both tips on the strip: same height. Then raise both a little."
+        },
+        {
+          "see": "The wings flap or droop",
+          "fix": "Glue the tan front strips under the wings. Use 120 g/m² paper with the wings along the long side. Try a smaller span."
+        }
+      ],
+      "note": "What to try. These fixes follow how paper gliders behave. They have not yet been tested on this design."
+    },
+    "es": {
+      "rows": [
+        {
+          "see": "Cae en picado",
+          "fix": "Dobla las dos aletas 1–2 mm hacia arriba. Si sigue cayendo, mueve un clip un poco hacia atrás. Debe seguir equilibrándose sobre los puntos."
+        },
+        {
+          "see": "Sube, se frena y cae",
+          "fix": "Aplana las dos aletas. Comprueba que se equilibra sobre los puntos."
+        },
+        {
+          "see": "Gira hacia un lado",
+          "fix": "Dobla un poco hacia arriba la aleta del lado exterior del giro: la derecha si gira a la izquierda, la izquierda si gira a la derecha."
+        },
+        {
+          "see": "Cae nada más soltarla",
+          "fix": "Empújala un poco más rápido. Después revisa las aletas."
+        },
+        {
+          "see": "Se vuelca o baja en espiral",
+          "fix": "Mide las dos puntas con la tira: deben tener la misma altura. Después levanta las dos un poco."
+        },
+        {
+          "see": "Las alas aletean o se caen",
+          "fix": "Pega con pegamento de barra las tiras beige bajo las alas. Usa papel de 120 g/m² con las alas a lo largo del lado largo. Prueba una envergadura menor."
+        }
+      ],
+      "note": "Qué probar. Estos ajustes siguen cómo se comportan los planeadores de papel. Aún no se han probado en este modelo."
+    },
+    "ru": {
+      "rows": [
+        {
+          "see": "Пикирует в пол",
+          "fix": "Отогните оба язычка вверх на 1–2 мм. Если всё ещё пикирует, сдвиньте одну скрепку немного назад. Модель должна по-прежнему балансировать на точках."
+        },
+        {
+          "see": "Взмывает, теряет скорость и падает",
+          "fix": "Выпрямите оба язычка. Проверьте, что модель балансирует на точках."
+        },
+        {
+          "see": "Поворачивает в сторону",
+          "fix": "Немного отогните вверх язычок с внешней стороны поворота: правый, если модель уходит влево, левый — если вправо."
+        },
+        {
+          "see": "Падает сразу после запуска",
+          "fix": "Толкайте чуть быстрее. Затем проверьте язычки."
+        },
+        {
+          "see": "Переворачивается или уходит в спираль",
+          "fix": "Проверьте полоской высоту обоих кончиков: она должна быть одинаковой. Затем немного поднимите оба."
+        },
+        {
+          "see": "Крылья хлопают или провисают",
+          "fix": "Приклейте бежевые полоски под крыльями клеем-карандашом. Возьмите бумагу 120 г/м², крылья вдоль длинной стороны листа. Попробуйте меньший размах."
+        }
+      ],
+      "note": "Что попробовать. Эти советы основаны на поведении бумажных планёров. На этой модели их ещё не проверяли."
+    }
+  },
+  "howItFlies": {
+    "en": {
+      "lead": "Your butterfly is a glider with no tail. Its wings must hold it up and keep it steady, so where it balances matters more than anything else.",
+      "body": [
+        "Two points matter. The balance point is where it balances on your fingertips. The lift point is where the air pushes up on the wings, on average. On this butterfly our model puts the balance target 35 mm behind the head and the lift point 37 mm behind it: 2 mm apart, balance first. When the balance point is a little in front of the lift point, the butterfly glides steadily. When it is behind, the nose rises, the butterfly slows and drops.",
+        "The wings are swept back like a paper dart, about 30° at the front edge. That moves the lift point back, behind the head, so the clip on the front of the keel can sit in front of it. The forewings overlap the hindwings, the way a gliding butterfly holds them.",
+        "The tabs at the back set the angle. Bent up a little, they make the air push the tail down, so the nose lifts and the wings can make lift. The V shape of the wings helps it roll back to level.",
+        "This is our fourth fold. The earlier ones did not fly well in the founder’s informal tries; those were observations, not recorded trials. This one gets its balance from swept wings instead of a long head. Build it and tell us how it flies."
+      ],
+      "grownUps": [
+        "A glider with no tail flies steadily when its balance point is in front of its neutral point, the spot where extra lift acts when the nose tips up. On a flat wing that spot sits about a quarter of the way back from the front edge, averaged over the wing’s area. The gap between the two points, as a share of the wing’s average depth, is called the static margin. Our flat-wing model gives the first fold (K1) a margin of -9% on 80 g/m² with one clip: not steady. It gives this dart version (K3) +5% with one 33 mm clip on 120 g/m² paper. Almost all of that comes from the sweep; the folded nose and deep body add a little, and the doubled front edges are there to stiffen the swept wings.",
+        "Being steady is not enough. A perfectly flat wing balanced in front of its neutral point can settle only where it makes no lift, so it dives. Bending the tabs at the back up a little, which engineers call reflex, makes the air push the tail down, so the wing glides nose-up and makes lift. Tailless aircraft solve the same problem with bent-up back edges, swept wings and twisted wings. Early in aviation, Igo Etrich and Franz Wels built a tailless glider modelled on the winged seed of the vine Alsomitra macrocarpa, then called Zanonia.",
+        "Each square metre of wing holds up about 2.3 newtons of weight (2.3 N/m²). At a lift coefficient of 0.6, a measure of how hard the wing works, that predicts a glide near 2.5 m/s, about a jog, which is why the launch is a smooth push at jogging speed, not a walk. Paper bends: with the grain along the span, the model predicts the tips bend about 7 mm in a steady glide (1 g) on 120 g/m² and about 22 mm on 80 g/m². Every number here is a model estimate, not a measurement.",
+        "Aspect ratio, a measure of how long and slim a wing is, is span squared divided by wing area. The model gives 4.4 here, against 4.0 for the monarch and 3.4 for the morpho. A higher aspect ratio means less induced drag, the drag from the swirls at the wingtips, for the same lift. At these low speeds and sizes, friction drag from air rubbing on the paper is also large, so the advantage may be small. Compare the three on the same paper."
+      ]
+    },
+    "es": {
+      "lead": "Tu mariposa es un planeador sin cola. Sus alas tienen que sostenerla y mantenerla estable, así que el punto donde se equilibra importa más que nada.",
+      "body": [
+        "Hay dos puntos importantes. El punto de equilibrio es donde se sostiene sobre tus dedos. El punto de sustentación es donde, de media, el aire empuja las alas hacia arriba. En esta mariposa, nuestro modelo sitúa el equilibrio a 35 mm de la cabeza y la sustentación a 37 mm: 2 mm de separación, con el equilibrio delante. Si el equilibrio queda un poco por delante, planea estable. Si queda detrás, el morro sube, se frena y cae.",
+        "Las alas van hacia atrás como en un dardo de papel, unos 30° en el borde delantero. Así el punto de sustentación se desplaza hacia atrás, detrás de la cabeza, y el clip de la parte delantera de la quilla queda delante de él. Las alas delanteras cubren las traseras, como las lleva una mariposa cuando planea.",
+        "Las aletas de atrás fijan el ángulo. Dobladas un poco hacia arriba, hacen que el aire empuje la cola hacia abajo, el morro sube y las alas sustentan. La forma de V ayuda a que vuelva a ponerse horizontal.",
+        "Es nuestro cuarto pliegue. Los anteriores no volaron bien en las pruebas informales del fundador; fueron observaciones, no pruebas registradas. Este consigue el equilibrio con alas hacia atrás en lugar de una cabeza larga. Constrúyelo y cuéntanos cómo vuela."
+      ],
+      "grownUps": [
+        "Un planeador sin cola vuela estable cuando su punto de equilibrio está por delante de su punto neutro, el lugar donde actúa la sustentación extra cuando el morro se levanta. En un ala plana ese punto está a un cuarto de la distancia desde el borde delantero, de media sobre el área del ala. La distancia entre los dos puntos, como fracción de la anchura media del ala, se llama margen estático. Nuestro modelo de ala plana da al primer pliegue (K1) un margen del -9 % en papel de 80 g/m² con un clip: no es estable. A esta versión dardo (K3) le da +5 % con un clip de 33 mm en papel de 120 g/m². Casi todo viene de la flecha de las alas; la punta plegada y el cuerpo alto suman un poco, y los bordes delanteros dobles sirven para dar rigidez a las alas.",
+        "Ser estable no basta. Un ala totalmente plana equilibrada por delante de su punto neutro solo puede asentarse donde no sustenta, así que cae en picado. Doblar un poco hacia arriba las aletas traseras, lo que los ingenieros llaman reflex, hace que el aire empuje la cola hacia abajo, y el ala planea con el morro alto y sustenta. Las alas volantes resuelven lo mismo con bordes traseros levantados, alas en flecha y alas torcidas. En los primeros años de la aviación, Igo Etrich y Franz Wels construyeron un planeador sin cola inspirado en la semilla alada de la liana Alsomitra macrocarpa, entonces llamada Zanonia.",
+        "Cada metro cuadrado de ala sostiene unos 2,3 newtons de peso (2,3 N/m²). Con un coeficiente de sustentación de 0,6, una medida de cuánto trabaja el ala, eso predice un planeo cercano a 2,5 m/s, como un trote; por eso se lanza con un empujón suave a velocidad de trote, no al paso. El papel se dobla: con la fibra a lo largo de la envergadura, el modelo predice que las puntas se doblan unos 7 mm en planeo estable (1 g) en papel de 120 g/m² y unos 22 mm en papel de 80 g/m². Todas estas cifras son estimaciones del modelo, no medidas.",
+        "El alargamiento, una medida de lo larga y estrecha que es un ala, es la envergadura al cuadrado dividida por el área del ala. El modelo da 4,4 aquí, frente a 4,0 en la monarca y 3,4 en el morfo. Más alargamiento significa menos resistencia inducida, la que causan los remolinos de las puntas, para la misma sustentación. A estas velocidades y tamaños, el rozamiento del aire con el papel también pesa mucho, así que la ventaja puede ser pequeña. Compara las tres en el mismo papel."
+      ]
+    },
+    "ru": {
+      "lead": "Ваша бабочка — планёр без хвоста. Крылья должны и держать её, и делать полёт устойчивым, поэтому важнее всего, где у неё точка равновесия.",
+      "body": [
+        "Важны две точки. Точка равновесия — там, где модель балансирует на пальцах. Точка подъёмной силы — там, где воздух в среднем давит на крылья вверх. Для этой бабочки наша модель даёт точку равновесия в 35 мм за головой, а точку подъёмной силы — в 37 мм: 2 мм разницы, равновесие впереди. Если равновесие чуть впереди точки подъёмной силы, бабочка планирует ровно. Если позади, нос задирается, она теряет скорость и падает.",
+        "Крылья отведены назад, как у бумажного дротика, — передняя кромка под углом около 30°. Так точка подъёмной силы уходит назад, за голову, и скрепка на передней части киля оказывается впереди неё. Передние крылья заходят на задние, как у бабочки, когда она планирует.",
+        "Язычки сзади задают угол. Если чуть отогнуть их вверх, воздух давит хвост вниз, нос поднимается, и крылья создают подъёмную силу. V-образные крылья помогают бабочке выровняться после крена.",
+        "Это наш четвёртый вариант. Прежние плохо летали в неформальных пробах основателя; это были наблюдения, а не записанные испытания. Здесь равновесие дают отведённые назад крылья, а не длинная голова. Соберите её и расскажите нам, как она летает."
+      ],
+      "grownUps": [
+        "Бесхвостый планёр летит устойчиво, когда точка равновесия находится впереди нейтральной точки — места, где действует добавочная подъёмная сила, когда нос приподнимается. У плоского крыла эта точка примерно на четверти ширины от передней кромки, в среднем по площади крыла. Расстояние между двумя точками в долях средней ширины крыла называют запасом устойчивости. Наша модель плоского крыла даёт первому варианту (K1) -9 % на бумаге 80 г/м² с одной скрепкой: неустойчиво. Версии-дротику (K3) она даёт +5 % с одной скрепкой 33 мм на бумаге 120 г/м². Почти всё это — заслуга стреловидности; сложенный нос и высокий корпус добавляют немного, а двойные передние кромки нужны для жёсткости крыльев.",
+        "Одной устойчивости мало. Совершенно плоское крыло с равновесием впереди нейтральной точки может уравновеситься только там, где не даёт подъёмной силы, и модель пикирует. Если чуть отогнуть вверх язычки сзади — инженеры называют это реверсом профиля, — воздух прижмёт хвост вниз, и крыло будет планировать с поднятым носом и создавать подъёмную силу. Бесхвостые самолёты решают ту же задачу отогнутыми вверх задними кромками, стреловидными и закрученными крыльями. В первые годы авиации Иго Этрих и Франц Вельс построили бесхвостый планёр по образцу крылатого семени лианы Alsomitra macrocarpa, которую тогда называли Zanonia.",
+        "Каждый квадратный метр крыла держит около 2,3 ньютона веса (2,3 Н/м²). При коэффициенте подъёмной силы 0,6 — это мера того, насколько усердно работает крыло, — получается скорость планирования около 2,5 м/с, как у лёгкого бега; поэтому модель запускают плавным толчком со скоростью бега, а не шага. Бумага гнётся: при волокнах вдоль размаха модель даёт прогиб кончиков около 7 мм в ровном планировании (1 g) на бумаге 120 г/м² и около 22 мм на 80 г/м². Все числа здесь — оценки модели, а не измерения.",
+        "Удлинение — мера того, насколько крыло длинное и узкое: квадрат размаха, делённый на площадь крыла. Модель даёт здесь 4,4, против 4,0 у монарха и 3,4 у морфо. Чем больше удлинение, тем меньше индуктивное сопротивление — от вихрей на концах крыла — при той же подъёмной силе. Но при таких скоростях и размерах велико и трение воздуха о бумагу, так что выигрыш может быть небольшим. Сравните все три модели на одной бумаге."
+      ]
+    }
+  },
+  "tryThis": {
+    "en": {
+      "question": "Can one tab steer it?",
+      "prediction": "Which way will it turn when only the left tab is bent up? Bending a tab up takes a little lift off that side, so our guess is left.",
+      "steps": [
+        "Start with both tabs flat and launch five times from the same spot.",
+        "Bend only the left tab up 2 mm.",
+        "Launch five more times with the same push.",
+        "Mark where each one lands."
+      ],
+      "lookFor": "Whether the second set of marks moves to one side, and which side."
+    },
+    "es": {
+      "question": "¿Puede una sola aleta hacerla girar?",
+      "prediction": "¿Hacia dónde girará con solo la aleta izquierda doblada hacia arriba? Al subir una aleta, ese lado pierde un poco de sustentación, así que apostamos por la izquierda.",
+      "steps": [
+        "Empieza con las dos aletas planas y lánzalo cinco veces desde el mismo sitio.",
+        "Dobla solo la aleta izquierda 2 mm hacia arriba.",
+        "Lánzalo cinco veces más con el mismo empujón.",
+        "Marca dónde cae cada vez."
+      ],
+      "lookFor": "Si el segundo grupo de marcas se desplaza hacia un lado, y hacia cuál."
+    },
+    "ru": {
+      "question": "Можно ли рулить одним язычком?",
+      "prediction": "Куда повернёт модель, если отогнуть вверх только левый язычок? Отогнутый язычок немного уменьшает подъёмную силу на своей стороне, поэтому мы ставим на поворот влево.",
+      "steps": [
+        "Начните с ровных язычков и запустите пять раз с одного места.",
+        "Отогните вверх только левый язычок на 2 мм.",
+        "Ещё пять запусков тем же толчком.",
+        "Отмечайте, куда приземляется модель."
+      ],
+      "lookFor": "Сместилась ли вторая группа отметок в сторону и в какую."
+    }
+  },
+  "why": {
+    "en": {
+      "title": "A short tail on each hindwing",
+      "body": [
+        "The Old World swallowtail lives across much of temperate Europe and Asia, and in parts of North Africa and North America. Its caterpillars eat plants of the carrot family, such as wild angelica.",
+        "Look for the short tail on each hindwing, the blue marks beside it and the red spot near the body."
+      ],
+      "borrows": "Our paper swallowtail has the most slender wings of the three. Slender wings usually glide flatter."
+    },
+    "es": {
+      "title": "Una cola corta en cada ala trasera",
+      "body": [
+        "El macaón vive en gran parte de la Europa y la Asia templadas, y en zonas del norte de África y de Norteamérica. Sus orugas comen plantas de la familia de la zanahoria, como la angélica silvestre.",
+        "Busca la cola corta de cada ala trasera, las manchas azules a su lado y la mancha roja cerca del cuerpo."
+      ],
+      "borrows": "Nuestro macaón de papel tiene las alas más esbeltas de los tres. Las alas esbeltas suelen planear más tendido."
+    },
+    "ru": {
+      "title": "Короткий хвостик на каждом заднем крыле",
+      "body": [
+        "Махаон живёт на большей части умеренной Европы и Азии, а также в некоторых районах Северной Африки и Северной Америки. Его гусеницы едят зонтичные растения, например дудник.",
+        "Найдите короткий хвостик на каждом заднем крыле, синие пятна рядом с ним и красное пятно у тела."
+      ],
+      "borrows": "У нашего бумажного махаона самые узкие крылья из трёх. Узкие крылья обычно планируют более полого."
+    }
+  },
+  "facts": {
+    "en": [
+      {
+        "label": "Paper",
+        "value": "120 g/m², wings along the long side",
+        "evidence": null
+      },
+      {
+        "label": "Clip",
+        "value": "One 33 mm metal clip and a spare for trim, a glue stick",
+        "evidence": null
+      },
+      {
+        "label": "Wingspan",
+        "value": "176 mm",
+        "evidence": null
+      },
+      {
+        "label": "Balance point",
+        "value": "35 mm behind the head",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Glide speed",
+        "value": "about 2.5 m/s",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Recorded flights",
+        "value": "None yet",
+        "evidence": "not-yet-measured"
+      }
+    ],
+    "es": [
+      {
+        "label": "Papel",
+        "value": "120 g/m², alas a lo largo del lado largo",
+        "evidence": null
+      },
+      {
+        "label": "Clip",
+        "value": "Un clip metálico de 33 mm y otro de repuesto para ajustar, pegamento de barra",
+        "evidence": null
+      },
+      {
+        "label": "Envergadura",
+        "value": "176 mm",
+        "evidence": null
+      },
+      {
+        "label": "Punto de equilibrio",
+        "value": "a 35 mm de la cabeza",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Velocidad de planeo",
+        "value": "unos 2,5 m/s",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Vuelos registrados",
+        "value": "Ninguno todavía",
+        "evidence": "not-yet-measured"
+      }
+    ],
+    "ru": [
+      {
+        "label": "Бумага",
+        "value": "120 г/м², крылья вдоль длинной стороны",
+        "evidence": null
+      },
+      {
+        "label": "Скрепка",
+        "value": "Одна металлическая скрепка 33 мм и запасная для балансировки, клей-карандаш",
+        "evidence": null
+      },
+      {
+        "label": "Размах крыльев",
+        "value": "176 мм",
+        "evidence": null
+      },
+      {
+        "label": "Точка равновесия",
+        "value": "35 мм за головой",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Скорость планирования",
+        "value": "около 2,5 м/с",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Записанные полёты",
+        "value": "Пока нет",
+        "evidence": "not-yet-measured"
+      }
+    ]
+  },
+  "references": [
+    {
+      "label": "Kizhi Museum Reserve, Swallowtail",
+      "url": "https://site.kizhi.karelia.ru/nature/babochki/74",
+      "note": {
+        "en": "A documented population in Karelia. Linked and paraphrased.",
+        "es": "Una población registrada en Carelia. Enlazado y parafraseado.",
+        "ru": "Наблюдения в Карелии. Ссылка и пересказ."
+      }
+    },
+    {
+      "label": "Open Flight, K3 dart butterfly: design and model (docs/research/butterfly-k3-dart.md)",
+      "url": "https://github.com/kevinmamaqi/open-flight/blob/main/docs/research/butterfly-k3-dart.md",
+      "note": {
+        "en": "Our current fold, its estimates and limits.",
+        "es": "Nuestro pliegue actual, sus estimaciones y límites.",
+        "ru": "Наш текущий вариант, его оценки и ограничения."
+      }
+    },
+    {
+      "label": "Open Flight, K2 butterfly airframe: the earlier fold and the flight model (docs/research/butterfly-k2-airframe.md)",
+      "url": "https://github.com/kevinmamaqi/open-flight/blob/main/docs/research/butterfly-k2-airframe.md",
+      "note": {
+        "en": "Our model and its limits.",
+        "es": "Nuestro modelo y sus límites.",
+        "ru": "Наша модель и её ограничения."
+      }
+    },
+    {
+      "label": "NASA Glenn Research Center, Beginner’s Guide to Aeronautics",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/learn-about-aerodynamics/",
+      "note": {
+        "en": "Lift, balance and stability. US government text: paraphrased, linked.",
+        "es": "Sustentación, equilibrio y estabilidad. Texto del gobierno de EE. UU.: parafraseado y enlazado.",
+        "ru": "Подъёмная сила, равновесие, устойчивость. Текст правительства США: пересказ со ссылкой."
+      }
+    },
+    {
+      "label": "Li, Goodwill, Wang & Ristroph (2022). Centre of mass location, flight modes, stability and dynamic modelling of gliders. J. Fluid Mech. 937, A6. doi:10.1017/jfm.2022.89",
+      "url": "https://doi.org/10.1017/jfm.2022.89",
+      "note": {
+        "en": "Moving the balance point turns a glide into a dive or a tumble. CC BY 4.0.",
+        "es": "Mover el equilibrio convierte un planeo en picado o en volteretas. CC BY 4.0.",
+        "ru": "Сдвиг центра тяжести превращает планирование в пике или кувырки. CC BY 4.0."
+      }
+    }
+  ],
+  "pageParameters": {
+    "urlTemplate": {
+      "en": "https://openflight.design/butterflies/swallowtail/{?colors,paper}",
+      "es": "https://openflight.design/es/butterflies/swallowtail/{?colors,paper}",
+      "ru": "https://openflight.design/ru/butterflies/swallowtail/{?colors,paper}"
+    },
+    "parameters": [
+      {
+        "name": "colors",
+        "type": "string",
+        "enum": [
+          "natural",
+          "carnival",
+          "twilight",
+          "coloring",
+          "modernista"
+        ],
+        "default": "natural",
+        "description": "Colour scheme for the picture and the printed sheet. Default colours print the published PDF; others are drawn in the browser.",
+        "labels": {
+          "en": {
+            "natural": "Field colors",
+            "carnival": "Carnival",
+            "twilight": "Twilight",
+            "coloring": "Color your own",
+            "modernista": "Barcelona"
+          },
+          "es": {
+            "natural": "Colores naturales",
+            "carnival": "Carnaval",
+            "twilight": "Crepúsculo",
+            "coloring": "Colorea tus alas",
+            "modernista": "Barcelona"
+          },
+          "ru": {
+            "natural": "Природная окраска",
+            "carnival": "Карнавал",
+            "twilight": "Сумерки",
+            "coloring": "Раскрась сам",
+            "modernista": "Барселона"
+          }
+        }
+      },
+      {
+        "name": "paper",
+        "type": "string",
+        "enum": [
+          "A4",
+          "US_LETTER"
+        ],
+        "default": "A4",
+        "description": "Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm."
+      }
+    ],
+    "tools": [
+      "openflight_page_get_design",
+      "openflight_page_set_options",
+      "openflight_page_print"
+    ]
+  },
+  "labDetails": {
+    "name": "Butterfly lab",
+    "url": {
+      "en": "https://openflight.design/costa.html?lang=en&species=swallowtail",
+      "es": "https://openflight.design/costa.html?lang=es&species=swallowtail",
+      "ru": "https://openflight.design/costa.html?lang=ru&species=swallowtail"
+    },
+    "urlTemplate": "https://openflight.design/costa.html?species=swallowtail{&lang,span,colors,paper}",
+    "parameters": [
+      {
+        "name": "lang",
+        "type": "string",
+        "enum": [
+          "en",
+          "es",
+          "ru"
+        ],
+        "default": "en",
+        "description": "Language of the page, steps and printed sheet."
+      },
+      {
+        "name": "span",
+        "type": "integer",
+        "unit": "mm",
+        "minimum": 150,
+        "maximum": 180,
+        "multipleOf": 2,
+        "default": 176,
+        "description": "Finished wingspan."
+      },
+      {
+        "name": "colors",
+        "type": "string",
+        "enum": [
+          "natural",
+          "carnival",
+          "twilight",
+          "coloring",
+          "modernista"
+        ],
+        "default": "natural",
+        "description": "Wing colours.",
+        "labels": {
+          "en": {
+            "natural": "Field colors",
+            "carnival": "Carnival",
+            "twilight": "Twilight",
+            "coloring": "Color your own",
+            "modernista": "Barcelona"
+          },
+          "es": {
+            "natural": "Colores naturales",
+            "carnival": "Carnaval",
+            "twilight": "Crepúsculo",
+            "coloring": "Colorea tus alas",
+            "modernista": "Barcelona"
+          },
+          "ru": {
+            "natural": "Природная окраска",
+            "carnival": "Карнавал",
+            "twilight": "Сумерки",
+            "coloring": "Раскрась сам",
+            "modernista": "Барселона"
+          }
+        }
+      },
+      {
+        "name": "paper",
+        "type": "string",
+        "enum": [
+          "A4",
+          "US_LETTER"
+        ],
+        "default": "A4",
+        "description": "Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm."
+      }
+    ],
+    "exports": [
+      "Three-page PDF: cut sheet, its back for double-sided printing, build steps"
+    ],
+    "tools": [
+      "openflight_butterfly_get_design",
+      "openflight_butterfly_set_design",
+      "openflight_butterfly_export"
+    ]
+  },
+  "printAndPlay": {
+    "page": {
+      "en": "https://openflight.design/print/#m=swallowtail-k3&paper=a4",
+      "es": "https://openflight.design/es/print/#m=swallowtail-k3&paper=a4",
+      "ru": "https://openflight.design/ru/print/#m=swallowtail-k3&paper=a4"
+    },
+    "single": {
+      "A4": {
+        "en": "https://openflight.design/print/singles/B3-a4-en.pdf",
+        "es": "https://openflight.design/print/singles/B3-a4-es.pdf",
+        "ru": "https://openflight.design/print/singles/B3-a4-ru.pdf"
+      },
+      "US_LETTER": {
+        "en": "https://openflight.design/print/singles/B3-letter-en.pdf",
+        "es": "https://openflight.design/print/singles/B3-letter-es.pdf",
+        "ru": "https://openflight.design/print/singles/B3-letter-ru.pdf"
+      }
+    }
+  },
+  "licenseTerms": {
+    "spdx": "CC-BY-NC-4.0",
+    "short": "CC BY-NC 4.0",
+    "name": "Creative Commons Attribution-NonCommercial 4.0 International",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "legalcode": "https://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "holder": "Open Flight",
+    "holderUrl": "https://openflight.design/",
+    "since": "2026-11-30",
+    "scope": {
+      "en": "The printable sheets and guides for models A1–A8, B1–B3 and F1–F3, their fold, cut and build drawings and steps, the model drawings and colour schemes, and the settings files the labs export.",
+      "es": "Las hojas y guías imprimibles de los modelos A1–A8, B1–B3 y F1–F3, sus dibujos y pasos de plegado, corte y montaje, los dibujos de los modelos y sus combinaciones de colores, y los archivos de ajustes que exportan los laboratorios.",
+      "ru": "Листы и инструкции для печати моделей A1–A8, B1–B3 и F1–F3, их схемы и шаги сгибания, вырезания и сборки, рисунки моделей и их раскраски, а также файлы настроек, которые сохраняют лаборатории."
+    },
+    "summary": {
+      "en": "Print it, share it, adapt it or translate it for any non-commercial purpose, as long as you credit Open Flight. Selling it or using it commercially needs our permission.",
+      "es": "Puedes imprimirlo, compartirlo, adaptarlo o traducirlo con cualquier fin no comercial, siempre que cites a Open Flight. Para venderlo o usarlo con fines comerciales, necesitas nuestro permiso.",
+      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение."
+    }
+  },
+  "creditHtml": {
+    "en": "<a href=\"https://openflight.design/butterflies/swallowtail/\">Old World swallowtail</a> (B3) by <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "es": "<a href=\"https://openflight.design/es/butterflies/swallowtail/\">«Macaón»</a> (B3), de <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "ru": "<a href=\"https://openflight.design/ru/butterflies/swallowtail/\">«Махаон»</a> (B3), <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
+  },
+  "evidence": {
+    "en": "No Open Flight design has a recorded test flight yet. Performance figures are model estimates. Build it, launch it and record what happens before you describe how it flies.",
+    "es": "Ningún diseño de Open Flight tiene todavía un vuelo de prueba registrado. Las cifras de rendimiento son estimaciones del modelo. Constrúyelo, lánzalo y anota lo que pasa antes de describir cómo vuela.",
+    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает."
+  }
+}

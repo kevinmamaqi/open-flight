@@ -1,5 +1,5 @@
 // Rendered-page checks for the design system. Needs the built site served over HTTP.
-//   bun scripts/check_ui.mjs http://localhost:8000/ [--width 375] [--lang en,ru]
+//   bun scripts/check_ui.mjs http://localhost:8000/ [--width 375] [--lang en,es,ru] [--products-only]
 // For every page: text contrast against the actual background (WCAG 2.2 AA), touch targets
 // smaller than 44 x 44 px (inline links inside a sentence are exempt), horizontal overflow,
 // and a visible focus indicator on the first focusable elements.
@@ -13,7 +13,7 @@ const opt = (name, fallback) => {
   return i >= 0 ? args[i + 1] : fallback
 }
 const width = Number(opt('width', '375'))
-const langs = opt('lang', 'en,ru').split(',')
+const langs = opt('lang', 'en,es,ru').split(',')
 const tools = [
   ['home', { en: 'index.html', ru: 'ru.html', es: 'es.html' }],
   ['studio', 'studio.html'], ['planes', 'planes.html'], ['flight', 'planes.html?model=boeing-747&view=flight'],
@@ -22,7 +22,7 @@ const tools = [
   ['objects', 'flight-objects.html'],
 ]
 
-const products = ['designs', 'flight-book', 'contact', 'teachers', 'motor-lab', 'butterflies/monarch', 'airplanes/tupolev-tu144', 'flying-objects/ring']
+const products = ['designs', 'flight-book', 'contact', 'teachers', 'use', 'motor-lab', 'butterflies/monarch', 'airplanes/tupolev-tu144', 'airplanes/red-dart', 'flying-objects/ring']
   .map(route => [route, Object.fromEntries(langs.map(lang => [lang, publicPath(route, lang)]))])
 const pages = args.includes('--products-only') ? products : [...tools, ...products]
 
@@ -103,7 +103,8 @@ for (const [name, path] of pages)
   for (const lang of langs) {
     const url = typeof path === 'string' ? path + (path.includes('?') ? '&' : '?') + 'lang=' + lang : path[lang]
     const page = await browser.newPage({ viewport: { width, height: 900 } })
-    await page.goto(base + url, { waitUntil: 'networkidle' })
+    // The contact page's Turnstile widget keeps the network busy; settle for a loaded page.
+    await page.goto(base + url, { waitUntil: 'networkidle', timeout: 15000 }).catch(() => page.waitForLoadState('load'))
     await page.waitForTimeout(500)
     const r = await page.evaluate(audit)
     // focus: tab to the first five focusable elements and require a visible outline or box-shadow

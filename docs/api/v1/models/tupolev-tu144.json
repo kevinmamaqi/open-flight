@@ -1,0 +1,719 @@
+{
+  "id": "A4",
+  "slug": "tupolev-tu144",
+  "family": "airplane",
+  "chapter": "airplanes",
+  "name": {
+    "en": "Delta Comet",
+    "es": "Cometa delta",
+    "ru": "Дельта-комета"
+  },
+  "summary": {
+    "en": "The classic paper dart, after the Tupolev Tu-144",
+    "es": "El clásico dardo de papel, inspirado en el Tupolev Tu-144",
+    "ru": "Классический бумажный дротик по мотивам Ту-144"
+  },
+  "flight": {
+    "en": "Dart · gentle, level launch",
+    "es": "Dardo · lanzamiento suave y horizontal",
+    "ru": "Дротик · плавный горизонтальный запуск"
+  },
+  "provenance": {
+    "en": "Traditional dart",
+    "es": "Dardo tradicional",
+    "ru": "Традиционный дротик"
+  },
+  "basedOn": null,
+  "page": {
+    "en": "https://openflight.design/airplanes/tupolev-tu144/",
+    "es": "https://openflight.design/es/airplanes/tupolev-tu144/",
+    "ru": "https://openflight.design/ru/airplanes/tupolev-tu144/"
+  },
+  "detail": "https://openflight.design/api/v1/models/tupolev-tu144.json",
+  "image": "https://openflight.design/assets/viewer/tupolev-tu144-heritage.webp",
+  "printable": {
+    "A4": {
+      "en": "https://openflight.design/library/tupolev-tu144-A4-en.pdf",
+      "es": "https://openflight.design/library/tupolev-tu144-A4-es.pdf",
+      "ru": "https://openflight.design/library/tupolev-tu144-A4-ru.pdf"
+    },
+    "US_LETTER": {
+      "en": "https://openflight.design/library/tupolev-tu144-US_LETTER-en.pdf",
+      "es": "https://openflight.design/library/tupolev-tu144-US_LETTER-es.pdf",
+      "ru": "https://openflight.design/library/tupolev-tu144-US_LETTER-ru.pdf"
+    }
+  },
+  "lab": {
+    "en": "https://openflight.design/planes.html?lang=en&model=tupolev-tu144",
+    "es": "https://openflight.design/planes.html?lang=es&model=tupolev-tu144",
+    "ru": "https://openflight.design/planes.html?lang=ru&model=tupolev-tu144"
+  },
+  "license": "CC-BY-NC-4.0",
+  "credit": {
+    "en": "Delta Comet (A4) by Open Flight. openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
+    "es": "«Cometa delta» (A4), de Open Flight. openflight.design/es/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
+    "ru": "«Дельта-комета» (A4), Open Flight. openflight.design/ru/airplanes/tupolev-tu144/ · CC BY-NC 4.0"
+  },
+  "materials": {
+    "en": "One rectangular sheet and a ruler. You can start with plain paper.",
+    "es": "Una hoja rectangular y una regla. Puedes usar papel sin imprimir.",
+    "ru": "Прямоугольный лист и линейка. Подойдёт обычная бумага без рисунка."
+  },
+  "steps": {
+    "en": [
+      {
+        "step": 1,
+        "title": "Find the centre",
+        "action": "Cut out the sheet along the thick border. Print side up. Put the short edge at the top. Bring the two long edges together, press the middle crease, then open the sheet again."
+      },
+      {
+        "step": 2,
+        "title": "Bring the corners to the centre",
+        "action": "Fold each top corner inward. Lay the two short top edges along the centre crease. Press the two diagonals."
+      },
+      {
+        "step": 3,
+        "title": "Sweep the edges in again",
+        "action": "Bring each sloping front edge in until it lies along the centre crease. Start at the nose and smooth out the long diagonals one at a time."
+      },
+      {
+        "step": 4,
+        "title": "Close the body",
+        "action": "Keep the folded details face up. Fold the right half away from you, behind the left, along the centre line. The folded details will be on the outside."
+      },
+      {
+        "step": 5,
+        "title": "Fold one wing, then match its twin",
+        "action": "Hold the closed body with the centre edge on your right. Fold only the upper wing outward on the line 18 mm from that edge. Turn the model over and fold the other wing to match. From behind, the wings make a T with the body hanging below."
+      },
+      {
+        "step": 6,
+        "title": "Raise the wing tips",
+        "action": "Lift each wingtip about 10 mm above the body fold. Turn up the outer 4 mm of each long side until both tips stand upright. Sight from the tail and match the heights."
+      }
+    ],
+    "es": [
+      {
+        "step": 1,
+        "title": "Marca el centro",
+        "action": "Recorta la hoja por el borde grueso. Coloca la cara impresa hacia arriba y un borde corto lejos de ti. Junta los bordes largos, marca el doblez del centro y vuelve a abrir la hoja."
+      },
+      {
+        "step": 2,
+        "title": "Lleva las esquinas al centro",
+        "action": "Dobla las dos esquinas de arriba hacia dentro. Alinea los bordes cortos con el doblez del centro y marca las dos diagonales."
+      },
+      {
+        "step": 3,
+        "title": "Vuelve a llevar los bordes al centro",
+        "action": "Lleva cada borde inclinado al doblez del centro. Empieza en la punta y marca las diagonales largas una por una."
+      },
+      {
+        "step": 4,
+        "title": "Cierra el cuerpo",
+        "action": "Deja los dobleces hacia arriba. Dobla la mitad derecha por debajo de la izquierda siguiendo la línea del centro. Los dobleces de la punta quedan por fuera."
+      },
+      {
+        "step": 5,
+        "title": "Dobla un ala y luego la otra",
+        "action": "Sujeta el cuerpo cerrado con el doblez central a tu derecha. Dobla solo el ala de arriba hacia fuera por la línea que está a 18 mm de ese borde. Dale la vuelta y repite con la otra ala. Desde la cola, las alas y el cuerpo dibujan una T."
+      },
+      {
+        "step": 6,
+        "title": "Levanta los extremos de las alas",
+        "action": "Levanta cada punta del ala unos 10 mm por encima del pliegue del cuerpo. Dobla hacia arriba los 4 mm exteriores de cada ala hasta que las dos puntas queden verticales. Mira desde la cola y comprueba que tienen la misma altura."
+      }
+    ],
+    "ru": [
+      {
+        "step": 1,
+        "title": "Наметьте середину",
+        "action": "Вырежьте лист по толстой рамке. Положите лист печатью вверх, короткой стороной от себя. Совместите длинные края, проведите по сгибу и раскройте лист."
+      },
+      {
+        "step": 2,
+        "title": "Сведите углы к середине",
+        "action": "Загните оба верхних угла внутрь. Совместите короткие верхние кромки со средней линией. Прижмите косые сгибы."
+      },
+      {
+        "step": 3,
+        "title": "Снова сведите кромки",
+        "action": "Ещё раз загните обе косые передние кромки к средней линии. Начните с носа и разгладьте каждый длинный сгиб отдельно."
+      },
+      {
+        "step": 4,
+        "title": "Сложите корпус",
+        "action": "Положите лист складками вверх. Отогните правую половину от себя под левую по средней линии. Носовые складки окажутся снаружи."
+      },
+      {
+        "step": 5,
+        "title": "Сложите крылья по очереди",
+        "action": "Держите закрытый корпус средним сгибом вправо. Отогните только верхнее крыло наружу по линии в 18 мм от среднего сгиба. Переверните и так же отогните второе. С хвоста видна буква Т с корпусом под крыльями."
+      },
+      {
+        "step": 6,
+        "title": "Поднимите законцовки",
+        "action": "Поднимите каждый конец крыла примерно на 10 мм над сгибом корпуса. Отогните вверх по 4 мм вдоль внешнего края каждого крыла. Посмотрите с хвоста и выровняйте законцовки."
+      }
+    ]
+  },
+  "launch": {
+    "en": "Hold the body under the wings at shoulder height, with the nose level. Give it a gentle, straight push into a clear flight lane. Aim away from people.",
+    "es": "Sujeta el cuerpo por debajo de las alas a la altura del hombro, con el morro horizontal. Dale un empujón suave y recto hacia un pasillo de vuelo despejado. Apunta lejos de las personas.",
+    "ru": "Держите корпус под крыльями на уровне плеча, нос горизонтально. Плавно толкните модель прямо вперёд. Выберите свободную полосу полёта и направляйте модель в сторону от людей."
+  },
+  "trim": {
+    "en": {
+      "rows": [
+        {
+          "see": "Dives",
+          "fix": "Repeat the gentle, level launch. If it still dives, bend both back edges up 1 mm near the body and try again. Then try 2 mm."
+        },
+        {
+          "see": "Flutters or opens in flight",
+          "fix": "Crease the body fold hard again."
+        },
+        {
+          "see": "Turns left",
+          "fix": "Look from behind and make both wings, both tips and the V match. Then bend the back edge of the right wing up 1 mm."
+        },
+        {
+          "see": "Turns right",
+          "fix": "Make both sides match. Then bend the back edge of the left wing up 1 mm."
+        },
+        {
+          "see": "Rolls over and spirals down",
+          "fix": "Lift each tip to about 10 mm above the body fold, both at the same height."
+        }
+      ],
+      "note": "What to try. These fixes follow how paper gliders behave. They have not yet been tested on this design."
+    },
+    "es": {
+      "rows": [
+        {
+          "see": "Cae en picado",
+          "fix": "Repite el lanzamiento suave y horizontal. Si sigue cayendo en picado, dobla ambos bordes traseros 1 mm hacia arriba junto al cuerpo y vuelve a probar. Luego prueba con 2 mm."
+        },
+        {
+          "see": "Vibra o se abre en el aire",
+          "fix": "Vuelve a marcar con fuerza el pliegue del cuerpo."
+        },
+        {
+          "see": "Gira a la izquierda",
+          "fix": "Míralo desde atrás e iguala las dos alas, las dos puntas y la V. Después dobla 1 mm hacia arriba el borde trasero del ala derecha."
+        },
+        {
+          "see": "Gira a la derecha",
+          "fix": "Iguala los dos lados. Después dobla 1 mm hacia arriba el borde trasero del ala izquierda."
+        },
+        {
+          "see": "Se vuelca y baja en espiral",
+          "fix": "Levanta cada punta unos 10 mm por encima del pliegue del cuerpo, las dos a la misma altura."
+        }
+      ],
+      "note": "Qué probar. Estos ajustes siguen cómo se comportan los planeadores de papel. Aún no se han probado en este modelo."
+    },
+    "ru": {
+      "rows": [
+        {
+          "see": "Пикирует",
+          "fix": "Повторите плавный горизонтальный запуск. Если модель снова пикирует, отогните обе задние кромки у корпуса на 1 мм вверх и повторите запуск. Затем попробуйте 2 мм."
+        },
+        {
+          "see": "Дрожит или раскрывается в полёте",
+          "fix": "Ещё раз сильно прогладьте сгиб корпуса."
+        },
+        {
+          "see": "Поворачивает влево",
+          "fix": "Посмотрите сзади: оба крыла, обе законцовки и угол V должны совпадать. Затем отогните вверх на 1 мм заднюю кромку правого крыла."
+        },
+        {
+          "see": "Поворачивает вправо",
+          "fix": "Сделайте обе стороны одинаковыми. Затем отогните вверх на 1 мм заднюю кромку левого крыла."
+        },
+        {
+          "see": "Переворачивается и уходит в спираль",
+          "fix": "Поднимите каждую законцовку примерно на 10 мм над сгибом корпуса, обе на одну высоту."
+        }
+      ],
+      "note": "Что попробовать. Эти советы основаны на поведении бумажных планёров. На этой модели их ещё не проверяли."
+    }
+  },
+  "howItFlies": {
+    "en": {
+      "lead": "Delta Comet is the classic dart with narrow, triangular wings.",
+      "body": [
+        "Your push gets it moving. After release, weight pulls it down and air resistance slows it.",
+        "The angle of the back edges can change whether the nose tilts up or down. A little upward bend on both edges may help a dart that dives.",
+        "Compare flat and bent edges in the activity below. Our model puts the balance point about 152 mm behind the nose on A4. We still need recorded flights for this build."
+      ],
+      "grownUps": [
+        "Delta Comet’s aspect ratio, a measure of how long and slim a wing is, is 1.03. Its front edges sweep back at 67.5°, and the wing is 240 mm deep at the body and 56 mm at the tip. The balance point is 152 mm behind the nose, 21 % of the way along the wing’s average depth. A simple flat-wing model puts the neutral point, the spot where extra lift acts when the nose tips up, at 166 mm (30 %). The gap, about +9 % of the average depth, keeps it steady. But a flat wing balanced like this would settle only where it makes no lift, so it would dive. Bending the back edges up a little makes the air push the tail down, so the plane glides with its nose slightly up and makes lift: the bent edges do the job of a big plane’s elevators. Folding corners to the centre adds layers but moves paper inwards and back, not forwards. Balance is about where the weight sits compared with the lift, not about how heavy the nose looks. At steeper angles, slim triangle wings gain extra lift from swirls of air along their front edges (Polhamus). All of these figures are estimates from the fold geometry.",
+        "The model estimates about 198 g of mass per square metre of wing (1.9 N/m²) and a glide speed of about 2–3 m/s. For the classroom comparison, use a gentle, level push. Choose the whole-sheet version if you want an uncut build."
+      ]
+    },
+    "es": {
+      "lead": "Cometa delta es el dardo clásico de alas estrechas y triangulares.",
+      "body": [
+        "Tu empujón lo pone en marcha. Al soltarlo, el peso tira de él hacia abajo y la resistencia del aire lo frena.",
+        "El ángulo de los bordes traseros puede hacer que el morro suba o baje. Doblar un poco hacia arriba ambos bordes puede ayudar si el dardo cae en picado.",
+        "Compara los bordes planos y doblados en el experimento de abajo. Para una hoja A4, el modelo sitúa el punto de equilibrio a unos 152 mm del morro. Aún faltan vuelos registrados de esta versión."
+      ],
+      "grownUps": [
+        "El alargamiento de Cometa delta, una medida de lo larga y estrecha que es un ala, es 1,03. Sus bordes delanteros van inclinados hacia atrás 67,5°, y el ala mide 240 mm de fondo junto al cuerpo y 56 mm en la punta. El punto de equilibrio está a 152 mm del morro, al 21 % de la anchura media del ala. Un modelo sencillo de ala plana sitúa el punto neutro, el lugar donde actúa la sustentación extra cuando el morro se levanta, a 166 mm (30 %). La diferencia, de alrededor del +9 % de la anchura media, lo mantiene estable. Pero un ala plana equilibrada así solo se asentaría donde no sustenta, así que caería en picado. Doblar un poco hacia arriba los bordes traseros hace que el aire empuje la cola hacia abajo, y el avión planea con el morro algo levantado y sustenta: los bordes doblados hacen el trabajo del timón de profundidad de un avión grande. Llevar las esquinas al centro añade capas, pero mueve el papel hacia dentro y hacia atrás, no hacia delante. El equilibrio depende de dónde está el peso respecto a la sustentación, no de lo pesado que parezca el morro. Con más ángulo, las alas en triángulo estrechas ganan sustentación extra con los remolinos de aire de sus bordes delanteros (Polhamus). Todas estas cifras son estimaciones a partir de la geometría de los pliegues.",
+        "El modelo estima una masa de unos 198 g por metro cuadrado de ala (1,9 N/m²) y una velocidad de planeo de unos 2–3 m/s. Para la comparación en el aula, usa un empujón suave y horizontal. Elige la versión de hoja entera si quieres plegar sin recortar."
+      ]
+    },
+    "ru": {
+      "lead": "«Дельта-комета» — классический бумажный дротик с узкими треугольными крыльями.",
+      "body": [
+        "Толчок приводит модель в движение. После запуска сила тяжести тянет её вниз, а воздух тормозит.",
+        "От угла задних кромок зависит, поднимется нос или опустится. Если дротик пикирует, попробуйте слегка отогнуть обе кромки вверх.",
+        "В опыте ниже сравните ровные и отогнутые кромки. По расчёту точка равновесия модели из листа A4 примерно в 152 мм от носа. Полёты этой версии ещё предстоит записать."
+      ],
+      "grownUps": [
+        "Удлинение «Дельта-кометы» — мера того, насколько крыло длинное и узкое, — 1,03. Передние кромки отведены назад на 67,5°, у корпуса крыло шириной 240 мм, на конце — 56 мм. Точка равновесия — в 152 мм от носа, на 21 % средней ширины крыла. Простая модель плоского крыла ставит нейтральную точку — место, где действует добавочная подъёмная сила, когда нос приподнимается, — в 166 мм (30 %). Разница, около +9 % средней ширины, делает самолёт устойчивым. Но плоское крыло с такой балансировкой уравновесится только там, где не даёт подъёмной силы, и будет пикировать. Если немного отогнуть задние кромки вверх, воздух прижмёт хвост вниз, и самолёт будет планировать с чуть поднятым носом и создавать подъёмную силу: отогнутые кромки делают работу руля высоты большого самолёта. Сведение углов к середине добавляет слои, но сдвигает бумагу внутрь и назад, а не вперёд. Балансировка зависит от того, где вес находится относительно подъёмной силы, а не от того, насколько тяжёлым кажется нос. На больших углах узкие треугольные крылья получают дополнительную подъёмную силу от вихрей воздуха вдоль передних кромок (Полхамус). Все эти цифры — оценки по геометрии сгибов.",
+        "По расчёту масса на квадратный метр крыла составляет около 198 г (1,9 Н/м²), а скорость планирования — около 2–3 м/с. Для опыта в классе используйте плавный горизонтальный запуск. Если хотите обойтись без ножниц, выберите вариант из целого листа."
+      ]
+    }
+  },
+  "tryThis": {
+    "en": {
+      "question": "What do the back edges do?",
+      "prediction": "Predict first. Will bending both back edges up change where the dart first touches the floor?",
+      "steps": [
+        "Fold one Delta Comet.",
+        "Call the flat back edges A. For B, bend up a 15 mm section of each back edge next to the body by about 2 mm.",
+        "Alternate A and B until you have five flights with each setting.",
+        "Use the same launch line, level nose and gentle push each time.",
+        "Mark where each flight first touches the floor. Write down any wall hits or slips."
+      ],
+      "lookFor": "Compare the A and B marks and note when the dart dives. The two sets of marks may overlap."
+    },
+    "es": {
+      "question": "¿Qué hacen los bordes traseros?",
+      "prediction": "Predice primero. ¿Cambiará el primer contacto con el suelo si doblas ambos bordes traseros hacia arriba?",
+      "steps": [
+        "Pliega un Cometa delta.",
+        "En A, deja los bordes traseros planos. En B, dobla unos 2 mm hacia arriba un tramo de 15 mm de cada borde, junto al cuerpo.",
+        "Alterna A y B hasta completar cinco vuelos con cada ajuste.",
+        "Usa siempre la misma línea de salida, con el morro horizontal y un empujón suave.",
+        "Marca dónde toca el suelo por primera vez en cada vuelo. Si choca con una pared o se te resbala, anótalo."
+      ],
+      "lookFor": "Compara las marcas A y B y fíjate en qué vuelos cae en picado. Los dos grupos de marcas pueden mezclarse."
+    },
+    "ru": {
+      "question": "Что делают задние кромки?",
+      "prediction": "Сначала предположите, изменится ли место первого касания пола, если отогнуть обе задние кромки вверх.",
+      "steps": [
+        "Сложите одну «Дельта-комету».",
+        "В варианте A оставьте задние кромки ровными. В варианте B отогните обе кромки примерно на 2 мм вверх на участках по 15 мм у корпуса.",
+        "Чередуйте A и B, пока не получится по пять полётов для каждого варианта.",
+        "Каждый раз запускайте с одной линии, держите нос горизонтально и толкайте плавно.",
+        "Отмечайте место первого касания пола. Если модель задела стену или выскользнула из пальцев, запишите это."
+      ],
+      "lookFor": "Сравните отметки A и B и отметьте, когда дротик пикировал. Обе группы отметок могут перемешаться."
+    }
+  },
+  "why": {
+    "en": {
+      "title": "Why it exists",
+      "body": [
+        "This is the dart most people learn first. Nobody knows who folded it first. Open Flight measured it, drew every fold to scale and added 4 mm tips.",
+        "Its name points to the Tupolev Tu-144, the first supersonic airliner to fly. It took off near Moscow on 31 December 1968. Both are tailless deltas. Neither has a horizontal tail, so both balance with moving surfaces on the back edge of the wing. On the Tu-144 they are called elevons. On paper, they are the back edges you bend. Later Tu-144s added small retractable wings near the nose to help at low speed. The paper dart does not copy the Tu-144’s curved, double-swept wing."
+      ],
+      "borrows": "It borrows the Tu-144’s tailless delta and its elevons, the back edges you bend."
+    },
+    "es": {
+      "title": "Por qué existe",
+      "body": [
+        "Es el dardo que casi todo el mundo aprende primero. Nadie sabe quién lo plegó por primera vez. Open Flight lo midió, dibujó cada pliegue a escala y le añadió puntas de 4 mm.",
+        "Su nombre recuerda al Tupolev Tu-144, el primer avión supersónico de pasajeros que voló. Despegó cerca de Moscú el 31 de diciembre de 1968. Los dos son deltas sin cola. Ninguno tiene cola horizontal, así que los dos se equilibran con superficies móviles en el borde trasero del ala. En el Tu-144 se llaman elevones. En papel, son los bordes traseros que doblas. Los Tu-144 posteriores añadieron pequeñas alas retráctiles cerca del morro para volar a poca velocidad. El dardo de papel no copia el ala curva de doble flecha del Tu-144."
+      ],
+      "borrows": "Toma del Tu-144 el delta sin cola y sus elevones: los bordes traseros que doblas."
+    },
+    "ru": {
+      "title": "Откуда эта модель",
+      "body": [
+        "Это дротик, который большинство людей учатся складывать первым. Никто не знает, кто сложил его первым. Open Flight измерила его, начертила каждый сгиб в масштабе и добавила законцовки по 4 мм.",
+        "Название отсылает к Ту-144, первому сверхзвуковому пассажирскому самолёту, поднявшемуся в воздух. Он взлетел под Москвой 31 декабря 1968 года. Оба — бесхвостые «треугольники». Ни у одного нет горизонтального хвоста, поэтому оба балансируются подвижными поверхностями на задней кромке крыла. На Ту-144 они называются элевонами. На бумаге это задние кромки, которые вы отгибаете. Поздние Ту-144 получили небольшие убирающиеся крылья у носа для полёта на малой скорости. Бумажный дротик не повторяет изогнутое крыло Ту-144 с двойной стреловидностью."
+      ],
+      "borrows": "От Ту-144 модель берёт бесхвостый треугольник и элевоны — задние кромки, которые вы отгибаете."
+    }
+  },
+  "facts": {
+    "en": [
+      {
+        "label": "Build time",
+        "value": "10–15 min · 6 steps",
+        "evidence": "estimate"
+      },
+      {
+        "label": "You need",
+        "value": "1 sheet of A4 or US Letter · scissors",
+        "evidence": null
+      },
+      {
+        "label": "Balance point",
+        "value": "152 mm behind the nose (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Span",
+        "value": "152 mm, tips folded up (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Expected flight",
+        "value": "Fast dart · awaiting flight records",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Fold",
+        "value": "The traditional dart, with 4 mm tips added",
+        "evidence": null
+      }
+    ],
+    "es": [
+      {
+        "label": "Tiempo",
+        "value": "10–15 min · 6 pasos",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Necesitas",
+        "value": "1 hoja A4 o Carta · tijeras",
+        "evidence": null
+      },
+      {
+        "label": "Punto de equilibrio",
+        "value": "a 152 mm del morro (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Envergadura",
+        "value": "152 mm, con las puntas dobladas (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Vuelo esperado",
+        "value": "Dardo rápido · sin vuelos registrados",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Pliegue",
+        "value": "El dardo tradicional, con puntas de 4 mm añadidas",
+        "evidence": null
+      }
+    ],
+    "ru": [
+      {
+        "label": "Время",
+        "value": "10–15 мин · 6 шагов",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Понадобится",
+        "value": "1 лист A4 или US Letter · ножницы",
+        "evidence": null
+      },
+      {
+        "label": "Точка равновесия",
+        "value": "152 мм от носа (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Размах",
+        "value": "152 мм с поднятыми законцовками (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Ожидаемый полёт",
+        "value": "Быстрый дротик · данных испытаний пока нет",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Сгиб",
+        "value": "Традиционный дротик с добавленными законцовками 4 мм",
+        "evidence": null
+      }
+    ]
+  },
+  "references": [
+    {
+      "label": "NASA Glenn Research Center · Beginner’s Guide to Aeronautics: Aircraft elevator",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-elevator-interactive/",
+      "note": {
+        "en": "How a raised back edge pitches the nose up.",
+        "es": "Cómo un borde trasero levantado sube el morro.",
+        "ru": "Как поднятая задняя кромка поднимает нос."
+      }
+    },
+    {
+      "label": "NASA Glenn Research Center · Beginner’s Guide to Aeronautics: Aircraft center of gravity",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-center-of-gravity/",
+      "note": {
+        "en": "Where the weight acts, and how to find it.",
+        "es": "Dónde actúa el peso y cómo encontrarlo.",
+        "ru": "Где действует вес и как его найти."
+      }
+    },
+    {
+      "label": "Exploratorium · Paper Airplanes, page 2",
+      "url": "https://annex.exploratorium.edu/exploring/paper/airplanes2.html",
+      "note": {
+        "en": "Balance ahead of the lift, nose folds and a bent-up back edge.",
+        "es": "El equilibrio por delante de la sustentación, los pliegues del morro y el borde trasero levantado.",
+        "ru": "Центр тяжести впереди подъёмной силы, сгибы носа и отогнутая вверх задняя кромка."
+      }
+    },
+    {
+      "label": "NASA Technical Reports Server · Tu-144 flight research",
+      "url": "https://ntrs.nasa.gov/api/citations/20000052206/downloads/20000052206.pdf",
+      "note": {
+        "en": "The real aircraft’s wing and its flight tests.",
+        "es": "El ala del avión real y sus ensayos en vuelo.",
+        "ru": "Крыло настоящего самолёта и его лётные испытания."
+      }
+    },
+    {
+      "label": "Technik Museum Sinsheim · Tupolev Tu-144",
+      "url": "https://www.technik-museum.de/en/discover/exhibits/tupolev-tu-144/",
+      "note": {
+        "en": "A Tu-144 you can see today.",
+        "es": "Un Tu-144 que puedes ver hoy.",
+        "ru": "Ту-144, который можно увидеть сегодня."
+      }
+    },
+    {
+      "label": "E. C. Polhamus (1966), A concept of the vortex lift of sharp-edge delta wings based on a leading-edge-suction analogy, NASA TN D-3767",
+      "url": "https://ntrs.nasa.gov/citations/19670003842",
+      "note": {
+        "en": "Extra lift from the vortices over sharp edges.",
+        "es": "La sustentación extra de los vórtices sobre bordes afilados.",
+        "ru": "Дополнительная подъёмная сила вихрей над острыми кромками."
+      }
+    }
+  ],
+  "pageParameters": {
+    "urlTemplate": {
+      "en": "https://openflight.design/airplanes/tupolev-tu144/{?colors,paper}",
+      "es": "https://openflight.design/es/airplanes/tupolev-tu144/{?colors,paper}",
+      "ru": "https://openflight.design/ru/airplanes/tupolev-tu144/{?colors,paper}"
+    },
+    "parameters": [
+      {
+        "name": "colors",
+        "type": "string",
+        "enum": [
+          "heritage",
+          "festival",
+          "pencil",
+          "airshow"
+        ],
+        "default": "heritage",
+        "description": "Colour scheme for the picture and the printed sheet. Default colours print the published PDF; others are drawn in the browser.",
+        "labels": {
+          "en": {
+            "heritage": "Heritage stripes",
+            "festival": "Festival colors",
+            "pencil": "Graphite",
+            "airshow": "Airshow"
+          },
+          "es": {
+            "heritage": "Franjas clásicas",
+            "festival": "Colores vivos",
+            "pencil": "Grafito",
+            "airshow": "Exhibición aérea"
+          },
+          "ru": {
+            "heritage": "Классические полосы",
+            "festival": "Праздничные цвета",
+            "pencil": "Графит",
+            "airshow": "Авиашоу"
+          }
+        }
+      },
+      {
+        "name": "paper",
+        "type": "string",
+        "enum": [
+          "A4",
+          "US_LETTER"
+        ],
+        "default": "A4",
+        "description": "Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm."
+      }
+    ],
+    "tools": [
+      "openflight_page_get_design",
+      "openflight_page_set_options",
+      "openflight_page_print"
+    ]
+  },
+  "labDetails": {
+    "name": "Airplane lab",
+    "url": {
+      "en": "https://openflight.design/planes.html?lang=en&model=tupolev-tu144",
+      "es": "https://openflight.design/planes.html?lang=es&model=tupolev-tu144",
+      "ru": "https://openflight.design/planes.html?lang=ru&model=tupolev-tu144"
+    },
+    "urlTemplate": "https://openflight.design/planes.html?model=tupolev-tu144{&lang,paper,edge,keel,tips,livery,view}",
+    "parameters": [
+      {
+        "name": "lang",
+        "type": "string",
+        "enum": [
+          "en",
+          "es",
+          "ru"
+        ],
+        "default": "en",
+        "description": "Language of the page, steps and printed sheet."
+      },
+      {
+        "name": "paper",
+        "type": "string",
+        "enum": [
+          "A4",
+          "US_LETTER"
+        ],
+        "default": "A4",
+        "description": "Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm."
+      },
+      {
+        "name": "edge",
+        "type": "string",
+        "enum": [
+          "cut",
+          "whole"
+        ],
+        "default": "cut",
+        "description": "cut prints a border 7 mm inside the sheet to cut along; whole folds the entire sheet with no cutting."
+      },
+      {
+        "name": "keel",
+        "type": "integer",
+        "unit": "mm",
+        "minimum": 12,
+        "maximum": 28,
+        "default": 18,
+        "description": "Keel (body) depth. A deeper keel leaves less paper in each wing."
+      },
+      {
+        "name": "tips",
+        "type": "integer",
+        "unit": "mm",
+        "minimum": 0,
+        "maximum": 12,
+        "default": 4,
+        "description": "Wingtip fold or fin height."
+      },
+      {
+        "name": "livery",
+        "type": "string",
+        "enum": [
+          "heritage",
+          "festival",
+          "pencil",
+          "airshow"
+        ],
+        "default": "heritage",
+        "description": "Printed colour scheme.",
+        "labels": {
+          "en": {
+            "heritage": "Heritage stripes",
+            "festival": "Festival colors",
+            "pencil": "Graphite",
+            "airshow": "Airshow"
+          },
+          "es": {
+            "heritage": "Franjas clásicas",
+            "festival": "Colores vivos",
+            "pencil": "Grafito",
+            "airshow": "Exhibición aérea"
+          },
+          "ru": {
+            "heritage": "Классические полосы",
+            "festival": "Праздничные цвета",
+            "pencil": "Графит",
+            "airshow": "Авиашоу"
+          }
+        }
+      },
+      {
+        "name": "view",
+        "type": "string",
+        "enum": [
+          "guide",
+          "fold",
+          "flight"
+        ],
+        "default": "guide",
+        "description": "Fold diagrams, 3D folds or the flight path."
+      }
+    ],
+    "exports": [
+      "Build PDF",
+      "Cut-and-fold SVG",
+      "Illustrated HTML guide",
+      "Settings JSON (format open-flight-plane)"
+    ],
+    "tools": [
+      "openflight_plane_get_design",
+      "openflight_plane_set_design",
+      "openflight_plane_get_steps",
+      "openflight_plane_go_to_step",
+      "openflight_plane_export"
+    ]
+  },
+  "printAndPlay": {
+    "page": {
+      "en": "https://openflight.design/print/#m=tupolev-tu144&paper=a4",
+      "es": "https://openflight.design/es/print/#m=tupolev-tu144&paper=a4",
+      "ru": "https://openflight.design/ru/print/#m=tupolev-tu144&paper=a4"
+    },
+    "single": {
+      "A4": {
+        "en": "https://openflight.design/print/singles/A4-a4-en.pdf",
+        "es": "https://openflight.design/print/singles/A4-a4-es.pdf",
+        "ru": "https://openflight.design/print/singles/A4-a4-ru.pdf"
+      },
+      "US_LETTER": {
+        "en": "https://openflight.design/print/singles/A4-letter-en.pdf",
+        "es": "https://openflight.design/print/singles/A4-letter-es.pdf",
+        "ru": "https://openflight.design/print/singles/A4-letter-ru.pdf"
+      }
+    }
+  },
+  "licenseTerms": {
+    "spdx": "CC-BY-NC-4.0",
+    "short": "CC BY-NC 4.0",
+    "name": "Creative Commons Attribution-NonCommercial 4.0 International",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "legalcode": "https://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "holder": "Open Flight",
+    "holderUrl": "https://openflight.design/",
+    "since": "2026-11-30",
+    "scope": {
+      "en": "The printable sheets and guides for models A1–A8, B1–B3 and F1–F3, their fold, cut and build drawings and steps, the model drawings and colour schemes, and the settings files the labs export.",
+      "es": "Las hojas y guías imprimibles de los modelos A1–A8, B1–B3 y F1–F3, sus dibujos y pasos de plegado, corte y montaje, los dibujos de los modelos y sus combinaciones de colores, y los archivos de ajustes que exportan los laboratorios.",
+      "ru": "Листы и инструкции для печати моделей A1–A8, B1–B3 и F1–F3, их схемы и шаги сгибания, вырезания и сборки, рисунки моделей и их раскраски, а также файлы настроек, которые сохраняют лаборатории."
+    },
+    "summary": {
+      "en": "Print it, share it, adapt it or translate it for any non-commercial purpose, as long as you credit Open Flight. Selling it or using it commercially needs our permission.",
+      "es": "Puedes imprimirlo, compartirlo, adaptarlo o traducirlo con cualquier fin no comercial, siempre que cites a Open Flight. Para venderlo o usarlo con fines comerciales, necesitas nuestro permiso.",
+      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение."
+    }
+  },
+  "creditHtml": {
+    "en": "<a href=\"https://openflight.design/airplanes/tupolev-tu144/\">Delta Comet</a> (A4) by <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "es": "<a href=\"https://openflight.design/es/airplanes/tupolev-tu144/\">«Cometa delta»</a> (A4), de <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "ru": "<a href=\"https://openflight.design/ru/airplanes/tupolev-tu144/\">«Дельта-комета»</a> (A4), <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
+  },
+  "evidence": {
+    "en": "No Open Flight design has a recorded test flight yet. Performance figures are model estimates. Build it, launch it and record what happens before you describe how it flies.",
+    "es": "Ningún diseño de Open Flight tiene todavía un vuelo de prueba registrado. Las cifras de rendimiento son estimaciones del modelo. Constrúyelo, lánzalo y anota lo que pasa antes de describir cómo vuela.",
+    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает."
+  }
+}

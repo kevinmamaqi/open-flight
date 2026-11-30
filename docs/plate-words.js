@@ -48,4 +48,13 @@ export const plateWords = {
   tools: w('Tools', 'Material', 'Материалы'),
   span: w('Wingspan', 'Envergadura', 'Размах крыльев'),
   letter: w('US Letter', 'Carta', 'US Letter'),
+  use: w('Use this design', 'Usa este diseño', 'Используйте эту модель'),
+  credit: w('Credit line', 'Texto de atribución', 'Указание авторства'),
+  copyCredit: w('Copy the credit line', 'Copiar la atribución', 'Скопировать указание авторства'),
+  copied: w('Copied. Paste it under the design wherever you share it.', 'Copiada. Pégala junto al diseño allí donde lo compartas.', 'Скопировано. Вставьте строку рядом с моделью там, где вы ею делитесь.'),
+  copyManually: w('The text is selected: copy it with your keyboard or menu.', 'El texto está seleccionado: cópialo con el teclado o el menú.', 'Текст выделен: скопируйте его клавишами или через меню.'),
+  howToCredit: w('How to credit and what the licence covers', 'Cómo citar y qué cubre la licencia', 'Как указать авторство и что покрывает лицензия'),
+  data: w('Design data for apps and agents (JSON)', 'Datos del diseño para apps y agentes (JSON)', 'Данные модели для приложений и агентов (JSON)'),
+  commercial: w('Ask about commercial use', 'Consulta sobre el uso comercial', 'Спросить о коммерческом использовании'),
+  changed: w('If you change the design, say so: “Adapted from …” and what you changed.', 'Si cambias el diseño, indícalo: «Adaptado de…» y qué has cambiado.', 'Если вы изменили модель, укажите это: «Адаптация модели…» — и что именно изменено.'),
 }

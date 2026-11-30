@@ -2,7 +2,7 @@
 // Numbers come from figures/airplane-balance.js (A4, cut border, 80 g/m²): estimates, not measurements.
 // Spanish (tú) and Russian (вы) are drafts and need a native read before release.
 // Editor: replace the tail-strut source (currently general knowledge) with an Ilyushin or museum source before print.
-import { references as shared } from './A-references.js?v=f7519c58c361'
+import { references as shared } from './A-references.js?v=25b9c5139f7c'
 const w = (en, es, ru) => ({ en, es, ru })
 
 export default {

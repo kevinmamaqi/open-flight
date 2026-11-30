@@ -1,10 +1,10 @@
-import { color } from './assets/brand/tokens.js?v=f7519c58c361'
-import { makeWorld, clamp, butterflyGeometry, flightRun, practiceTabs } from './flight-geometry.js?v=f7519c58c361'
-import { diagramRenderer, framing, spatialRenderer } from './flight-render.js?v=f7519c58c361'
-import { flightCircuit, sampleFlight } from './flight-model.js?v=f7519c58c361'
-import { circuitWords } from './flight-circuit-copy.js?v=f7519c58c361'
-import { printFlightScorecard } from './flight-scorecard.js?v=f7519c58c361'
-import { viewerWords } from './flight-words.js?v=f7519c58c361'
+import { color } from './assets/brand/tokens.js?v=25b9c5139f7c'
+import { makeWorld, clamp, butterflyGeometry, flightRun, practiceTabs } from './flight-geometry.js?v=25b9c5139f7c'
+import { diagramRenderer, framing, spatialRenderer } from './flight-render.js?v=25b9c5139f7c'
+import { flightCircuit, sampleFlight } from './flight-model.js?v=25b9c5139f7c'
+import { circuitWords } from './flight-circuit-copy.js?v=25b9c5139f7c'
+import { printFlightScorecard } from './flight-scorecard.js?v=25b9c5139f7c'
+import { viewerWords } from './flight-words.js?v=25b9c5139f7c'
 
 const views = {
   orbit: [0.46, 0.69],
@@ -418,6 +418,9 @@ export function mountFlightViewer(host) {
     el.count.textContent = lang.stage + ' ' + (state.stage + 1) + ' ' + lang.stageOf + ' ' + count
     el.back.disabled = state.stage <= 0 || (!butter && !state.onStage)
     el.forward.disabled = state.stage >= count - 1 || (!butter && !state.onStage)
+    // A button that becomes disabled under the keyboard hands focus to its partner.
+    if (el.forward.disabled && document.activeElement === el.forward && !el.back.disabled) el.back.focus()
+    if (el.back.disabled && document.activeElement === el.back && !el.forward.disabled) el.forward.focus()
     el.title.textContent = flight
       ? gate.name
       : state.title || (butter ? lang.phases[state.stage] : state.name) || lang.folded

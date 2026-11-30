@@ -1,7 +1,7 @@
 // Words on the Print & Play page, in English, Spanish and Russian.
 // Short sentences, no exclamation marks. Spanish uses tú; Russian uses вы.
 // Spanish and Russian need a native read before release.
-import { appendix } from './book/catalog.js?v=f7519c58c361'
+import { appendix } from './book/catalog.js?v=25b9c5139f7c'
 
 const w = (en, es, ru) => ({ en, es, ru })
 

@@ -193,7 +193,8 @@ function cover(lang) {
         </div>
       </div>
       <figcaption><i data-cover-lineage>${e(first.lineage)}</i>
-        <span class="turn"><button type="button" data-cover-step="-1" aria-label="${copy.previous[lang]}">←</button><button type="button" data-cover-step="1" aria-label="${copy.next[lang]}">→</button></span></figcaption>
+        <span class="turn"><button type="button" data-cover-step="-1" aria-label="${copy.previous[lang]}">←</button><button type="button" data-cover-step="1" aria-label="${copy.next[lang]}">→</button></span>
+        <span class="sr-only" role="status" data-cover-status></span></figcaption>
       <script type="application/json" data-cover-plates>${JSON.stringify({ index, plates: items }).replaceAll('<', '\\u003c')}</script>
     </figure>`
 }

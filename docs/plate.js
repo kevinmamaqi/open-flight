@@ -1,22 +1,23 @@
 // A design page is a plate of the book: what it is, how to print it, how it
 // flies, how to make, launch and trim it, why it exists and one experiment.
 // Rendered at build time; plate-page.js adds colours, paper and figure controls.
-import { zoomMarkup, zoomWords } from './viewer-zoom.js?v=f7519c58c361'
-import { diagrams, instructions } from './assets/atlas/k3-lessons.js?v=f7519c58c361'
-import { makePlane } from './assets/planes/core.js?v=f7519c58c361'
-import { foldSvg } from './assets/planes/guide.js?v=f7519c58c361'
-import { flightObjects } from './assets/objects/activities.js?v=f7519c58c361'
-import { fieldModel, studioLink } from './atlas-guide.js?v=f7519c58c361'
-import { chapterById, plateFor, plateNeighbours } from './book/catalog.js?v=f7519c58c361'
-import { flightNoteLabels, flightNotesFor } from './book/flight-notes.js?v=f7519c58c361'
-import { plateContent, plateFigure } from './book/content.js?v=f7519c58c361'
-import { sheetIdFor, sheetPath } from './family-sheets.js?v=f7519c58c361'
-import { appearanceChoices, specimenPath } from './model-appearance.js?v=f7519c58c361'
-import { modelOrigin } from './model-origins.js?v=f7519c58c361'
-import { escapeHtml as e, publicPath } from './site-navigation.js?v=f7519c58c361'
-import { k3Facts } from './assets/atlas/k3-facts.js?v=f7519c58c361'
-import { plateWords } from './plate-words.js?v=f7519c58c361'
-import { balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=f7519c58c361'
+import { zoomMarkup, zoomWords } from './viewer-zoom.js?v=25b9c5139f7c'
+import { diagrams, instructions } from './assets/atlas/k3-lessons.js?v=25b9c5139f7c'
+import { makePlane } from './assets/planes/core.js?v=25b9c5139f7c'
+import { foldSvg } from './assets/planes/guide.js?v=25b9c5139f7c'
+import { flightObjects } from './assets/objects/activities.js?v=25b9c5139f7c'
+import { fieldModel, studioLink } from './atlas-guide.js?v=25b9c5139f7c'
+import { chapterById, plateFor, plateNeighbours } from './book/catalog.js?v=25b9c5139f7c'
+import { flightNoteLabels, flightNotesFor } from './book/flight-notes.js?v=25b9c5139f7c'
+import { plateContent, plateFigure } from './book/content.js?v=25b9c5139f7c'
+import { sheetIdFor, sheetPath } from './family-sheets.js?v=25b9c5139f7c'
+import { appearanceChoices, specimenPath } from './model-appearance.js?v=25b9c5139f7c'
+import { modelOrigin } from './model-origins.js?v=25b9c5139f7c'
+import { escapeHtml as e, publicPath } from './site-navigation.js?v=25b9c5139f7c'
+import { k3Facts } from './assets/atlas/k3-facts.js?v=25b9c5139f7c'
+import { plateWords } from './plate-words.js?v=25b9c5139f7c'
+import { balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=25b9c5139f7c'
+import { creditLine, designLicense, licenseScope } from './design-license.js?v=25b9c5139f7c'
 
 export { plateWords }
 
@@ -43,6 +44,10 @@ function steps(model, lang) {
   }
   return objectActivity(model, lang).steps.map(action => ({ action }))
 }
+
+/** The build steps as text, as the page shows them, for the design catalog and agents. */
+export const plateSteps = (model, lang) => steps(model, lang).map(({ title, action, check }) =>
+  ({ ...(title && { title }), action, ...(check && { check }) }))
 
 // The website shows design facts without testing-status labels: rows that only
 // say nothing is recorded yet are left out, and "untested" endings are trimmed.
@@ -146,6 +151,29 @@ function grownUpsBlock(model, lang, base, content) {
   </details>`
 }
 
+// Use this design: the licence in one sentence, the credit line to copy, and where to read more.
+// The copy button appears only with JavaScript; the line itself is plain selectable text.
+function useBlock(model, lang, base) {
+  const credit = creditLine(model, lang)
+  return `<section class="plate-section plate-use" id="use" aria-labelledby="use-title">
+    <h2 id="use-title">${t('use', lang)}</h2>
+    <p>${e(licenseScope.summary[lang])}</p>
+    <div class="credit-box">
+      <p class="credit-label" id="credit-label">${t('credit', lang)}</p>
+      <p class="credit-text" data-credit-text aria-labelledby="credit-label">${e(credit)}</p>
+      <p class="credit-actions"><button type="button" class="button secondary" data-copy-credit hidden>${t('copyCredit', lang)}</button>
+        <span class="credit-status" data-copy-status role="status"></span></p>
+    </div>
+    <p class="hint">${t('changed', lang)}</p>
+    <ul class="plate-links">
+      <li><a class="text-link" href="${e(base + publicPath('use', lang))}">${t('howToCredit', lang)}</a></li>
+      <li><a class="text-link" rel="license" href="${designLicense.url}" hreflang="${lang}">${designLicense.short} ↗</a></li>
+      <li><a class="text-link" type="application/json" href="${e(base + 'api/v1/models/' + model + '.json')}">${t('data', lang)}</a></li>
+      <li><a class="text-link" href="${e(base + publicPath('contact', lang) + '?topic=other')}">${t('commercial', lang)}</a></li>
+    </ul>
+  </section>`
+}
+
 /** The whole plate, without the page head, header or footer. */
 export function plateMarkup(model, lang, base) {
   const plate = plateFor(model)
@@ -168,18 +196,19 @@ export function plateMarkup(model, lang, base) {
   <header class="plate-head">
     <p class="eyebrow">${t('plate', lang)} ${plate.id} · <a href="${e(base + publicPath(chapter.route, lang))}">${t('chapter', lang)} ${chapter.n}</a></p>
     <h1>${e(title)}</h1>
-    <p class="plate-lineage">${e(plate.lineage[lang])}</p>
+    <p class="plate-lineage" id="plate-lineage">${e(plate.lineage[lang])}</p>
     <p class="plate-badges"><span class="chip">${e(plate.kind[lang])}</span></p>
     <a class="button primary plate-quick-print" data-print href="${e(print)}">${t('print', lang)}</a>
   </header>
   <div class="plate-hero">
-    <figure class="plate-specimen stage-grid"><img class="plate-poster" src="${e(base + specimenPath(model))}" alt="${e(title)}" fetchpriority="high"><div class="plate-model" data-plate-model hidden tabindex="0" aria-label="${e(title)} · ${t('turnLabel', lang)} ${e(zoomWords.hint[lang])}"></div><div class="plate-gizmo" data-gizmo hidden></div>${zoomMarkup(lang)}<span class="plate-turn-hint" aria-hidden="true" hidden><svg viewBox="0 0 24 24" width="18" height="18"><ellipse cx="12" cy="12" rx="9" ry="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M17.5 6.6l3 1.6-2.4 2.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>${t('turn', lang)}</span></figure>
+    <figure class="plate-specimen stage-grid"><img class="plate-poster" src="${e(base + specimenPath(model))}" alt="${e(title)}" fetchpriority="high"><div class="plate-model" data-plate-model hidden tabindex="0" role="group" aria-label="${e(title)} · ${t('turnLabel', lang)} ${e(zoomWords.hint[lang])}" aria-describedby="plate-lineage"></div><div class="plate-gizmo" data-gizmo hidden></div>${zoomMarkup(lang)}<span class="plate-turn-hint" aria-hidden="true" hidden><svg viewBox="0 0 24 24" width="18" height="18"><ellipse cx="12" cy="12" rx="9" ry="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M17.5 6.6l3 1.6-2.4 2.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>${t('turn', lang)}</span></figure>
     <section class="plate-print panel" aria-label="${t('print', lang)}">
       ${choices.length > 1 ? `<fieldset class="model-palette"><legend>${t('colors', lang)}</legend><div class="paint-grid">${choices.map(({ id, label, colors }, i) => `<button type="button" data-paint="${e(id)}" aria-pressed="${i === 0}"><span class="palette-chip" aria-hidden="true" style="background:linear-gradient(120deg,${colors[0]} 48%,${colors[1]} 48% 76%,${colors[2]} 76%)"></span>${e(label)}</button>`).join('')}</div></fieldset>` : ''}
       <label class="plate-paper">${t('paper', lang)}<select class="size"><option value="A4">A4</option><option value="US_LETTER">${t('letter', lang)}</option></select></label>
       <a class="button primary model-print" data-print href="${e(print)}">${t('print', lang)}</a>
       <p class="print-reminder" data-print-reminder></p>
       <p class="plate-add"><a class="text-link" data-add-print href="${e(base + publicPath('print', lang) + '#add=' + plate.id)}">+ ${t('add', lang)}</a></p>
+      <p class="plate-license"><a href="#use">${e(licenseScope.short[lang])} · ${designLicense.short}</a></p>
       <span class="stage-status" role="status"></span>
       <details class="plate-glance-box">
         <summary><h2 class="plate-panel-title">${t('glance', lang)}</h2></summary>
@@ -216,6 +245,7 @@ export function plateMarkup(model, lang, base) {
   ${whyBlock(model, lang, base, content)}
   ${tryBlock(model, lang, base, content)}
   ${grownUpsBlock(model, lang, base, content)}
+  ${useBlock(model, lang, base)}
   <nav class="plate-pager" aria-label="${t('plates', lang)}">${pager(previous)}${lesson ?? pager(next)}</nav>
 </article>`
 }

@@ -4,9 +4,11 @@ export const planeCredits = {
     name: 'CERN-OHL-W-2.0',
     url: 'https://spdx.org/licenses/CERN-OHL-W-2.0.html',
   },
+  // The sheets, diagrams and art are CC BY-NC 4.0 (30 November 2026): free for non-commercial use
+  // with credit. The link explains how to credit them.
   artwork: {
-    name: '© Open Flight',
-    url: 'https://openflight.design/references.html#licenses',
+    name: '© Open Flight · CC BY-NC 4.0',
+    url: 'https://openflight.design/use/',
   },
   url: 'https://openflight.design/references',
 }
@@ -24,7 +26,7 @@ export function creditText(locale, plan) {
       : t('Geometry', 'Конструкция', 'Geometría') + ' · ' + planeCredits.geometry.name,
     artwork:
       (designer
-        ? t('Diagrams and lessons © Open Flight', 'Схемы и уроки © Open Flight', 'Esquemas y lecciones © Open Flight')
+        ? t('Diagrams and lessons', 'Схемы и уроки', 'Esquemas y lecciones')
         : t('Art and lessons', 'Рисунки и уроки', 'Ilustraciones y lecciones')) +
       ' · ' +
       planeCredits.artwork.name,

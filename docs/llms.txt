@@ -1,21 +1,67 @@
 # Open Flight
 
-> A free field guide to making, flying and improving paper models. The public lessons and printables are available in English, Spanish and Russian.
+> The Shape of Flight (Collection 01): fourteen paper models that fly, each from one sheet, with build steps, launch and trim notes and an experiment for each. Free to read and print in English, Spanish (/es/) and Russian (/ru/). The designs are licensed CC BY-NC 4.0: use, adapt and translate them for non-commercial purposes and credit Open Flight with the model's credit line. Selling them or other commercial use needs permission.
 
-## Read and print
+Model pages and chapters are plain HTML that reads without JavaScript; the labs need it. Every design is also available as JSON, and the labs can be driven by URL or by browser tools.
 
-- [English book and activities](https://openflight.design/)
-- [Spanish book and activities](https://openflight.design/es.html)
-- [Russian book and activities](https://openflight.design/ru.html)
-- [The Art of Floating](https://openflight.design/flying-objects/paper-balloons/): Paper balloon traditions, a tabletop experiment and printable folding guides in all three languages.
-- [Sitemap](https://openflight.design/sitemap.xml): Localized chapter and model URLs.
-- [Print manifest](https://openflight.design/print/manifest.json): PDF paths relative to /print/, organized by model or set, paper size and language.
+## Start here
 
-## Use a local agent
+- [Design catalog index](https://openflight.design/api/v1/index.json): models, labs, browser tools, licence and how to credit.
+- [All fourteen designs](https://openflight.design/api/v1/models.json): names, pages, printable PDFs, labs and credit lines in en, es and ru.
+- [OpenAPI for the catalog](https://openflight.design/api/v1/openapi.json): read-only static JSON, no account or key, CORS open.
+- [Whole catalog as text](https://openflight.design/llms-full.txt): every design's steps, launch, trim and lab settings in English.
+- [Use our designs](https://openflight.design/use/): what you may do, what needs permission, how to credit.
 
-- [Source and setup](https://github.com/kevinmamaqi/open-flight#run-it-yourself): Run the local studio for HTTP access or the local MCP server over stdio.
-- [HTTP contract](https://github.com/kevinmamaqi/open-flight/blob/main/api/openapi.json)
-- [MCP tool catalog](https://github.com/kevinmamaqi/open-flight/blob/main/api/mcp-tools.json)
-- [Licenses and credits](https://github.com/kevinmamaqi/open-flight/blob/main/NOTICES.md)
+## Designs
 
-Use each activity’s evidence labels when describing its performance. A model estimate or digital export does not establish an observed flight.
+### Airplanes
+
+- [A1 Upper Deck](https://openflight.design/airplanes/boeing-747/): A broad paper glider after the Boeing 747. JSON: https://openflight.design/api/v1/models/boeing-747.json
+- [A2 Prairie Skipper](https://openflight.design/airplanes/douglas-dc3/): A slow, broad-winged glider after the Douglas DC-3. JSON: https://openflight.design/api/v1/models/douglas-dc3.json
+- [A3 Tailwind](https://openflight.design/airplanes/ilyushin-il62/): A swept, steady flyer after the Ilyushin Il-62. JSON: https://openflight.design/api/v1/models/ilyushin-il62.json
+- [A4 Delta Comet](https://openflight.design/airplanes/tupolev-tu144/): The classic paper dart, after the Tupolev Tu-144. JSON: https://openflight.design/api/v1/models/tupolev-tu144.json
+- [A5 Needle](https://openflight.design/airplanes/red-dart/): A wrapped distance dart, after the Red Dart by Lazar Krstić. JSON: https://openflight.design/api/v1/models/red-dart.json
+- [A6 Sky Raft](https://openflight.design/airplanes/shaheen-shin/): A square airtime glider, after the Shaheen Shin by Shin Moo Joon. JSON: https://openflight.design/api/v1/models/shaheen-shin.json
+- [A7 Homecoming](https://openflight.design/airplanes/crescent-boomerang/): A returning plane, after the Crescent Boomerang flown by Seunghoon Lee. JSON: https://openflight.design/api/v1/models/crescent-boomerang.json
+- [A8 Snub Nose](https://openflight.design/airplanes/sky-king/): A blunt-nosed glider, after the Sky King by Takuo Toda. JSON: https://openflight.design/api/v1/models/sky-king.json
+
+### Butterflies
+
+- [B1 Monarch](https://openflight.design/butterflies/monarch/): A paper glider with a monarch’s wings. JSON: https://openflight.design/api/v1/models/monarch.json
+- [B2 Blue morpho](https://openflight.design/butterflies/morpho/): A paper glider with a blue morpho’s wings. JSON: https://openflight.design/api/v1/models/morpho.json
+- [B3 Old World swallowtail](https://openflight.design/butterflies/swallowtail/): A paper glider with a swallowtail’s wings. JSON: https://openflight.design/api/v1/models/swallowtail.json
+
+### Flying objects
+
+- [F1 Ring glider](https://openflight.design/flying-objects/ring/): A ring wing rolled from one sheet. JSON: https://openflight.design/api/v1/models/ring.json
+- [F2 Maple spinner](https://openflight.design/flying-objects/samara/): A paper maple seed that spins as it falls. JSON: https://openflight.design/api/v1/models/samara.json
+- [F3 Williams tandem glider](https://openflight.design/flying-objects/tandem/): A two-winged glider from a 1918 book. JSON: https://openflight.design/api/v1/models/tandem.json
+
+Also: [The Art of Floating](https://openflight.design/flying-objects/paper-balloons/), a paper balloon lesson with folding guides.
+
+## Change a design
+
+- Model pages accept `?colors=<id>&paper=A4|US_LETTER`. The print button then gives the matching PDF.
+- [Airplane lab](https://openflight.design/planes.html): `planes.html?model=<slug>&lang=en|es|ru&paper=A4|US_LETTER&edge=cut|whole&keel=<mm>&tips=<mm>&livery=heritage|festival|pencil|airshow&view=guide|fold|flight`. Keel and tip ranges differ per model: read `labDetails.parameters` in the model JSON.
+- [Butterfly lab](https://openflight.design/costa.html): `costa.html?species=monarch|morpho|swallowtail&lang=…&span=150–180 (even mm)&colors=<id>&paper=…`.
+- [Print & Play](https://openflight.design/print/): up to three designs in one PDF. `/print/#add=A4` adds a plate. Ready-made PDFs are listed in the [print manifest](https://openflight.design/print/manifest.json).
+
+## Browser tools
+
+On every page, `window.openflight` lists and runs tools: `await openflight.call('openflight_get_model', { model: 'A4' })`. Browsers with WebMCP (`document.modelContext`) get the same tools. They call the same functions as the page's buttons, so what you change is what a person sees, and the page address updates to a link that reopens the design. Tools return JSON; a problem comes back as `{ error }` with the allowed values.
+
+- Every page: `openflight_list_models`, `openflight_get_model`, `openflight_credit_line`
+- Model pages: `openflight_page_get_design`, `openflight_page_set_options`, `openflight_page_print`
+- Airplane lab: `openflight_plane_get_design`, `openflight_plane_set_design`, `openflight_plane_get_steps`, `openflight_plane_go_to_step`, `openflight_plane_export`
+- Butterfly lab: `openflight_butterfly_get_design`, `openflight_butterfly_set_design`, `openflight_butterfly_export`
+
+## Credit and evidence
+
+- Credit each design with its credit line, for example: Delta Comet (A4) by Open Flight. openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0
+- For a changed design, say "Adapted from" and list your changes. Do not imply that Open Flight endorses it.
+- No Open Flight design has a recorded test flight yet. Performance figures are model estimates. Build it, launch it and record what happens before you describe how it flies.
+
+## Run it yourself
+
+- [Source and setup](https://github.com/kevinmamaqi/open-flight#run-it-yourself): the local HTTP API and MCP server (stdio) add design revisions, forks and durable export jobs.
+- [HTTP contract](https://github.com/kevinmamaqi/open-flight/blob/main/api/openapi.json) · [MCP tool catalog](https://github.com/kevinmamaqi/open-flight/blob/main/api/mcp-tools.json) · [Licences and credits](https://github.com/kevinmamaqi/open-flight/blob/main/NOTICES.md)

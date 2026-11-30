@@ -13,6 +13,7 @@ export const siteLabels = {
   'flight-book': words('The book', 'El libro', 'Книга'),
   teachers: words('For teachers', 'Para docentes', 'Для учителей'),
   contact: words('Contact', 'Contacto', 'Контакты'),
+  use: words('Use our designs', 'Usa nuestros diseños', 'Используйте наши модели'),
   'how-it-flies': chapter('how-it-flies').title,
   airplanes: chapter('airplanes').title,
   butterflies: chapter('butterflies').title,
@@ -57,7 +58,7 @@ const toolParents = {
 const chapterRoutes = ['how-it-flies', 'nature', 'airplanes', 'butterflies', 'flying-objects', 'history', 'space', 'contests', 'experiments']
 const languages = { en: 'English', es: 'Español', ru: 'Русский' }
 const primary = ['print', 'teachers', 'flight-book']
-const menuMore = ['print', 'flight-book', 'teachers', 'references', 'motor-lab', 'contact']
+const menuMore = ['print', 'flight-book', 'teachers', 'use', 'references', 'motor-lab', 'contact']
 
 export const escapeHtml = (value) => String(value).replace(/[&<>"']/g, c =>
   ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c],
@@ -106,14 +107,14 @@ export function siteHeader(page, lang, base = './', route = null) {
   const selector = siteLocales.map(locale => {
     const href = route ? base + publicPath(route, locale)
       : page === 'home' ? navHref('home', locale, base) : '?lang=' + locale
-    return `<a id="${locale}" lang="${locale}" hreflang="${locale}" href="${href}"
-      aria-label="${languages[locale]}"${locale === lang ? ' aria-current="true"' : ''}>${locale.toUpperCase()}</a>`
+    // The accessible name starts with the visible code, so voice users can say "RU" (WCAG 2.5.3).
+    return `<a id="${locale}" lang="${locale}" hreflang="${locale}" href="${href}"${locale === lang ? ' aria-current="true"' : ''}>${locale.toUpperCase()}<span class="sr-only"> · ${languages[locale]}</span></a>`
   }).join('')
   return `<div class="mast-in">
     <a class="wordmark" href="${navHref('home', lang, base)}"${page === 'home' ? ' aria-current="page"' : ''}><img src="${base}assets/brand/logo.svg" width="245" height="59" alt="Open Flight"></a>
     <nav class="primary-links" aria-label="${siteLabels.primary[lang]}">${links.primary}</nav>
-    <details class="workshop-menu"><summary aria-label="${siteLabels.menu[lang]}"><span>${siteLabels.menu[lang]}</span></summary>
-      <div class="workshop-links">${links.menu}</div>
+    <details class="workshop-menu"><summary><span>${siteLabels.menu[lang]}</span></summary>
+      <nav class="workshop-links" aria-label="${siteLabels.menu[lang]}">${links.menu}</nav>
     </details>
     <nav class="lang" aria-label="${siteLabels.language[lang]}">${selector}</nav>
   </div>`
@@ -146,6 +147,7 @@ export function siteFooter(lang, base = './') {
     link(navHref('print', lang, base), siteLabels.print[lang]) +
     link(navHref('flight-book', lang, base), siteLabels['flight-book'][lang]) +
     link(navHref('teachers', lang, base), siteLabels.teachers[lang]) +
+    link(navHref('use', lang, base), siteLabels.use[lang]) +
     link(navHref('references', lang, base), siteLabels.references[lang]) +
     link(navHref('contact', lang, base), siteLabels.contact[lang]) +
     link(repository, siteLabels.source[lang] + ' ↗') +

@@ -1,0 +1,710 @@
+{
+  "id": "A2",
+  "slug": "douglas-dc3",
+  "family": "airplane",
+  "chapter": "airplanes",
+  "name": {
+    "en": "Prairie Skipper",
+    "es": "Planeador de la pradera",
+    "ru": "Луговой планёр"
+  },
+  "summary": {
+    "en": "A slow, broad-winged glider after the Douglas DC-3",
+    "es": "Planeador lento de alas anchas inspirado en el Douglas DC-3",
+    "ru": "Медленный ширококрылый планёр по мотивам Douglas DC-3"
+  },
+  "flight": {
+    "en": "Slow glider · gentle throw",
+    "es": "Planeador lento · lanzamiento suave",
+    "ru": "Медленный планёр · мягкий бросок"
+  },
+  "provenance": {
+    "en": "Open Flight fold",
+    "es": "Pliegue de Open Flight",
+    "ru": "Сгиб Open Flight"
+  },
+  "basedOn": null,
+  "page": {
+    "en": "https://openflight.design/airplanes/douglas-dc3/",
+    "es": "https://openflight.design/es/airplanes/douglas-dc3/",
+    "ru": "https://openflight.design/ru/airplanes/douglas-dc3/"
+  },
+  "detail": "https://openflight.design/api/v1/models/douglas-dc3.json",
+  "image": "https://openflight.design/assets/viewer/douglas-dc3-heritage.webp",
+  "printable": {
+    "A4": {
+      "en": "https://openflight.design/library/douglas-dc3-A4-en.pdf",
+      "es": "https://openflight.design/library/douglas-dc3-A4-es.pdf",
+      "ru": "https://openflight.design/library/douglas-dc3-A4-ru.pdf"
+    },
+    "US_LETTER": {
+      "en": "https://openflight.design/library/douglas-dc3-US_LETTER-en.pdf",
+      "es": "https://openflight.design/library/douglas-dc3-US_LETTER-es.pdf",
+      "ru": "https://openflight.design/library/douglas-dc3-US_LETTER-ru.pdf"
+    }
+  },
+  "lab": {
+    "en": "https://openflight.design/planes.html?lang=en&model=douglas-dc3",
+    "es": "https://openflight.design/planes.html?lang=es&model=douglas-dc3",
+    "ru": "https://openflight.design/planes.html?lang=ru&model=douglas-dc3"
+  },
+  "license": "CC-BY-NC-4.0",
+  "credit": {
+    "en": "Prairie Skipper (A2) by Open Flight. openflight.design/airplanes/douglas-dc3/ · CC BY-NC 4.0",
+    "es": "«Planeador de la pradera» (A2), de Open Flight. openflight.design/es/airplanes/douglas-dc3/ · CC BY-NC 4.0",
+    "ru": "«Луговой планёр» (A2), Open Flight. openflight.design/ru/airplanes/douglas-dc3/ · CC BY-NC 4.0"
+  },
+  "materials": {
+    "en": "One rectangular sheet and a ruler. You can start with plain paper.",
+    "es": "Una hoja rectangular y una regla. Puedes usar papel sin imprimir.",
+    "ru": "Прямоугольный лист и линейка. Подойдёт обычная бумага без рисунка."
+  },
+  "steps": {
+    "en": [
+      {
+        "step": 1,
+        "title": "Find the centre",
+        "action": "Cut out the sheet along the thick border. Print side up. Put the short edge at the top. Bring the two long edges together, press the middle crease, then open the sheet again."
+      },
+      {
+        "step": 2,
+        "title": "Fold a narrow front cuff",
+        "action": "Bring the short top edge down 24 mm to make a 12 mm cuff. Press the whole width."
+      },
+      {
+        "step": 3,
+        "title": "Roll the cuff once more",
+        "action": "Roll the same strip towards you over its lower edge. The new front sits 24 mm from the original top. Both folds should be parallel."
+      },
+      {
+        "step": 4,
+        "title": "Fold in the shoulders",
+        "action": "On each side fold the cuff corner diagonally inwards on line 4. The marked diagonal joins two points 56 mm from that corner. A straight strip stays across the middle of the nose."
+      },
+      {
+        "step": 5,
+        "title": "Close the body",
+        "action": "Keep the folded details face up. Fold the right half away from you, behind the left, along the centre line. The folded details will be on the outside."
+      },
+      {
+        "step": 6,
+        "title": "Fold one wing, then match its twin",
+        "action": "Hold the closed body with the centre edge on your right. Fold only the upper wing outward on the line 16 mm from that edge. Turn the model over and fold the other wing to match. From behind, the wings make a T with the body hanging below."
+      },
+      {
+        "step": 7,
+        "title": "Raise the wing tips",
+        "action": "Lift each wingtip about 10 mm above the body fold. Turn up the outer 8 mm of each long side until both tips stand upright. Sight from the tail and match the heights."
+      }
+    ],
+    "es": [
+      {
+        "step": 1,
+        "title": "Marca el centro",
+        "action": "Recorta la hoja por el borde grueso. Coloca la cara impresa hacia arriba y un borde corto lejos de ti. Junta los bordes largos, marca el doblez del centro y vuelve a abrir la hoja."
+      },
+      {
+        "step": 2,
+        "title": "Dobla una tira en el borde delantero",
+        "action": "Lleva el borde corto de arriba 24 mm hacia ti para hacer un doblez de 12 mm de ancho. Presiónalo de lado a lado."
+      },
+      {
+        "step": 3,
+        "title": "Vuelve a doblar la tira",
+        "action": "Dobla la misma tira hacia ti por su borde inferior. El nuevo borde delantero queda a 24 mm del borde superior original. Comprueba que los dobleces sean paralelos."
+      },
+      {
+        "step": 4,
+        "title": "Dobla las esquinas de la tira",
+        "action": "Dobla hacia dentro las esquinas de la tira por la línea 4. Cada diagonal une dos puntos situados a 56 mm de la esquina. En el centro queda un tramo recto."
+      },
+      {
+        "step": 5,
+        "title": "Cierra el cuerpo",
+        "action": "Deja los dobleces hacia arriba. Dobla la mitad derecha por debajo de la izquierda siguiendo la línea del centro. Los dobleces de la punta quedan por fuera."
+      },
+      {
+        "step": 6,
+        "title": "Dobla un ala y luego la otra",
+        "action": "Sujeta el cuerpo cerrado con el doblez central a tu derecha. Dobla solo el ala de arriba hacia fuera por la línea que está a 16 mm de ese borde. Dale la vuelta y repite con la otra ala. Desde la cola, las alas y el cuerpo dibujan una T."
+      },
+      {
+        "step": 7,
+        "title": "Levanta los extremos de las alas",
+        "action": "Levanta cada punta del ala unos 10 mm por encima del pliegue del cuerpo. Dobla hacia arriba los 8 mm exteriores de cada ala hasta que las dos puntas queden verticales. Mira desde la cola y comprueba que tienen la misma altura."
+      }
+    ],
+    "ru": [
+      {
+        "step": 1,
+        "title": "Наметьте середину",
+        "action": "Вырежьте лист по толстой рамке. Положите лист печатью вверх, короткой стороной от себя. Совместите длинные края, проведите по сгибу и раскройте лист."
+      },
+      {
+        "step": 2,
+        "title": "Подогните передний край",
+        "action": "Опустите верхний край на 24 мм. Получится подгиб шириной 12 мм. Прижмите его по всей длине."
+      },
+      {
+        "step": 3,
+        "title": "Подогните ещё раз",
+        "action": "Перегните ту же полоску к себе через её нижний край. Новая передняя кромка окажется в 24 мм от исходного края. Сгибы должны быть параллельны."
+      },
+      {
+        "step": 4,
+        "title": "Сложите небольшие плечи",
+        "action": "С каждой стороны загните уголок подгиба внутрь по линии 4. Диагональ соединяет две точки в 56 мм от угла. Посередине сохранится прямой участок носа."
+      },
+      {
+        "step": 5,
+        "title": "Сложите корпус",
+        "action": "Положите лист складками вверх. Отогните правую половину от себя под левую по средней линии. Носовые складки окажутся снаружи."
+      },
+      {
+        "step": 6,
+        "title": "Сложите крылья по очереди",
+        "action": "Держите закрытый корпус средним сгибом вправо. Отогните только верхнее крыло наружу по линии в 16 мм от среднего сгиба. Переверните и так же отогните второе. С хвоста видна буква Т с корпусом под крыльями."
+      },
+      {
+        "step": 7,
+        "title": "Поднимите законцовки",
+        "action": "Поднимите каждый конец крыла примерно на 10 мм над сгибом корпуса. Отогните вверх по 8 мм вдоль внешнего края каждого крыла. Посмотрите с хвоста и выровняйте законцовки."
+      }
+    ]
+  },
+  "launch": {
+    "en": "Pinch the body under the wings. Hold it at shoulder height with the nose level or a little down. Push it forward gently, at walking speed, and let it find its own speed.",
+    "es": "Sujeta el cuerpo por debajo de las alas. Sostenlo a la altura del hombro, con el morro recto o un poco hacia abajo. Empújalo con suavidad, a paso de caminar, y deja que encuentre su propia velocidad.",
+    "ru": "Возьмите корпус снизу, под крыльями. Держите его на уровне плеча, нос горизонтально или чуть вниз. Мягко толкните вперёд со скоростью шага и дайте модели самой найти свою скорость."
+  },
+  "trim": {
+    "en": {
+      "rows": [
+        {
+          "see": "Swoops and stalls",
+          "fix": "Slide one paper clip onto the nose. It should then balance about 110 mm behind the nose (estimate)."
+        },
+        {
+          "see": "Turns or drops a wing right after launch",
+          "fix": "Sight along the front edge. A twisted cuff steers the plane, so flatten it before you bend anything else."
+        },
+        {
+          "see": "Dives into the floor",
+          "fix": "Bend up the back 15 mm of each wing, next to the body, until the back corner sits 1 mm above the wing. Still diving: bend 1 mm more."
+        },
+        {
+          "see": "Rolls over and spirals down",
+          "fix": "Lift each tip to about 10 mm above the body fold, both at the same height."
+        },
+        {
+          "see": "Rocks from side to side",
+          "fix": "Flatten the V a little and check that the tips stand upright."
+        }
+      ],
+      "note": "What to try. These fixes follow how paper gliders behave. They have not yet been tested on this design."
+    },
+    "es": {
+      "rows": [
+        {
+          "see": "Sube y se desploma",
+          "fix": "Pon un clip en el morro. Así debería equilibrarse a unos 110 mm del morro (estimación)."
+        },
+        {
+          "see": "Gira o baja un ala nada más soltarlo",
+          "fix": "Mira a lo largo del borde delantero. Un borde enrollado torcido desvía el avión: enderézalo antes de doblar nada más."
+        },
+        {
+          "see": "Cae en picado",
+          "fix": "Dobla hacia arriba los últimos 15 mm de cada ala, junto al cuerpo, hasta que la esquina trasera quede 1 mm por encima del ala. Si sigue cayendo, dobla 1 mm más."
+        },
+        {
+          "see": "Se vuelca y baja en espiral",
+          "fix": "Levanta cada punta unos 10 mm por encima del pliegue del cuerpo, las dos a la misma altura."
+        },
+        {
+          "see": "Se balancea de lado a lado",
+          "fix": "Aplana un poco la V y comprueba que las puntas estén rectas."
+        }
+      ],
+      "note": "Qué probar. Estos ajustes siguen cómo se comportan los planeadores de papel. Aún no se han probado en este modelo."
+    },
+    "ru": {
+      "rows": [
+        {
+          "see": "Взмывает и сваливается",
+          "fix": "Наденьте одну скрепку на нос. Тогда точка равновесия должна быть примерно в 110 мм от носа (оценка)."
+        },
+        {
+          "see": "Сразу после запуска поворачивает или опускает крыло",
+          "fix": "Посмотрите вдоль передней кромки. Перекрученный валик уводит самолёт, поэтому выпрямите его, прежде чем что-то отгибать."
+        },
+        {
+          "see": "Пикирует в пол",
+          "fix": "Отогните вверх задние 15 мм каждого крыла у корпуса, чтобы задний угол поднялся на 1 мм над крылом. Если всё ещё пикирует, отогните ещё на 1 мм."
+        },
+        {
+          "see": "Переворачивается и уходит в спираль",
+          "fix": "Поднимите каждую законцовку примерно на 10 мм над сгибом корпуса, обе на одну высоту."
+        },
+        {
+          "see": "Раскачивается с крыла на крыло",
+          "fix": "Немного уменьшите угол V и проверьте, что законцовки стоят прямо."
+        }
+      ],
+      "note": "Что попробовать. Эти советы основаны на поведении бумажных планёров. На этой модели их ещё не проверяли."
+    }
+  },
+  "howItFlies": {
+    "en": {
+      "lead": "Prairie Skipper has the biggest wing in the fleet for the same sheet of paper. A big, light wing can fly slowly, so it can stay up a long time.",
+      "body": [
+        "Your throw starts it. Then it glides downhill through the air while weight pulls and drag slows it.",
+        "The rolled front edge does two jobs. It makes the front of the wing stiff, and it puts three layers of paper across the front 12 mm.",
+        "The thing that matters most is balance. Folded on A4, it should balance about 121 mm behind the nose. Our estimate says that may be too far back for such a broad wing, so keep a paper clip ready. If it climbs and stalls, slide the clip onto the nose before you bend the back edges. This design is untested. Tell us how it flew."
+      ],
+      "grownUps": [
+        "Prairie Skipper’s aspect ratio, a measure of how long and slim a wing is, is 0.61, about a fifteenth of the real DC-3’s 9 (29 m span, 92 m² of wing). Each square metre of wing carries about 123 g (1.2 N/m²), the least of the four, so the model predicts a glide of roughly 1.8–2.6 m/s. The balance point sits 44 % of the way along the wing’s average depth. A simple flat-wing model puts the neutral point, the spot where extra lift acts when the nose tips up, at 46 mm, and the middle of the wing area at 137 mm. So the plane can only be steady if swirls of air along its side edges add lift further back when it flies nose-high. Expect it to fly slowly and nose-high, and to want weight on the nose: one clip should bring the balance to about 110 mm. The 8 mm tips stop air spilling round the wing ends and work as small fins behind the balance point. All of these figures are estimates from the fold geometry.",
+        "Contest category: airtime. Contests ask for an uncut sheet, so practise with the whole-sheet build, not the cut border. At home, time gentle launches; a broad, soft wing like this one may not survive a hard throw."
+      ]
+    },
+    "es": {
+      "lead": "Planeador de la pradera tiene el ala más grande de la flota con la misma hoja de papel. Un ala grande y ligera puede volar despacio, así que puede mantenerse mucho tiempo en el aire.",
+      "body": [
+        "Tu lanzamiento lo pone en marcha. Después planea cuesta abajo por el aire mientras el peso tira de él y la resistencia lo frena.",
+        "El borde delantero enrollado hace dos trabajos. Pone rígida la parte delantera del ala y coloca tres capas de papel en los primeros 12 mm.",
+        "Lo más importante es el equilibrio. Plegado con una hoja A4, debería equilibrarse a unos 121 mm del morro. Según nuestra estimación, puede estar demasiado atrás para un ala tan ancha, así que ten un clip a mano. Si sube y se desploma, pon el clip en el morro antes de doblar los bordes traseros. Este modelo no se ha probado. Cuéntanos cómo voló."
+      ],
+      "grownUps": [
+        "El alargamiento de Planeador de la pradera, una medida de lo larga y estrecha que es un ala, es 0,61, más o menos una quinceava parte del 9 del DC-3 real (29 m de envergadura, 92 m² de ala). Cada metro cuadrado de ala lleva unos 123 g (1,2 N/m²), lo menos de los cuatro, así que el modelo predice un planeo de unos 1,8–2,6 m/s. El punto de equilibrio está al 44 % de la anchura media del ala. Un modelo sencillo de ala plana sitúa el punto neutro, el lugar donde actúa la sustentación extra cuando el morro se levanta, a 46 mm, y el centro del área del ala a 137 mm. Así que el avión solo puede ser estable si los remolinos de aire de sus bordes laterales añaden sustentación más atrás cuando vuela con el morro alto. Es de esperar que vuele despacio y con el morro alto, y que necesite peso en el morro: con un clip debería equilibrarse a unos 110 mm. Las puntas de 8 mm evitan que el aire se escape por los extremos del ala y hacen de pequeñas derivas detrás del punto de equilibrio. Todas estas cifras son estimaciones a partir de la geometría de los pliegues.",
+        "Categoría de competición: tiempo de vuelo. Las competiciones piden una hoja sin cortar, así que entrena con la versión de hoja entera, no con el borde recortado. En casa, cronometra lanzamientos suaves; un ala ancha y blanda como esta puede no aguantar un lanzamiento fuerte."
+      ]
+    },
+    "ru": {
+      "lead": "У «Лугового планёра» самое большое крыло во всём звене из такого же листа. Большое лёгкое крыло может лететь медленно, поэтому долго держится в воздухе.",
+      "body": [
+        "Ваш бросок даёт ему начальную скорость. Дальше он планирует вниз: вес тянет его, а сопротивление тормозит.",
+        "Свёрнутая передняя кромка делает две работы. Она придаёт жёсткость передней части крыла и кладёт три слоя бумаги на первые 12 мм.",
+        "Главное — балансировка. Если сложить его из листа A4, он должен балансировать примерно в 121 мм от носа. По нашей оценке, для такого широкого крыла это может быть слишком далеко назад, поэтому держите скрепку наготове. Если самолёт взмывает и сваливается, наденьте её на нос, прежде чем отгибать задние кромки. Эта модель ещё не испытана. Расскажите, как она полетела."
+      ],
+      "grownUps": [
+        "Удлинение «Лугового планёра» — мера того, насколько крыло длинное и узкое, — 0,61, примерно в пятнадцать раз меньше, чем 9 у настоящего DC-3 (размах 29 м, площадь крыла 92 м²). Каждый квадратный метр крыла несёт около 123 г (1,2 Н/м²) — меньше всех из четырёх, поэтому модель даёт скорость планирования примерно 1,8–2,6 м/с. Точка равновесия находится на 44 % средней ширины крыла. Простая модель плоского крыла ставит нейтральную точку — место, где действует добавочная подъёмная сила, когда нос приподнимается, — в 46 мм, а середину площади крыла — в 137 мм. Поэтому самолёт устойчив, только если вихри воздуха у боковых кромок добавляют подъёмную силу дальше назад, когда он летит с поднятым носом. Ожидайте медленного полёта с поднятым носом и потребности в грузе на носу: с одной скрепкой точка равновесия должна сместиться примерно к 110 мм. Законцовки по 8 мм не дают воздуху перетекать через концы крыла и работают как маленькие кили позади точки равновесия. Все эти цифры — оценки по геометрии сгибов.",
+        "Соревновательная дисциплина: время полёта. На соревнованиях нужен неразрезанный лист, поэтому тренируйтесь с версией из целого листа, а не с вырезанной по рамке. Дома засекайте время мягких запусков: широкое мягкое крыло может не выдержать сильного броска."
+      ]
+    }
+  },
+  "tryThis": {
+    "en": {
+      "question": "Which one sinks more slowly?",
+      "prediction": "Predict first: after a gentle launch, which stays up longer, Prairie Skipper or Delta Comet? Our prediction is Prairie Skipper, if it is well balanced. Its wing is 60 % bigger for the same sheet, so it can fly more slowly.",
+      "steps": [
+        "Fold a Prairie Skipper and a Delta Comet from the same paper.",
+        "Balance each on a pencil. Add a clip to the Skipper if it balances behind 121 mm.",
+        "Launch each five times from the same height, with the same gentle push.",
+        "Time each flight with a stopwatch, from release to the first touch.",
+        "Write down every stall."
+      ],
+      "lookFor": "Look for a slow, flat glide. If it swoops and stalls, add a clip and try again."
+    },
+    "es": {
+      "question": "¿Cuál baja más despacio?",
+      "prediction": "Predice primero: tras un lanzamiento suave, ¿cuál aguanta más en el aire, Planeador de la pradera o Cometa delta? Nuestra predicción es el Planeador de la pradera, si está bien equilibrado. Su ala es un 60 % más grande con la misma hoja, así que puede volar más despacio.",
+      "steps": [
+        "Pliega un Planeador de la pradera y un Cometa delta con el mismo papel.",
+        "Equilibra cada uno sobre un lápiz. Pon un clip al Planeador si se equilibra por detrás de 121 mm.",
+        "Lanza cada uno cinco veces desde la misma altura, con el mismo empujón suave.",
+        "Cronometra cada vuelo, desde que lo sueltas hasta que toca algo por primera vez.",
+        "Anota cada desplome."
+      ],
+      "lookFor": "Busca un planeo lento y recto. Si sube y se desploma, pon un clip y prueba otra vez."
+    },
+    "ru": {
+      "question": "Какая модель снижается медленнее?",
+      "prediction": "Сначала предскажите: после мягкого запуска кто продержится в воздухе дольше — «Луговой планёр» или «Дельта-комета»? Мы предсказываем «Луговой планёр», если он хорошо сбалансирован. Его крыло на 60 % больше при том же листе, поэтому он может лететь медленнее.",
+      "steps": [
+        "Сложите «Луговой планёр» и «Дельта-комету» из одинаковой бумаги.",
+        "Положите каждый на карандаш. Если «Луговой планёр» балансирует дальше 121 мм от носа, наденьте на нос скрепку.",
+        "Запустите каждый пять раз с одной высоты одинаковым мягким толчком.",
+        "Засекайте время каждого полёта: от броска до первого касания.",
+        "Записывайте каждое сваливание."
+      ],
+      "lookFor": "Смотрите, планирует ли модель медленно и ровно. Если взмывает и сваливается, наденьте скрепку и попробуйте снова."
+    }
+  },
+  "why": {
+    "en": {
+      "title": "Why it exists",
+      "body": [
+        "Rolling the front edge over itself is a common trick in paper gliders. It makes a stiff, heavy front edge. Prairie Skipper also folds in its shoulders, which leaves a broad, almost square wing.",
+        "Its name points to the Douglas DC-3, a 1930s airliner that helped airlines earn money by carrying passengers. The first version flew on 17 December 1935, with beds for overnight passengers. The likeness is in spirit only. The DC-3’s wing is long and slender, about nine times as long as it is wide. The paper wing is shorter than the plane is long."
+      ],
+      "borrows": "It borrows the DC-3’s gentle, patient flying, not its long, slender wing."
+    },
+    "es": {
+      "title": "Por qué existe",
+      "body": [
+        "Enrollar el borde delantero sobre sí mismo es un truco habitual en los planeadores de papel. Crea un borde delantero rígido y pesado. Planeador de la pradera además pliega sus hombros hacia dentro, y deja un ala ancha, casi cuadrada.",
+        "Su nombre recuerda al Douglas DC-3, un avión de pasajeros de los años treinta que ayudó a las aerolíneas a ganar dinero transportando viajeros. La primera versión voló el 17 de diciembre de 1935, con camas para los viajes de noche. El parecido es solo de espíritu. El ala del DC-3 es larga y estrecha, unas nueve veces más larga que ancha. El ala de papel es más corta que el propio avión."
+      ],
+      "borrows": "Toma del DC-3 su vuelo tranquilo y paciente, no su ala larga y estrecha."
+    },
+    "ru": {
+      "title": "Откуда эта модель",
+      "body": [
+        "Свернуть переднюю кромку саму на себя — обычный приём для бумажных планёров. Так получается жёсткая тяжёлая передняя кромка. «Луговой планёр» ещё и подгибает плечи внутрь, и остаётся широкое, почти квадратное крыло.",
+        "Название отсылает к Douglas DC-3, пассажирскому самолёту 1930-х годов, на котором авиакомпании начали зарабатывать на перевозке пассажиров. Первая версия взлетела 17 декабря 1935 года, со спальными местами для ночных рейсов. Сходство — только в характере. Крыло DC-3 длинное и узкое, примерно в девять раз длиннее своей ширины. Бумажное крыло короче самого самолёта."
+      ],
+      "borrows": "От DC-3 модель берёт спокойный, терпеливый полёт, а не длинное узкое крыло."
+    }
+  },
+  "facts": {
+    "en": [
+      {
+        "label": "Build time",
+        "value": "15–20 min · 7 steps",
+        "evidence": "estimate"
+      },
+      {
+        "label": "You need",
+        "value": "1 sheet of A4 or US Letter · scissors · 1–2 paper clips",
+        "evidence": null
+      },
+      {
+        "label": "Balance point",
+        "value": "121 mm behind the nose (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Span",
+        "value": "148 mm, tips folded up (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Expected flight",
+        "value": "Slowest glider · gentle throw · untested",
+        "evidence": "estimate"
+      }
+    ],
+    "es": [
+      {
+        "label": "Tiempo",
+        "value": "15–20 min · 7 pasos",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Necesitas",
+        "value": "1 hoja A4 o Carta · tijeras · 1–2 clips",
+        "evidence": null
+      },
+      {
+        "label": "Punto de equilibrio",
+        "value": "a 121 mm del morro (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Envergadura",
+        "value": "148 mm, con las puntas dobladas (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Vuelo esperado",
+        "value": "El planeador más lento · lanzamiento suave · sin probar",
+        "evidence": "estimate"
+      }
+    ],
+    "ru": [
+      {
+        "label": "Время",
+        "value": "15–20 мин · 7 шагов",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Понадобится",
+        "value": "1 лист A4 или US Letter · ножницы · 1–2 скрепки",
+        "evidence": null
+      },
+      {
+        "label": "Точка равновесия",
+        "value": "121 мм от носа (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Размах",
+        "value": "148 мм с поднятыми законцовками (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Ожидаемый полёт",
+        "value": "Самый медленный планёр · мягкий бросок · не испытан",
+        "evidence": "estimate"
+      }
+    ]
+  },
+  "references": [
+    {
+      "label": "NASA Glenn Research Center · Beginner’s Guide to Aeronautics: Wing geometry",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/wing-geometry/",
+      "note": {
+        "en": "Span, area, aspect ratio and dihedral.",
+        "es": "Envergadura, superficie, alargamiento y diedro.",
+        "ru": "Размах, площадь, удлинение и поперечное V."
+      }
+    },
+    {
+      "label": "NASA Glenn Research Center · Beginner’s Guide to Aeronautics: Gliders",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/gliders/",
+      "note": {
+        "en": "Flight with no engine: weight against drag.",
+        "es": "Vuelo sin motor: el peso contra la resistencia.",
+        "ru": "Полёт без двигателя: вес против сопротивления."
+      }
+    },
+    {
+      "label": "NASA Glenn Research Center · Beginner’s Guide to Aeronautics: Aircraft center of gravity",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-center-of-gravity/",
+      "note": {
+        "en": "Where the weight acts, and how to find it.",
+        "es": "Dónde actúa el peso y cómo encontrarlo.",
+        "ru": "Где действует вес и как его найти."
+      }
+    },
+    {
+      "label": "Smithsonian National Air and Space Museum · Douglas DC-3",
+      "url": "https://www.si.edu/object/nasm_A19530075000",
+      "note": {
+        "en": "The real aircraft and its long wing.",
+        "es": "El avión real y su ala larga.",
+        "ru": "Настоящий самолёт и его длинное крыло."
+      }
+    },
+    {
+      "label": "G. E. Torres and T. J. Mueller (2004), Low-aspect-ratio wing aerodynamics at low Reynolds numbers, AIAA Journal 42(5)",
+      "url": "https://doi.org/10.2514/1.439",
+      "note": {
+        "en": "Measured lift and centre of pressure of short, broad wings at paper-plane speeds.",
+        "es": "Sustentación y centro de presiones medidos en alas cortas y anchas a velocidades de avión de papel.",
+        "ru": "Измеренные подъёмная сила и центр давления коротких широких крыльев на скоростях бумажных самолётов."
+      }
+    }
+  ],
+  "pageParameters": {
+    "urlTemplate": {
+      "en": "https://openflight.design/airplanes/douglas-dc3/{?colors,paper}",
+      "es": "https://openflight.design/es/airplanes/douglas-dc3/{?colors,paper}",
+      "ru": "https://openflight.design/ru/airplanes/douglas-dc3/{?colors,paper}"
+    },
+    "parameters": [
+      {
+        "name": "colors",
+        "type": "string",
+        "enum": [
+          "heritage",
+          "festival",
+          "pencil",
+          "airshow"
+        ],
+        "default": "heritage",
+        "description": "Colour scheme for the picture and the printed sheet. Default colours print the published PDF; others are drawn in the browser.",
+        "labels": {
+          "en": {
+            "heritage": "Heritage stripes",
+            "festival": "Festival colors",
+            "pencil": "Graphite",
+            "airshow": "Airshow"
+          },
+          "es": {
+            "heritage": "Franjas clásicas",
+            "festival": "Colores vivos",
+            "pencil": "Grafito",
+            "airshow": "Exhibición aérea"
+          },
+          "ru": {
+            "heritage": "Классические полосы",
+            "festival": "Праздничные цвета",
+            "pencil": "Графит",
+            "airshow": "Авиашоу"
+          }
+        }
+      },
+      {
+        "name": "paper",
+        "type": "string",
+        "enum": [
+          "A4",
+          "US_LETTER"
+        ],
+        "default": "A4",
+        "description": "Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm."
+      }
+    ],
+    "tools": [
+      "openflight_page_get_design",
+      "openflight_page_set_options",
+      "openflight_page_print"
+    ]
+  },
+  "labDetails": {
+    "name": "Airplane lab",
+    "url": {
+      "en": "https://openflight.design/planes.html?lang=en&model=douglas-dc3",
+      "es": "https://openflight.design/planes.html?lang=es&model=douglas-dc3",
+      "ru": "https://openflight.design/planes.html?lang=ru&model=douglas-dc3"
+    },
+    "urlTemplate": "https://openflight.design/planes.html?model=douglas-dc3{&lang,paper,edge,keel,tips,livery,view}",
+    "parameters": [
+      {
+        "name": "lang",
+        "type": "string",
+        "enum": [
+          "en",
+          "es",
+          "ru"
+        ],
+        "default": "en",
+        "description": "Language of the page, steps and printed sheet."
+      },
+      {
+        "name": "paper",
+        "type": "string",
+        "enum": [
+          "A4",
+          "US_LETTER"
+        ],
+        "default": "A4",
+        "description": "Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm."
+      },
+      {
+        "name": "edge",
+        "type": "string",
+        "enum": [
+          "cut",
+          "whole"
+        ],
+        "default": "cut",
+        "description": "cut prints a border 7 mm inside the sheet to cut along; whole folds the entire sheet with no cutting."
+      },
+      {
+        "name": "keel",
+        "type": "integer",
+        "unit": "mm",
+        "minimum": 12,
+        "maximum": 28,
+        "default": 16,
+        "description": "Keel (body) depth. A deeper keel leaves less paper in each wing."
+      },
+      {
+        "name": "tips",
+        "type": "integer",
+        "unit": "mm",
+        "minimum": 0,
+        "maximum": 12,
+        "default": 8,
+        "description": "Wingtip fold or fin height."
+      },
+      {
+        "name": "livery",
+        "type": "string",
+        "enum": [
+          "heritage",
+          "festival",
+          "pencil",
+          "airshow"
+        ],
+        "default": "heritage",
+        "description": "Printed colour scheme.",
+        "labels": {
+          "en": {
+            "heritage": "Heritage stripes",
+            "festival": "Festival colors",
+            "pencil": "Graphite",
+            "airshow": "Airshow"
+          },
+          "es": {
+            "heritage": "Franjas clásicas",
+            "festival": "Colores vivos",
+            "pencil": "Grafito",
+            "airshow": "Exhibición aérea"
+          },
+          "ru": {
+            "heritage": "Классические полосы",
+            "festival": "Праздничные цвета",
+            "pencil": "Графит",
+            "airshow": "Авиашоу"
+          }
+        }
+      },
+      {
+        "name": "view",
+        "type": "string",
+        "enum": [
+          "guide",
+          "fold",
+          "flight"
+        ],
+        "default": "guide",
+        "description": "Fold diagrams, 3D folds or the flight path."
+      }
+    ],
+    "exports": [
+      "Build PDF",
+      "Cut-and-fold SVG",
+      "Illustrated HTML guide",
+      "Settings JSON (format open-flight-plane)"
+    ],
+    "tools": [
+      "openflight_plane_get_design",
+      "openflight_plane_set_design",
+      "openflight_plane_get_steps",
+      "openflight_plane_go_to_step",
+      "openflight_plane_export"
+    ]
+  },
+  "printAndPlay": {
+    "page": {
+      "en": "https://openflight.design/print/#m=douglas-dc3&paper=a4",
+      "es": "https://openflight.design/es/print/#m=douglas-dc3&paper=a4",
+      "ru": "https://openflight.design/ru/print/#m=douglas-dc3&paper=a4"
+    },
+    "single": {
+      "A4": {
+        "en": "https://openflight.design/print/singles/A2-a4-en.pdf",
+        "es": "https://openflight.design/print/singles/A2-a4-es.pdf",
+        "ru": "https://openflight.design/print/singles/A2-a4-ru.pdf"
+      },
+      "US_LETTER": {
+        "en": "https://openflight.design/print/singles/A2-letter-en.pdf",
+        "es": "https://openflight.design/print/singles/A2-letter-es.pdf",
+        "ru": "https://openflight.design/print/singles/A2-letter-ru.pdf"
+      }
+    }
+  },
+  "licenseTerms": {
+    "spdx": "CC-BY-NC-4.0",
+    "short": "CC BY-NC 4.0",
+    "name": "Creative Commons Attribution-NonCommercial 4.0 International",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "legalcode": "https://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "holder": "Open Flight",
+    "holderUrl": "https://openflight.design/",
+    "since": "2026-11-30",
+    "scope": {
+      "en": "The printable sheets and guides for models A1–A8, B1–B3 and F1–F3, their fold, cut and build drawings and steps, the model drawings and colour schemes, and the settings files the labs export.",
+      "es": "Las hojas y guías imprimibles de los modelos A1–A8, B1–B3 y F1–F3, sus dibujos y pasos de plegado, corte y montaje, los dibujos de los modelos y sus combinaciones de colores, y los archivos de ajustes que exportan los laboratorios.",
+      "ru": "Листы и инструкции для печати моделей A1–A8, B1–B3 и F1–F3, их схемы и шаги сгибания, вырезания и сборки, рисунки моделей и их раскраски, а также файлы настроек, которые сохраняют лаборатории."
+    },
+    "summary": {
+      "en": "Print it, share it, adapt it or translate it for any non-commercial purpose, as long as you credit Open Flight. Selling it or using it commercially needs our permission.",
+      "es": "Puedes imprimirlo, compartirlo, adaptarlo o traducirlo con cualquier fin no comercial, siempre que cites a Open Flight. Para venderlo o usarlo con fines comerciales, necesitas nuestro permiso.",
+      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение."
+    }
+  },
+  "creditHtml": {
+    "en": "<a href=\"https://openflight.design/airplanes/douglas-dc3/\">Prairie Skipper</a> (A2) by <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "es": "<a href=\"https://openflight.design/es/airplanes/douglas-dc3/\">«Planeador de la pradera»</a> (A2), de <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "ru": "<a href=\"https://openflight.design/ru/airplanes/douglas-dc3/\">«Луговой планёр»</a> (A2), <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
+  },
+  "evidence": {
+    "en": "No Open Flight design has a recorded test flight yet. Performance figures are model estimates. Build it, launch it and record what happens before you describe how it flies.",
+    "es": "Ningún diseño de Open Flight tiene todavía un vuelo de prueba registrado. Las cifras de rendimiento son estimaciones del modelo. Constrúyelo, lánzalo y anota lo que pasa antes de describir cómo vuela.",
+    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает."
+  }
+}

@@ -9,6 +9,8 @@
 }
 .plate {
   display: grid;
+  /* minmax(0, 1fr): a long word or label wraps instead of widening a 320 px screen. */
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-7);
   padding-block: var(--space-5) var(--space-8);
 }
@@ -60,6 +62,7 @@
 /* The specimen and the print card. On a phone the print button stays in the first screen. */
 .plate-hero {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-5);
   align-items: start;
 }
@@ -179,10 +182,11 @@
 .gizmo-home {
   cursor: pointer;
 }
-.gizmo-label.is-behind,
+/* Only the axis line dims when it turns away: the labels stay readable and clickable. */
 .gizmo-axis.is-behind {
   opacity: 0.4;
 }
+
 .gizmo-dot {
   fill: var(--color-surface);
   stroke: var(--color-text);
@@ -357,6 +361,7 @@
 .plate-why-grid,
 .plate-launch {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-6);
   align-items: start;
 }
@@ -465,6 +470,9 @@
   text-align: start;
   vertical-align: top;
   line-height: var(--leading-snug);
+  /* Long Russian and Spanish words break with a hyphen on a narrow phone. */
+  hyphens: auto;
+  overflow-wrap: break-word;
 }
 .trim-table thead th {
   color: var(--color-text-muted);
@@ -739,3 +747,76 @@
 .look-inside { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: var(--space-4); margin: var(--space-4) 0 0; padding: 0; list-style: none; }
 .look-inside img { display: block; width: 100%; height: auto; border: var(--line-hair) solid var(--color-rule); box-shadow: var(--shadow-sheet); }
 .book-cover-art img { box-shadow: var(--shadow-sheet); }
+
+/* Use this design (plate.js useBlock) and the /use/ page: the licence, a credit line to copy,
+   and examples. The credit line wraps anywhere so a long address never widens a phone screen. */
+.plate-license {
+  margin: 0;
+  font-size: var(--text-sm);
+}
+.credit-box {
+  display: grid;
+  gap: var(--space-2);
+  margin-block: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border: var(--line-hair) solid var(--color-border);
+  border-inline-start: var(--line-strong) solid var(--color-brand-kite);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+.credit-label {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+}
+.credit-text {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.credit-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  margin: 0;
+}
+.credit-status {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+.credit-examples {
+  display: grid;
+  gap: var(--space-4);
+  margin: var(--space-4) 0 0;
+}
+.credit-examples dt {
+  font-weight: var(--weight-bold);
+}
+.credit-examples dd {
+  display: grid;
+  gap: var(--space-2);
+  margin: var(--space-1) 0 0;
+}
+.credit-examples .credit-text {
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-sunken);
+}
+.credit-code {
+  margin: 0;
+  padding: var(--space-3);
+  overflow-x: auto;
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-sunken);
+  font-size: var(--text-sm);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.use-credit,
+.use-agents {
+  margin-block: var(--space-6);
+}
+.use-agents {
+  padding: var(--space-5);
+}

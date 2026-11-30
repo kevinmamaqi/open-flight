@@ -1,0 +1,701 @@
+{
+  "id": "A3",
+  "slug": "ilyushin-il62",
+  "family": "airplane",
+  "chapter": "airplanes",
+  "name": {
+    "en": "Tailwind",
+    "es": "Viento de cola",
+    "ru": "Попутный ветер"
+  },
+  "summary": {
+    "en": "A swept, steady flyer after the Ilyushin Il-62",
+    "es": "Avión de alas en flecha y vuelo estable inspirado en el Ilyushin Il-62",
+    "ru": "Устойчивый самолёт со стреловидным крылом по мотивам Ил-62"
+  },
+  "flight": {
+    "en": "Straight flyer · steady throw",
+    "es": "Vuelo recto · lanzamiento firme",
+    "ru": "Прямой полёт · ровный бросок"
+  },
+  "provenance": {
+    "en": "Open Flight fold",
+    "es": "Pliegue de Open Flight",
+    "ru": "Сгиб Open Flight"
+  },
+  "basedOn": null,
+  "page": {
+    "en": "https://openflight.design/airplanes/ilyushin-il62/",
+    "es": "https://openflight.design/es/airplanes/ilyushin-il62/",
+    "ru": "https://openflight.design/ru/airplanes/ilyushin-il62/"
+  },
+  "detail": "https://openflight.design/api/v1/models/ilyushin-il62.json",
+  "image": "https://openflight.design/assets/viewer/ilyushin-il62-heritage.webp",
+  "printable": {
+    "A4": {
+      "en": "https://openflight.design/library/ilyushin-il62-A4-en.pdf",
+      "es": "https://openflight.design/library/ilyushin-il62-A4-es.pdf",
+      "ru": "https://openflight.design/library/ilyushin-il62-A4-ru.pdf"
+    },
+    "US_LETTER": {
+      "en": "https://openflight.design/library/ilyushin-il62-US_LETTER-en.pdf",
+      "es": "https://openflight.design/library/ilyushin-il62-US_LETTER-es.pdf",
+      "ru": "https://openflight.design/library/ilyushin-il62-US_LETTER-ru.pdf"
+    }
+  },
+  "lab": {
+    "en": "https://openflight.design/planes.html?lang=en&model=ilyushin-il62",
+    "es": "https://openflight.design/planes.html?lang=es&model=ilyushin-il62",
+    "ru": "https://openflight.design/planes.html?lang=ru&model=ilyushin-il62"
+  },
+  "license": "CC-BY-NC-4.0",
+  "credit": {
+    "en": "Tailwind (A3) by Open Flight. openflight.design/airplanes/ilyushin-il62/ · CC BY-NC 4.0",
+    "es": "«Viento de cola» (A3), de Open Flight. openflight.design/es/airplanes/ilyushin-il62/ · CC BY-NC 4.0",
+    "ru": "«Попутный ветер» (A3), Open Flight. openflight.design/ru/airplanes/ilyushin-il62/ · CC BY-NC 4.0"
+  },
+  "materials": {
+    "en": "One rectangular sheet and a ruler. You can start with plain paper.",
+    "es": "Una hoja rectangular y una regla. Puedes usar papel sin imprimir.",
+    "ru": "Прямоугольный лист и линейка. Подойдёт обычная бумага без рисунка."
+  },
+  "steps": {
+    "en": [
+      {
+        "step": 1,
+        "title": "Find the centre",
+        "action": "Cut out the sheet along the thick border. Print side up. Put the short edge at the top. Bring the two long edges together, press the middle crease, then open the sheet again."
+      },
+      {
+        "step": 2,
+        "title": "Weight the front edge",
+        "action": "Fold the top edge down to the 36 mm mark. This makes an 18 mm band across the sheet."
+      },
+      {
+        "step": 3,
+        "title": "Fold the hemmed corners",
+        "action": "Using the new front edge, fold both corners to the centre. Smooth each thick diagonal outwards from the tip."
+      },
+      {
+        "step": 4,
+        "title": "Shape the swept shoulders",
+        "action": "Fold each sloping shoulder inward on line 4. The crease runs from the nose to a mark 160 mm down each side from the new front. The folded edges stay apart."
+      },
+      {
+        "step": 5,
+        "title": "Close the body",
+        "action": "Keep the folded details face up. Fold the right half away from you, behind the left, along the centre line. The folded details will be on the outside."
+      },
+      {
+        "step": 6,
+        "title": "Fold one wing, then match its twin",
+        "action": "Hold the closed body with the centre edge on your right. Fold only the upper wing outward on the line 22 mm from that edge. Turn the model over and fold the other wing to match. From behind, the wings make a T with the body hanging below."
+      },
+      {
+        "step": 7,
+        "title": "Raise the wing tips",
+        "action": "Lift each wingtip about 10 mm above the body fold. Turn up the outer 10 mm of each long side until both tips stand upright. Sight from the tail and match the heights."
+      }
+    ],
+    "es": [
+      {
+        "step": 1,
+        "title": "Marca el centro",
+        "action": "Recorta la hoja por el borde grueso. Coloca la cara impresa hacia arriba y un borde corto lejos de ti. Junta los bordes largos, marca el doblez del centro y vuelve a abrir la hoja."
+      },
+      {
+        "step": 2,
+        "title": "Refuerza el borde delantero",
+        "action": "Dobla el borde superior hasta la marca de 36 mm. Queda una tira de 18 mm de ancho de lado a lado."
+      },
+      {
+        "step": 3,
+        "title": "Dobla las esquinas reforzadas",
+        "action": "Lleva al centro las dos esquinas del nuevo borde delantero. Alisa cada diagonal gruesa desde la punta hacia fuera."
+      },
+      {
+        "step": 4,
+        "title": "Dale forma a las alas inclinadas",
+        "action": "Dobla hacia dentro cada lado inclinado por la línea 4. La línea va desde la punta hasta una marca a 160 mm del nuevo borde delantero en cada lado. Los bordes doblados quedan separados."
+      },
+      {
+        "step": 5,
+        "title": "Cierra el cuerpo",
+        "action": "Deja los dobleces hacia arriba. Dobla la mitad derecha por debajo de la izquierda siguiendo la línea del centro. Los dobleces de la punta quedan por fuera."
+      },
+      {
+        "step": 6,
+        "title": "Dobla un ala y luego la otra",
+        "action": "Sujeta el cuerpo cerrado con el doblez central a tu derecha. Dobla solo el ala de arriba hacia fuera por la línea que está a 22 mm de ese borde. Dale la vuelta y repite con la otra ala. Desde la cola, las alas y el cuerpo dibujan una T."
+      },
+      {
+        "step": 7,
+        "title": "Levanta los extremos de las alas",
+        "action": "Levanta cada punta del ala unos 10 mm por encima del pliegue del cuerpo. Dobla hacia arriba los 10 mm exteriores de cada ala hasta que las dos puntas queden verticales. Mira desde la cola y comprueba que tienen la misma altura."
+      }
+    ],
+    "ru": [
+      {
+        "step": 1,
+        "title": "Наметьте середину",
+        "action": "Вырежьте лист по толстой рамке. Положите лист печатью вверх, короткой стороной от себя. Совместите длинные края, проведите по сгибу и раскройте лист."
+      },
+      {
+        "step": 2,
+        "title": "Подогните носовую кромку",
+        "action": "Опустите верхний край до отметки 36 мм. Получится полоса шириной 18 мм поперёк листа."
+      },
+      {
+        "step": 3,
+        "title": "Сведите уголки подгиба",
+        "action": "Загните углы новой передней кромки к середине. Разгладьте каждый многослойный сгиб от носа наружу."
+      },
+      {
+        "step": 4,
+        "title": "Придайте крыльям стреловидность",
+        "action": "Загните косые плечи внутрь по линии 4. Сгиб идёт от носа до отметки в 160 мм от новой передней кромки на каждом боку. Новые кромки не сходятся посередине."
+      },
+      {
+        "step": 5,
+        "title": "Сложите корпус",
+        "action": "Положите лист складками вверх. Отогните правую половину от себя под левую по средней линии. Носовые складки окажутся снаружи."
+      },
+      {
+        "step": 6,
+        "title": "Сложите крылья по очереди",
+        "action": "Держите закрытый корпус средним сгибом вправо. Отогните только верхнее крыло наружу по линии в 22 мм от среднего сгиба. Переверните и так же отогните второе. С хвоста видна буква Т с корпусом под крыльями."
+      },
+      {
+        "step": 7,
+        "title": "Поднимите законцовки",
+        "action": "Поднимите каждый конец крыла примерно на 10 мм над сгибом корпуса. Отогните вверх по 10 мм вдоль внешнего края каждого крыла. Посмотрите с хвоста и выровняйте законцовки."
+      }
+    ]
+  },
+  "launch": {
+    "en": "Pinch the body under the wings and hold it level at shoulder height. Throw at a steady, medium speed, as if you were passing a ball to someone 3 m away.",
+    "es": "Sujeta el cuerpo por debajo de las alas y sostenlo recto a la altura del hombro. Lánzalo a una velocidad media y constante, como si pasaras una pelota a alguien a 3 m.",
+    "ru": "Возьмите корпус снизу, под крыльями, и держите его ровно на уровне плеча. Бросайте с ровной средней скоростью, как будто передаёте мяч человеку в 3 м от вас."
+  },
+  "trim": {
+    "en": {
+      "rows": [
+        {
+          "see": "Turns either way",
+          "fix": "Look from behind first. Both tips should stand straight up and measure 10 mm. A leaning tip works like a rudder."
+        },
+        {
+          "see": "Dives into the floor",
+          "fix": "Bend up the back 15 mm of each wing, next to the body, until the back corner sits 1 mm above the wing. Still diving: bend 1 mm more."
+        },
+        {
+          "see": "Swoops up, stops, then drops",
+          "fix": "Flatten the back edges a little and throw more gently. Still swooping: slide a paper clip onto the nose."
+        },
+        {
+          "see": "Rolls over and spirals down",
+          "fix": "Lift each tip to about 10 mm above the body fold, both at the same height."
+        },
+        {
+          "see": "Rocks from side to side",
+          "fix": "Flatten the V a little and check that the tips stand upright."
+        }
+      ],
+      "note": "What to try. These fixes follow how paper gliders behave. They have not yet been tested on this design."
+    },
+    "es": {
+      "rows": [
+        {
+          "see": "Gira hacia un lado",
+          "fix": "Míralo primero desde atrás. Las dos puntas deben estar rectas y medir 10 mm. Una punta inclinada hace de timón."
+        },
+        {
+          "see": "Cae en picado",
+          "fix": "Dobla hacia arriba los últimos 15 mm de cada ala, junto al cuerpo, hasta que la esquina trasera quede 1 mm por encima del ala. Si sigue cayendo, dobla 1 mm más."
+        },
+        {
+          "see": "Sube, se frena y cae",
+          "fix": "Aplana un poco los bordes traseros y lánzalo con más suavidad. Si sigue igual, pon un clip en el morro."
+        },
+        {
+          "see": "Se vuelca y baja en espiral",
+          "fix": "Levanta cada punta unos 10 mm por encima del pliegue del cuerpo, las dos a la misma altura."
+        },
+        {
+          "see": "Se balancea de lado a lado",
+          "fix": "Aplana un poco la V y comprueba que las puntas estén rectas."
+        }
+      ],
+      "note": "Qué probar. Estos ajustes siguen cómo se comportan los planeadores de papel. Aún no se han probado en este modelo."
+    },
+    "ru": {
+      "rows": [
+        {
+          "see": "Поворачивает в любую сторону",
+          "fix": "Сначала посмотрите сзади. Обе законцовки должны стоять прямо и иметь высоту 10 мм. Наклонённая законцовка работает как руль."
+        },
+        {
+          "see": "Пикирует в пол",
+          "fix": "Отогните вверх задние 15 мм каждого крыла у корпуса, чтобы задний угол поднялся на 1 мм над крылом. Если всё ещё пикирует, отогните ещё на 1 мм."
+        },
+        {
+          "see": "Взмывает, замирает и падает",
+          "fix": "Немного распрямите задние кромки и бросайте мягче. Не помогло — наденьте скрепку на нос."
+        },
+        {
+          "see": "Переворачивается и уходит в спираль",
+          "fix": "Поднимите каждую законцовку примерно на 10 мм над сгибом корпуса, обе на одну высоту."
+        },
+        {
+          "see": "Раскачивается с крыла на крыло",
+          "fix": "Немного уменьшите угол V и проверьте, что законцовки стоят прямо."
+        }
+      ],
+      "note": "Что попробовать. Эти советы основаны на поведении бумажных планёров. На этой модели их ещё не проверяли."
+    }
+  },
+  "howItFlies": {
+    "en": {
+      "lead": "Tailwind sits between the dart and the glider. Its tall tips keep it pointing into the air, like the feathers on an arrow.",
+      "body": [
+        "A folded band adds weight to the front edge. Two folds sweep the wings back. Your throw starts it, then it glides while weight pulls and drag slows it.",
+        "Its 10 mm tips are the tallest in the fleet. They sit behind the balance point. If the nose swings to one side, the air pushes on the tips and swings it back.",
+        "The thing that matters most is equal tips. If one tip stands taller or leans, it steers the plane like a rudder. Folded on A4, it should balance about 135 mm behind the nose. This design is untested. Tell us how it flew."
+      ],
+      "grownUps": [
+        "Tailwind’s aspect ratio, a measure of how long and slim a wing is, is 0.75, and its front edges sweep back at 58.5°. The balance point sits 28 % of the way along the wing’s average depth. That is between the neutral point from a simple flat-wing model (118 mm, 18 %) and the middle of the wing area (175 mm, 50 %), so the plane should be just steady at gliding angles. A hard throw makes the wing meet the air at a flatter angle, moves the push of the air forwards and may make it climb. The tips keep the nose pointing into the wind, like a weathervane, and stop air spilling round the wing ends. Because they stand above the wing, they also help the V roll the plane back to level. The deep 22 mm body below the wing works the other way: side area below the balance point makes it a little slower to level. Flattening the tips gives 15 % more span and 10 % more wing: a slower sink, but a less straight path. All of these figures are estimates from the fold geometry.",
+        "Contest category: accuracy and target flying, and indoor distance from a steady throw."
+      ]
+    },
+    "es": {
+      "lead": "Viento de cola está entre el dardo y el planeador. Sus puntas altas lo mantienen apuntando hacia el aire, como las plumas de una flecha.",
+      "body": [
+        "Una tira doblada añade peso al borde delantero. Dos pliegues inclinan las alas hacia atrás. Tu lanzamiento lo pone en marcha y después planea mientras el peso tira de él y la resistencia lo frena.",
+        "Sus puntas de 10 mm son las más altas de la flota. Están detrás del punto de equilibrio. Si el morro se desvía hacia un lado, el aire empuja las puntas y lo endereza.",
+        "Lo más importante es que las puntas sean iguales. Si una punta está más alta o inclinada, dirige el avión como un timón. Plegado con una hoja A4, debería equilibrarse a unos 135 mm del morro. Este modelo no se ha probado. Cuéntanos cómo voló."
+      ],
+      "grownUps": [
+        "El alargamiento de Viento de cola, una medida de lo larga y estrecha que es un ala, es 0,75, y sus bordes delanteros van inclinados hacia atrás 58,5°. El punto de equilibrio está al 28 % de la anchura media del ala. Queda entre el punto neutro de un modelo sencillo de ala plana (118 mm, 18 %) y el centro del área del ala (175 mm, 50 %), así que el avión debería ser justo estable en planeo. Un lanzamiento fuerte hace que el ala reciba el aire con un ángulo más plano, adelanta el empuje del aire y puede hacer que suba. Las puntas mantienen el morro hacia el viento, como una veleta, y evitan que el aire se escape por los extremos del ala. Como están por encima del ala, también ayudan a la V a devolver el avión a nivel. El cuerpo profundo de 22 mm bajo el ala actúa al revés: la superficie lateral por debajo del punto de equilibrio hace que tarde un poco más en nivelarse. Aplanar las puntas da un 15 % más de envergadura y un 10 % más de ala: un descenso más lento, pero un vuelo menos recto. Todas estas cifras son estimaciones a partir de la geometría de los pliegues.",
+        "Categoría de competición: puntería y vuelo a un blanco, y distancia en interior con un lanzamiento firme."
+      ]
+    },
+    "ru": {
+      "lead": "«Попутный ветер» — нечто среднее между дротиком и планёром. Высокие законцовки держат его носом по потоку, как оперение стрелы.",
+      "body": [
+        "Подогнутая полоса утяжеляет переднюю кромку. Два сгиба отводят крылья назад. Ваш бросок даёт ему скорость, а дальше он планирует: вес тянет его, а сопротивление тормозит.",
+        "Его законцовки по 10 мм — самые высокие во всём звене. Они стоят позади точки равновесия. Если нос уходит в сторону, воздух давит на законцовки и возвращает его.",
+        "Главное — одинаковые законцовки. Если одна выше другой или наклонена, она поворачивает самолёт, как руль. Если сложить его из листа A4, он должен балансировать примерно в 135 мм от носа. Эта модель ещё не испытана. Расскажите, как она полетела."
+      ],
+      "grownUps": [
+        "Удлинение «Попутного ветра» — мера того, насколько крыло длинное и узкое, — 0,75, а передние кромки отведены назад на 58,5°. Точка равновесия находится на 28 % средней ширины крыла. Это между нейтральной точкой простой модели плоского крыла (118 мм, 18 %) и серединой площади крыла (175 мм, 50 %), поэтому на углах планирования самолёт должен быть едва устойчив. Сильный бросок заставляет крыло встречать воздух под более пологим углом, сдвигает давление воздуха вперёд и может заставить самолёт взмыть. Законцовки держат нос по ветру, как флюгер, и не дают воздуху перетекать через концы крыла. Поскольку они стоят над крылом, они ещё и помогают углу V выравнивать крен. Глубокий корпус 22 мм под крылом действует наоборот: боковая площадь ниже точки равновесия немного замедляет выравнивание. Если распрямить законцовки, размах вырастет на 15 %, а площадь крыла — на 10 %: снижение медленнее, но полёт менее прямой. Все эти цифры — оценки по геометрии сгибов.",
+        "Соревновательная дисциплина: точность и полёт в цель, а также дальность в помещении при ровном броске."
+      ]
+    }
+  },
+  "tryThis": {
+    "en": {
+      "question": "Are tall tips worth it?",
+      "prediction": "Predict first: which lands inside the lane more often? Our prediction is the copy with tips. Its wings are 20 mm shorter, though, so it may land a little sooner.",
+      "steps": [
+        "Fold one Tailwind with flat tips and one with 10 mm tips.",
+        "Lay a 1 m wide lane on the floor with two strings.",
+        "Give each five level launches from the same spot.",
+        "Record every landing left or right of the lane.",
+        "Change no other fold until you have compared both."
+      ],
+      "lookFor": "Look for a straight flight inside the lane. A turn means a tip is leaning: check both from behind."
+    },
+    "es": {
+      "question": "¿Valen la pena las puntas altas?",
+      "prediction": "Predice primero: ¿cuál aterriza más veces dentro del pasillo? Nuestra predicción es la copia con puntas. Pero sus alas son 20 mm más cortas, así que puede aterrizar un poco antes.",
+      "steps": [
+        "Pliega un Viento de cola con las puntas planas y otro con puntas de 10 mm.",
+        "Marca en el suelo un pasillo de 1 m de ancho con dos cuerdas.",
+        "Lanza cada uno cinco veces a nivel desde el mismo sitio.",
+        "Anota cada aterrizaje a la izquierda o a la derecha del pasillo.",
+        "No cambies ningún otro pliegue hasta comparar los dos."
+      ],
+      "lookFor": "Busca un vuelo recto dentro del pasillo. Si gira, una punta está inclinada: mira las dos desde atrás."
+    },
+    "ru": {
+      "question": "Нужны ли высокие законцовки?",
+      "prediction": "Сначала предскажите: какая модель чаще приземлится внутри дорожки? Мы предсказываем модель с законцовками. Но её крылья на 20 мм короче, поэтому она может сесть чуть раньше.",
+      "steps": [
+        "Сложите один «Попутный ветер» с плоскими законцовками и один — с законцовками по 10 мм.",
+        "Разметьте на полу дорожку шириной 1 м двумя верёвками.",
+        "Запустите каждый пять раз горизонтально с одного места.",
+        "Записывайте каждую посадку левее или правее дорожки.",
+        "Не меняйте другие сгибы, пока не сравните оба самолёта."
+      ],
+      "lookFor": "Смотрите, летит ли модель прямо внутри дорожки. Если поворачивает, одна законцовка наклонена: проверьте обе сзади."
+    }
+  },
+  "why": {
+    "en": {
+      "title": "Why it exists",
+      "body": [
+        "Tailwind is an Open Flight variation that mixes two families. The folded front band comes from gliders. The swept shoulders come from darts.",
+        "Its name points to the Ilyushin Il-62, a long-range jet that first flew in January 1963. The Il-62 carried its four engines at the tail. With so much weight at the back, an empty Il-62 could tip onto its tail on the ground, so it lowered a small extra strut under the tail when parked. Balance matters for every aircraft. The paper plane has no engines and no tail. The paired stripes on its wings are a reminder of the engines."
+      ],
+      "borrows": "It borrows the Il-62’s swept wing and its lesson about balance."
+    },
+    "es": {
+      "title": "Por qué existe",
+      "body": [
+        "Viento de cola es una variante de Open Flight que mezcla dos familias. La tira doblada del frente viene de los planeadores. Los hombros inclinados vienen de los dardos.",
+        "Su nombre recuerda al Ilyushin Il-62, un reactor de largo alcance que voló por primera vez en enero de 1963. El Il-62 llevaba sus cuatro motores junto a la cola. Con tanto peso atrás, un Il-62 vacío podía apoyarse sobre la cola en tierra, así que al aparcar bajaba un pequeño puntal bajo la cola. El equilibrio importa en cualquier aeronave. El avión de papel no tiene motores ni cola. Las franjas por pares de sus alas recuerdan los motores."
+      ],
+      "borrows": "Toma del Il-62 el ala en flecha y su lección sobre el equilibrio."
+    },
+    "ru": {
+      "title": "Откуда эта модель",
+      "body": [
+        "«Попутный ветер» — вариант Open Flight, в котором смешаны два семейства. Подогнутая передняя полоса пришла от планёров. Стреловидные плечи — от дротиков.",
+        "Название отсылает к Ил-62, дальнему реактивному самолёту, который впервые взлетел в январе 1963 года. Четыре двигателя Ил-62 стояли у хвоста. Из-за большого веса сзади пустой Ил-62 мог опрокинуться на хвост, поэтому на стоянке под хвост выпускалась небольшая дополнительная опора. Балансировка важна для любого летательного аппарата. У бумажной модели нет ни двигателей, ни хвоста. Парные полосы на её крыльях напоминают о двигателях."
+      ],
+      "borrows": "От Ил-62 модель берёт стреловидное крыло и урок о балансировке."
+    }
+  },
+  "facts": {
+    "en": [
+      {
+        "label": "Build time",
+        "value": "15–20 min · 7 steps",
+        "evidence": "estimate"
+      },
+      {
+        "label": "You need",
+        "value": "1 sheet of A4 or US Letter · scissors · a ruler",
+        "evidence": null
+      },
+      {
+        "label": "Balance point",
+        "value": "135 mm behind the nose (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Span",
+        "value": "132 mm, tips folded up (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Expected flight",
+        "value": "Straight flyer · steady throw · untested",
+        "evidence": "estimate"
+      }
+    ],
+    "es": [
+      {
+        "label": "Tiempo",
+        "value": "15–20 min · 7 pasos",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Necesitas",
+        "value": "1 hoja A4 o Carta · tijeras · una regla",
+        "evidence": null
+      },
+      {
+        "label": "Punto de equilibrio",
+        "value": "a 135 mm del morro (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Envergadura",
+        "value": "132 mm, con las puntas dobladas (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Vuelo esperado",
+        "value": "Vuelo recto · lanzamiento firme · sin probar",
+        "evidence": "estimate"
+      }
+    ],
+    "ru": [
+      {
+        "label": "Время",
+        "value": "15–20 мин · 7 шагов",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Понадобится",
+        "value": "1 лист A4 или US Letter · ножницы · линейка",
+        "evidence": null
+      },
+      {
+        "label": "Точка равновесия",
+        "value": "135 мм от носа (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Размах",
+        "value": "132 мм с поднятыми законцовками (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Ожидаемый полёт",
+        "value": "Прямой полёт · ровный бросок · не испытан",
+        "evidence": "estimate"
+      }
+    ]
+  },
+  "references": [
+    {
+      "label": "NASA Glenn Research Center · Beginner’s Guide to Aeronautics: Wing geometry",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/wing-geometry/",
+      "note": {
+        "en": "Span, area, aspect ratio and dihedral.",
+        "es": "Envergadura, superficie, alargamiento y diedro.",
+        "ru": "Размах, площадь, удлинение и поперечное V."
+      }
+    },
+    {
+      "label": "NASA Glenn Research Center · Beginner’s Guide to Aeronautics: Aircraft rotations",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-rotations/",
+      "note": {
+        "en": "Pitch, roll and yaw.",
+        "es": "Cabeceo, alabeo y guiñada.",
+        "ru": "Тангаж, крен и рыскание."
+      }
+    },
+    {
+      "label": "NASA Glenn Research Center · Beginner’s Guide to Aeronautics: Aircraft center of gravity",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-center-of-gravity/",
+      "note": {
+        "en": "Where the weight acts, and how to find it.",
+        "es": "Dónde actúa el peso y cómo encontrarlo.",
+        "ru": "Где действует вес и как его найти."
+      }
+    },
+    {
+      "label": "State Aviation Museum, Kyiv · Il-62",
+      "url": "https://aviamuseum.com.ua/ru/exposition/exposition/kb-ilyushina/173-il-62",
+      "note": {
+        "en": "The real aircraft, with its four engines at the tail.",
+        "es": "El avión real, con sus cuatro motores junto a la cola.",
+        "ru": "Настоящий самолёт с четырьмя двигателями у хвоста."
+      }
+    }
+  ],
+  "pageParameters": {
+    "urlTemplate": {
+      "en": "https://openflight.design/airplanes/ilyushin-il62/{?colors,paper}",
+      "es": "https://openflight.design/es/airplanes/ilyushin-il62/{?colors,paper}",
+      "ru": "https://openflight.design/ru/airplanes/ilyushin-il62/{?colors,paper}"
+    },
+    "parameters": [
+      {
+        "name": "colors",
+        "type": "string",
+        "enum": [
+          "heritage",
+          "festival",
+          "pencil",
+          "airshow"
+        ],
+        "default": "heritage",
+        "description": "Colour scheme for the picture and the printed sheet. Default colours print the published PDF; others are drawn in the browser.",
+        "labels": {
+          "en": {
+            "heritage": "Heritage stripes",
+            "festival": "Festival colors",
+            "pencil": "Graphite",
+            "airshow": "Airshow"
+          },
+          "es": {
+            "heritage": "Franjas clásicas",
+            "festival": "Colores vivos",
+            "pencil": "Grafito",
+            "airshow": "Exhibición aérea"
+          },
+          "ru": {
+            "heritage": "Классические полосы",
+            "festival": "Праздничные цвета",
+            "pencil": "Графит",
+            "airshow": "Авиашоу"
+          }
+        }
+      },
+      {
+        "name": "paper",
+        "type": "string",
+        "enum": [
+          "A4",
+          "US_LETTER"
+        ],
+        "default": "A4",
+        "description": "Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm."
+      }
+    ],
+    "tools": [
+      "openflight_page_get_design",
+      "openflight_page_set_options",
+      "openflight_page_print"
+    ]
+  },
+  "labDetails": {
+    "name": "Airplane lab",
+    "url": {
+      "en": "https://openflight.design/planes.html?lang=en&model=ilyushin-il62",
+      "es": "https://openflight.design/planes.html?lang=es&model=ilyushin-il62",
+      "ru": "https://openflight.design/planes.html?lang=ru&model=ilyushin-il62"
+    },
+    "urlTemplate": "https://openflight.design/planes.html?model=ilyushin-il62{&lang,paper,edge,keel,tips,livery,view}",
+    "parameters": [
+      {
+        "name": "lang",
+        "type": "string",
+        "enum": [
+          "en",
+          "es",
+          "ru"
+        ],
+        "default": "en",
+        "description": "Language of the page, steps and printed sheet."
+      },
+      {
+        "name": "paper",
+        "type": "string",
+        "enum": [
+          "A4",
+          "US_LETTER"
+        ],
+        "default": "A4",
+        "description": "Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm."
+      },
+      {
+        "name": "edge",
+        "type": "string",
+        "enum": [
+          "cut",
+          "whole"
+        ],
+        "default": "cut",
+        "description": "cut prints a border 7 mm inside the sheet to cut along; whole folds the entire sheet with no cutting."
+      },
+      {
+        "name": "keel",
+        "type": "integer",
+        "unit": "mm",
+        "minimum": 12,
+        "maximum": 28,
+        "default": 22,
+        "description": "Keel (body) depth. A deeper keel leaves less paper in each wing."
+      },
+      {
+        "name": "tips",
+        "type": "integer",
+        "unit": "mm",
+        "minimum": 0,
+        "maximum": 12,
+        "default": 10,
+        "description": "Wingtip fold or fin height."
+      },
+      {
+        "name": "livery",
+        "type": "string",
+        "enum": [
+          "heritage",
+          "festival",
+          "pencil",
+          "airshow"
+        ],
+        "default": "heritage",
+        "description": "Printed colour scheme.",
+        "labels": {
+          "en": {
+            "heritage": "Heritage stripes",
+            "festival": "Festival colors",
+            "pencil": "Graphite",
+            "airshow": "Airshow"
+          },
+          "es": {
+            "heritage": "Franjas clásicas",
+            "festival": "Colores vivos",
+            "pencil": "Grafito",
+            "airshow": "Exhibición aérea"
+          },
+          "ru": {
+            "heritage": "Классические полосы",
+            "festival": "Праздничные цвета",
+            "pencil": "Графит",
+            "airshow": "Авиашоу"
+          }
+        }
+      },
+      {
+        "name": "view",
+        "type": "string",
+        "enum": [
+          "guide",
+          "fold",
+          "flight"
+        ],
+        "default": "guide",
+        "description": "Fold diagrams, 3D folds or the flight path."
+      }
+    ],
+    "exports": [
+      "Build PDF",
+      "Cut-and-fold SVG",
+      "Illustrated HTML guide",
+      "Settings JSON (format open-flight-plane)"
+    ],
+    "tools": [
+      "openflight_plane_get_design",
+      "openflight_plane_set_design",
+      "openflight_plane_get_steps",
+      "openflight_plane_go_to_step",
+      "openflight_plane_export"
+    ]
+  },
+  "printAndPlay": {
+    "page": {
+      "en": "https://openflight.design/print/#m=ilyushin-il62&paper=a4",
+      "es": "https://openflight.design/es/print/#m=ilyushin-il62&paper=a4",
+      "ru": "https://openflight.design/ru/print/#m=ilyushin-il62&paper=a4"
+    },
+    "single": {
+      "A4": {
+        "en": "https://openflight.design/print/singles/A3-a4-en.pdf",
+        "es": "https://openflight.design/print/singles/A3-a4-es.pdf",
+        "ru": "https://openflight.design/print/singles/A3-a4-ru.pdf"
+      },
+      "US_LETTER": {
+        "en": "https://openflight.design/print/singles/A3-letter-en.pdf",
+        "es": "https://openflight.design/print/singles/A3-letter-es.pdf",
+        "ru": "https://openflight.design/print/singles/A3-letter-ru.pdf"
+      }
+    }
+  },
+  "licenseTerms": {
+    "spdx": "CC-BY-NC-4.0",
+    "short": "CC BY-NC 4.0",
+    "name": "Creative Commons Attribution-NonCommercial 4.0 International",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "legalcode": "https://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "holder": "Open Flight",
+    "holderUrl": "https://openflight.design/",
+    "since": "2026-11-30",
+    "scope": {
+      "en": "The printable sheets and guides for models A1–A8, B1–B3 and F1–F3, their fold, cut and build drawings and steps, the model drawings and colour schemes, and the settings files the labs export.",
+      "es": "Las hojas y guías imprimibles de los modelos A1–A8, B1–B3 y F1–F3, sus dibujos y pasos de plegado, corte y montaje, los dibujos de los modelos y sus combinaciones de colores, y los archivos de ajustes que exportan los laboratorios.",
+      "ru": "Листы и инструкции для печати моделей A1–A8, B1–B3 и F1–F3, их схемы и шаги сгибания, вырезания и сборки, рисунки моделей и их раскраски, а также файлы настроек, которые сохраняют лаборатории."
+    },
+    "summary": {
+      "en": "Print it, share it, adapt it or translate it for any non-commercial purpose, as long as you credit Open Flight. Selling it or using it commercially needs our permission.",
+      "es": "Puedes imprimirlo, compartirlo, adaptarlo o traducirlo con cualquier fin no comercial, siempre que cites a Open Flight. Para venderlo o usarlo con fines comerciales, necesitas nuestro permiso.",
+      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение."
+    }
+  },
+  "creditHtml": {
+    "en": "<a href=\"https://openflight.design/airplanes/ilyushin-il62/\">Tailwind</a> (A3) by <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "es": "<a href=\"https://openflight.design/es/airplanes/ilyushin-il62/\">«Viento de cola»</a> (A3), de <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "ru": "<a href=\"https://openflight.design/ru/airplanes/ilyushin-il62/\">«Попутный ветер»</a> (A3), <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
+  },
+  "evidence": {
+    "en": "No Open Flight design has a recorded test flight yet. Performance figures are model estimates. Build it, launch it and record what happens before you describe how it flies.",
+    "es": "Ningún diseño de Open Flight tiene todavía un vuelo de prueba registrado. Las cifras de rendimiento son estimaciones del modelo. Constrúyelo, lánzalo y anota lo que pasa antes de describir cómo vuela.",
+    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает."
+  }
+}

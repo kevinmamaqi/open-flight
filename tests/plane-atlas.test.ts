@@ -190,9 +190,10 @@ test('recipes have different real outlines, crease sets, printable source and li
     const svg = planeSvg(plan)
     assert.ok(svg.includes('<metadata>'))
     // A record plane links its fold credit to the tutorial of the original it is derived from.
+    // The art credit (CC BY-NC 4.0) links to the page that explains how to credit a design.
     for (const url of [
       plan.designer ? plan.reference.url : 'https://spdx.org/licenses/CERN-OHL-W-2.0.html',
-      'https://openflight.design/references.html#licenses',
+      'https://openflight.design/use/',
       'https://openflight.design/references',
     ]) {
       assert.ok(svg.includes('href="' + url + '"'))

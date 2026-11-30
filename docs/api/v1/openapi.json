@@ -1,0 +1,591 @@
+{
+  "openapi": "3.1.1",
+  "info": {
+    "title": "Open Flight design catalog",
+    "version": "1",
+    "summary": "Static JSON describing the Open Flight paper models. Read-only, no account or key.",
+    "description": "GET only. Every localized field is an object with en, es and ru. Designs are licensed CC BY-NC 4.0: credit Open Flight with each model's credit line and do not use them commercially without permission. For editing with revisions and durable export jobs, run the local API from the source repository.",
+    "license": {
+      "name": "Creative Commons Attribution-NonCommercial 4.0 International",
+      "identifier": "CC-BY-NC-4.0"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://openflight.design"
+    }
+  ],
+  "externalDocs": {
+    "url": "https://openflight.design/llms.txt",
+    "description": "Guide for agents"
+  },
+  "paths": {
+    "/api/v1/index.json": {
+      "get": {
+        "operationId": "getCatalogIndex",
+        "summary": "Where everything is: models, labs, browser tools, licence",
+        "responses": {
+          "200": {
+            "description": "Catalog index",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Index"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/models.json": {
+      "get": {
+        "operationId": "listModels",
+        "summary": "All fourteen designs",
+        "responses": {
+          "200": {
+            "description": "Design list",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ModelList"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/models/{slug}.json": {
+      "get": {
+        "operationId": "getModel",
+        "summary": "One design with steps, lab parameters and printables",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "boeing-747",
+                "douglas-dc3",
+                "ilyushin-il62",
+                "tupolev-tu144",
+                "red-dart",
+                "shaheen-shin",
+                "crescent-boomerang",
+                "sky-king",
+                "monarch",
+                "morpho",
+                "swallowtail",
+                "ring",
+                "samara",
+                "tandem"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Design",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Model"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No such design"
+          }
+        }
+      }
+    },
+    "/print/manifest.json": {
+      "get": {
+        "operationId": "getPrintManifest",
+        "summary": "Every Print & Play PDF with its size in bytes and pages",
+        "responses": {
+          "200": {
+            "description": "Print manifest",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Localized": {
+        "type": "object",
+        "required": [
+          "en",
+          "es",
+          "ru"
+        ],
+        "properties": {
+          "en": {},
+          "es": {},
+          "ru": {}
+        }
+      },
+      "Parameter": {
+        "type": "object",
+        "required": [
+          "name",
+          "type",
+          "default",
+          "description"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "type": {
+            "enum": [
+              "string",
+              "integer"
+            ]
+          },
+          "enum": {
+            "type": "array"
+          },
+          "minimum": {
+            "type": "integer"
+          },
+          "maximum": {
+            "type": "integer"
+          },
+          "multipleOf": {
+            "type": "integer"
+          },
+          "unit": {
+            "type": "string"
+          },
+          "default": {},
+          "description": {
+            "type": "string"
+          },
+          "labels": {
+            "type": "object",
+            "required": [
+              "en",
+              "es",
+              "ru"
+            ],
+            "properties": {
+              "en": {},
+              "es": {},
+              "ru": {}
+            }
+          }
+        }
+      },
+      "ModelSummary": {
+        "type": "object",
+        "required": [
+          "id",
+          "slug",
+          "family",
+          "chapter",
+          "name",
+          "summary",
+          "page",
+          "detail",
+          "image",
+          "printable",
+          "license",
+          "credit"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[ABF][1-9]$"
+          },
+          "slug": {
+            "type": "string"
+          },
+          "family": {
+            "enum": [
+              "airplane",
+              "butterfly",
+              "object"
+            ]
+          },
+          "chapter": {
+            "type": "string"
+          },
+          "name": {
+            "type": "object",
+            "required": [
+              "en",
+              "es",
+              "ru"
+            ],
+            "properties": {
+              "en": {},
+              "es": {},
+              "ru": {}
+            }
+          },
+          "summary": {
+            "type": "object",
+            "required": [
+              "en",
+              "es",
+              "ru"
+            ],
+            "properties": {
+              "en": {},
+              "es": {},
+              "ru": {}
+            }
+          },
+          "flight": {
+            "type": "object",
+            "required": [
+              "en",
+              "es",
+              "ru"
+            ],
+            "properties": {
+              "en": {},
+              "es": {},
+              "ru": {}
+            }
+          },
+          "provenance": {
+            "type": "object",
+            "required": [
+              "en",
+              "es",
+              "ru"
+            ],
+            "properties": {
+              "en": {},
+              "es": {},
+              "ru": {}
+            }
+          },
+          "basedOn": {
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "object",
+                "required": [
+                  "en",
+                  "es",
+                  "ru"
+                ],
+                "properties": {
+                  "en": {},
+                  "es": {},
+                  "ru": {}
+                }
+              }
+            ]
+          },
+          "page": {
+            "type": "object",
+            "required": [
+              "en",
+              "es",
+              "ru"
+            ],
+            "properties": {
+              "en": {},
+              "es": {},
+              "ru": {}
+            }
+          },
+          "detail": {
+            "type": "string",
+            "format": "uri"
+          },
+          "image": {
+            "type": "string",
+            "format": "uri"
+          },
+          "printable": {
+            "type": "object",
+            "required": [
+              "A4",
+              "US_LETTER"
+            ],
+            "properties": {
+              "A4": {
+                "type": "object",
+                "required": [
+                  "en",
+                  "es",
+                  "ru"
+                ],
+                "properties": {
+                  "en": {},
+                  "es": {},
+                  "ru": {}
+                }
+              },
+              "US_LETTER": {
+                "type": "object",
+                "required": [
+                  "en",
+                  "es",
+                  "ru"
+                ],
+                "properties": {
+                  "en": {},
+                  "es": {},
+                  "ru": {}
+                }
+              }
+            }
+          },
+          "lab": {
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "object",
+                "required": [
+                  "en",
+                  "es",
+                  "ru"
+                ],
+                "properties": {
+                  "en": {},
+                  "es": {},
+                  "ru": {}
+                }
+              }
+            ]
+          },
+          "license": {
+            "const": "CC-BY-NC-4.0"
+          },
+          "credit": {
+            "type": "object",
+            "required": [
+              "en",
+              "es",
+              "ru"
+            ],
+            "properties": {
+              "en": {},
+              "es": {},
+              "ru": {}
+            }
+          }
+        }
+      },
+      "ModelList": {
+        "type": "object",
+        "required": [
+          "license",
+          "models"
+        ],
+        "properties": {
+          "license": {
+            "type": "object"
+          },
+          "evidence": {
+            "type": "object",
+            "required": [
+              "en",
+              "es",
+              "ru"
+            ],
+            "properties": {
+              "en": {},
+              "es": {},
+              "ru": {}
+            }
+          },
+          "models": {
+            "type": "array",
+            "minItems": 14,
+            "maxItems": 14,
+            "items": {
+              "$ref": "#/components/schemas/ModelSummary"
+            }
+          }
+        }
+      },
+      "Model": {
+        "allOf": [
+          {
+            "$ref": "#/components/schemas/ModelSummary"
+          }
+        ],
+        "type": "object",
+        "required": [
+          "materials",
+          "steps",
+          "launch",
+          "trim",
+          "pageParameters",
+          "printAndPlay",
+          "licenseTerms",
+          "creditHtml",
+          "evidence"
+        ],
+        "properties": {
+          "licenseTerms": {
+            "type": "object",
+            "required": [
+              "spdx",
+              "url",
+              "legalcode"
+            ],
+            "properties": {
+              "spdx": {
+                "const": "CC-BY-NC-4.0"
+              },
+              "url": {
+                "const": "https://creativecommons.org/licenses/by-nc/4.0/"
+              }
+            }
+          },
+          "creditHtml": {
+            "type": "object",
+            "required": [
+              "en",
+              "es",
+              "ru"
+            ],
+            "properties": {
+              "en": {},
+              "es": {},
+              "ru": {}
+            }
+          },
+          "steps": {
+            "type": "object",
+            "required": [
+              "en",
+              "es",
+              "ru"
+            ],
+            "properties": {
+              "en": {},
+              "es": {},
+              "ru": {}
+            }
+          },
+          "materials": {
+            "type": "object",
+            "required": [
+              "en",
+              "es",
+              "ru"
+            ],
+            "properties": {
+              "en": {},
+              "es": {},
+              "ru": {}
+            }
+          },
+          "launch": {
+            "type": "object",
+            "required": [
+              "en",
+              "es",
+              "ru"
+            ],
+            "properties": {
+              "en": {},
+              "es": {},
+              "ru": {}
+            }
+          },
+          "trim": {
+            "type": "object",
+            "required": [
+              "en",
+              "es",
+              "ru"
+            ],
+            "properties": {
+              "en": {},
+              "es": {},
+              "ru": {}
+            }
+          },
+          "pageParameters": {
+            "type": "object",
+            "required": [
+              "urlTemplate",
+              "parameters"
+            ],
+            "properties": {
+              "parameters": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Parameter"
+                }
+              }
+            }
+          },
+          "labDetails": {
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "object",
+                "required": [
+                  "name",
+                  "url",
+                  "urlTemplate",
+                  "parameters"
+                ],
+                "properties": {
+                  "parameters": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/components/schemas/Parameter"
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "evidence": {
+            "type": "object",
+            "required": [
+              "en",
+              "es",
+              "ru"
+            ],
+            "properties": {
+              "en": {},
+              "es": {},
+              "ru": {}
+            }
+          }
+        }
+      },
+      "Index": {
+        "type": "object",
+        "required": [
+          "models",
+          "model",
+          "license",
+          "labs",
+          "browserTools"
+        ]
+      }
+    }
+  }
+}

@@ -7,8 +7,9 @@ import { makeScene, textureFor } from './model-scene.js'
 export function createViewer(container, id, lang, onProgress) {
   const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true })
   renderer.setSize(900, 560, false)
-  renderer.domElement.setAttribute('aria-label', id + ' · 3D')
-  renderer.domElement.setAttribute('role', 'img')
+  // The focusable container around the canvas carries the model's name and the key help
+  // (role group), so the canvas itself stays out of the accessibility tree.
+  renderer.domElement.setAttribute('aria-hidden', 'true')
   container.replaceChildren(renderer.domElement)
   const eye = new THREE.OrthographicCamera().position
   let scene,

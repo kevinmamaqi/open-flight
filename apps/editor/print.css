@@ -1,4 +1,7 @@
 /* Print & Play: layout for /print/. Tokens only (DESIGN.md). */
+/* Keep the focused control clear of the bar pinned to the foot of a phone screen (WCAG 2.4.11). */
+html { scroll-padding-bottom: 14rem; }
+@media (min-width: 60rem) { html { scroll-padding-bottom: 0; } }
 .print-page {
   display: grid;
   gap: var(--space-5);
@@ -199,9 +202,8 @@
   min-height: var(--size-target);
 }
 
-.bar-status:empty {
-  display: none;
-}
+/* Empty live regions stay in the page (hidden visually) so screen readers announce later messages. */
+.bar-status:empty { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 
 .bar-after {
   display: grid;

@@ -1,13 +1,16 @@
-import { book, chapterById, chapterLabel, chapters, plateFor, plates } from './book/catalog.js?v=f7519c58c361'
-import { fieldModel } from './atlas-guide.js?v=f7519c58c361'
-import { specimenPath } from './model-appearance.js?v=f7519c58c361'
-import { workshopHome } from './assets/workshop-address.js?v=f7519c58c361'
-import { plateMarkup } from './plate.js?v=f7519c58c361'
-import { chapterBody as writtenChapter } from './book/render-chapter.js?v=f7519c58c361'
-import { balloonArt, balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=f7519c58c361'
-import { balloonBody } from './book/render-paper-balloons.js?v=f7519c58c361'
-import { breadcrumbs, escapeHtml as e, navHref, pageLabel, publicPath, siteFooter, siteHeader, siteLabels, siteLocales } from './site-navigation.js?v=f7519c58c361'
-import { readingTogether } from './site-home.js?v=f7519c58c361'
+import { book, chapterById, chapterLabel, chapters, plateFor, plates } from './book/catalog.js?v=25b9c5139f7c'
+import { fieldModel } from './atlas-guide.js?v=25b9c5139f7c'
+import { specimenPath } from './model-appearance.js?v=25b9c5139f7c'
+import { workshopHome } from './assets/workshop-address.js?v=25b9c5139f7c'
+import { defaultPrintPath, plateMarkup, plateSteps } from './plate.js?v=25b9c5139f7c'
+import { chapterBody as writtenChapter } from './book/render-chapter.js?v=25b9c5139f7c'
+import { balloonArt, balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=25b9c5139f7c'
+import { balloonBody } from './book/render-paper-balloons.js?v=25b9c5139f7c'
+import { breadcrumbs, escapeHtml as e, navHref, pageLabel, publicPath, siteFooter, siteHeader, siteLabels, siteLocales } from './site-navigation.js?v=25b9c5139f7c'
+import { readingTogether } from './site-home.js?v=25b9c5139f7c'
+import { useBody, useWords } from './use-page.js?v=25b9c5139f7c'
+import { basedOn, creditLine, designLicense, designPage } from './design-license.js?v=25b9c5139f7c'
+import { specimenPath as specimen } from './model-appearance.js?v=25b9c5139f7c'
 
 const w = (en, es, ru) => ({ en, es, ru })
 const copy = {
@@ -57,6 +60,7 @@ const chapterIntros = {
 
 const products = {
   designs: { redirect: true },
+  use: { description: useWords.description },
   contact: {
     description: w(
       'Write to Open Flight: publishers, schools, museums, press and anyone with a flight to report.',
@@ -119,11 +123,41 @@ export function languageAlternates(route) {
   return [...siteLocales.map(lang => [lang, absolute(route, lang)]), ['x-default', absolute(route, 'en')]]
 }
 
-function head(route, lang, title, description, trail) {
+const jsonLd = data => `<script type="application/ld+json">${JSON.stringify(data).replaceAll('<', '\\u003c')}</script>`
+const openFlight = { '@type': 'Organization', name: 'Open Flight', url: workshopHome }
+
+// A model page as schema.org HowTo: its steps, what you need, its printable PDF, its licence and
+// the credit line. Search engines and agents read the same terms the page shows.
+function designData(model, lang, description) {
+  const plate = plateFor(model)
+  const field = fieldModel(model, lang)
+  const origin = basedOn(model, lang)
+  return {
+    '@context': 'https://schema.org', '@type': 'HowTo',
+    name: field.name, identifier: plate.id, description, inLanguage: lang, url: designPage(model, lang),
+    image: workshopHome + specimen(model), isAccessibleForFree: true,
+    creator: openFlight, copyrightHolder: openFlight,
+    license: designLicense.url, creditText: creditLine(model, lang),
+    acquireLicensePage: workshopHome + publicPath('use', lang),
+    ...(origin && { isBasedOn: { '@type': 'CreativeWork', name: origin } }),
+    supply: [{ '@type': 'HowToSupply', name: field.materials }],
+    step: plateSteps(model, lang).map((step, i) => ({
+      '@type': 'HowToStep', position: i + 1, ...(step.title && { name: step.title }), text: step.action,
+    })),
+    associatedMedia: ['A4', 'US_LETTER'].map(paper => ({
+      '@type': 'MediaObject', name: field.name + ' · ' + paper.replace('_', ' '),
+      contentUrl: workshopHome + defaultPrintPath(model, paper, lang).replace(/#.*$/, ''), encodingFormat: 'application/pdf',
+    })),
+    subjectOf: { '@type': 'Dataset', name: field.name + ' · Open Flight design data', encodingFormat: 'application/json', url: workshopHome + 'api/v1/models/' + model + '.json' },
+  }
+}
+
+function head(route, lang, title, description, trail, extra = []) {
   const itemListElement = trail.map(({ label, route }, index) => ({
     '@type': 'ListItem', position: index + 1, name: label, item: absolute(route, lang),
   }))
   const structured = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement }
+  const model = route.includes('/') && plateFor(route.split('/')[1]) ? route.split('/')[1] : null
   return `<title>${e(title)}</title>
   <meta name="description" content="${e(description)}">
   <link rel="canonical" href="${absolute(route, lang)}">
@@ -138,7 +172,9 @@ function head(route, lang, title, description, trail) {
   <meta property="og:image" content="${workshopHome + 'assets/brand/social-' + lang + '.png'}">
   <meta property="og:image:alt" content="Open Flight">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">${JSON.stringify(structured).replaceAll('<', '\\u003c')}</script>`
+  <link rel="alternate" type="application/json" title="Open Flight design catalog" href="${workshopHome}api/v1/${model ? 'models/' + model : 'models'}.json">
+  ${model ? `<link rel="license" href="${designLicense.url}">` : ''}
+  ${[structured, ...(model ? [designData(model, lang, description)] : []), ...extra].map(jsonLd).join('\n  ')}`
 }
 
 function plateCard(plate, lang, base) {
@@ -222,7 +258,7 @@ const bookWords = {
     [w('Reader', 'Lectores', 'Читатели'), w('Written for ages 8 to 12 reading on their own. Younger children build with a helper, and adults go deeper.', 'Pensado para niños y niñas de 8 a 12 años que leen solos. Los más pequeños construyen con ayuda y los adultos profundizan.', 'Для детей 8–12 лет, которые читают сами. Младшие собирают модели со взрослым, а взрослые узнают больше.')],
     [w('Languages', 'Idiomas', 'Языки'), w('English, Spanish and Russian. The Spanish and Russian texts are drafts awaiting a native-speaker review.', 'Inglés, español y ruso. Los textos en español y ruso son borradores pendientes de revisión por hablantes nativos.', 'Английский, испанский и русский. Испанский и русский тексты — черновики, их ещё проверят носители языка.')],
     [w('Status', 'Estado', 'Статус'), w('The English manuscript and layout are complete. Flight tests, family and classroom trials and photography come next.', 'El manuscrito y la maquetación en inglés están terminados. Ahora siguen las pruebas de vuelo, las pruebas con familias y en el aula, y las fotografías.', 'Рукопись и вёрстка на английском готовы. Дальше — лётные испытания, проверка в семьях и классах и фотосъёмка.')],
-    [w('Rights', 'Derechos', 'Права'), w('© Open Flight. The web edition is free to read and print at home and in class. Rights in the printed edition, its new material and its translations are available to license.', '© Open Flight. La edición digital se puede leer e imprimir gratis en casa y en el aula. Los derechos de la edición impresa, de su material nuevo y de sus traducciones están disponibles para licenciar.', '© Open Flight. Веб-издание можно бесплатно читать и печатать дома и в классе. Права на печатное издание, его новые материалы и переводы свободны.')],
+    [w('Rights', 'Derechos', 'Права'), w('© Open Flight. The web edition is free to read and print at home and in class. The fourteen model designs are CC BY-NC 4.0: free for non-commercial use with credit. Rights in the printed edition, its new material and its translations are available to license.', '© Open Flight. La edición digital se puede leer e imprimir gratis en casa y en el aula. Los catorce diseños de modelos tienen licencia CC BY-NC 4.0: libres para usos no comerciales citando la fuente. Los derechos de la edición impresa, de su material nuevo y de sus traducciones están disponibles para licenciar.', '© Open Flight. Веб-издание можно бесплатно читать и печатать дома и в классе. Четырнадцать моделей распространяются по лицензии CC BY-NC 4.0: свободно для некоммерческого использования с указанием авторства. Права на печатное издание, его новые материалы и переводы свободны.')],
   ],
   write: w('Write to us →', 'Escríbenos →', 'Написать нам →'),
   partners: w(
@@ -268,6 +304,19 @@ function partnerBand(lang, base) {
   </section>`
 }
 
+// Preview pages of the book, named for people who cannot see them.
+const lookInside = [
+  ['toc', w('Contents page', 'Página del índice', 'Страница содержания')],
+  ['nature', w('Nature chapter opening', 'Inicio del capítulo de naturaleza', 'Начало главы о природе')],
+  ['nature-insects', w('Nature chapter: flying insects', 'Capítulo de naturaleza: insectos voladores', 'Глава о природе: летающие насекомые')],
+  ['game-spot-the-trim', w('Game: spot the trim', 'Juego: encuentra el ajuste', 'Игра: найди регулировку')],
+  ['plate-A1', w('Plate A1, a paper glider', 'Lámina A1, un planeador de papel', 'Таблица A1, бумажный планёр')],
+  ['history-timeline', w('History chapter: timeline of flight', 'Capítulo de historia: cronología del vuelo', 'Глава об истории: хронология полёта')],
+  ['space', w('Space chapter', 'Capítulo del espacio', 'Глава о космосе')],
+  ['contests-records', w('Contests and records chapter', 'Capítulo de concursos y récords', 'Глава о соревнованиях и рекордах')],
+  ['index', w('Index page', 'Página del índice alfabético', 'Страница алфавитного указателя')],
+]
+
 function bookBody(lang, base) {
   const t = key => bookWords[key][lang]
   return `<section class="product-hero">
@@ -279,7 +328,7 @@ function bookBody(lang, base) {
   </section>
   ${partnerBand(lang, base)}
   <section class="book-look" aria-labelledby="look-title"><h2 id="look-title">${t('look')}</h2><p class="hint">${t('lookNote')}</p>
-    <ol class="look-inside">${['toc', 'nature', 'nature-insects', 'game-spot-the-trim', 'plate-A1', 'history-timeline', 'space', 'contests-records', 'index'].map(id => `<li><a href="${base}assets/book/preview/${id}.webp"><img src="${base}assets/book/preview/${id}.webp" alt="" loading="lazy" decoding="async"></a></li>`).join('')}</ol></section>
+    <ol class="look-inside">${lookInside.map(([id, label]) => `<li><a href="${base}assets/book/preview/${id}.webp"><img src="${base}assets/book/preview/${id}.webp" alt="${e(label[lang])}" loading="lazy" decoding="async"></a></li>`).join('')}</ol></section>
   <section class="book-inside" aria-labelledby="inside-title"><h2 id="inside-title">${t('inside')}</h2>
     <p>${e(t('insideNote'))}</p>
     <ol class="book-chapters">${bookWords.printedChapters.map((title, i) => `<li><span class="contents-number">${i + 1}</span><div><strong>${e(title[lang])}</strong></div></li>`).join('')}<li><span class="contents-number">A</span><div><strong>${e(t('annex'))}</strong></div></li></ol>
@@ -315,6 +364,10 @@ const contactWords = {
     ['other', w('Something else', 'Otra cosa', 'Другое')],
   ],
   message: w('Message', 'Mensaje', 'Сообщение'),
+  messageHint: w('At least a few words (10 characters).', 'Al menos unas palabras (10 caracteres).', 'Хотя бы несколько слов (10 символов).'),
+  nameError: w('Add your name.', 'Añade tu nombre.', 'Укажите имя.'),
+  emailError: w('Add an email address we can reply to, such as name@example.com.', 'Añade un correo al que podamos responder, como nombre@ejemplo.com.', 'Укажите email для ответа, например name@example.com.'),
+  messageError: w('Write a message of at least 10 characters.', 'Escribe un mensaje de al menos 10 caracteres.', 'Напишите сообщение не короче 10 символов.'),
   send: w('Send', 'Enviar', 'Отправить'),
   sending: w('Sending…', 'Enviando…', 'Отправляем…'),
   sent: w('Thank you. Your message is on its way, and the reply will come to the email you gave.', 'Gracias. Tu mensaje está en camino y la respuesta llegará al correo que has indicado.', 'Спасибо. Сообщение отправлено, ответ придёт на указанный email.'),
@@ -326,19 +379,20 @@ const contactWords = {
 }
 
 function contactBody(lang, base) {
-  const t = key => contactWords[key][lang]
-  const field = (id, label, input) => `<p class="contact-field"><label class="form-label" for="contact-${id}">${e(label)}</label>${input}</p>`
+  const t = (key, fallback) => contactWords[key]?.[lang] ?? fallback
+  // Each required field has its own error, linked to it and shown only when that field is wrong.
+  const field = (id, label, input, hint = '') => `<p class="contact-field"><label class="form-label" for="contact-${id}">${e(label)}</label>${hint ? `<span class="hint" id="contact-${id}-hint">${e(hint)}</span>` : ''}${input}${t(id + 'Error', null) ? `<span class="field-error" id="contact-${id}-error" hidden>${e(t(id + 'Error'))}</span>` : ''}</p>`
   return `<section class="product-hero product-hero-text"><div>
     <h1>${e(t('title'))}</h1><p class="lede">${e(t('lede'))}</p></div></section>
   <form class="contact-form panel" id="contact-form" method="post" action="/api/contact" lang="${lang}" novalidate
     data-sending="${e(t('sending'))}" data-sent="${e(t('sent'))}" data-invalid="${e(t('invalid'))}" data-failed="${e(t('failed'))}" data-challenge="${e(t('challenge'))}">
     <input type="hidden" name="lang" value="${lang}">
     <p class="contact-trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></p>
-    ${field('name', t('name'), '<input id="contact-name" name="name" autocomplete="name" maxlength="120" required>')}
-    ${field('email', t('email'), '<input id="contact-email" name="email" type="email" autocomplete="email" maxlength="200" required>')}
+    ${field('name', t('name'), '<input id="contact-name" name="name" autocomplete="name" maxlength="120" required aria-describedby="contact-name-error">')}
+    ${field('email', t('email'), '<input id="contact-email" name="email" type="email" autocomplete="email" maxlength="200" required aria-describedby="contact-email-error">')}
     ${field('organisation', t('organisation'), '<input id="contact-organisation" name="organisation" autocomplete="organization" maxlength="160">')}
     ${field('topic', t('topic'), '<select id="contact-topic" name="topic">' + contactWords.topics.map(([value, label]) => `<option value="${value}">${e(label[lang])}</option>`).join('') + '</select>')}
-    ${field('message', t('message'), '<textarea id="contact-message" name="message" rows="8" maxlength="5000" required></textarea>')}
+    ${field('message', t('message'), '<textarea id="contact-message" name="message" rows="8" minlength="10" maxlength="5000" required aria-describedby="contact-message-hint contact-message-error"></textarea>', t('messageHint'))}
     <div class="cf-turnstile" data-sitekey="${turnstileSiteKey}" data-language="${lang}" data-theme="light" data-size="flexible"></div>
     <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
     <p class="hint">${e(t('kids'))}</p>
@@ -433,6 +487,7 @@ function redirectPage(lang, base) {
 <html lang="${lang}">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Open Flight</title>
   <meta name="robots" content="noindex">
   <link rel="canonical" href="${workshopHome + publicPath('home', lang)}">
@@ -484,6 +539,12 @@ export function renderProduct(route, lang, assetKey = '') {
     description = products.contact.description[lang]
     body = contactBody(lang, base)
     script = 'contact-page.js'
+  } else if (route === 'use') {
+    trail.push({ label: siteLabels.use[lang], route })
+    title = useWords.title[lang] + ' · Open Flight'
+    description = useWords.description[lang]
+    body = useBody(lang, base)
+    styles = ['product.css', 'plate.css']
   } else if (route === 'flight-book') {
     trail.push({ label: siteLabels['flight-book'][lang], route })
     title = book.title[lang] + ' · ' + book.subtitle[lang] + ' · Open Flight'

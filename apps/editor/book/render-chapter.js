@@ -49,6 +49,8 @@ export const ui = {
   known: w('What we know so far', 'Lo que sabemos hasta ahora', 'Что известно сейчас'),
   safety: w('Safety', 'Seguridad', 'Безопасность'),
   see: w('If it…', 'Si…', 'Если модель…'),
+  scrollFigure: w('Figure, scrolls sideways', 'Figura, se desplaza en horizontal', 'Рисунок, прокручивается вбок'),
+  scrollTable: w('Table, scrolls sideways', 'Tabla, se desplaza en horizontal', 'Таблица, прокручивается вбок'),
   cause: w('Why', 'Por qué', 'Почему'),
   fix: w('Try this', 'Prueba esto', 'Попробуйте'),
   review: w('', 'Traducción en borrador: pendiente de revisión por un hablante nativo.', 'Черновик перевода: ждёт проверки носителем языка.'),
@@ -172,7 +174,7 @@ export function grownUpsBox(items, lang, chapter) {
 export function figureBlock(id, caption, lang, chapter, cls = '') {
   if (!id) return ''
   const { svg, text } = chapterFigure(id, lang)
-  return `<figure class="chapter-figure${cls ? ' ' + cls : ''}"><div class="chapter-figure-frame stage-grid">${svg}</div>${caption ? `<figcaption>${inline(caption, lang, chapter)}</figcaption>` : `<figcaption class="sr-only">${e(text)}</figcaption>`}</figure>`
+  return `<figure class="chapter-figure${cls ? ' ' + cls : ''}"><div class="chapter-figure-frame stage-grid" tabindex="0" role="region" aria-label="${say(ui.scrollFigure, lang)}">${svg}</div>${caption ? `<figcaption>${inline(caption, lang, chapter)}</figcaption>` : `<figcaption class="sr-only">${e(text)}</figcaption>`}</figure>`
 }
 
 export function timelineList(entries, lang, chapter) {
@@ -192,7 +194,7 @@ export function gameBox(t, section, lang, chapter) {
 
 export function trimTable(t, lang, chapter) {
   if (!t.rows) return ''
-  return `<div class="chapter-table-wrap"><table class="chapter-table"><thead><tr><th scope="col">${say(ui.see, lang)}</th><th scope="col">${say(ui.cause, lang)}</th><th scope="col">${say(ui.fix, lang)}</th></tr></thead><tbody>${t.rows.map((r) => `<tr><th scope="row">${e(r.see)}</th><td>${e(r.why)}</td><td>${e(r.fix)}</td></tr>`).join('')}</tbody></table>${t.rowsNote ? `<p class="chapter-small">${e(t.rowsNote)}</p>` : ''}</div>`
+  return `<div class="chapter-table-wrap" tabindex="0" role="region" aria-label="${say(ui.scrollTable, lang)}"><table class="chapter-table"><thead><tr><th scope="col">${say(ui.see, lang)}</th><th scope="col">${say(ui.cause, lang)}</th><th scope="col">${say(ui.fix, lang)}</th></tr></thead><tbody>${t.rows.map((r) => `<tr><th scope="row">${e(r.see)}</th><td>${e(r.why)}</td><td>${e(r.fix)}</td></tr>`).join('')}</tbody></table>${t.rowsNote ? `<p class="chapter-small">${e(t.rowsNote)}</p>` : ''}</div>`
 }
 
 const formatValue = (value, lang) => (lang === 'en' ? String(value) : String(value).replace('.', ','))
@@ -206,17 +208,17 @@ const formatDate = (date, lang) => {
 export function recordsTable(kind, t, lang, chapter) {
   const unit = kind === 'distance' ? (lang === 'ru' ? 'м' : 'm') : lang === 'ru' ? 'с' : 's'
   const rows = records[kind].map((r) => `<tr${r.current ? ' class="is-current"' : ''}><td>${formatDate(r.date, lang)}</td><td class="chapter-num">${formatValue(r.value, lang)}&nbsp;${unit}${r.imperial ? `<span class="chapter-small"> (${e(r.imperial)})</span>` : ''}</td><td>${e(say(r.who, lang))}</td><td>${r.place ? e(say(r.place, lang)) : '—'}</td><td>${r.refs.map((id) => inline(`[[${id}]]`, lang, chapter)).join('')}</td></tr>`).join('')
-  return `<div class="chapter-table-wrap"><table class="chapter-table chapter-records"><caption>${e(t.table[kind])}</caption><thead><tr><th scope="col">${e(t.table.date)}</th><th scope="col">${e(t.table.value)}</th><th scope="col">${e(t.table.who)}</th><th scope="col">${e(t.table.where)}</th><th scope="col">${e(t.table.source)}</th></tr></thead><tbody>${rows}<tr class="is-yours"><td colspan="5">${e(t.table.yours)}: ______</td></tr></tbody></table></div>`
+  return `<div class="chapter-table-wrap" tabindex="0" role="region" aria-label="${say(ui.scrollTable, lang)}"><table class="chapter-table chapter-records"><caption>${e(t.table[kind])}</caption><thead><tr><th scope="col">${e(t.table.date)}</th><th scope="col">${e(t.table.value)}</th><th scope="col">${e(t.table.who)}</th><th scope="col">${e(t.table.where)}</th><th scope="col">${e(t.table.source)}</th></tr></thead><tbody>${rows}<tr class="is-yours"><td colspan="5">${e(t.table.yours)}: ______</td></tr></tbody></table></div>`
 }
 
 export function recordSheet(record, lang) {
   const rows = record.rows.map((row) => `<tr><th scope="row">${e(row)}</th>${record.columns.slice(1).map(() => '<td></td>').join('')}</tr>`).join('')
-  return `<div class="chapter-table-wrap"><table class="chapter-table chapter-log"><thead><tr>${record.columns.map((c) => `<th scope="col">${e(c)}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div>`
+  return `<div class="chapter-table-wrap" tabindex="0" role="region" aria-label="${say(ui.scrollTable, lang)}"><table class="chapter-table chapter-log"><thead><tr>${record.columns.map((c) => `<th scope="col">${e(c)}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div>`
 }
 
 export function logSheet(log) {
   const rows = Array.from({ length: log.rows }, (_, i) => `<tr><th scope="row">${i + 1}</th>${log.columns.slice(1).map(() => '<td></td>').join('')}</tr>`).join('')
-  return `<div class="chapter-log-sheet"><p class="chapter-log-title">${e(log.title)}</p><dl class="chapter-log-fields">${log.fields.map((f) => `<div><dt>${e(f)}</dt><dd></dd></div>`).join('')}</dl><div class="chapter-table-wrap"><table class="chapter-table chapter-log"><thead><tr>${log.columns.map((c) => `<th scope="col">${e(c)}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div><dl class="chapter-log-fields">${log.after.map((f) => `<div><dt>${e(f)}</dt><dd></dd></div>`).join('')}</dl><ol class="chapter-log-notes">${log.notes.map((note) => `<li>${e(note)}</li>`).join('')}</ol></div>`
+  return `<div class="chapter-log-sheet"><p class="chapter-log-title">${e(log.title)}</p><dl class="chapter-log-fields">${log.fields.map((f) => `<div><dt>${e(f)}</dt><dd></dd></div>`).join('')}</dl><div class="chapter-table-wrap" tabindex="0" role="region" aria-label="${e(log.title)}"><table class="chapter-table chapter-log"><thead><tr>${log.columns.map((c) => `<th scope="col">${e(c)}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div><dl class="chapter-log-fields">${log.after.map((f) => `<div><dt>${e(f)}</dt><dd></dd></div>`).join('')}</dl><ol class="chapter-log-notes">${log.notes.map((note) => `<li>${e(note)}</li>`).join('')}</ol></div>`
 }
 
 function sectionBody(section, t, lang, chapter, base) {

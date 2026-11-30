@@ -6,6 +6,7 @@ import * as api from './browser-workshop.js'
 import { sheetName } from './family-sheets.js'
 import { appearanceChoices } from './model-appearance.js'
 import { bookFromStudio } from './model-studio.js'
+import { deliverFile, exposeTools } from './agent-tools.js'
 
 const languages = ['en', 'es', 'ru']
 const copy = {
@@ -97,6 +98,7 @@ function renderControls() {
   const { minimum, maximum, step } = api.k3SpanRange
   Object.assign(span, { min: minimum, max: maximum, step, value: plan.span_mm })
   $('span-value').textContent = plan.span_mm + (locale === 'ru' ? ' мм' : ' mm')
+  span.setAttribute('aria-valuetext', $('span-value').textContent)
   $('paper').value = plan.paper
   $('paper').options[1].textContent = tr('letter')
 }
@@ -150,16 +152,15 @@ $('controls').addEventListener('input', (event) => {
   render()
 })
 
+async function butterflyPdf(deliver = 'download') {
+  await api.prepareFoldedPdf()
+  return deliverFile(new Blob([api.k3Pdf(plan)], { type: 'application/pdf' }), 'application/pdf', `${plan.species}-k3-${plan.paper}-${locale}.pdf`, deliver)
+}
+
 $('download').addEventListener('click', async () => {
   $('status').textContent = tr('preparing')
   try {
-    await api.prepareFoldedPdf()
-    const blob = new Blob([api.k3Pdf(plan)], { type: 'application/pdf' })
-    const link = document.createElement('a')
-    link.href = URL.createObjectURL(blob)
-    link.download = `${plan.species}-k3-${plan.paper}-${locale}.pdf`
-    link.click()
-    setTimeout(() => URL.revokeObjectURL(link.href), 30_000)
+    await butterflyPdf()
     $('status').textContent = tr('ready')
   } catch {
     $('status').textContent = tr('failed')
@@ -167,3 +168,32 @@ $('download').addEventListener('click', async () => {
 })
 
 render()
+
+// Agent tools, through the same state and render() as the controls above.
+const butterflyState = () => ({
+  id: { monarch: 'B1', morpho: 'B2', swallowtail: 'B3' }[plan.species], species: plan.species, lang: locale,
+  span: plan.span_mm, spanRange: { ...api.k3SpanRange, unit: 'mm' }, colors: plan.appearance_id,
+  colorOptions: appearanceChoices(plan.species + '-k3', locale).map(({ id, label }) => ({ id, label })),
+  paper: plan.paper,
+  estimates: {
+    evidence: 'Model estimates for 120 g/m² paper and one 33 mm clip. No K3 flight has been recorded yet.',
+    balance_from_head_mm: plan.balance_from_nose_mm, tip_height_mm: plan.tip_height_mm, dihedral_deg: plan.dihedral_deg,
+    glide_speed_m_s: Number(plan.prediction.glide_speed_m_s.toFixed(2)),
+  },
+  url: location.href,
+})
+exposeTools({
+  openflight_butterfly_get_design: butterflyState,
+  openflight_butterfly_set_design: ({ species: next, span, colors, paper }) => {
+    const target = next ?? state.species
+    const options = appearanceChoices(target + '-k3', locale).map((c) => c.id)
+    if (colors !== undefined && !options.includes(colors)) return { error: 'colors for ' + target + ' must be one of: ' + options.join(', ') + '.' }
+    if (next && next !== state.species) state = { ...state, species: next, appearance_id: options[0] }
+    if (span !== undefined) state.span_mm = span
+    if (colors !== undefined) state.appearance_id = colors
+    if (paper) state.paper = paper
+    render()
+    return butterflyState()
+  },
+  openflight_butterfly_export: ({ deliver = 'download' }) => butterflyPdf(deliver),
+})

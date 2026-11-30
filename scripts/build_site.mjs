@@ -1,6 +1,5 @@
 import { languageAlternates, productRoutes, renderProduct, sitemapRoutes } from '../apps/editor/site-pages.js'
 import { renderHome } from '../apps/editor/site-home.js'
-import { balloonRoute } from '../apps/editor/book/chapters/paper-balloons.js'
 import { breadcrumbs, publicPath, siteHeader, siteLabels, toolTrail } from '../apps/editor/site-navigation.js'
 import { monarchTrialSheets } from '../apps/editor/book-model.js'
 import { paperSizes, sheetLocales } from '../apps/editor/family-sheets.js'
@@ -130,28 +129,7 @@ writeFileSync(join(out, 'sitemap.xml'),
   sitemap.join('\n') + '\n</urlset>\n',
 )
 writeFileSync(join(out, 'robots.txt'), 'User-agent: *\nAllow: /\nSitemap: ' + domain + 'sitemap.xml\n')
-writeFileSync(join(out, 'llms.txt'), `# Open Flight
-
-> A free field guide to making, flying and improving paper models. The public lessons and printables are available in English, Spanish and Russian.
-
-## Read and print
-
-- [English book and activities](${domain})
-- [Spanish book and activities](${domain}es.html)
-- [Russian book and activities](${domain}ru.html)
-- [The Art of Floating](${domain}${publicPath(balloonRoute, 'en')}): Paper balloon traditions, a tabletop experiment and printable folding guides in all three languages.
-- [Sitemap](${domain}sitemap.xml): Localized chapter and model URLs.
-- [Print manifest](${domain}print/manifest.json): PDF paths relative to /print/, organized by model or set, paper size and language.
-
-## Use a local agent
-
-- [Source and setup](https://github.com/kevinmamaqi/open-flight#run-it-yourself): Run the local studio for HTTP access or the local MCP server over stdio.
-- [HTTP contract](https://github.com/kevinmamaqi/open-flight/blob/main/api/openapi.json)
-- [MCP tool catalog](https://github.com/kevinmamaqi/open-flight/blob/main/api/mcp-tools.json)
-- [Licenses and credits](https://github.com/kevinmamaqi/open-flight/blob/main/NOTICES.md)
-
-Use each activity’s evidence labels when describing its performance. A model estimate or digital export does not establish an observed flight.
-`)
+// llms.txt, llms-full.txt and the JSON design catalog are written by build_agent_api.mjs below.
 for (const path of [
   'index.html',
   'tokens.css', 'system.css', 'site.webmanifest', 'assets/brand/logo.svg', 'assets/brand/favicon.ico', 'assets/fonts/OpenFlightText-Regular.woff2',
@@ -184,4 +162,9 @@ if (process.argv.includes('--cloudflare')) {
 }
 // Print & Play (apps/editor/print.html): static PDFs under print/ and the /print/, /es/print/ and /ru/print/ pages.
 await (await import('./build_print_and_play.mjs')).buildPrintAndPlay(out, { assetKey })
+// The design catalog for agents and apps links to the PDFs above, so it is written last.
+const { buildAgentApi } = await import('./build_agent_api.mjs')
+buildAgentApi(out, { domain })
+for (const path of ['llms.txt', 'llms-full.txt', 'api/v1/index.json', 'api/v1/models.json', 'api/v1/openapi.json', 'api/v1/models/tupolev-tu144.json', '.well-known/api-catalog', '_headers', 'use/index.html', 'es/use/index.html', 'ru/use/index.html'])
+  if (!existsSync(join(out, path))) throw Error('Missing public file ' + path)
 console.log('Static workshop ready in ' + out)

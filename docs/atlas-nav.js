@@ -1,5 +1,9 @@
-import { breadcrumbs, navHref, navigationLinks, siteHeader, siteLabels, siteLocales, toolTrail } from './site-navigation.js?v=f7519c58c361'
-import { movedPage, previousHome, workshopHome } from './assets/workshop-address.js?v=f7519c58c361'
+import { breadcrumbs, navHref, navigationLinks, siteHeader, siteLabels, siteLocales, toolTrail } from './site-navigation.js?v=25b9c5139f7c'
+import { movedPage, previousHome, workshopHome } from './assets/workshop-address.js?v=25b9c5139f7c'
+import { exposeSiteTools } from './agent-tools.js?v=25b9c5139f7c'
+
+// Agents can list, read and credit every design from any page (llms.txt explains how).
+exposeSiteTools()
 
 if (location.href.startsWith(previousHome)) {
   let keepPrevious = new URLSearchParams(location.search).get('previous') === '1'
@@ -116,6 +120,10 @@ if (menu) {
     if (event.key !== 'Escape' || !menu.open) return
     menu.open = false
     menu.querySelector('summary').focus()
+  })
+  // Close the menu when the keyboard moves on, so it never covers the next control.
+  menu.addEventListener('focusout', (event) => {
+    if (menu.open && event.relatedTarget && !menu.contains(event.relatedTarget)) menu.open = false
   })
 }
 

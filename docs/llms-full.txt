@@ -1,0 +1,773 @@
+# Open Flight: the whole design catalog
+
+> Every design in The Shape of Flight (Collection 01), in English. Spanish and Russian are in the JSON (https://openflight.design/api/v1/models.json). Designs are CC BY-NC 4.0: non-commercial use with credit to Open Flight. No Open Flight design has a recorded test flight yet. Performance figures are model estimates. Build it, launch it and record what happens before you describe how it flies.
+
+## A1 Upper Deck
+
+A broad paper glider after the Boeing 747. Glider · gentle throw.
+
+- Page: https://openflight.design/airplanes/boeing-747/ (Spanish https://openflight.design/es/airplanes/boeing-747/, Russian https://openflight.design/ru/airplanes/boeing-747/)
+- JSON: https://openflight.design/api/v1/models/boeing-747.json
+- Print (A4): https://openflight.design/library/boeing-747-A4-en.pdf · US Letter: https://openflight.design/library/boeing-747-US_LETTER-en.pdf
+- Credit: Upper Deck (A1) by Open Flight. openflight.design/airplanes/boeing-747/ · CC BY-NC 4.0
+- You need: One rectangular sheet and a ruler. You can start with plain paper.
+
+### Steps
+
+1. Find the centre. Cut out the sheet along the thick border. Print side up. Put the short edge at the top. Bring the two long edges together, press the middle crease, then open the sheet again.
+2. Bring the corners to the centre. Fold each top corner inward. Lay the two short top edges along the centre crease. Press the two diagonals.
+3. Turn the nose down. Fold the pointed nose towards the tail on line 3. The tip rests 68 mm from the original top edge. Press across all the layers.
+4. Make the upper-deck pleat. Lift only the loose triangular tip. Fold it back towards the nose on line 4 until its point touches the new front edge. The lower layers stay flat.
+5. Close the body. Keep the folded details face up. Fold the right half away from you, behind the left, along the centre line. The folded details will be on the outside.
+6. Fold one wing, then match its twin. Hold the closed body with the centre edge on your right. Fold only the upper wing outward on the line 20 mm from that edge. Turn the model over and fold the other wing to match. From behind, the wings make a T with the body hanging below.
+7. Raise the wing tips. Lift each wingtip about 10 mm above the body fold. Turn up the outer 6 mm of each long side until both tips stand upright. Sight from the tail and match the heights.
+
+### Launch and trim
+
+Pinch the body under the wings, near the balance point. Hold it at shoulder height, nose level, and push it forward smoothly at walking speed. Do not throw hard: broad wings climb, slow down and drop when they go too fast.
+
+- Swoops up and drops: Slide one paper clip onto the nose before you touch the back edges. With one clip it should balance about 103 mm behind the nose (estimate).
+- Dives into the floor: Bend up the back 15 mm of each wing, next to the body, until the back corner sits 1 mm above the wing. Still diving: bend 1 mm more.
+- Rolls over and spirals down: Lift each tip to about 10 mm above the body fold, both at the same height.
+- Turns left: Look from behind and make both wings, both tips and the V match. Then bend the back edge of the right wing up 1 mm.
+- Turns right: Make both sides match. Then bend the back edge of the left wing up 1 mm.
+- Rocks from side to side: Flatten the V a little and check that the tips stand upright.
+
+What to try. These fixes follow how paper gliders behave. They have not yet been tested on this design.
+
+### Try this
+
+Does a paper clip help?
+Predict: Predict first: where will it balance with one clip, and will it fly further? Our estimate: about 10 mm further forward, at 103 mm, with fewer stalls.
+- Fold two Upper Decks from the same paper.
+- Balance each one on a pencil and mark the spot.
+- Slide one 33 mm paper clip onto the nose of one copy. Balance it again.
+- Launch each copy five times from the same spot, with the same gentle push.
+- Mark where each one first touches the floor.
+Look for: Look for swoops and stalls without the clip, and a longer, flatter glide with it.
+
+### Change it
+
+- Page: `https://openflight.design/airplanes/boeing-747/{?colors,paper}`
+  - `colors`: heritage | festival | pencil | airshow; default heritage. Colour scheme for the picture and the printed sheet. Default colours print the published PDF; others are drawn in the browser.
+  - `paper`: A4 | US_LETTER; default A4. Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm.
+- Airplane lab: `https://openflight.design/planes.html?model=boeing-747{&lang,paper,edge,keel,tips,livery,view}`
+  - `lang`: en | es | ru; default en. Language of the page, steps and printed sheet.
+  - `paper`: A4 | US_LETTER; default A4. Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm.
+  - `edge`: cut | whole; default cut. cut prints a border 7 mm inside the sheet to cut along; whole folds the entire sheet with no cutting.
+  - `keel`: 12–28 mm; default 20. Keel (body) depth. A deeper keel leaves less paper in each wing.
+  - `tips`: 0–12 mm; default 6. Wingtip fold or fin height.
+  - `livery`: heritage | festival | pencil | airshow; default heritage. Printed colour scheme.
+  - `view`: guide | fold | flight; default guide. Fold diagrams, 3D folds or the flight path.
+
+## A2 Prairie Skipper
+
+A slow, broad-winged glider after the Douglas DC-3. Slow glider · gentle throw.
+
+- Page: https://openflight.design/airplanes/douglas-dc3/ (Spanish https://openflight.design/es/airplanes/douglas-dc3/, Russian https://openflight.design/ru/airplanes/douglas-dc3/)
+- JSON: https://openflight.design/api/v1/models/douglas-dc3.json
+- Print (A4): https://openflight.design/library/douglas-dc3-A4-en.pdf · US Letter: https://openflight.design/library/douglas-dc3-US_LETTER-en.pdf
+- Credit: Prairie Skipper (A2) by Open Flight. openflight.design/airplanes/douglas-dc3/ · CC BY-NC 4.0
+- You need: One rectangular sheet and a ruler. You can start with plain paper.
+
+### Steps
+
+1. Find the centre. Cut out the sheet along the thick border. Print side up. Put the short edge at the top. Bring the two long edges together, press the middle crease, then open the sheet again.
+2. Fold a narrow front cuff. Bring the short top edge down 24 mm to make a 12 mm cuff. Press the whole width.
+3. Roll the cuff once more. Roll the same strip towards you over its lower edge. The new front sits 24 mm from the original top. Both folds should be parallel.
+4. Fold in the shoulders. On each side fold the cuff corner diagonally inwards on line 4. The marked diagonal joins two points 56 mm from that corner. A straight strip stays across the middle of the nose.
+5. Close the body. Keep the folded details face up. Fold the right half away from you, behind the left, along the centre line. The folded details will be on the outside.
+6. Fold one wing, then match its twin. Hold the closed body with the centre edge on your right. Fold only the upper wing outward on the line 16 mm from that edge. Turn the model over and fold the other wing to match. From behind, the wings make a T with the body hanging below.
+7. Raise the wing tips. Lift each wingtip about 10 mm above the body fold. Turn up the outer 8 mm of each long side until both tips stand upright. Sight from the tail and match the heights.
+
+### Launch and trim
+
+Pinch the body under the wings. Hold it at shoulder height with the nose level or a little down. Push it forward gently, at walking speed, and let it find its own speed.
+
+- Swoops and stalls: Slide one paper clip onto the nose. It should then balance about 110 mm behind the nose (estimate).
+- Turns or drops a wing right after launch: Sight along the front edge. A twisted cuff steers the plane, so flatten it before you bend anything else.
+- Dives into the floor: Bend up the back 15 mm of each wing, next to the body, until the back corner sits 1 mm above the wing. Still diving: bend 1 mm more.
+- Rolls over and spirals down: Lift each tip to about 10 mm above the body fold, both at the same height.
+- Rocks from side to side: Flatten the V a little and check that the tips stand upright.
+
+What to try. These fixes follow how paper gliders behave. They have not yet been tested on this design.
+
+### Try this
+
+Which one sinks more slowly?
+Predict: Predict first: after a gentle launch, which stays up longer, Prairie Skipper or Delta Comet? Our prediction is Prairie Skipper, if it is well balanced. Its wing is 60 % bigger for the same sheet, so it can fly more slowly.
+- Fold a Prairie Skipper and a Delta Comet from the same paper.
+- Balance each on a pencil. Add a clip to the Skipper if it balances behind 121 mm.
+- Launch each five times from the same height, with the same gentle push.
+- Time each flight with a stopwatch, from release to the first touch.
+- Write down every stall.
+Look for: Look for a slow, flat glide. If it swoops and stalls, add a clip and try again.
+
+### Change it
+
+- Page: `https://openflight.design/airplanes/douglas-dc3/{?colors,paper}`
+  - `colors`: heritage | festival | pencil | airshow; default heritage. Colour scheme for the picture and the printed sheet. Default colours print the published PDF; others are drawn in the browser.
+  - `paper`: A4 | US_LETTER; default A4. Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm.
+- Airplane lab: `https://openflight.design/planes.html?model=douglas-dc3{&lang,paper,edge,keel,tips,livery,view}`
+  - `lang`: en | es | ru; default en. Language of the page, steps and printed sheet.
+  - `paper`: A4 | US_LETTER; default A4. Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm.
+  - `edge`: cut | whole; default cut. cut prints a border 7 mm inside the sheet to cut along; whole folds the entire sheet with no cutting.
+  - `keel`: 12–28 mm; default 16. Keel (body) depth. A deeper keel leaves less paper in each wing.
+  - `tips`: 0–12 mm; default 8. Wingtip fold or fin height.
+  - `livery`: heritage | festival | pencil | airshow; default heritage. Printed colour scheme.
+  - `view`: guide | fold | flight; default guide. Fold diagrams, 3D folds or the flight path.
+
+## A3 Tailwind
+
+A swept, steady flyer after the Ilyushin Il-62. Straight flyer · steady throw.
+
+- Page: https://openflight.design/airplanes/ilyushin-il62/ (Spanish https://openflight.design/es/airplanes/ilyushin-il62/, Russian https://openflight.design/ru/airplanes/ilyushin-il62/)
+- JSON: https://openflight.design/api/v1/models/ilyushin-il62.json
+- Print (A4): https://openflight.design/library/ilyushin-il62-A4-en.pdf · US Letter: https://openflight.design/library/ilyushin-il62-US_LETTER-en.pdf
+- Credit: Tailwind (A3) by Open Flight. openflight.design/airplanes/ilyushin-il62/ · CC BY-NC 4.0
+- You need: One rectangular sheet and a ruler. You can start with plain paper.
+
+### Steps
+
+1. Find the centre. Cut out the sheet along the thick border. Print side up. Put the short edge at the top. Bring the two long edges together, press the middle crease, then open the sheet again.
+2. Weight the front edge. Fold the top edge down to the 36 mm mark. This makes an 18 mm band across the sheet.
+3. Fold the hemmed corners. Using the new front edge, fold both corners to the centre. Smooth each thick diagonal outwards from the tip.
+4. Shape the swept shoulders. Fold each sloping shoulder inward on line 4. The crease runs from the nose to a mark 160 mm down each side from the new front. The folded edges stay apart.
+5. Close the body. Keep the folded details face up. Fold the right half away from you, behind the left, along the centre line. The folded details will be on the outside.
+6. Fold one wing, then match its twin. Hold the closed body with the centre edge on your right. Fold only the upper wing outward on the line 22 mm from that edge. Turn the model over and fold the other wing to match. From behind, the wings make a T with the body hanging below.
+7. Raise the wing tips. Lift each wingtip about 10 mm above the body fold. Turn up the outer 10 mm of each long side until both tips stand upright. Sight from the tail and match the heights.
+
+### Launch and trim
+
+Pinch the body under the wings and hold it level at shoulder height. Throw at a steady, medium speed, as if you were passing a ball to someone 3 m away.
+
+- Turns either way: Look from behind first. Both tips should stand straight up and measure 10 mm. A leaning tip works like a rudder.
+- Dives into the floor: Bend up the back 15 mm of each wing, next to the body, until the back corner sits 1 mm above the wing. Still diving: bend 1 mm more.
+- Swoops up, stops, then drops: Flatten the back edges a little and throw more gently. Still swooping: slide a paper clip onto the nose.
+- Rolls over and spirals down: Lift each tip to about 10 mm above the body fold, both at the same height.
+- Rocks from side to side: Flatten the V a little and check that the tips stand upright.
+
+What to try. These fixes follow how paper gliders behave. They have not yet been tested on this design.
+
+### Try this
+
+Are tall tips worth it?
+Predict: Predict first: which lands inside the lane more often? Our prediction is the copy with tips. Its wings are 20 mm shorter, though, so it may land a little sooner.
+- Fold one Tailwind with flat tips and one with 10 mm tips.
+- Lay a 1 m wide lane on the floor with two strings.
+- Give each five level launches from the same spot.
+- Record every landing left or right of the lane.
+- Change no other fold until you have compared both.
+Look for: Look for a straight flight inside the lane. A turn means a tip is leaning: check both from behind.
+
+### Change it
+
+- Page: `https://openflight.design/airplanes/ilyushin-il62/{?colors,paper}`
+  - `colors`: heritage | festival | pencil | airshow; default heritage. Colour scheme for the picture and the printed sheet. Default colours print the published PDF; others are drawn in the browser.
+  - `paper`: A4 | US_LETTER; default A4. Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm.
+- Airplane lab: `https://openflight.design/planes.html?model=ilyushin-il62{&lang,paper,edge,keel,tips,livery,view}`
+  - `lang`: en | es | ru; default en. Language of the page, steps and printed sheet.
+  - `paper`: A4 | US_LETTER; default A4. Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm.
+  - `edge`: cut | whole; default cut. cut prints a border 7 mm inside the sheet to cut along; whole folds the entire sheet with no cutting.
+  - `keel`: 12–28 mm; default 22. Keel (body) depth. A deeper keel leaves less paper in each wing.
+  - `tips`: 0–12 mm; default 10. Wingtip fold or fin height.
+  - `livery`: heritage | festival | pencil | airshow; default heritage. Printed colour scheme.
+  - `view`: guide | fold | flight; default guide. Fold diagrams, 3D folds or the flight path.
+
+## A4 Delta Comet
+
+The classic paper dart, after the Tupolev Tu-144. Dart · gentle, level launch.
+
+- Page: https://openflight.design/airplanes/tupolev-tu144/ (Spanish https://openflight.design/es/airplanes/tupolev-tu144/, Russian https://openflight.design/ru/airplanes/tupolev-tu144/)
+- JSON: https://openflight.design/api/v1/models/tupolev-tu144.json
+- Print (A4): https://openflight.design/library/tupolev-tu144-A4-en.pdf · US Letter: https://openflight.design/library/tupolev-tu144-US_LETTER-en.pdf
+- Credit: Delta Comet (A4) by Open Flight. openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0
+- You need: One rectangular sheet and a ruler. You can start with plain paper.
+
+### Steps
+
+1. Find the centre. Cut out the sheet along the thick border. Print side up. Put the short edge at the top. Bring the two long edges together, press the middle crease, then open the sheet again.
+2. Bring the corners to the centre. Fold each top corner inward. Lay the two short top edges along the centre crease. Press the two diagonals.
+3. Sweep the edges in again. Bring each sloping front edge in until it lies along the centre crease. Start at the nose and smooth out the long diagonals one at a time.
+4. Close the body. Keep the folded details face up. Fold the right half away from you, behind the left, along the centre line. The folded details will be on the outside.
+5. Fold one wing, then match its twin. Hold the closed body with the centre edge on your right. Fold only the upper wing outward on the line 18 mm from that edge. Turn the model over and fold the other wing to match. From behind, the wings make a T with the body hanging below.
+6. Raise the wing tips. Lift each wingtip about 10 mm above the body fold. Turn up the outer 4 mm of each long side until both tips stand upright. Sight from the tail and match the heights.
+
+### Launch and trim
+
+Hold the body under the wings at shoulder height, with the nose level. Give it a gentle, straight push into a clear flight lane. Aim away from people.
+
+- Dives: Repeat the gentle, level launch. If it still dives, bend both back edges up 1 mm near the body and try again. Then try 2 mm.
+- Flutters or opens in flight: Crease the body fold hard again.
+- Turns left: Look from behind and make both wings, both tips and the V match. Then bend the back edge of the right wing up 1 mm.
+- Turns right: Make both sides match. Then bend the back edge of the left wing up 1 mm.
+- Rolls over and spirals down: Lift each tip to about 10 mm above the body fold, both at the same height.
+
+What to try. These fixes follow how paper gliders behave. They have not yet been tested on this design.
+
+### Try this
+
+What do the back edges do?
+Predict: Predict first. Will bending both back edges up change where the dart first touches the floor?
+- Fold one Delta Comet.
+- Call the flat back edges A. For B, bend up a 15 mm section of each back edge next to the body by about 2 mm.
+- Alternate A and B until you have five flights with each setting.
+- Use the same launch line, level nose and gentle push each time.
+- Mark where each flight first touches the floor. Write down any wall hits or slips.
+Look for: Compare the A and B marks and note when the dart dives. The two sets of marks may overlap.
+
+### Change it
+
+- Page: `https://openflight.design/airplanes/tupolev-tu144/{?colors,paper}`
+  - `colors`: heritage | festival | pencil | airshow; default heritage. Colour scheme for the picture and the printed sheet. Default colours print the published PDF; others are drawn in the browser.
+  - `paper`: A4 | US_LETTER; default A4. Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm.
+- Airplane lab: `https://openflight.design/planes.html?model=tupolev-tu144{&lang,paper,edge,keel,tips,livery,view}`
+  - `lang`: en | es | ru; default en. Language of the page, steps and printed sheet.
+  - `paper`: A4 | US_LETTER; default A4. Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm.
+  - `edge`: cut | whole; default cut. cut prints a border 7 mm inside the sheet to cut along; whole folds the entire sheet with no cutting.
+  - `keel`: 12–28 mm; default 18. Keel (body) depth. A deeper keel leaves less paper in each wing.
+  - `tips`: 0–12 mm; default 4. Wingtip fold or fin height.
+  - `livery`: heritage | festival | pencil | airshow; default heritage. Printed colour scheme.
+  - `view`: guide | fold | flight; default guide. Fold diagrams, 3D folds or the flight path.
+
+## A5 Needle
+
+A wrapped distance dart, after the Red Dart by Lazar Krstić. Distance dart · hard, level throw.
+
+- Page: https://openflight.design/airplanes/red-dart/ (Spanish https://openflight.design/es/airplanes/red-dart/, Russian https://openflight.design/ru/airplanes/red-dart/)
+- JSON: https://openflight.design/api/v1/models/red-dart.json
+- Print (A4): https://openflight.design/library/red-dart-A4-en.pdf · US Letter: https://openflight.design/library/red-dart-US_LETTER-en.pdf
+- Credit: Needle (A5) by Open Flight, based on the Red Dart by Lazar Krstić. openflight.design/airplanes/red-dart/ · CC BY-NC 4.0
+- You need: One rectangular sheet and a ruler. You can start with plain paper.
+
+### Steps
+
+1. Fold the long diagonal. Cut out the sheet along the thick border. Print side up, short edge at the top. Fold the top edge down onto the right edge. The crease runs from the top right corner. Press it flat.
+2. Fold to a pencil line. Mark the folded edge 138.1 mm from its lower end and the bottom edge 42.5 mm from the left corner. Join the marks with a pencil line and fold the lower left part over on it. The first mark becomes the nose.
+3. Fold the edge onto the layers. Pivot on the nose mark. Fold the new folded edge over until it lies on the raw edge underneath. Wrap the layers as tightly as you can.
+4. Mark the core. Measure 188.6 mm from the nose along both long edges and join the marks. Crease the line both ways, then open it. This narrow triangle is the core of the plane.
+5. Tuck the back. Fold everything that sticks out past the back line inside, over the line.
+6. First wrap. Fold everything outside the core over its right long side, all layers together. Tuck anything that crosses the back line inside again.
+7. Second wrap. Now fold everything outside over the left long side, turning the same way as before. Tuck the back again.
+8. Keep wrapping. Keep wrapping the remaining paper round the core, side after side, as tightly as you can. Stop when the small free triangle near the nose is covered. One loose flap is left over.
+9. Fold the core in half. Turn the core nose up. Fold it in half along its middle, the right half behind the left. The loose flap goes with it.
+10. Fold one wing, then match its twin. Fold the upper wing down on a line from the nose to a point 12 mm from the centre fold at the tail. Near the nose, roll the thick layers as far as they go. Turn over and fold the other wing to match.
+11. Lock the body. Wrap the loose flap round the body, over the centre fold and back over the wing root, and press it flat. Nothing should flap loose: the body is hard and smooth. Open the wings level, a thin T from behind.
+
+### Launch and trim
+
+Hold it near the back, a finger on the back edge. Throw hard and level, like a javelin, never towards anyone.
+
+- Curves away: Make the two thin wings match. Press any loose wrap flat.
+- Dives into the floor: Bend up the back 15 mm of each wing, next to the body, until the back corner sits 1 mm above the wing. Still diving: bend 1 mm more.
+- Rolls over and spirals down: Lift each tip to about 10 mm above the body fold, both at the same height.
+
+What to try. These fixes follow how paper gliders behave. They have not yet been tested on this design.
+
+### Try this
+
+Do tight wraps fly straighter?
+Predict: Predict first: which copy lands closer to a straight line, the loose one or the tight one?
+- Fold two Needles from the same paper: wrap one loosely and one as tightly as you can.
+- Mark a straight line on the floor from where you stand.
+- Throw each copy five times along the line with the same hard, level push.
+- Mark where each one first touches the floor.
+- Measure how far each mark is from the line.
+Look for: Look for wide curves from the loose copy: a layer that lifts in flight works like a small rudder.
+
+### Change it
+
+- Page: `https://openflight.design/airplanes/red-dart/{?colors,paper}`
+  - `colors`: heritage | festival | pencil | airshow; default heritage. Colour scheme for the picture and the printed sheet. Default colours print the published PDF; others are drawn in the browser.
+  - `paper`: A4 | US_LETTER; default A4. Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm.
+- Airplane lab: `https://openflight.design/planes.html?model=red-dart{&lang,paper,edge,keel,tips,livery,view}`
+  - `lang`: en | es | ru; default en. Language of the page, steps and printed sheet.
+  - `paper`: A4 | US_LETTER; default A4. Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm.
+  - `edge`: cut | whole; default cut. cut prints a border 7 mm inside the sheet to cut along; whole folds the entire sheet with no cutting.
+  - `keel`: 8–16 mm; default 12. Keel (body) depth. A deeper keel leaves less paper in each wing.
+  - `tips`: 0–0 mm; default 0. This design has no wingtip fold; only 0 is allowed.
+  - `livery`: heritage | festival | pencil | airshow; default heritage. Printed colour scheme.
+  - `view`: guide | fold | flight; default guide. Fold diagrams, 3D folds or the flight path.
+
+## A6 Sky Raft
+
+A square airtime glider, after the Shaheen Shin by Shin Moo Joon. Airtime glider · steep throw.
+
+- Page: https://openflight.design/airplanes/shaheen-shin/ (Spanish https://openflight.design/es/airplanes/shaheen-shin/, Russian https://openflight.design/ru/airplanes/shaheen-shin/)
+- JSON: https://openflight.design/api/v1/models/shaheen-shin.json
+- Print (A4): https://openflight.design/library/shaheen-shin-A4-en.pdf · US Letter: https://openflight.design/library/shaheen-shin-US_LETTER-en.pdf
+- Credit: Sky Raft (A6) by Open Flight, based on the Shaheen Shin by Shin Moo Joon. openflight.design/airplanes/shaheen-shin/ · CC BY-NC 4.0
+- You need: One rectangular sheet and a ruler. You can start with plain paper.
+
+### Steps
+
+1. Find the centre. Cut out the sheet along the thick border. Print side up, short edge at the top. Fold in half lengthwise, press the middle crease and open the sheet again.
+2. Corners in, 1 mm short. Fold each top corner down so its edge stops 1 mm short of the centre crease. A 2 mm gap stays between them.
+3. Point down. Fold the top point down to where the two corner tips meet. The fold runs 48.5 mm below the old top edge.
+4. Fold the edge down twice. Divide the distance from the top edge to the point into thirds. Fold the top edge down on the first third, then fold the band over once more along its lower edge.
+5. Open everything. Unfold the sheet completely. The band has left short creases across the corner flaps; the innermost pair is about 18 mm either side of the centre.
+6. Pre-crease the wing roots. Fold a long crease 18 mm either side of the centre, parallel to it, for the full length of the sheet. Fold each one behind, then open.
+7. Refold the nose. Repeat the corners, the point and the two band folds on the creases you already have.
+8. Start rolling. Mark 104.8 mm up from the bottom edge on both sides. Roll the whole nose down tightly, keeping the root creases of every layer lined up.
+9. Roll to the mark. Keep rolling. The last roll must land exactly on the marks: five rolls in all. A 104.8 mm deep wing is left, with a thick bar along its front.
+10. Chamfer the tips. Mark 25.2 mm in from each front corner along the bar and 14.9 mm down the side. Fold each corner in on the line between the marks.
+11. Fold in half. Fold the right half over onto the left along the centre crease, the bar inside.
+12. Wings out. Fold the upper wing back out on its root crease, 18 mm from the centre fold, through the nose layers. Turn over and fold the other wing to match.
+13. Fold the fins. Fold the outer 15 mm of each wing up into a fin, over the folded corner, against a ruler so it is straight. Give the wings a slight V and curl the back edges up a little.
+
+### Launch and trim
+
+Start with gentle throws at about 45°. Once it glides well, throw harder and steeper.
+
+- Dives after the climb: Curl the back edge up 1 mm, then 2 mm. Stand the fins straight.
+- Turns left: Look from behind and make both wings, both tips and the V match. Then bend the back edge of the right wing up 1 mm.
+- Turns right: Make both sides match. Then bend the back edge of the left wing up 1 mm.
+
+What to try. These fixes follow how paper gliders behave. They have not yet been tested on this design.
+
+### Try this
+
+Does a curled back edge keep it up longer?
+Predict: Predict first: will a 2 mm curl at the back edge make it glide longer, or make it stall?
+- Fold one Sky Raft.
+- Launch it five times, gently and level, from the same height. Count the seconds to landing.
+- Curl the back edge up by 2 mm along its whole width.
+- Launch it five more times the same way and count again.
+- Compare the middle time of each set of five.
+Look for: Look for a flatter, longer glide with the curl, and for bobbing or stalls if the curl is too big.
+
+### Change it
+
+- Page: `https://openflight.design/airplanes/shaheen-shin/{?colors,paper}`
+  - `colors`: heritage | festival | pencil | airshow; default heritage. Colour scheme for the picture and the printed sheet. Default colours print the published PDF; others are drawn in the browser.
+  - `paper`: A4 | US_LETTER; default A4. Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm.
+- Airplane lab: `https://openflight.design/planes.html?model=shaheen-shin{&lang,paper,edge,keel,tips,livery,view}`
+  - `lang`: en | es | ru; default en. Language of the page, steps and printed sheet.
+  - `paper`: A4 | US_LETTER; default A4. Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm.
+  - `edge`: cut | whole; default cut. cut prints a border 7 mm inside the sheet to cut along; whole folds the entire sheet with no cutting.
+  - `keel`: 14–24 mm; default 18. Keel (body) depth. A deeper keel leaves less paper in each wing.
+  - `tips`: 10–20 mm; default 15. Wingtip fold or fin height.
+  - `livery`: heritage | festival | pencil | airshow; default heritage. Printed colour scheme.
+  - `view`: guide | fold | flight; default guide. Fold diagrams, 3D folds or the flight path.
+
+## A7 Homecoming
+
+A returning plane, after the Crescent Boomerang flown by Seunghoon Lee. Boomerang · sideways throw.
+
+- Page: https://openflight.design/airplanes/crescent-boomerang/ (Spanish https://openflight.design/es/airplanes/crescent-boomerang/, Russian https://openflight.design/ru/airplanes/crescent-boomerang/)
+- JSON: https://openflight.design/api/v1/models/crescent-boomerang.json
+- Print (A4): https://openflight.design/library/crescent-boomerang-A4-en.pdf · US Letter: https://openflight.design/library/crescent-boomerang-US_LETTER-en.pdf
+- Credit: Homecoming (A7) by Open Flight, based on the Crescent Boomerang flown by Seunghoon Lee. openflight.design/airplanes/crescent-boomerang/ · CC BY-NC 4.0
+- You need: One rectangular sheet and a ruler. You can start with plain paper.
+
+### Steps
+
+1. Find the centre. Cut out the sheet along the thick border. Print side up, short edge at the top. Fold the sheet in half lengthwise, behind, and open it again.
+2. Corners in, 1 mm short. Fold each top corner down so its top edge stops 1 mm short of the centre crease. A 2 mm flat stays at the top.
+3. Tip down to the mark. Mark the centre crease 50.5 mm from the bottom edge. Fold the whole top down so the tip lands on the mark.
+4. New corners in, then open. Fold the two new top corners in to 1 mm from the centre, through all layers. Crease firmly and open them again.
+5. Outer edges to the creases. Fold each long outer edge in to the crease you just made, stopping 1 mm short of it. The lower part of the sheet stays flat.
+6. Fold the corners in again. Refold on the creases from step 4, carrying the edge strips inside. The leading edges are now doubled.
+7. Lock the flaps. Fold the small tip that shows below the flaps up as far as it goes and tuck it under their edges. The flaps no longer spring open.
+8. Close the body. Fold the right half behind the left along the centre crease. The flaps stay on the outside.
+9. Fold one wing, then match its twin. Mark 9.3 mm from the centre fold at the nose and 24 mm at the tail. Fold the upper wing down on that line against a ruler. Turn over and fold the other wing to match.
+10. Winglets and tail. Fold the outer 10 mm of each wing back up into a winglet, against a ruler. Bend both back edges up for the elevator: the more bend, the tighter it circles.
+
+### Launch and trim
+
+Hold it with the wings vertical. Turn your body and release it sideways at chest height.
+
+- Does not come back: Bend both back edges up. More bend, smaller circle.
+- Dives into the floor: Flatten the wings, then bend the back edges up a little more.
+- Rolls over and spirals down: Lift each tip to about 10 mm above the body fold, both at the same height.
+
+What to try. These fixes follow how paper gliders behave. They have not yet been tested on this design.
+
+### Try this
+
+Does the tail set the size of the circle?
+Predict: Predict first: with both back edges bent up, will the circle get bigger or smaller?
+- Fold one Homecoming and stand at a mark on the floor.
+- Throw it on its side five times with flat back edges. Mark each landing.
+- Bend both back edges up along their whole length.
+- Throw five more times the same way and mark the landings.
+- Measure how far each mark is from where you stood.
+Look for: Look for landings closer to your mark with the bent tail, and for dives if the wings are not flat.
+
+### Change it
+
+- Page: `https://openflight.design/airplanes/crescent-boomerang/{?colors,paper}`
+  - `colors`: heritage | festival | pencil | airshow; default heritage. Colour scheme for the picture and the printed sheet. Default colours print the published PDF; others are drawn in the browser.
+  - `paper`: A4 | US_LETTER; default A4. Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm.
+- Airplane lab: `https://openflight.design/planes.html?model=crescent-boomerang{&lang,paper,edge,keel,tips,livery,view}`
+  - `lang`: en | es | ru; default en. Language of the page, steps and printed sheet.
+  - `paper`: A4 | US_LETTER; default A4. Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm.
+  - `edge`: cut | whole; default cut. cut prints a border 7 mm inside the sheet to cut along; whole folds the entire sheet with no cutting.
+  - `keel`: 18–30 mm; default 24. Keel (body) depth. A deeper keel leaves less paper in each wing.
+  - `tips`: 6–14 mm; default 10. Wingtip fold or fin height.
+  - `livery`: heritage | festival | pencil | airshow; default heritage. Printed colour scheme.
+  - `view`: guide | fold | flight; default guide. Fold diagrams, 3D folds or the flight path.
+
+## A8 Snub Nose
+
+A blunt-nosed glider, after the Sky King by Takuo Toda. Glider · gentle or steep throw.
+
+- Page: https://openflight.design/airplanes/sky-king/ (Spanish https://openflight.design/es/airplanes/sky-king/, Russian https://openflight.design/ru/airplanes/sky-king/)
+- JSON: https://openflight.design/api/v1/models/sky-king.json
+- Print (A4): https://openflight.design/library/sky-king-A4-en.pdf · US Letter: https://openflight.design/library/sky-king-US_LETTER-en.pdf
+- Credit: Snub Nose (A8) by Open Flight, based on the Sky King by Takuo Toda. openflight.design/airplanes/sky-king/ · CC BY-NC 4.0
+- You need: One rectangular sheet and a ruler. You can start with plain paper.
+
+### Steps
+
+1. Find the centre. Cut out the sheet along the thick border. Print side down, short edge at the top. Fold in half lengthwise, press the middle crease and open the sheet again.
+2. Bring the corners to the centre. Fold both top corners in so their edges meet on the centre crease.
+3. Point down. Fold the point down so its tip stops 23.8 mm above the bottom edge.
+4. Corners in, then open. Fold the new top corners in to the centre through all layers, crease well and open them again.
+5. Sides to the creases. Fold each side edge in so it lies along the crease you just made.
+6. Corners in again. Refold the corners on the creases from step 4, carrying the side flaps inside. The two flap edges meet in a slit along the centre.
+7. Mark the nose. Fold the nose tip down to the end of the slit, crease and open again.
+8. Turn over. Turn the model over, left to right, so the print faces up. The nose still points away.
+9. Fold in half. Fold the right half behind the left along the centre. The flaps end up outside.
+10. Blunt the nose. Fold the tip back 14.4 mm, crease, open, and push it inside between the layers (an inside reverse fold). The front is now blunt.
+11. Squash the nose. Open the reversed tip into a pocket and squash it flat into a small square on the front. Pull the square’s tip down halfway and flatten it again. Its top edge marks where the wings fold.
+12. Fold one wing, then match its twin. Fold the upper wing down along the top of the square, parallel to the keel and 15 mm from it. Turn over and fold the other wing to match.
+13. Fins and elevator. Fold the outer 13 mm of each wing up into a fin, parallel to the centre line. From behind: a shallow V, fins upright. Curl the back edges up slightly.
+
+### Launch and trim
+
+Practise with a gentle, level push. For time, throw hard nearly straight up.
+
+- Dives: Curl both back edges up a little.
+- Climbs, stalls and drops: Flatten the back edges a little.
+- Turns left: Look from behind and make both wings, both tips and the V match. Then bend the back edge of the right wing up 1 mm.
+- Turns right: Make both sides match. Then bend the back edge of the left wing up 1 mm.
+
+What to try. These fixes follow how paper gliders behave. They have not yet been tested on this design.
+
+### Try this
+
+How much curl does the back edge need?
+Predict: Predict first: flat, slightly curled or strongly curled — which stays up longest?
+- Fold one Snub Nose with flat back edges.
+- Launch it five times, gently and level, from the same height. Count the seconds to landing.
+- Curl both back edges up slightly and launch five more times.
+- Curl them more and launch five more times.
+- Compare the middle time of each set of five.
+Look for: Look for dives with flat edges, a long glide with a slight curl, and climbs and stalls with too much.
+
+### Change it
+
+- Page: `https://openflight.design/airplanes/sky-king/{?colors,paper}`
+  - `colors`: heritage | festival | pencil | airshow; default heritage. Colour scheme for the picture and the printed sheet. Default colours print the published PDF; others are drawn in the browser.
+  - `paper`: A4 | US_LETTER; default A4. Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm.
+- Airplane lab: `https://openflight.design/planes.html?model=sky-king{&lang,paper,edge,keel,tips,livery,view}`
+  - `lang`: en | es | ru; default en. Language of the page, steps and printed sheet.
+  - `paper`: A4 | US_LETTER; default A4. Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm.
+  - `edge`: cut | whole; default cut. cut prints a border 7 mm inside the sheet to cut along; whole folds the entire sheet with no cutting.
+  - `keel`: 11–20 mm; default 15. Keel (body) depth. A deeper keel leaves less paper in each wing.
+  - `tips`: 8–18 mm; default 13. Wingtip fold or fin height.
+  - `livery`: heritage | festival | pencil | airshow; default heritage. Printed colour scheme.
+  - `view`: guide | fold | flight; default guide. Fold diagrams, 3D folds or the flight path.
+
+## B1 Monarch
+
+A paper glider with a monarch’s wings. Glider · smooth push.
+
+- Page: https://openflight.design/butterflies/monarch/ (Spanish https://openflight.design/es/butterflies/monarch/, Russian https://openflight.design/ru/butterflies/monarch/)
+- JSON: https://openflight.design/api/v1/models/monarch.json
+- Print (A4): https://openflight.design/library/monarch-k3-A4-en.pdf · US Letter: https://openflight.design/library/monarch-k3-US_LETTER-en.pdf
+- Credit: Monarch (B1) by Open Flight. openflight.design/butterflies/monarch/ · CC BY-NC 4.0
+- You need: 120 g/m² paper, scissors, ruler, one 33 mm clip and a spare, and a glue stick
+
+### Steps
+
+1. Cut. Cut the solid outline. Cut the V between each antenna and the dark nose flap, and the four short slits at the back of the hindwings. Check: One piece. The nose flap is free from both antennae.
+2. Score. Lay a ruler on every dashed line and press along it with an empty ballpoint pen. Check: Each fold line shows a groove.
+3. Fold the front edges. Fold each tan strip (3) under its forewing on the dash-dot line. A glue stick under the strip makes the wing stiffer. Check: The front edge runs straight from the head to the wingtip, doubled.
+4. Tuck the nose flap. Fold the dark nose flap (4) under, behind the head, on its dash-dot line. Press hard. Check: The flap lies flat behind the head. Its eyes face down.
+5. Fold the body. Fold in half on the dashed centre line (5), colors inside. The nose flap wraps round the front of the body. Check: The eyes now show on both sides of the head.
+6. Open the wings. Fold each wing back out on its dash-dot root line (6). Set a shallow V with the tip-height strip. Check: The body is deep at the head and shallow at the tail. Both wingtips are the same height.
+7. Clip and balance. Slide one clip flat onto the outside of the keel at its front, under the wings, over the nose flap. Nothing on the head or wings. Rest the wings on two fingertips under the green dots. Check: It stays level. Tail drops: push the clip fully on. Still drops, or flips up in flight: slide a second clip over the first. Nose drops: slide the clip back 2 mm.
+8. Launch and trim. Push it smoothly forward, nose level, about as fast as a jog. Dives: bend both hindwing tabs up 1–2 mm. Climbs and stalls: flatten them. Check: Turns left: lift the right tab a little (seen from the tail). Turns right: the left tab.
+
+### Launch and trim
+
+Hold the body under the wings between finger and thumb, nose level. Stand still in a room without draughts. Push forward smoothly, about as fast as a jog, and let go. Do not throw it upward. Mark where it first touches the floor.
+
+- Dives into the floor: Bend both tabs up 1–2 mm. Still diving: slide one clip back a little. It must still balance on the dots.
+- Swoops up, slows, then drops: Flatten both tabs. Check that it balances on the dots.
+- Turns to one side: Bend the tab on the outside of the turn up a little: the right tab for a left turn, the left tab for a right turn.
+- Drops straight after launch: Push a little faster. Then check the tabs.
+- Rolls over or spirals: Check both tips on the strip: same height. Then raise both a little.
+- The wings flap or droop: Glue the tan front strips under the wings. Use 120 g/m² paper with the wings along the long side. Try a smaller span.
+
+What to try. These fixes follow how paper gliders behave. They have not yet been tested on this design.
+
+### Try this
+
+Does a bigger butterfly glide farther?
+Predict: Which one lands farther: the 150 mm or the 180 mm monarch? Our model says the big one bends about twice as much at the tip.
+- Print two monarchs on the same paper: one at 150 mm and one at 180 mm.
+- Balance both on their dots.
+- Launch each five times from the same spot, with the same smooth push.
+- Mark every first touchdown, even the bad ones.
+Look for: Which marks cluster farther away, and whether the big wings flap or droop.
+
+### Change it
+
+- Page: `https://openflight.design/butterflies/monarch/{?colors,paper}`
+  - `colors`: natural | carnival | twilight | coloring | modernista; default natural. Colour scheme for the picture and the printed sheet. Default colours print the published PDF; others are drawn in the browser.
+  - `paper`: A4 | US_LETTER; default A4. Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm.
+- Butterfly lab: `https://openflight.design/costa.html?species=monarch{&lang,span,colors,paper}`
+  - `lang`: en | es | ru; default en. Language of the page, steps and printed sheet.
+  - `span`: 150–180 mm, steps of 2; default 172. Finished wingspan.
+  - `colors`: natural | carnival | twilight | coloring | modernista; default natural. Wing colours.
+  - `paper`: A4 | US_LETTER; default A4. Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm.
+
+## B2 Blue morpho
+
+A paper glider with a blue morpho’s wings. Glider · smooth push.
+
+- Page: https://openflight.design/butterflies/morpho/ (Spanish https://openflight.design/es/butterflies/morpho/, Russian https://openflight.design/ru/butterflies/morpho/)
+- JSON: https://openflight.design/api/v1/models/morpho.json
+- Print (A4): https://openflight.design/library/morpho-k3-A4-en.pdf · US Letter: https://openflight.design/library/morpho-k3-US_LETTER-en.pdf
+- Credit: Blue morpho (B2) by Open Flight. openflight.design/butterflies/morpho/ · CC BY-NC 4.0
+- You need: 120 g/m² paper, scissors, ruler, one 33 mm clip and a spare, and a glue stick
+
+### Steps
+
+1. Cut. Cut the solid outline. Cut the V between each antenna and the dark nose flap, and the four short slits at the back of the hindwings. Check: One piece. The nose flap is free from both antennae.
+2. Score. Lay a ruler on every dashed line and press along it with an empty ballpoint pen. Check: Each fold line shows a groove.
+3. Fold the front edges. Fold each tan strip (3) under its forewing on the dash-dot line. A glue stick under the strip makes the wing stiffer. Check: The front edge runs straight from the head to the wingtip, doubled.
+4. Tuck the nose flap. Fold the dark nose flap (4) under, behind the head, on its dash-dot line. Press hard. Check: The flap lies flat behind the head. Its eyes face down.
+5. Fold the body. Fold in half on the dashed centre line (5), colors inside. The nose flap wraps round the front of the body. Check: The eyes now show on both sides of the head.
+6. Open the wings. Fold each wing back out on its dash-dot root line (6). Set a shallow V with the tip-height strip. Check: The body is deep at the head and shallow at the tail. Both wingtips are the same height.
+7. Clip and balance. Slide one clip flat onto the outside of the keel at its front, under the wings, over the nose flap. Nothing on the head or wings. Rest the wings on two fingertips under the green dots. Check: It stays level. Tail drops: push the clip fully on. Still drops, or flips up in flight: slide a second clip over the first. Nose drops: slide the clip back 2 mm.
+8. Launch and trim. Push it smoothly forward, nose level, about as fast as a jog. Dives: bend both hindwing tabs up 1–2 mm. Climbs and stalls: flatten them. Check: Turns left: lift the right tab a little (seen from the tail). Turns right: the left tab.
+
+### Launch and trim
+
+Hold the body under the wings between finger and thumb, nose level. Stand still in a room without draughts. Push forward smoothly, about as fast as a jog, and let go. Do not throw it upward. Mark where it first touches the floor.
+
+- Dives into the floor: Bend both tabs up 1–2 mm. Still diving: slide one clip back a little. It must still balance on the dots.
+- Swoops up, slows, then drops: Flatten both tabs. Check that it balances on the dots.
+- Turns to one side: Bend the tab on the outside of the turn up a little: the right tab for a left turn, the left tab for a right turn.
+- Drops straight after launch: Push a little faster. Then check the tabs.
+- Rolls over or spirals: Check both tips on the strip: same height. Then raise both a little.
+- The wings flap or droop: Glue the tan front strips under the wings. Use 120 g/m² paper with the wings along the long side. Try a smaller span.
+
+What to try. These fixes follow how paper gliders behave. They have not yet been tested on this design.
+
+### Try this
+
+Does the V help it roll back to level?
+Predict: Which setting rolls back to level after a tilted launch: flat wings, or the full V? Our guess is the V.
+- Set the wings flat: tips level with the body.
+- Hold it with the left wing 10 mm lower than the right and launch gently. Do this five times.
+- Set the full V: tips 23 mm above the body, checked with the strip.
+- Launch five more times with the same tilt.
+Look for: Whether each launch levels out or keeps turning, and which way it turns.
+
+### Change it
+
+- Page: `https://openflight.design/butterflies/morpho/{?colors,paper}`
+  - `colors`: natural | carnival | twilight | coloring | modernista; default natural. Colour scheme for the picture and the printed sheet. Default colours print the published PDF; others are drawn in the browser.
+  - `paper`: A4 | US_LETTER; default A4. Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm.
+- Butterfly lab: `https://openflight.design/costa.html?species=morpho{&lang,span,colors,paper}`
+  - `lang`: en | es | ru; default en. Language of the page, steps and printed sheet.
+  - `span`: 150–180 mm, steps of 2; default 176. Finished wingspan.
+  - `colors`: natural | carnival | twilight | coloring | modernista; default natural. Wing colours.
+  - `paper`: A4 | US_LETTER; default A4. Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm.
+
+## B3 Old World swallowtail
+
+A paper glider with a swallowtail’s wings. Glider · smooth push.
+
+- Page: https://openflight.design/butterflies/swallowtail/ (Spanish https://openflight.design/es/butterflies/swallowtail/, Russian https://openflight.design/ru/butterflies/swallowtail/)
+- JSON: https://openflight.design/api/v1/models/swallowtail.json
+- Print (A4): https://openflight.design/library/swallowtail-k3-A4-en.pdf · US Letter: https://openflight.design/library/swallowtail-k3-US_LETTER-en.pdf
+- Credit: Old World swallowtail (B3) by Open Flight. openflight.design/butterflies/swallowtail/ · CC BY-NC 4.0
+- You need: 120 g/m² paper, scissors, ruler, one 33 mm clip and a spare, and a glue stick
+
+### Steps
+
+1. Cut. Cut the solid outline. Cut the V between each antenna and the dark nose flap, and the four short slits at the back of the hindwings. Check: One piece. The nose flap is free from both antennae.
+2. Score. Lay a ruler on every dashed line and press along it with an empty ballpoint pen. Check: Each fold line shows a groove.
+3. Fold the front edges. Fold each tan strip (3) under its forewing on the dash-dot line. A glue stick under the strip makes the wing stiffer. Check: The front edge runs straight from the head to the wingtip, doubled.
+4. Tuck the nose flap. Fold the dark nose flap (4) under, behind the head, on its dash-dot line. Press hard. Check: The flap lies flat behind the head. Its eyes face down.
+5. Fold the body. Fold in half on the dashed centre line (5), colors inside. The nose flap wraps round the front of the body. Check: The eyes now show on both sides of the head.
+6. Open the wings. Fold each wing back out on its dash-dot root line (6). Set a shallow V with the tip-height strip. Check: The body is deep at the head and shallow at the tail. Both wingtips are the same height.
+7. Clip and balance. Slide one clip flat onto the outside of the keel at its front, under the wings, over the nose flap. Nothing on the head or wings. Rest the wings on two fingertips under the green dots. Check: It stays level. Tail drops: push the clip fully on. Still drops, or flips up in flight: slide a second clip over the first. Nose drops: slide the clip back 2 mm.
+8. Launch and trim. Push it smoothly forward, nose level, about as fast as a jog. Dives: bend both hindwing tabs up 1–2 mm. Climbs and stalls: flatten them. Check: Turns left: lift the right tab a little (seen from the tail). Turns right: the left tab.
+
+### Launch and trim
+
+Hold the body under the wings between finger and thumb, nose level. Stand still in a room without draughts. Push forward smoothly, about as fast as a jog, and let go. Do not throw it upward. Mark where it first touches the floor.
+
+- Dives into the floor: Bend both tabs up 1–2 mm. Still diving: slide one clip back a little. It must still balance on the dots.
+- Swoops up, slows, then drops: Flatten both tabs. Check that it balances on the dots.
+- Turns to one side: Bend the tab on the outside of the turn up a little: the right tab for a left turn, the left tab for a right turn.
+- Drops straight after launch: Push a little faster. Then check the tabs.
+- Rolls over or spirals: Check both tips on the strip: same height. Then raise both a little.
+- The wings flap or droop: Glue the tan front strips under the wings. Use 120 g/m² paper with the wings along the long side. Try a smaller span.
+
+What to try. These fixes follow how paper gliders behave. They have not yet been tested on this design.
+
+### Try this
+
+Can one tab steer it?
+Predict: Which way will it turn when only the left tab is bent up? Bending a tab up takes a little lift off that side, so our guess is left.
+- Start with both tabs flat and launch five times from the same spot.
+- Bend only the left tab up 2 mm.
+- Launch five more times with the same push.
+- Mark where each one lands.
+Look for: Whether the second set of marks moves to one side, and which side.
+
+### Change it
+
+- Page: `https://openflight.design/butterflies/swallowtail/{?colors,paper}`
+  - `colors`: natural | carnival | twilight | coloring | modernista; default natural. Colour scheme for the picture and the printed sheet. Default colours print the published PDF; others are drawn in the browser.
+  - `paper`: A4 | US_LETTER; default A4. Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm.
+- Butterfly lab: `https://openflight.design/costa.html?species=swallowtail{&lang,span,colors,paper}`
+  - `lang`: en | es | ru; default en. Language of the page, steps and printed sheet.
+  - `span`: 150–180 mm, steps of 2; default 176. Finished wingspan.
+  - `colors`: natural | carnival | twilight | coloring | modernista; default natural. Wing colours.
+  - `paper`: A4 | US_LETTER; default A4. Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm.
+
+## F1 Ring glider
+
+A ring wing rolled from one sheet. Ring wing · overarm release.
+
+- Page: https://openflight.design/flying-objects/ring/ (Spanish https://openflight.design/es/flying-objects/ring/, Russian https://openflight.design/ru/flying-objects/ring/)
+- JSON: https://openflight.design/api/v1/models/ring.json
+- Print (A4): https://openflight.design/assets/objects/flight-lab-A4-en.pdf#page=1 · US Letter: https://openflight.design/assets/objects/flight-lab-US_LETTER-en.pdf#page=1
+- Credit: Ring glider (F1) by Open Flight, after the ring glider activity by NASA/JPL Education. openflight.design/flying-objects/ring/ · CC BY-NC 4.0
+- You need: No printing needed: one plain A4 or US Letter sheet (write down which) and a ruler. A small piece of tape is optional.
+
+### Steps
+
+1. Lay the sheet sideways. Fold along the diagonal between opposite corners. The other two corners form two separate peaks.
+2. Fold the long folded edge over by about 13 mm, then once more by the same width. NASA/JPL folds it once; the second fold adds weight at the front.
+3. Bend that thick edge into a ring with the folded strip on the inside. Tuck one end into the fold of the other, or add a small piece of tape.
+4. Hold the ring at the bottom of the V between the peaks, two fingers inside and your thumb outside, rim forward. Reach your arm back, swing it up and let go gently beside your ear.
+
+### Launch and trim
+
+Find the V between the two peaks. Hold the ring at the bottom of the V, two fingers inside and your thumb outside, with the rolled rim forward. Reach your arm back, swing it up and let go gently when your hand is beside your ear.
+
+- Dives: The front is too heavy. Unroll one rim fold.
+- Climbs, slows and falls back: Launch more gently. Add a rim fold.
+- Wobbles or turns: Make the ring round. Smooth the tuck so nothing sticks out.
+- The ring opens: Tuck deeper, or add one small piece of tape.
+
+What to try. These fixes follow how paper gliders behave. They have not yet been tested on this design.
+
+### Try this
+
+Does a smaller ring fly farther?
+Predict: Which flies farther: a ring about 100 mm across or one about 70 mm across? The small ring has the same paper in a shorter loop, so it is heavier for its size and flies faster.
+- Make two rings from the same paper. Tuck one deeper so its opening is about 70 mm.
+- Measure both openings and write them down.
+- Launch each five times from the same line, with the same swing.
+- Mark every first touchdown.
+Look for: Which set of marks lands farther, and which one flies straighter.
+
+### Change it
+
+- Page: `https://openflight.design/flying-objects/ring/{?colors,paper}`
+  - `colors`: field | sunset | indigo; default field. Colour scheme for the picture and the printed sheet. Default colours print the published PDF; others are drawn in the browser.
+  - `paper`: A4 | US_LETTER; default A4. Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm.
+
+
+## F2 Maple spinner
+
+A paper maple seed that spins as it falls. Spinner · drop from high.
+
+- Page: https://openflight.design/flying-objects/samara/ (Spanish https://openflight.design/es/flying-objects/samara/, Russian https://openflight.design/ru/flying-objects/samara/)
+- JSON: https://openflight.design/api/v1/models/samara.json
+- Print (A4): https://openflight.design/assets/objects/flight-lab-A4-en.pdf#page=2 · US Letter: https://openflight.design/assets/objects/flight-lab-US_LETTER-en.pdf#page=2
+- Credit: Maple spinner (F2) by Open Flight, after the maple seed activity by Gregory Vogt, NASA Glenn. openflight.design/flying-objects/samara/ · CC BY-NC 4.0
+- You need: The maple wing template, scissors and one small metal paper clip. A helper can cut the outline.
+
+### Steps
+
+1. Cut along the solid line around the printed wing. Keep the wing and its rounded root in one piece.
+2. Slide the clip onto the short edge at dot A. Its long side should lie flat on the paper.
+3. With the printed side up, lift the dotted long edge slightly with your fingers to give the wing a shallow curl.
+4. A tall helper holds the wing tip as high as they can, about 2 m and never lower than 1.5 m, clip pointing down, and opens their fingers. Watch for complete turns.
+
+### Launch and trim
+
+Hold the tip of the wing with the clip pointing down. Hold it as high as you safely can: a tall helper with an arm raised, about 2 m, never less than 1.5 m. Open your fingers without pushing. Watch from the side, then lie down and watch from below.
+
+- Falls straight down: Drop it from higher. Then curl the dotted edge a little more.
+- Flutters or tumbles: Put the clip at A, nearer the front edge.
+- Spins but falls fast: Use lighter paper or a smaller clip. Flatten the outer half of the wing.
+- The clip slips: Push it on further, flat against the paper.
+
+What to try. These fixes follow how paper gliders behave. They have not yet been tested on this design.
+
+### Try this
+
+Where should the clip go?
+Predict: Which clip position spins more often: A, nearer the front edge, or B, nearer the curled back edge? A wing balanced toward its front edge is usually steadier, so our guess is A.
+- Curl the dotted edge the same way for every drop.
+- Clip at A. A tall helper drops it five times from the same height, at least 1.5 m.
+- Move the same clip to B and drop five more times.
+- Count full turns each time, including zero.
+Look for: Which position gives more turns and a slower fall, and whether one of them tumbles.
+
+### Change it
+
+- Page: `https://openflight.design/flying-objects/samara/{?colors,paper}`
+  - `colors`: field | sunset | indigo; default field. Colour scheme for the picture and the printed sheet. Default colours print the published PDF; others are drawn in the browser.
+  - `paper`: A4 | US_LETTER; default A4. Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm.
+
+
+## F3 Williams tandem glider
+
+A two-winged glider from a 1918 book. Tandem glider · gentle push.
+
+- Page: https://openflight.design/flying-objects/tandem/ (Spanish https://openflight.design/es/flying-objects/tandem/, Russian https://openflight.design/ru/flying-objects/tandem/)
+- JSON: https://openflight.design/api/v1/models/tandem.json
+- Print (A4): https://openflight.design/assets/objects/flight-lab-A4-en.pdf#page=3 · US Letter: https://openflight.design/assets/objects/flight-lab-US_LETTER-en.pdf#page=3
+- Credit: Williams tandem glider (F3) by Open Flight, after Model B in Archibald Williams’s Things To Make (1918). openflight.design/flying-objects/tandem/ · CC BY-NC 4.0
+- You need: One printed sheet of ordinary paper, scissors, a ruler and one small paper clip. Cutting is easier with a helper.
+
+### Steps
+
+1. Print at 100% and cut around the solid outline.
+2. With the printed side up, find the four dotted lines on the left. Fold the nose inward at each line, starting at the end.
+3. Fold the long dashed center line so the printed faces meet. Turn the folded edge down. Open all four wings along the dash-dot lines until they sit level.
+4. Slide the clip onto the keel just behind the nose. Look from behind: the back wings must line up with the front wings, left and right at the same height.
+
+### Launch and trim
+
+Hold the keel at its middle between finger and thumb. Point the nose a little down. Push it gently forward and let go.
+
+- Sinks almost flat or falls backwards: It is tail-heavy. Slide a small paper clip onto the keel just behind the nose, and move it forward until it glides.
+- Plunges nose-first: It is nose-heavy. Move the clip back, or unroll one nose fold.
+- Turns: Look from behind. The back wings must line up with the front wings, left and right at the same height.
+- Still dives with the clip well back: Bend the back edge of the rear wings up about 1 mm.
+- Rolls and spirals: Raise all four tips a little.
+- Glides, but short: Bend the front edge of the front wings down very slightly. Williams found this can help.
+
+What to try. These fixes follow how paper gliders behave. They have not yet been tested on this design.
+
+### Try this
+
+Do raised tips help it fly straight?
+Predict: Which drifts sideways less: level wings or all four tips raised about 6 mm? Williams raised the tips, so our guess is the raised tips.
+- First make it glide: add the clip just behind the nose and slide it until the glide is smooth.
+- Fly five times with all four wings level.
+- Raise all four tips about 6 mm and fly five more times.
+- Mark every first touchdown and how far it drifted sideways.
+Look for: Which set of marks stays closer to a straight line.
+
+### Change it
+
+- Page: `https://openflight.design/flying-objects/tandem/{?colors,paper}`
+  - `colors`: field | sunset | indigo; default field. Colour scheme for the picture and the printed sheet. Default colours print the published PDF; others are drawn in the browser.
+  - `paper`: A4 | US_LETTER; default A4. Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm.
+

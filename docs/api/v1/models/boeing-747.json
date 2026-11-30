@@ -1,0 +1,749 @@
+{
+  "id": "A1",
+  "slug": "boeing-747",
+  "family": "airplane",
+  "chapter": "airplanes",
+  "name": {
+    "en": "Upper Deck",
+    "es": "Dos pisos",
+    "ru": "Две палубы"
+  },
+  "summary": {
+    "en": "A broad paper glider after the Boeing 747",
+    "es": "Planeador de papel de alas anchas inspirado en el Boeing 747",
+    "ru": "Широкий бумажный планёр по мотивам Boeing 747"
+  },
+  "flight": {
+    "en": "Glider · gentle throw",
+    "es": "Planeador · lanzamiento suave",
+    "ru": "Планёр · мягкий бросок"
+  },
+  "provenance": {
+    "en": "Open Flight fold",
+    "es": "Pliegue de Open Flight",
+    "ru": "Сгиб Open Flight"
+  },
+  "basedOn": null,
+  "page": {
+    "en": "https://openflight.design/airplanes/boeing-747/",
+    "es": "https://openflight.design/es/airplanes/boeing-747/",
+    "ru": "https://openflight.design/ru/airplanes/boeing-747/"
+  },
+  "detail": "https://openflight.design/api/v1/models/boeing-747.json",
+  "image": "https://openflight.design/assets/viewer/boeing-747-heritage.webp",
+  "printable": {
+    "A4": {
+      "en": "https://openflight.design/library/boeing-747-A4-en.pdf",
+      "es": "https://openflight.design/library/boeing-747-A4-es.pdf",
+      "ru": "https://openflight.design/library/boeing-747-A4-ru.pdf"
+    },
+    "US_LETTER": {
+      "en": "https://openflight.design/library/boeing-747-US_LETTER-en.pdf",
+      "es": "https://openflight.design/library/boeing-747-US_LETTER-es.pdf",
+      "ru": "https://openflight.design/library/boeing-747-US_LETTER-ru.pdf"
+    }
+  },
+  "lab": {
+    "en": "https://openflight.design/planes.html?lang=en&model=boeing-747",
+    "es": "https://openflight.design/planes.html?lang=es&model=boeing-747",
+    "ru": "https://openflight.design/planes.html?lang=ru&model=boeing-747"
+  },
+  "license": "CC-BY-NC-4.0",
+  "credit": {
+    "en": "Upper Deck (A1) by Open Flight. openflight.design/airplanes/boeing-747/ · CC BY-NC 4.0",
+    "es": "«Dos pisos» (A1), de Open Flight. openflight.design/es/airplanes/boeing-747/ · CC BY-NC 4.0",
+    "ru": "«Две палубы» (A1), Open Flight. openflight.design/ru/airplanes/boeing-747/ · CC BY-NC 4.0"
+  },
+  "materials": {
+    "en": "One rectangular sheet and a ruler. You can start with plain paper.",
+    "es": "Una hoja rectangular y una regla. Puedes usar papel sin imprimir.",
+    "ru": "Прямоугольный лист и линейка. Подойдёт обычная бумага без рисунка."
+  },
+  "steps": {
+    "en": [
+      {
+        "step": 1,
+        "title": "Find the centre",
+        "action": "Cut out the sheet along the thick border. Print side up. Put the short edge at the top. Bring the two long edges together, press the middle crease, then open the sheet again."
+      },
+      {
+        "step": 2,
+        "title": "Bring the corners to the centre",
+        "action": "Fold each top corner inward. Lay the two short top edges along the centre crease. Press the two diagonals."
+      },
+      {
+        "step": 3,
+        "title": "Turn the nose down",
+        "action": "Fold the pointed nose towards the tail on line 3. The tip rests 68 mm from the original top edge. Press across all the layers."
+      },
+      {
+        "step": 4,
+        "title": "Make the upper-deck pleat",
+        "action": "Lift only the loose triangular tip. Fold it back towards the nose on line 4 until its point touches the new front edge. The lower layers stay flat."
+      },
+      {
+        "step": 5,
+        "title": "Close the body",
+        "action": "Keep the folded details face up. Fold the right half away from you, behind the left, along the centre line. The folded details will be on the outside."
+      },
+      {
+        "step": 6,
+        "title": "Fold one wing, then match its twin",
+        "action": "Hold the closed body with the centre edge on your right. Fold only the upper wing outward on the line 20 mm from that edge. Turn the model over and fold the other wing to match. From behind, the wings make a T with the body hanging below."
+      },
+      {
+        "step": 7,
+        "title": "Raise the wing tips",
+        "action": "Lift each wingtip about 10 mm above the body fold. Turn up the outer 6 mm of each long side until both tips stand upright. Sight from the tail and match the heights."
+      }
+    ],
+    "es": [
+      {
+        "step": 1,
+        "title": "Marca el centro",
+        "action": "Recorta la hoja por el borde grueso. Coloca la cara impresa hacia arriba y un borde corto lejos de ti. Junta los bordes largos, marca el doblez del centro y vuelve a abrir la hoja."
+      },
+      {
+        "step": 2,
+        "title": "Lleva las esquinas al centro",
+        "action": "Dobla las dos esquinas de arriba hacia dentro. Alinea los bordes cortos con el doblez del centro y marca las dos diagonales."
+      },
+      {
+        "step": 3,
+        "title": "Dobla la punta hacia la cola",
+        "action": "Dobla la punta hacia la cola por la línea 3. La punta queda a 68 mm del borde superior original. Presiona todas las capas a lo ancho."
+      },
+      {
+        "step": 4,
+        "title": "Haz el escalón del piso superior",
+        "action": "Levanta solo la punta triangular suelta. Dóblala hacia delante por la línea 4 hasta que toque el nuevo borde delantero. Deja las capas inferiores planas."
+      },
+      {
+        "step": 5,
+        "title": "Cierra el cuerpo",
+        "action": "Deja los dobleces hacia arriba. Dobla la mitad derecha por debajo de la izquierda siguiendo la línea del centro. Los dobleces de la punta quedan por fuera."
+      },
+      {
+        "step": 6,
+        "title": "Dobla un ala y luego la otra",
+        "action": "Sujeta el cuerpo cerrado con el doblez central a tu derecha. Dobla solo el ala de arriba hacia fuera por la línea que está a 20 mm de ese borde. Dale la vuelta y repite con la otra ala. Desde la cola, las alas y el cuerpo dibujan una T."
+      },
+      {
+        "step": 7,
+        "title": "Levanta los extremos de las alas",
+        "action": "Levanta cada punta del ala unos 10 mm por encima del pliegue del cuerpo. Dobla hacia arriba los 6 mm exteriores de cada ala hasta que las dos puntas queden verticales. Mira desde la cola y comprueba que tienen la misma altura."
+      }
+    ],
+    "ru": [
+      {
+        "step": 1,
+        "title": "Наметьте середину",
+        "action": "Вырежьте лист по толстой рамке. Положите лист печатью вверх, короткой стороной от себя. Совместите длинные края, проведите по сгибу и раскройте лист."
+      },
+      {
+        "step": 2,
+        "title": "Сведите углы к середине",
+        "action": "Загните оба верхних угла внутрь. Совместите короткие верхние кромки со средней линией. Прижмите косые сгибы."
+      },
+      {
+        "step": 3,
+        "title": "Загните нос вниз",
+        "action": "Согните острый нос к хвосту по линии 3. Кончик окажется в 68 мм от исходного верхнего края. Прижмите все слои."
+      },
+      {
+        "step": 4,
+        "title": "Сложите ступеньку",
+        "action": "Поднимите только свободный треугольный кончик. По линии 4 отогните его обратно к носу, до новой передней кромки. Нижние слои остаются на месте."
+      },
+      {
+        "step": 5,
+        "title": "Сложите корпус",
+        "action": "Положите лист складками вверх. Отогните правую половину от себя под левую по средней линии. Носовые складки окажутся снаружи."
+      },
+      {
+        "step": 6,
+        "title": "Сложите крылья по очереди",
+        "action": "Держите закрытый корпус средним сгибом вправо. Отогните только верхнее крыло наружу по линии в 20 мм от среднего сгиба. Переверните и так же отогните второе. С хвоста видна буква Т с корпусом под крыльями."
+      },
+      {
+        "step": 7,
+        "title": "Поднимите законцовки",
+        "action": "Поднимите каждый конец крыла примерно на 10 мм над сгибом корпуса. Отогните вверх по 6 мм вдоль внешнего края каждого крыла. Посмотрите с хвоста и выровняйте законцовки."
+      }
+    ]
+  },
+  "launch": {
+    "en": "Pinch the body under the wings, near the balance point. Hold it at shoulder height, nose level, and push it forward smoothly at walking speed. Do not throw hard: broad wings climb, slow down and drop when they go too fast.",
+    "es": "Sujeta el cuerpo por debajo de las alas, cerca del punto de equilibrio. Sostenlo a la altura del hombro, con el morro recto, y empújalo hacia delante con suavidad, a paso de caminar. No lo lances fuerte: las alas anchas suben, se frenan y caen cuando van demasiado rápido.",
+    "ru": "Возьмите корпус снизу, под крыльями, ближе к точке равновесия. Держите его на уровне плеча, нос горизонтально, и плавно толкните вперёд со скоростью шага. Не бросайте сильно: на большой скорости широкие крылья задирают нос, теряют скорость и падают."
+  },
+  "trim": {
+    "en": {
+      "rows": [
+        {
+          "see": "Swoops up and drops",
+          "fix": "Slide one paper clip onto the nose before you touch the back edges. With one clip it should balance about 103 mm behind the nose (estimate)."
+        },
+        {
+          "see": "Dives into the floor",
+          "fix": "Bend up the back 15 mm of each wing, next to the body, until the back corner sits 1 mm above the wing. Still diving: bend 1 mm more."
+        },
+        {
+          "see": "Rolls over and spirals down",
+          "fix": "Lift each tip to about 10 mm above the body fold, both at the same height."
+        },
+        {
+          "see": "Turns left",
+          "fix": "Look from behind and make both wings, both tips and the V match. Then bend the back edge of the right wing up 1 mm."
+        },
+        {
+          "see": "Turns right",
+          "fix": "Make both sides match. Then bend the back edge of the left wing up 1 mm."
+        },
+        {
+          "see": "Rocks from side to side",
+          "fix": "Flatten the V a little and check that the tips stand upright."
+        }
+      ],
+      "note": "What to try. These fixes follow how paper gliders behave. They have not yet been tested on this design."
+    },
+    "es": {
+      "rows": [
+        {
+          "see": "Sube y cae",
+          "fix": "Pon un clip en el morro antes de tocar los bordes traseros. Con un clip debería equilibrarse a unos 103 mm del morro (estimación)."
+        },
+        {
+          "see": "Cae en picado",
+          "fix": "Dobla hacia arriba los últimos 15 mm de cada ala, junto al cuerpo, hasta que la esquina trasera quede 1 mm por encima del ala. Si sigue cayendo, dobla 1 mm más."
+        },
+        {
+          "see": "Se vuelca y baja en espiral",
+          "fix": "Levanta cada punta unos 10 mm por encima del pliegue del cuerpo, las dos a la misma altura."
+        },
+        {
+          "see": "Gira a la izquierda",
+          "fix": "Míralo desde atrás e iguala las dos alas, las dos puntas y la V. Después dobla 1 mm hacia arriba el borde trasero del ala derecha."
+        },
+        {
+          "see": "Gira a la derecha",
+          "fix": "Iguala los dos lados. Después dobla 1 mm hacia arriba el borde trasero del ala izquierda."
+        },
+        {
+          "see": "Se balancea de lado a lado",
+          "fix": "Aplana un poco la V y comprueba que las puntas estén rectas."
+        }
+      ],
+      "note": "Qué probar. Estos ajustes siguen cómo se comportan los planeadores de papel. Aún no se han probado en este modelo."
+    },
+    "ru": {
+      "rows": [
+        {
+          "see": "Взмывает и падает",
+          "fix": "Наденьте одну скрепку на нос, прежде чем трогать задние кромки. Со скрепкой точка равновесия должна быть примерно в 103 мм от носа (оценка)."
+        },
+        {
+          "see": "Пикирует в пол",
+          "fix": "Отогните вверх задние 15 мм каждого крыла у корпуса, чтобы задний угол поднялся на 1 мм над крылом. Если всё ещё пикирует, отогните ещё на 1 мм."
+        },
+        {
+          "see": "Переворачивается и уходит в спираль",
+          "fix": "Поднимите каждую законцовку примерно на 10 мм над сгибом корпуса, обе на одну высоту."
+        },
+        {
+          "see": "Поворачивает влево",
+          "fix": "Посмотрите сзади: оба крыла, обе законцовки и угол V должны совпадать. Затем отогните вверх на 1 мм заднюю кромку правого крыла."
+        },
+        {
+          "see": "Поворачивает вправо",
+          "fix": "Сделайте обе стороны одинаковыми. Затем отогните вверх на 1 мм заднюю кромку левого крыла."
+        },
+        {
+          "see": "Раскачивается с крыла на крыло",
+          "fix": "Немного уменьшите угол V и проверьте, что законцовки стоят прямо."
+        }
+      ],
+      "note": "Что попробовать. Эти советы основаны на поведении бумажных планёров. На этой модели их ещё не проверяли."
+    }
+  },
+  "howItFlies": {
+    "en": {
+      "lead": "Your throw is the only push. Then Upper Deck slides down through the air, like a sledge on a gentle slope.",
+      "body": [
+        "Weight pulls the plane down. The wings turn that fall into a long, slow slide. Drag, the rub of the air, slows it.",
+        "The thing that matters most is balance. Upper Deck has short, broad wings, and the air lifts them near the front. So the weight must sit far forward too. The nose step folds six layers of paper into the first 17 mm.",
+        "Folded on A4, it should balance about 114 mm behind the nose. Our estimate says that may be a little too far back, so keep a paper clip ready. If it climbs and stalls, slide the clip onto the nose before you bend the back edges. This design is untested. Tell us how it flew."
+      ],
+      "grownUps": [
+        "Upper Deck is a short, broad flying wing: 144 mm from tip to tip on a 249 mm body. Its aspect ratio, a measure of how slim a wing is, is just 0.64. A simple flat-wing model puts the neutral point, where extra lift acts when the nose rises, 52 mm behind the nose. Swirls of air along the side edges add lift further back, towards the middle of the wing at 135 mm (Polhamus; Torres and Mueller). The balance point is at 114 mm, 41 % along the wing’s average depth, so the plane may be barely steady. Expect a slow, nose-high glide that bobs. Try one nose clip before you bend the back edges: it moves the balance about 10 mm forwards. These figures are estimates from the fold geometry.",
+        "Each square metre of wing carries about 137 g (1.3 N/m²), so the model predicts a glide of roughly 2–3 m/s, about jogging speed. Its Reynolds number, which compares speed and size with how sticky the air is, is 30,000–40,000: more than a thousand times lower than a 747 wing in cruise. Contest category: airtime or target games from a gentle launch, not distance. Contests ask for an uncut sheet, so practise with the whole-sheet build."
+      ]
+    },
+    "es": {
+      "lead": "Tu lanzamiento es el único empujón. Después, Dos pisos baja deslizándose por el aire, como un trineo por una cuesta suave.",
+      "body": [
+        "El peso tira del avión hacia abajo. Las alas convierten esa caída en un deslizamiento largo y lento. La resistencia, el roce del aire, lo frena.",
+        "Lo más importante es el equilibrio. Dos pisos tiene alas cortas y anchas, y el aire las sostiene cerca de la parte delantera. Por eso el peso también debe ir muy adelante. El escalón del morro pliega seis capas de papel en los primeros 17 mm.",
+        "Plegado con una hoja A4, debería equilibrarse a unos 114 mm del morro. Según nuestra estimación, puede estar un poco demasiado atrás, así que ten un clip a mano. Si sube y se desploma, pon el clip en el morro antes de doblar los bordes traseros. Este modelo no se ha probado. Cuéntanos cómo voló."
+      ],
+      "grownUps": [
+        "Dos pisos es un ala volante corta y ancha: 144 mm de punta a punta sobre un cuerpo de 249 mm. Su alargamiento, una medida de lo estrecha que es un ala, es solo 0,64. Un modelo sencillo de ala plana sitúa el punto neutro, donde actúa la sustentación extra cuando el morro sube, a 52 mm del morro. Los remolinos de los bordes laterales añaden sustentación más atrás, hacia el centro del ala, a 135 mm (Polhamus; Torres y Mueller). El equilibrio queda a 114 mm, al 41 % de la anchura media del ala, así que puede ser apenas estable. Espera un planeo lento, con el morro alto, que sube y baja. Prueba un clip en el morro antes de doblar los bordes traseros: adelanta el equilibrio unos 10 mm. Son estimaciones a partir de la geometría de los pliegues.",
+        "Cada metro cuadrado de ala lleva unos 137 g (1,3 N/m²), así que el modelo predice un planeo de unos 2–3 m/s, más o menos a velocidad de trote. Su número de Reynolds, que compara velocidad y tamaño con lo pegajoso que es el aire, es de 30 000–40 000: más de mil veces menor que el de un ala de 747 en crucero. Categoría de competición: tiempo de vuelo o juegos de puntería con lanzamiento suave, no distancia. Las competiciones piden una hoja sin cortar, así que entrena con la versión de hoja entera."
+      ]
+    },
+    "ru": {
+      "lead": "Ваш бросок — единственный толчок. Дальше «Две палубы» скользит вниз по воздуху, как санки по пологой горке.",
+      "body": [
+        "Вес тянет самолёт вниз. Крылья превращают падение в долгое медленное скольжение. Сопротивление — трение о воздух — тормозит его.",
+        "Главное — балансировка. У «Двух палуб» короткие широкие крылья, и воздух поднимает их ближе к носу. Поэтому вес тоже должен быть далеко впереди. Ступенька на носу собирает шесть слоёв бумаги на первых 17 мм.",
+        "Если сложить его из листа A4, он должен балансировать примерно в 114 мм от носа. По нашей оценке, это может быть чуть дальше, чем нужно, поэтому держите скрепку наготове. Если самолёт взмывает и сваливается, наденьте её на нос, прежде чем отгибать задние кромки. Эта модель ещё не испытана. Расскажите, как она полетела."
+      ],
+      "grownUps": [
+        "«Две палубы» — короткое широкое летающее крыло: размах 144 мм при длине 249 мм. Его удлинение — мера того, насколько крыло узкое, — всего 0,64. Простая модель плоского крыла ставит нейтральную точку — где действует добавочная подъёмная сила, когда нос поднимается, — в 52 мм от носа. Вихри у боковых кромок добавляют подъёмную силу дальше назад, к середине крыла в 135 мм (Полхамус; Торрес и Мюллер). Точка равновесия — в 114 мм, на 41 % средней ширины крыла, так что самолёт может быть едва устойчив. Ждите медленного планирования с поднятым носом и покачиванием. Прежде чем отгибать задние кромки, наденьте на нос скрепку: она сдвинет равновесие примерно на 10 мм вперёд. Это оценки по геометрии сгибов.",
+        "Каждый квадратный метр крыла несёт около 137 г (1,3 Н/м²), поэтому модель даёт скорость планирования примерно 2–3 м/с — как при лёгком беге. Его число Рейнольдса, которое сравнивает скорость и размер с «липкостью» воздуха, — 30 000–40 000: более чем в тысячу раз меньше, чем у крыла Boeing 747 в крейсерском полёте. Соревновательная дисциплина: время полёта или игры на точность с мягким броском, но не дальность. На соревнованиях нужен неразрезанный лист, поэтому тренируйтесь с версией из целого листа."
+      ]
+    }
+  },
+  "tryThis": {
+    "en": {
+      "question": "Does a paper clip help?",
+      "prediction": "Predict first: where will it balance with one clip, and will it fly further? Our estimate: about 10 mm further forward, at 103 mm, with fewer stalls.",
+      "steps": [
+        "Fold two Upper Decks from the same paper.",
+        "Balance each one on a pencil and mark the spot.",
+        "Slide one 33 mm paper clip onto the nose of one copy. Balance it again.",
+        "Launch each copy five times from the same spot, with the same gentle push.",
+        "Mark where each one first touches the floor."
+      ],
+      "lookFor": "Look for swoops and stalls without the clip, and a longer, flatter glide with it."
+    },
+    "es": {
+      "question": "¿Ayuda un clip?",
+      "prediction": "Predice primero: ¿dónde se equilibrará con un clip y volará más lejos? Nuestra estimación: unos 10 mm más adelante, a 103 mm, y con menos desplomes.",
+      "steps": [
+        "Pliega dos Dos pisos con el mismo papel.",
+        "Equilibra cada uno sobre un lápiz y marca el punto.",
+        "Pon un clip de 33 mm en el morro de uno de ellos. Vuelve a equilibrarlo.",
+        "Lanza cada avión cinco veces desde el mismo sitio, con el mismo empujón suave.",
+        "Marca dónde toca el suelo cada uno por primera vez."
+      ],
+      "lookFor": "Fíjate si sube y se desploma sin el clip, y si planea más largo y más recto con él."
+    },
+    "ru": {
+      "question": "Поможет ли скрепка?",
+      "prediction": "Сначала предскажите: где будет точка равновесия со скрепкой и полетит ли самолёт дальше? Наша оценка: примерно на 10 мм ближе к носу, в 103 мм, и реже сваливается.",
+      "steps": [
+        "Сложите два самолёта «Две палубы» из одинаковой бумаги.",
+        "Положите каждый на карандаш и отметьте точку равновесия.",
+        "Наденьте скрепку 33 мм на нос одного самолёта. Снова найдите точку равновесия.",
+        "Запустите каждый пять раз с одного места одинаковым мягким толчком.",
+        "Отметьте, где каждый впервые коснулся пола."
+      ],
+      "lookFor": "Смотрите, взмывает ли самолёт и сваливается без скрепки и планирует ли дольше и ровнее со скрепкой."
+    }
+  },
+  "why": {
+    "en": {
+      "title": "Why it exists",
+      "body": [
+        "Folding the point of a dart back is an old way to blunt the nose and move paper to the front. Open Flight added a small pleat, so the nose has a step you can feel.",
+        "The step is a nod to the raised upper deck of the first Boeing 747, which flew on 9 February 1969. Boeing put the flight deck up there so that cargo versions could open the whole nose. The likeness ends there. The 747 has a tail, four engines and long swept wings. Upper Deck has none of these."
+      ],
+      "borrows": "It borrows the step behind the cockpit of the 747, and nothing else."
+    },
+    "es": {
+      "title": "Por qué existe",
+      "body": [
+        "Doblar hacia atrás la punta de un dardo es una forma antigua de achatar el morro y llevar papel hacia delante. Open Flight añadió un pequeño pliegue, así que el morro tiene un escalón que puedes tocar.",
+        "El escalón recuerda el piso superior del primer Boeing 747, que voló el 9 de febrero de 1969. Boeing subió allí la cabina de mando para que las versiones de carga pudieran abrir todo el morro. El parecido termina ahí. El 747 tiene cola, cuatro motores y alas largas en flecha. Dos pisos no tiene nada de eso."
+      ],
+      "borrows": "Toma del 747 el escalón detrás de la cabina, y nada más."
+    },
+    "ru": {
+      "title": "Откуда эта модель",
+      "body": [
+        "Загнуть острый нос бумажного дротика назад — старый способ сделать нос тупым и перенести бумагу вперёд. Open Flight добавила небольшую складку, и на носу появилась ступенька, которую можно нащупать.",
+        "Ступенька напоминает верхнюю палубу первого Boeing 747, который впервые взлетел 9 февраля 1969 года. Boeing поднял туда кабину экипажа, чтобы у грузовых версий открывался весь нос. На этом сходство заканчивается. У Boeing 747 есть хвост, четыре двигателя и длинные стреловидные крылья. У «Двух палуб» ничего этого нет."
+      ],
+      "borrows": "От Boeing 747 модель берёт только ступеньку за кабиной."
+    }
+  },
+  "facts": {
+    "en": [
+      {
+        "label": "Build time",
+        "value": "15–20 min · 7 steps",
+        "evidence": "estimate"
+      },
+      {
+        "label": "You need",
+        "value": "1 sheet of A4 or US Letter · scissors · 1–2 paper clips",
+        "evidence": null
+      },
+      {
+        "label": "Balance point",
+        "value": "114 mm behind the nose (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Span",
+        "value": "144 mm, tips folded up (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Expected flight",
+        "value": "Slow glider · gentle throw · untested",
+        "evidence": "estimate"
+      }
+    ],
+    "es": [
+      {
+        "label": "Tiempo",
+        "value": "15–20 min · 7 pasos",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Necesitas",
+        "value": "1 hoja A4 o Carta · tijeras · 1–2 clips",
+        "evidence": null
+      },
+      {
+        "label": "Punto de equilibrio",
+        "value": "a 114 mm del morro (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Envergadura",
+        "value": "144 mm, con las puntas dobladas (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Vuelo esperado",
+        "value": "Planeador lento · lanzamiento suave · sin probar",
+        "evidence": "estimate"
+      }
+    ],
+    "ru": [
+      {
+        "label": "Время",
+        "value": "15–20 мин · 7 шагов",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Понадобится",
+        "value": "1 лист A4 или US Letter · ножницы · 1–2 скрепки",
+        "evidence": null
+      },
+      {
+        "label": "Точка равновесия",
+        "value": "114 мм от носа (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Размах",
+        "value": "144 мм с поднятыми законцовками (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Ожидаемый полёт",
+        "value": "Медленный планёр · мягкий бросок · не испытан",
+        "evidence": "estimate"
+      }
+    ]
+  },
+  "references": [
+    {
+      "label": "NASA Glenn Research Center · Beginner’s Guide to Aeronautics: Four forces on an airplane",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/",
+      "note": {
+        "en": "Weight, lift, drag and thrust.",
+        "es": "Peso, sustentación, resistencia y empuje.",
+        "ru": "Вес, подъёмная сила, сопротивление и тяга."
+      }
+    },
+    {
+      "label": "NASA Glenn Research Center · Beginner’s Guide to Aeronautics: Aircraft center of gravity",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-center-of-gravity/",
+      "note": {
+        "en": "Where the weight acts, and how to find it.",
+        "es": "Dónde actúa el peso y cómo encontrarlo.",
+        "ru": "Где действует вес и как его найти."
+      }
+    },
+    {
+      "label": "NASA Glenn Research Center · Beginner’s Guide to Aeronautics: Aircraft elevator",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aircraft-elevator-interactive/",
+      "note": {
+        "en": "How a raised back edge pitches the nose up.",
+        "es": "Cómo un borde trasero levantado sube el morro.",
+        "ru": "Как поднятая задняя кромка поднимает нос."
+      }
+    },
+    {
+      "label": "NASA Glenn Research Center · Beginner’s Guide to Aeronautics: Gliders",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/gliders/",
+      "note": {
+        "en": "Flight with no engine: weight against drag.",
+        "es": "Vuelo sin motor: el peso contra la resistencia.",
+        "ru": "Полёт без двигателя: вес против сопротивления."
+      }
+    },
+    {
+      "label": "Exploratorium · Paper Airplanes, page 2",
+      "url": "https://annex.exploratorium.edu/exploring/paper/airplanes2.html",
+      "note": {
+        "en": "Balance ahead of the lift, nose folds and a bent-up back edge.",
+        "es": "El equilibrio por delante de la sustentación, los pliegues del morro y el borde trasero levantado.",
+        "ru": "Центр тяжести впереди подъёмной силы, сгибы носа и отогнутая вверх задняя кромка."
+      }
+    },
+    {
+      "label": "The Museum of Flight · Boeing 747-121",
+      "url": "https://www.museumofflight.org/exhibits-and-events/aircraft/boeing-747-121",
+      "note": {
+        "en": "The first 747 and its raised upper deck.",
+        "es": "El primer 747 y su piso superior.",
+        "ru": "Первый Boeing 747 и его верхняя палуба."
+      }
+    },
+    {
+      "label": "G. E. Torres and T. J. Mueller (2004), Low-aspect-ratio wing aerodynamics at low Reynolds numbers, AIAA Journal 42(5)",
+      "url": "https://doi.org/10.2514/1.439",
+      "note": {
+        "en": "Measured lift and centre of pressure of short, broad wings at paper-plane speeds.",
+        "es": "Sustentación y centro de presiones medidos en alas cortas y anchas a velocidades de avión de papel.",
+        "ru": "Измеренные подъёмная сила и центр давления коротких широких крыльев на скоростях бумажных самолётов."
+      }
+    },
+    {
+      "label": "E. C. Polhamus (1966), A concept of the vortex lift of sharp-edge delta wings based on a leading-edge-suction analogy, NASA TN D-3767",
+      "url": "https://ntrs.nasa.gov/citations/19670003842",
+      "note": {
+        "en": "Extra lift from the vortices over sharp edges.",
+        "es": "La sustentación extra de los vórtices sobre bordes afilados.",
+        "ru": "Дополнительная подъёмная сила вихрей над острыми кромками."
+      }
+    }
+  ],
+  "pageParameters": {
+    "urlTemplate": {
+      "en": "https://openflight.design/airplanes/boeing-747/{?colors,paper}",
+      "es": "https://openflight.design/es/airplanes/boeing-747/{?colors,paper}",
+      "ru": "https://openflight.design/ru/airplanes/boeing-747/{?colors,paper}"
+    },
+    "parameters": [
+      {
+        "name": "colors",
+        "type": "string",
+        "enum": [
+          "heritage",
+          "festival",
+          "pencil",
+          "airshow"
+        ],
+        "default": "heritage",
+        "description": "Colour scheme for the picture and the printed sheet. Default colours print the published PDF; others are drawn in the browser.",
+        "labels": {
+          "en": {
+            "heritage": "Heritage stripes",
+            "festival": "Festival colors",
+            "pencil": "Graphite",
+            "airshow": "Airshow"
+          },
+          "es": {
+            "heritage": "Franjas clásicas",
+            "festival": "Colores vivos",
+            "pencil": "Grafito",
+            "airshow": "Exhibición aérea"
+          },
+          "ru": {
+            "heritage": "Классические полосы",
+            "festival": "Праздничные цвета",
+            "pencil": "Графит",
+            "airshow": "Авиашоу"
+          }
+        }
+      },
+      {
+        "name": "paper",
+        "type": "string",
+        "enum": [
+          "A4",
+          "US_LETTER"
+        ],
+        "default": "A4",
+        "description": "Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm."
+      }
+    ],
+    "tools": [
+      "openflight_page_get_design",
+      "openflight_page_set_options",
+      "openflight_page_print"
+    ]
+  },
+  "labDetails": {
+    "name": "Airplane lab",
+    "url": {
+      "en": "https://openflight.design/planes.html?lang=en&model=boeing-747",
+      "es": "https://openflight.design/planes.html?lang=es&model=boeing-747",
+      "ru": "https://openflight.design/planes.html?lang=ru&model=boeing-747"
+    },
+    "urlTemplate": "https://openflight.design/planes.html?model=boeing-747{&lang,paper,edge,keel,tips,livery,view}",
+    "parameters": [
+      {
+        "name": "lang",
+        "type": "string",
+        "enum": [
+          "en",
+          "es",
+          "ru"
+        ],
+        "default": "en",
+        "description": "Language of the page, steps and printed sheet."
+      },
+      {
+        "name": "paper",
+        "type": "string",
+        "enum": [
+          "A4",
+          "US_LETTER"
+        ],
+        "default": "A4",
+        "description": "Paper size. Print at 100% (actual size); the 50 mm line on the sheet should measure 50 mm."
+      },
+      {
+        "name": "edge",
+        "type": "string",
+        "enum": [
+          "cut",
+          "whole"
+        ],
+        "default": "cut",
+        "description": "cut prints a border 7 mm inside the sheet to cut along; whole folds the entire sheet with no cutting."
+      },
+      {
+        "name": "keel",
+        "type": "integer",
+        "unit": "mm",
+        "minimum": 12,
+        "maximum": 28,
+        "default": 20,
+        "description": "Keel (body) depth. A deeper keel leaves less paper in each wing."
+      },
+      {
+        "name": "tips",
+        "type": "integer",
+        "unit": "mm",
+        "minimum": 0,
+        "maximum": 12,
+        "default": 6,
+        "description": "Wingtip fold or fin height."
+      },
+      {
+        "name": "livery",
+        "type": "string",
+        "enum": [
+          "heritage",
+          "festival",
+          "pencil",
+          "airshow"
+        ],
+        "default": "heritage",
+        "description": "Printed colour scheme.",
+        "labels": {
+          "en": {
+            "heritage": "Heritage stripes",
+            "festival": "Festival colors",
+            "pencil": "Graphite",
+            "airshow": "Airshow"
+          },
+          "es": {
+            "heritage": "Franjas clásicas",
+            "festival": "Colores vivos",
+            "pencil": "Grafito",
+            "airshow": "Exhibición aérea"
+          },
+          "ru": {
+            "heritage": "Классические полосы",
+            "festival": "Праздничные цвета",
+            "pencil": "Графит",
+            "airshow": "Авиашоу"
+          }
+        }
+      },
+      {
+        "name": "view",
+        "type": "string",
+        "enum": [
+          "guide",
+          "fold",
+          "flight"
+        ],
+        "default": "guide",
+        "description": "Fold diagrams, 3D folds or the flight path."
+      }
+    ],
+    "exports": [
+      "Build PDF",
+      "Cut-and-fold SVG",
+      "Illustrated HTML guide",
+      "Settings JSON (format open-flight-plane)"
+    ],
+    "tools": [
+      "openflight_plane_get_design",
+      "openflight_plane_set_design",
+      "openflight_plane_get_steps",
+      "openflight_plane_go_to_step",
+      "openflight_plane_export"
+    ]
+  },
+  "printAndPlay": {
+    "page": {
+      "en": "https://openflight.design/print/#m=boeing-747&paper=a4",
+      "es": "https://openflight.design/es/print/#m=boeing-747&paper=a4",
+      "ru": "https://openflight.design/ru/print/#m=boeing-747&paper=a4"
+    },
+    "single": {
+      "A4": {
+        "en": "https://openflight.design/print/singles/A1-a4-en.pdf",
+        "es": "https://openflight.design/print/singles/A1-a4-es.pdf",
+        "ru": "https://openflight.design/print/singles/A1-a4-ru.pdf"
+      },
+      "US_LETTER": {
+        "en": "https://openflight.design/print/singles/A1-letter-en.pdf",
+        "es": "https://openflight.design/print/singles/A1-letter-es.pdf",
+        "ru": "https://openflight.design/print/singles/A1-letter-ru.pdf"
+      }
+    }
+  },
+  "licenseTerms": {
+    "spdx": "CC-BY-NC-4.0",
+    "short": "CC BY-NC 4.0",
+    "name": "Creative Commons Attribution-NonCommercial 4.0 International",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "legalcode": "https://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "holder": "Open Flight",
+    "holderUrl": "https://openflight.design/",
+    "since": "2026-11-30",
+    "scope": {
+      "en": "The printable sheets and guides for models A1–A8, B1–B3 and F1–F3, their fold, cut and build drawings and steps, the model drawings and colour schemes, and the settings files the labs export.",
+      "es": "Las hojas y guías imprimibles de los modelos A1–A8, B1–B3 y F1–F3, sus dibujos y pasos de plegado, corte y montaje, los dibujos de los modelos y sus combinaciones de colores, y los archivos de ajustes que exportan los laboratorios.",
+      "ru": "Листы и инструкции для печати моделей A1–A8, B1–B3 и F1–F3, их схемы и шаги сгибания, вырезания и сборки, рисунки моделей и их раскраски, а также файлы настроек, которые сохраняют лаборатории."
+    },
+    "summary": {
+      "en": "Print it, share it, adapt it or translate it for any non-commercial purpose, as long as you credit Open Flight. Selling it or using it commercially needs our permission.",
+      "es": "Puedes imprimirlo, compartirlo, adaptarlo o traducirlo con cualquier fin no comercial, siempre que cites a Open Flight. Para venderlo o usarlo con fines comerciales, necesitas nuestro permiso.",
+      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение."
+    }
+  },
+  "creditHtml": {
+    "en": "<a href=\"https://openflight.design/airplanes/boeing-747/\">Upper Deck</a> (A1) by <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "es": "<a href=\"https://openflight.design/es/airplanes/boeing-747/\">«Dos pisos»</a> (A1), de <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "ru": "<a href=\"https://openflight.design/ru/airplanes/boeing-747/\">«Две палубы»</a> (A1), <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
+  },
+  "evidence": {
+    "en": "No Open Flight design has a recorded test flight yet. Performance figures are model estimates. Build it, launch it and record what happens before you describe how it flies.",
+    "es": "Ningún diseño de Open Flight tiene todavía un vuelo de prueba registrado. Las cifras de rendimiento son estimaciones del modelo. Constrúyelo, lánzalo y anota lo que pasa antes de describir cómo vuela.",
+    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает."
+  }
+}

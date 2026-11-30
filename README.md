@@ -16,7 +16,9 @@ Print at actual size (100%) and measure the 50 mm line on each sheet. Performanc
 
 ## Terms
 
-From 27 November 2026, Open Flight's text, illustrations, lessons, translations and printable sheets are © Open Flight. They are free to read, print and copy for personal, family and classroom use, and all other rights are reserved. Versions released before that date stay available under CC BY-SA 4.0 to anyone who received them. The software is Apache-2.0 and the editable aircraft geometry is CERN-OHL-W-2.0. Photographs and third-party sources keep their own terms. [Licenses and credits](NOTICES.md)
+**Use our designs.** From 30 November 2026 the fourteen model designs (A1–A8, B1–B3, F1–F3) are licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): their printable sheets and guides, drawings, build steps, colour schemes and lab settings files. Print, share, adapt and translate them for any non-commercial purpose, and credit Open Flight with the credit line on each model page. Commercial use needs permission. [How to credit](https://openflight.design/use/)
+
+The book's chapters, lessons and other text are © Open Flight (since 27 November 2026): free to read, print and copy for personal, family and classroom use, with all other rights reserved. Versions released before 27 November 2026 stay available under CC BY-SA 4.0 to anyone who received them. The software is Apache-2.0 and the editable aircraft geometry is CERN-OHL-W-2.0. Photographs and third-party sources keep their own terms. [Licenses and credits](NOTICES.md)
 
 For publishing, translation, school or museum use, use the [contact form](https://openflight.design/contact/).
 
@@ -29,6 +31,10 @@ python3 -m http.server 8000 --directory docs
 ```
 
 To build from source, install Bun 1.4.2, then run `bun install --frozen-lockfile --ignore-scripts` and `bun run build:site`. Run `bun run test` and `bun run typecheck` before proposing a change. The local studio with HTTP and MCP access starts with `bun run editor --workspace ./local/studio --port 4180`. [HTTP routes](api/openapi.json) · [MCP tools](api/mcp-tools.json) · [Integration example](examples/agent-client/journey.ts)
+
+## For agents and apps
+
+No install is needed to explore the designs. [llms.txt](https://openflight.design/llms.txt) is the guide; [/api/v1/models.json](https://openflight.design/api/v1/models.json) lists every design with its steps, lab parameters, printable PDFs and credit line in English, Spanish and Russian, described by [an OpenAPI file](https://openflight.design/api/v1/openapi.json). In a browser, every page offers tools on `window.openflight` (and through WebMCP where the browser supports it) that read and change the design with the same functions as the page's controls.
 
 ## Tell us how it flew
 
