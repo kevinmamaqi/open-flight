@@ -1,11 +1,11 @@
 // Four ready-to-run workshops for teachers, librarians, museum educators and club leaders.
 // Each has a printable guide (host sheet, team log, talk and follow-up) at /teachers/<slug>/.
 // Timings, group sizes and preparation are planning figures: no session has been observed yet.
-import { plateById } from './book/catalog.js?v=428ef7cb414b'
-import { specimenPath } from './model-appearance.js?v=428ef7cb414b'
-import { singlePath } from './print-and-play.js?v=428ef7cb414b'
-import { escapeHtml as e, publicPath, siteLabels } from './site-navigation.js?v=428ef7cb414b'
-import { creditLine } from './design-license.js?v=428ef7cb414b'
+import { plateById } from './book/catalog.js?v=099cc88ee9fc'
+import { specimenPath } from './model-appearance.js?v=099cc88ee9fc'
+import { singlePath } from './print-and-play.js?v=099cc88ee9fc'
+import { escapeHtml as e, publicPath, siteLabels } from './site-navigation.js?v=099cc88ee9fc'
+import { creditLine } from './design-license.js?v=099cc88ee9fc'
 
 const w = (en, es, ru) => ({ en, es, ru })
 const link = (href, label, cls = '') => `<a href="${e(href)}"${cls ? ' class="' + cls + '"' : ''}>${e(label)}</a>`

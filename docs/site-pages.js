@@ -1,18 +1,18 @@
-import { book, chapterById, chapterLabel, chapters, plateById, plateFor, plates } from './book/catalog.js?v=428ef7cb414b'
-import { fieldModel } from './atlas-guide.js?v=428ef7cb414b'
-import { specimenPath } from './model-appearance.js?v=428ef7cb414b'
-import { workshopHome } from './assets/workshop-address.js?v=428ef7cb414b'
-import { defaultPrintPath, plateMarkup, plateSteps } from './plate.js?v=428ef7cb414b'
-import { chapterBody as writtenChapter, contestScorecard, contestWords } from './book/render-chapter.js?v=428ef7cb414b'
-import { singlePath } from './print-and-play.js?v=428ef7cb414b'
-import { balloonArt, balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=428ef7cb414b'
-import { balloonBody } from './book/render-paper-balloons.js?v=428ef7cb414b'
-import { breadcrumbs, escapeHtml as e, navHref, pageLabel, publicPath, siteFooter, siteHeader, siteLabels, siteLocales } from './site-navigation.js?v=428ef7cb414b'
-import { readingTogether } from './site-home.js?v=428ef7cb414b'
-import { useBody, useWords } from './use-page.js?v=428ef7cb414b'
-import { basedOn, creditLine, designLicense, designPage } from './design-license.js?v=428ef7cb414b'
-import { specimenPath as specimen } from './model-appearance.js?v=428ef7cb414b'
-import { workshopBody, workshopCard, workshopFor, workshopRoutes, workshops, workshopWords, hostQuestions } from './workshops.js?v=428ef7cb414b'
+import { book, chapterById, chapterLabel, chapters, plateById, plateFor, plates } from './book/catalog.js?v=099cc88ee9fc'
+import { fieldModel } from './atlas-guide.js?v=099cc88ee9fc'
+import { specimenPath } from './model-appearance.js?v=099cc88ee9fc'
+import { workshopHome } from './assets/workshop-address.js?v=099cc88ee9fc'
+import { defaultPrintPath, plateMarkup, plateSteps } from './plate.js?v=099cc88ee9fc'
+import { chapterBody as writtenChapter, contestScorecard, contestWords } from './book/render-chapter.js?v=099cc88ee9fc'
+import { singlePath } from './print-and-play.js?v=099cc88ee9fc'
+import { balloonArt, balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=099cc88ee9fc'
+import { balloonBody } from './book/render-paper-balloons.js?v=099cc88ee9fc'
+import { breadcrumbs, escapeHtml as e, navHref, pageLabel, publicPath, siteFooter, siteHeader, siteLabels, siteLocales } from './site-navigation.js?v=099cc88ee9fc'
+import { readingTogether } from './site-home.js?v=099cc88ee9fc'
+import { useBody, useWords } from './use-page.js?v=099cc88ee9fc'
+import { basedOn, creditLine, designLicense, designPage } from './design-license.js?v=099cc88ee9fc'
+import { specimenPath as specimen } from './model-appearance.js?v=099cc88ee9fc'
+import { workshopBody, workshopCard, workshopFor, workshopRoutes, workshops, workshopWords, hostQuestions } from './workshops.js?v=099cc88ee9fc'
 
 const w = (en, es, ru) => ({ en, es, ru })
 
@@ -364,7 +364,8 @@ function bookBody(lang, base) {
     <div><p class="eyebrow">${t('status')}</p><h1>${e(book.title[lang])}</h1>
       <p class="plate-lineage">${e(t('subtitle'))}</p>
       <p class="lede">${e(book.promise[lang])}</p>
-      ${link(base + publicPath('home', lang) + '#contents', t('read'), 'button primary')}</div>
+      <div class="actions">${link(base + publicPath('contact', lang) + '?topic=copy', siteLabels.reserve[lang], 'button primary')}${link(base + publicPath('home', lang) + '#contents', t('read'), 'button secondary')}</div>
+      <p class="hint">${e(siteLabels.reserveNote[lang])}</p></div>
     <div class="product-art book-cover-art"><img src="${base}assets/book/preview/cover.webp" alt="${e(book.title[lang])}" decoding="async"></div>
   </section>
   ${partnerBand(lang, base)}
@@ -398,6 +399,7 @@ const contactWords = {
   topic: w('About', 'Tema', 'Тема'),
   topics: [
     ['publishing', w('Publishing the book', 'Publicar el libro', 'Издание книги')],
+    ['copy', siteLabels.reserve],
     ['school', w('A school or classroom', 'Una escuela o un aula', 'Школа или класс')],
     ['museum', w('A museum or science centre', 'Un museo o centro de ciencia', 'Музей или научный центр')],
     ['press', w('Press', 'Prensa', 'Пресса')],
@@ -405,6 +407,10 @@ const contactWords = {
     ['other', w('Something else', 'Otra cosa', 'Другое')],
   ],
   message: w('Message', 'Mensaje', 'Сообщение'),
+  // Filled in for contact/?topic=copy, so reserving takes only a name and an email.
+  copyMessage: w('Please write to me when The Shape of Flight can be ordered.',
+    'Escribidme cuando se pueda pedir La forma del vuelo.',
+    'Напишите мне, когда «Форму полёта» можно будет заказать.'),
   messageHint: w('At least a few words (10 characters).', 'Al menos unas palabras (10 caracteres).', 'Хотя бы несколько слов (10 символов).'),
   nameError: w('Add your name.', 'Añade tu nombre.', 'Укажите имя.'),
   emailError: w('Add an email address we can reply to, such as name@example.com.', 'Añade un correo al que podamos responder, como nombre@ejemplo.com.', 'Укажите email для ответа, например name@example.com.'),
@@ -426,7 +432,7 @@ function contactBody(lang, base) {
   return `<section class="product-hero product-hero-text"><div>
     <h1>${e(t('title'))}</h1><p class="lede">${e(t('lede'))}</p></div></section>
   <form class="contact-form panel" id="contact-form" method="post" action="/api/contact" lang="${lang}" novalidate
-    data-sending="${e(t('sending'))}" data-sent="${e(t('sent'))}" data-invalid="${e(t('invalid'))}" data-failed="${e(t('failed'))}" data-challenge="${e(t('challenge'))}">
+    data-sending="${e(t('sending'))}" data-sent="${e(t('sent'))}" data-invalid="${e(t('invalid'))}" data-failed="${e(t('failed'))}" data-challenge="${e(t('challenge'))}" data-copy-message="${e(t('copyMessage'))}">
     <input type="hidden" name="lang" value="${lang}">
     <p class="contact-trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></p>
     ${field('name', t('name'), '<input id="contact-name" name="name" autocomplete="name" maxlength="120" required aria-describedby="contact-name-error">')}

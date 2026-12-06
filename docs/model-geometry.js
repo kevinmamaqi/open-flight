@@ -1,6 +1,6 @@
-import { makePlane } from './assets/planes/core.js?v=428ef7cb414b'
-import { stripes } from './assets/planes/drawing.js?v=428ef7cb414b'
-import { makeWorld } from './flight-geometry.js?v=428ef7cb414b'
+import { makePlane } from './assets/planes/core.js?v=099cc88ee9fc'
+import { stripes } from './assets/planes/drawing.js?v=099cc88ee9fc'
+import { makeWorld } from './flight-geometry.js?v=099cc88ee9fc'
 
 // K2: the same folded body under swept forewings, with the clips in the longer head.
 export function costaModel(plan, api) {

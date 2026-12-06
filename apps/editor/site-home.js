@@ -15,14 +15,16 @@ import { escapeHtml as e, publicPath, siteFooter, siteLabels, siteLocales } from
 const w = (en, es, ru) => ({ en, es, ru })
 const copy = {
   // Cover
-  seeAll: w('Meet all fourteen flyers', 'Conoce los catorce modelos', 'Все четырнадцать моделей'),
+  start: w('Print your first three flyers', 'Imprime tus tres primeros modelos', 'Распечатайте первые три модели'),
   facts: [
     w('14 flyers, one sheet each', '14 modelos, una hoja cada uno', '14 моделей, каждая из одного листа'),
     w('Free to print on A4 or US Letter', 'Gratis para imprimir en A4 o Carta', 'Бесплатная печать на A4 или US Letter'),
     w('Ages 5 to 95, no account', 'De 5 a 95 años, sin cuenta', 'От 5 до 95 лет, без регистрации'),
     w('English · Español · Русский', 'English · Español · Русский', 'English · Español · Русский'),
   ],
-  printHelp: w('Pick up to three designs and get one PDF.', 'Elige hasta tres modelos y descarga un solo PDF.', 'Выберите до трёх моделей и получите один PDF.'),
+  printHelp: w('A butterfly, an airplane and a ring in one free PDF. You need scissors and two paper clips.',
+    'Una mariposa, un avión y un anillo en un solo PDF gratuito. Necesitas tijeras y dos clips.',
+    'Бабочка, самолёт и кольцо в одном бесплатном PDF. Понадобятся ножницы и две скрепки.'),
   project: w('Project', 'Proyecto', 'Проект'),
   plate: w('Plate', 'Lámina', 'Таблица'),
   sheet: w('Sheet', 'Hoja', 'Лист'),
@@ -114,9 +116,9 @@ const copy = {
   // The printed book
   bookEyebrow: w('The printed edition · in preparation', 'La edición impresa · en preparación', 'Печатное издание · готовится'),
   bookTitle: w('On its way to print', 'Camino de la imprenta', 'На пути к печати'),
-  bookText: w('We are preparing The Shape of Flight, the first Open Flight collection, as a printed book for readers aged 8 to 12. The current proof has 136 pages with seven chapters, an annex with every model and a section on paper balloons. The chapters on this site are its free web edition.',
-    'Estamos preparando La forma del vuelo, la primera colección de Open Flight, como libro impreso para lectores de 8 a 12 años. La maqueta actual tiene 136 páginas con siete capítulos, un anexo con todos los modelos y una sección sobre globos de papel. Los capítulos de esta web son su edición digital gratuita.',
-    'Мы готовим к печати «Форму полёта», первую коллекцию Open Flight, — книгу для читателей 8–12 лет. В текущей версии 136 страниц, семь глав, приложение со всеми моделями и раздел о бумажных шарах. Главы на этом сайте составляют её бесплатное веб-издание.'),
+  bookText: w('The Shape of Flight is becoming a printed book for readers aged 8 to 12: every model, every experiment and the science behind them in one place to keep. The current proof has 136 pages with seven chapters, an annex with every model and a section on paper balloons. Reserve a copy and we will write to you once, when it can be ordered.',
+    'La forma del vuelo será un libro impreso para lectores de 8 a 12 años: todos los modelos, todos los experimentos y la ciencia que los explica, juntos en un libro para conservar. La maqueta actual tiene 136 páginas con siete capítulos, un anexo con todos los modelos y una sección sobre globos de papel. Reserva un ejemplar y te escribiremos una vez, cuando se pueda pedir.',
+    '«Форма полёта» станет печатной книгой для читателей 8–12 лет: все модели, все опыты и наука о них в одной книге, которую можно хранить. В текущей вёрстке 136 страниц, семь глав, приложение со всеми моделями и раздел о бумажных шарах. Забронируйте экземпляр, и мы напишем вам один раз, когда книгу можно будет заказать.'),
   bookFacts: [
     [w('Pages in the proof', 'Páginas en la maqueta', 'Страниц в вёрстке'), '136'],
     [w('Reader ages', 'Edad lectora', 'Возраст читателей'), '8–12'],
@@ -268,6 +270,9 @@ export function renderHome(lang) {
   const canonical = workshopHome + publicPath('home', lang)
   const title = book.title[lang] + ' · Open Flight'
   const spreads = ['toc', 'nature', 'plate-A1']
+  // The two asks: print the First flight set now, and reserve the printed book.
+  const firstSet = './' + publicPath('print', lang) + '#set=' + readySetById('first-flight').id
+  const reserve = './' + publicPath('contact', lang) + '?topic=copy'
   return `<!doctype html>
 <html lang="${lang}">
 <head>
@@ -311,9 +316,9 @@ export function renderHome(lang) {
           <p class="eyebrow">Open Flight · ${e(book.collection[lang])}</p>
           <h1 id="book-title">${titleStack(lang)}</h1>
           <p class="lede">${e(book.promise[lang])}</p>
-          <div class="actions"><a class="button primary" href="./${publicPath('print', lang)}">${siteLabels.print[lang]}</a>
-            <a class="text-link" href="#fleet">${copy.seeAll[lang]} ↓</a></div>
+          <div class="actions"><a class="button primary" href="${firstSet}">${copy.start[lang]}</a></div>
           <p class="hint">${copy.printHelp[lang]}</p>
+          <p><a class="text-link" href="${reserve}">${siteLabels.reserve[lang]} →</a></p>
           <ul class="hero-facts">${copy.facts.map(fact => '<li>' + e(fact[lang]) + '</li>').join('')}</ul>
         </div>
         ${cover(lang)}
@@ -327,6 +332,23 @@ export function renderHome(lang) {
     <section class="start wrap" id="start" aria-labelledby="start-title">
       <h2 id="start-title">${copy.startTitle[lang]}</h2>
       <ul class="doors">${doors(lang)}</ul>
+    </section>
+    <section class="book-band" id="book" aria-labelledby="book-band-title">
+      <div class="book-band-in wrap">
+        <div class="book-band-copy">
+          <p class="eyebrow">${copy.bookEyebrow[lang]}</p>
+          <h2 id="book-band-title">${copy.bookTitle[lang]}</h2>
+          <p>${e(copy.bookText[lang])}</p>
+          <dl class="book-facts">${copy.bookFacts.map(([label, value]) => `<div><dt>${e(label[lang])}</dt><dd>${e(value)}</dd></div>`).join('')}</dl>
+          <div class="actions"><a class="button primary" href="${reserve}">${siteLabels.reserve[lang]}</a>
+            <a class="text-link" href="./${publicPath('flight-book', lang)}">${copy.bookAction[lang]} →</a></div>
+          <p class="hint">${siteLabels.reserveNote[lang]}</p>
+        </div>
+        <figure class="spreads">
+          <a class="spreads-pages" href="./${publicPath('flight-book', lang)}" aria-label="${copy.bookAction[lang]}">${spreads.map(id => `<img src="./assets/book/preview/${id}.webp" alt="" loading="lazy" decoding="async">`).join('')}</a>
+          <figcaption class="hint">${copy.spreads[lang]}</figcaption>
+        </figure>
+      </div>
     </section>
     <section class="fleet wrap" id="fleet" aria-labelledby="fleet-title" data-fleet>
       <div class="section-head"><h2 id="fleet-title">${copy.fleetTitle[lang]}</h2><p class="lede">${copy.fleetText[lang]}</p></div>
@@ -342,22 +364,6 @@ export function renderHome(lang) {
         ${copy.oneSheet.map(p => '<p>' + e(p[lang]) + '</p>').join('')}
         <a class="text-link" href="./${publicPath('contact', lang)}?topic=flight">${copy.report[lang]} →</a></div>
       <dl class="reading-together">${copy.together.map(([term, text]) => '<div><dt>' + e(term[lang]) + '</dt><dd>' + e(text[lang]) + '</dd></div>').join('')}</dl>
-    </section>
-    <section class="book-band" id="book" aria-labelledby="book-band-title">
-      <div class="book-band-in wrap">
-        <div class="book-band-copy">
-          <p class="eyebrow">${copy.bookEyebrow[lang]}</p>
-          <h2 id="book-band-title">${copy.bookTitle[lang]}</h2>
-          <p>${e(copy.bookText[lang])}</p>
-          <dl class="book-facts">${copy.bookFacts.map(([label, value]) => `<div><dt>${e(label[lang])}</dt><dd>${e(value)}</dd></div>`).join('')}</dl>
-          <p class="door-links"><a class="text-link" href="./${publicPath('flight-book', lang)}">${copy.bookAction[lang]} →</a>
-            <a class="text-link" href="./${publicPath('contact', lang)}?topic=publishing">${copy.bookWrite[lang]} →</a></p>
-        </div>
-        <figure class="spreads">
-          <a class="spreads-pages" href="./${publicPath('flight-book', lang)}" aria-label="${copy.bookAction[lang]}">${spreads.map(id => `<img src="./assets/book/preview/${id}.webp" alt="" loading="lazy" decoding="async">`).join('')}</a>
-          <figcaption class="hint">${copy.spreads[lang]}</figcaption>
-        </figure>
-      </div>
     </section>
   </main>
   <footer class="site-footer wrap">${siteFooter(lang, './')}</footer>

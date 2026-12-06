@@ -11,6 +11,7 @@ if (form) {
   const topic = new URLSearchParams(location.search).get('topic')
   const topics = form.querySelector('#contact-topic')
   if (topic && [...topics.options].some(option => option.value === topic)) topics.value = topic
+  if (topic === 'copy') form.querySelector('#contact-message').value ||= form.dataset.copyMessage
   form.addEventListener('submit', async event => {
     event.preventDefault()
     const data = Object.fromEntries(new FormData(form))

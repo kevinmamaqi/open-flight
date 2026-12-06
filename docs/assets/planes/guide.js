@@ -1,7 +1,7 @@
-import { aircraftPortrait } from './field-portraits.js?v=428ef7cb414b'
-import { esc, svgParts, specimenScene } from './drawing.js?v=428ef7cb414b'
-import { planeCredits, creditText, creditLinks } from './credits.js?v=428ef7cb414b'
-import { color } from '../brand/tokens.js?v=428ef7cb414b'
+import { aircraftPortrait } from './field-portraits.js?v=099cc88ee9fc'
+import { esc, svgParts, specimenScene } from './drawing.js?v=099cc88ee9fc'
+import { planeCredits, creditText, creditLinks } from './credits.js?v=099cc88ee9fc'
+import { color } from '../brand/tokens.js?v=099cc88ee9fc'
 // Faces of the sheet, told apart by lightness: white front, pale reverse, shaded moving flap.
 const ink = color.diagramInk,
   printed = color.diagramFront,

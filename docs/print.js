@@ -1,14 +1,14 @@
 // /print/: choose one to three designs, then get one PDF.
 // One design, and the three ready sets, are static files from the build. Two or three designs
 // are those singles joined here with pdf-lib, which loads only when a second design is chosen.
-import { breadcrumbs, navHref, siteHeader, siteLabels, siteLocales } from './site-navigation.js?v=428ef7cb414b'
-import { printFooterHtml, printPageHtml } from './print-page.js?v=428ef7cb414b'
-import { counted, printCopy, printName } from './print-copy.js?v=428ef7cb414b'
-import { designName } from './print-guide-content.js?v=428ef7cb414b'
+import { breadcrumbs, navHref, siteHeader, siteLabels, siteLocales } from './site-navigation.js?v=099cc88ee9fc'
+import { printFooterHtml, printPageHtml } from './print-page.js?v=099cc88ee9fc'
+import { counted, printCopy, printName } from './print-copy.js?v=099cc88ee9fc'
+import { designName } from './print-guide-content.js?v=099cc88ee9fc'
 import {
   bookletLink, defaultPaper, formatBytes, maxDesigns, pageCount, printFilename, readSelection,
   readySetById, readySetFor, resolvePlate, selectionHash, setPath, singlePath, staticPath, toggleDesign,
-} from './print-and-play.js?v=428ef7cb414b'
+} from './print-and-play.js?v=099cc88ee9fc'
 
 const storageKey = 'open-flight-print'
 const $ = (id) => document.getElementById(id)
@@ -137,7 +137,7 @@ async function prepareMerge() {
   if (merged.has(snapshot)) return merged.get(snapshot)
   const ids = [...state.plates], { paper } = state
   const [library, ...singles] = await Promise.all([
-    engine ??= import('./print-merge-engine.js?v=428ef7cb414b'),
+    engine ??= import('./print-merge-engine.js?v=099cc88ee9fc'),
     ...ids.map((id) => fetchBytes(singlePath(id, paper, lang))),
   ])
   const bytes = await library.mergePdfs(singles, { title: library.setTitle(ids), lang })

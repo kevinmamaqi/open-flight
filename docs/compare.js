@@ -1,5 +1,5 @@
-import { compareModels, designIds, fieldModel } from './atlas-guide.js?v=428ef7cb414b'
-import { currentLocale, homeURL, localizedLinks } from './atlas-nav.js?v=428ef7cb414b'
+import { compareModels, designIds, fieldModel } from './atlas-guide.js?v=099cc88ee9fc'
+import { currentLocale, homeURL, localizedLinks } from './atlas-nav.js?v=099cc88ee9fc'
 const lang = currentLocale(),
   i = { en: 0, es: 1, ru: 2 }[lang]
 const t = (en, es, ru) => [en, es, ru][i],

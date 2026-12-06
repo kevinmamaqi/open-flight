@@ -1,11 +1,11 @@
-import { foldArtwork, showFoldStep } from './fold-lesson.js?v=428ef7cb414b'
-import { makePlane, planeCatalog, planeSource, sheetSizes, liveries, sheetEdges, revision } from './assets/planes/core.js?v=428ef7cb414b'
-import { planeSvg, planeSpecimen, esc, stripes } from './assets/planes/drawing.js?v=428ef7cb414b'
-import { foldSvg, planeGuide } from './assets/planes/guide.js?v=428ef7cb414b'
-import { planeBrowserPdf } from './assets/planes/print.js?v=428ef7cb414b'
-import { appearanceChoices } from './model-appearance.js?v=428ef7cb414b'
-import { deliverFile, exposeTools } from './agent-tools.js?v=428ef7cb414b'
-import { plateById, plateFor } from './book/catalog.js?v=428ef7cb414b'
+import { foldArtwork, showFoldStep } from './fold-lesson.js?v=099cc88ee9fc'
+import { makePlane, planeCatalog, planeSource, sheetSizes, liveries, sheetEdges, revision } from './assets/planes/core.js?v=099cc88ee9fc'
+import { planeSvg, planeSpecimen, esc, stripes } from './assets/planes/drawing.js?v=099cc88ee9fc'
+import { foldSvg, planeGuide } from './assets/planes/guide.js?v=099cc88ee9fc'
+import { planeBrowserPdf } from './assets/planes/print.js?v=099cc88ee9fc'
+import { appearanceChoices } from './model-appearance.js?v=099cc88ee9fc'
+import { deliverFile, exposeTools } from './agent-tools.js?v=099cc88ee9fc'
+import { plateById, plateFor } from './book/catalog.js?v=099cc88ee9fc'
 
 const words = {
   fieldTitle: ['From aircraft to paper', 'От самолёта к бумаге', 'Del avión real al papel'],
@@ -188,10 +188,10 @@ function copyFor(plan) {
       el.textContent = tr(el.dataset.copy)
     })
 }
-import { flightPhysics,physicsTitle } from './atlas-physics.js?v=428ef7cb414b'
-import { currentLocale, languageSwitch, localizedLinks } from './atlas-nav.js?v=428ef7cb414b'
-import { studioOrigins, bookColorAction } from './studio-origins.js?v=428ef7cb414b'
-import { bookFromStudio } from './model-studio.js?v=428ef7cb414b'
+import { flightPhysics,physicsTitle } from './atlas-physics.js?v=099cc88ee9fc'
+import { currentLocale, languageSwitch, localizedLinks } from './atlas-nav.js?v=099cc88ee9fc'
+import { studioOrigins, bookColorAction } from './studio-origins.js?v=099cc88ee9fc'
+import { bookFromStudio } from './model-studio.js?v=099cc88ee9fc'
 const $ = (id) => document.getElementById(id)
 const updateAtlas = studioOrigins($('origin-atlas'))
 const params = new URLSearchParams(location.search)
@@ -459,7 +459,7 @@ function renderStep() {
 }
 async function updateViewer() {
   try {
-    loadingViewer ??= import('./flight-viewer.js?v=428ef7cb414b')
+    loadingViewer ??= import('./flight-viewer.js?v=099cc88ee9fc')
       .then(({ mountFlightViewer }) => mountFlightViewer($('three')))
       .catch((error) => {
         loadingViewer = undefined

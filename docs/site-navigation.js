@@ -1,4 +1,4 @@
-import { appendix, chapterLabel, chapters } from './book/catalog.js?v=428ef7cb414b'
+import { appendix, chapterLabel, chapters } from './book/catalog.js?v=099cc88ee9fc'
 
 export const siteLocales = ['en', 'es', 'ru']
 const words = (en, es, ru) => ({ en, es, ru })
@@ -13,6 +13,11 @@ export const siteLabels = {
   'flight-book': words('The book', 'El libro', 'Книга'),
   teachers: words('For teachers', 'Para docentes', 'Для учителей'),
   contact: words('Contact', 'Contacto', 'Контакты'),
+  // Reserving the printed book: no payment and no stored list, one email when it can be ordered.
+  reserve: words('Reserve the printed book', 'Reserva el libro impreso', 'Забронировать печатную книгу'),
+  reserveNote: words('Free and no payment. We write once, when it can be ordered.',
+    'Gratis y sin pago. Te escribimos una vez, cuando se pueda pedir.',
+    'Бесплатно и без оплаты. Напишем один раз, когда книгу можно будет заказать.'),
   use: words('Use our designs', 'Usa nuestros diseños', 'Используйте наши модели'),
   'how-it-flies': chapter('how-it-flies').title,
   airplanes: chapter('airplanes').title,
