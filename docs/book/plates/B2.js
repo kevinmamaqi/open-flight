@@ -1,6 +1,6 @@
-import localizedCopy from "../../assets/copy/book/plates/B2.json?v=ce7d156b2efd" with { type: "json" }
+import localizedCopy from "../../assets/copy/book/plates/B2.json?v=11667e821c10" with { type: "json" }
 // Plate B2, Blue morpho. Spanish and Russian need a native read before release.
-import { butterflyFlight, butterflyGlance, butterflyReferences } from './B-shared.js?v=ce7d156b2efd'
+import { butterflyFlight, butterflyGlance, butterflyReferences } from './B-shared.js?v=11667e821c10'
 
 export default {
   id: 'B2', model: 'morpho',

@@ -1,7 +1,7 @@
-import localizedCopy from "../../assets/copy/book/plates/F2.json?v=ce7d156b2efd" with { type: "json" }
+import localizedCopy from "../../assets/copy/book/plates/F2.json?v=11667e821c10" with { type: "json" }
 // Plate F2, Maple spinner (after Gregory Vogt's NASA Glenn activity). Spanish and Russian
 // need a native read.
-import { objectData } from '../figures/object-data.js?v=ce7d156b2efd'
+import { objectData } from '../figures/object-data.js?v=11667e821c10'
 
 const w = (en, es, ru) => ({ en, es, ru })
 const s = objectData.samara

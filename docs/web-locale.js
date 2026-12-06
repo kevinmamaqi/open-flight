@@ -1,6 +1,6 @@
 // Interactive worktables keep using the paper and saved-file locales they support.
 // Localized HTML sets its display language separately.
-import labels from './assets/copy/web-interface.json?v=ce7d156b2efd' with { type: 'json' }
+import labels from './assets/copy/web-interface.json?v=11667e821c10' with { type: 'json' }
 
 export const webLocale = typeof document === 'undefined' ? undefined : document.documentElement.dataset.webLocale
 

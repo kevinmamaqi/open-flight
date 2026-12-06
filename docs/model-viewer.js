@@ -1,8 +1,8 @@
-import * as THREE from './assets/viewer/three.js?v=ce7d156b2efd'
-import { objectModel } from './assets/objects/geometry.js?v=ce7d156b2efd'
-import { objectIds } from './assets/objects/appearance.js?v=ce7d156b2efd'
-import { planeModel, dartModel } from './model-geometry.js?v=ce7d156b2efd'
-import { makeScene, textureFor } from './model-scene.js?v=ce7d156b2efd'
+import * as THREE from './assets/viewer/three.js?v=11667e821c10'
+import { objectModel } from './assets/objects/geometry.js?v=11667e821c10'
+import { objectIds } from './assets/objects/appearance.js?v=11667e821c10'
+import { planeModel, dartModel } from './model-geometry.js?v=11667e821c10'
+import { makeScene, textureFor } from './model-scene.js?v=11667e821c10'
 
 export function createViewer(container, id, lang, onProgress) {
   const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true })
@@ -69,7 +69,7 @@ export function createViewer(container, id, lang, onProgress) {
       if (objectIds.includes(id)) model = objectModel(id, paint, second)
       else if (id.includes('-')) model = planeModel(id, paint, paper)
       else {
-        const api = await import('./browser-workshop.js?v=ce7d156b2efd')
+        const api = await import('./browser-workshop.js?v=11667e821c10')
         model = dartModel(api.makeK3({ species: id, appearance_id: paint, span_mm: span, paper, locale: lang }), api)
       }
       const nextTexture = await textureFor(model, 'studio')

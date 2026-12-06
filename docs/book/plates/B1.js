@@ -1,6 +1,6 @@
-import localizedCopy from "../../assets/copy/book/plates/B1.json?v=ce7d156b2efd" with { type: "json" }
+import localizedCopy from "../../assets/copy/book/plates/B1.json?v=11667e821c10" with { type: "json" }
 // Plate B1, Monarch. Spanish and Russian need a native read before release.
-import { butterflyFlight, butterflyGlance, butterflyReferences } from './B-shared.js?v=ce7d156b2efd'
+import { butterflyFlight, butterflyGlance, butterflyReferences } from './B-shared.js?v=11667e821c10'
 
 export default {
   id: 'B1', model: 'monarch',

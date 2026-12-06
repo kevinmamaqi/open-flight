@@ -1,17 +1,17 @@
-import localizedCopy from "./assets/copy/site-home.json?v=ce7d156b2efd" with { type: "json" }
+import localizedCopy from "./assets/copy/site-home.json?v=11667e821c10" with { type: "json" }
 // The home page is the book's cover and front door. It shows the book, how a sheet becomes a
 // flight, where each reader starts (families, teachers, publishers and press, the curious), every
 // model, and the chapters. Chapter 1, "One sheet", is set on the page itself. The header comes
 // from site-navigation.js at build time.
-import { appendix, book, chapterLabel, chapters, plates } from './book/catalog.js?v=ce7d156b2efd'
-import { balloonArt, balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=ce7d156b2efd'
-import { openerPhoto } from './book/render-chapter.js?v=ce7d156b2efd'
-import { photoCredit, photoFor, photoPath } from './book/photos.js?v=ce7d156b2efd'
-import { fieldModel } from './atlas-guide.js?v=ce7d156b2efd'
-import { specimenPath } from './model-appearance.js?v=ce7d156b2efd'
-import { readySetById } from './print-and-play.js?v=ce7d156b2efd'
-import { workshopHome } from './assets/workshop-address.js?v=ce7d156b2efd'
-import { escapeHtml as e, publicPath, siteFooter, siteLabels, siteLocales } from './site-navigation.js?v=ce7d156b2efd'
+import { appendix, book, chapterLabel, chapters, plates } from './book/catalog.js?v=11667e821c10'
+import { balloonArt, balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=11667e821c10'
+import { openerPhoto } from './book/render-chapter.js?v=11667e821c10'
+import { photoCredit, photoFor, photoPath } from './book/photos.js?v=11667e821c10'
+import { fieldModel } from './atlas-guide.js?v=11667e821c10'
+import { specimenPath } from './model-appearance.js?v=11667e821c10'
+import { readySetById } from './print-and-play.js?v=11667e821c10'
+import { workshopHome } from './assets/workshop-address.js?v=11667e821c10'
+import { escapeHtml as e, publicPath, siteFooter, siteLabels, siteLocales } from './site-navigation.js?v=11667e821c10'
 
 const copy = {
   // Cover

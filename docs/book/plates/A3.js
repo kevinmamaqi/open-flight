@@ -1,9 +1,9 @@
-import localizedCopy from "../../assets/copy/book/plates/A3.json?v=ce7d156b2efd" with { type: "json" }
+import localizedCopy from "../../assets/copy/book/plates/A3.json?v=11667e821c10" with { type: "json" }
 // Plate A3 · Tailwind, after the Ilyushin Il-62. Content contract: ../README.md.
 // Numbers come from figures/airplane-balance.js (A4, cut border, 80 g/m²): estimates, not measurements.
 // Spanish (tú) and Russian (вы) are drafts and need a native read before release.
 // Editor: replace the tail-strut source (currently general knowledge) with an Ilyushin or museum source before print.
-import { references as shared } from './A-references.js?v=ce7d156b2efd'
+import { references as shared } from './A-references.js?v=11667e821c10'
 
 export default {
   id: 'A3',

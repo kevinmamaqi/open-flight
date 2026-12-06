@@ -1,12 +1,12 @@
 // Butterfly lab for K3, the dart butterfly: choose a species, span, colors and paper, read the
 // balance estimate and download the three-page sheet. Everything is drawn in the browser.
 // The page keeps its /costa address so links to the earlier K2 lab still open it.
-import { currentLocale, localizedLinks } from './atlas-nav.js?v=ce7d156b2efd'
-import * as api from './browser-workshop.js?v=ce7d156b2efd'
-import { sheetName } from './family-sheets.js?v=ce7d156b2efd'
-import { appearanceChoices } from './model-appearance.js?v=ce7d156b2efd'
-import { bookFromStudio } from './model-studio.js?v=ce7d156b2efd'
-import { deliverFile, exposeTools } from './agent-tools.js?v=ce7d156b2efd'
+import { currentLocale, localizedLinks } from './atlas-nav.js?v=11667e821c10'
+import * as api from './browser-workshop.js?v=11667e821c10'
+import { sheetName } from './family-sheets.js?v=11667e821c10'
+import { appearanceChoices } from './model-appearance.js?v=11667e821c10'
+import { bookFromStudio } from './model-studio.js?v=11667e821c10'
+import { deliverFile, exposeTools } from './agent-tools.js?v=11667e821c10'
 
 const languages = ['en', 'es', 'ru']
 const copy = {

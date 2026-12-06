@@ -1,8 +1,8 @@
-import localizedCopy from "./assets/copy/print-copy.json?v=ce7d156b2efd" with { type: "json" }
+import localizedCopy from "./assets/copy/print-copy.json?v=11667e821c10" with { type: "json" }
 // Words on the Print & Play page, in English, Spanish and Russian.
 // Short sentences, no exclamation marks. Spanish uses tú; Russian uses вы.
 // Spanish and Russian need a native read before release.
-import { appendix } from './book/catalog.js?v=ce7d156b2efd'
+import { appendix } from './book/catalog.js?v=11667e821c10'
 
 
 export const printName = appendix.find(item => item.id === 'print').title

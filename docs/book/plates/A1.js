@@ -1,9 +1,9 @@
-import localizedCopy from "../../assets/copy/book/plates/A1.json?v=ce7d156b2efd" with { type: "json" }
+import localizedCopy from "../../assets/copy/book/plates/A1.json?v=11667e821c10" with { type: "json" }
 // Plate A1 · Upper Deck, after the Boeing 747. Content contract: ../README.md.
 // Numbers come from figures/airplane-balance.js (A4, cut border, 80 g/m²): estimates, not measurements.
 // Spanish (tú) and Russian (вы) are drafts and need a native read before release.
 // Editor: check the cargo-nose sentence against a Museum of Flight or Boeing source before print.
-import { references as shared } from './A-references.js?v=ce7d156b2efd'
+import { references as shared } from './A-references.js?v=11667e821c10'
 
 export default {
   id: 'A1',

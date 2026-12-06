@@ -2,8 +2,8 @@
 // chapters/contests.js. records-distance is 696 units wide at 4 units per metre, so
 // placed 174 mm wide in the book it is exactly 1:1000 (1 mm on the page = 1 m).
 // The "as of" date is drawn inside each figure.
-import { records } from '../chapters/contests.js?v=ce7d156b2efd'
-import { blue, frame, ink, kite, line, muted, n, text } from './chapter-kit.js?v=ce7d156b2efd'
+import { records } from '../chapters/contests.js?v=11667e821c10'
+import { blue, frame, ink, kite, line, muted, n, text } from './chapter-kit.js?v=11667e821c10'
 
 const w = (en, es, ru) => ({ en, es, ru })
 const words = {

@@ -1,5 +1,5 @@
-import localizedCopy from "./assets/copy/site-navigation.json?v=ce7d156b2efd" with { type: "json" }
-import { appendix, chapterLabel, chapters } from './book/catalog.js?v=ce7d156b2efd'
+import localizedCopy from "./assets/copy/site-navigation.json?v=11667e821c10" with { type: "json" }
+import { appendix, chapterLabel, chapters } from './book/catalog.js?v=11667e821c10'
 
 export const siteLocales = ['en', 'es', 'ru']
 const chapter = id => chapters.find(item => item.id === id)
