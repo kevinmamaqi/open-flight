@@ -107,6 +107,9 @@ test('static build: 84 singles and 18 sets with plate IDs in the text, sane size
       const pages = await textOf(readFileSync(join(out, `print/singles/${id}-a4-${lang}.pdf`)))
       assert.equal(pages.length, expectedPages[id[0]])
       assert.ok(pages.every(text => text.includes(id)), id + ' on every page')
+      if (id === 'A4' || id === 'F2') {
+        assert.match(pages.at(-1).replace(/\s+/g, ' '), /A · .+ 1 2 3 4 5 B · .+ 1 2 3 4 5/u, id + ' records both sets of five attempts')
+      }
       // Record planes credit their original instead of an Open Flight geometry licence.
       assert.ok(pages.at(-1).includes('© Open Flight') && (/^A[5-8]$/.test(id) || pages.at(-1).includes('CERN-OHL-W-2.0')))
     }

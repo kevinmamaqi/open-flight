@@ -18,6 +18,7 @@ import { k3Facts } from './assets/atlas/k3-facts.js'
 import { plateWords } from './plate-words.js'
 import { balloonRoute, balloonText } from './book/chapters/paper-balloons.js'
 import { creditLine, designLicense, licenseScope } from './design-license.js'
+import { singlePath } from './print-and-play.js'
 
 export { plateWords }
 
@@ -29,6 +30,7 @@ const objectActivity = (model, lang) => flightObjects(lang).activities.find(item
 
 /** The default print file for a design, relative to the site root. */
 export function defaultPrintPath(model, paper, lang) {
+  if (model === 'samara') return singlePath('F2', paper, lang)
   const activity = objectActivity(model, lang)
   if (activity) return flightObjects(lang).packets[paper] + '#page=' + activity.page
   return sheetPath(sheetIdFor(model), paper, lang)
@@ -122,6 +124,7 @@ function tryBlock(model, lang, base, content) {
   const compare = base + 'compare.html?' + new URLSearchParams({ lang, left: model, right: model === 'morpho' ? 'monarch' : 'morpho' })
   const body = trial
     ? `<p class="plate-question">${e(trial.question)}</p>
+      ${['samara', 'tupolev-tu144'].includes(model) ? `<p>${w('Before you predict: what will change, what will stay the same, and what will you count or mark?', 'Antes de predecir: ¿qué cambiará, qué mantendrás igual y qué contarás o marcarás?', 'До прогноза решите: что изменится, что останется неизменным и что вы будете считать или отмечать?')[lang]}</p>` : ''}
       <p><strong>${t('predict', lang)}</strong> ${e(trial.prediction)}</p>
       <ol class="plate-try-steps">${trial.steps.map(step => '<li>' + e(step) + '</li>').join('')}</ol>
       <p><strong>${t('look', lang)}.</strong> ${e(trial.lookFor)}</p>`
@@ -129,6 +132,7 @@ function tryBlock(model, lang, base, content) {
   return `<section class="plate-section plate-try" aria-labelledby="try-title">
     <h2 id="try-title">${t('try', lang)}</h2>${body}
     <p><a class="text-link" href="${e(compare)}">${t('compare', lang)} ↗</a></p>
+    ${['samara', 'tupolev-tu144'].includes(model) ? `<p><a class="text-link" href="${base}${publicPath('contact', lang)}?topic=school">${w('Which step needed a demonstration?', '¿Qué paso tuviste que demostrar?', 'Какой шаг пришлось показать?')[lang]}</a></p>` : ''}
   </section>`
 }
 
@@ -206,6 +210,7 @@ export function plateMarkup(model, lang, base) {
       ${choices.length > 1 ? `<fieldset class="model-palette"><legend>${t('colors', lang)}</legend><div class="paint-grid">${choices.map(({ id, label, colors }, i) => `<button type="button" data-paint="${e(id)}" aria-pressed="${i === 0}"><span class="palette-chip" aria-hidden="true" style="background:linear-gradient(120deg,${colors[0]} 48%,${colors[1]} 48% 76%,${colors[2]} 76%)"></span>${e(label)}</button>`).join('')}</div></fieldset>` : ''}
       <label class="plate-paper">${t('paper', lang)}<select class="size"><option value="A4">A4</option><option value="US_LETTER">${t('letter', lang)}</option></select></label>
       <a class="button primary model-print" data-print href="${e(print)}">${t('print', lang)}</a>
+      ${['samara', 'tupolev-tu144'].includes(model) ? `<p><a class="text-link" href="${base}${publicPath('teachers', lang)}#${model}">${w('Classroom packet and experiment', 'Ficha y experimento para clase', 'Материалы и опыт для класса')[lang]}</a></p>` : ''}
       <p class="print-reminder" data-print-reminder></p>
       <p class="plate-add"><a class="text-link" data-add-print href="${e(base + publicPath('print', lang) + '#add=' + plate.id)}">+ ${t('add', lang)}</a></p>
       <p class="plate-license"><a href="#use">${e(licenseScope.short[lang])} · ${designLicense.short}</a></p>

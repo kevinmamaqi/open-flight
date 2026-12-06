@@ -759,14 +759,14 @@
       "image": "https://openflight.design/assets/viewer/samara-field.webp",
       "printable": {
         "A4": {
-          "en": "https://openflight.design/assets/objects/flight-lab-A4-en.pdf#page=2",
-          "es": "https://openflight.design/assets/objects/flight-lab-A4-es.pdf#page=2",
-          "ru": "https://openflight.design/assets/objects/flight-lab-A4-ru.pdf#page=2"
+          "en": "https://openflight.design/print/singles/F2-a4-en.pdf",
+          "es": "https://openflight.design/print/singles/F2-a4-es.pdf",
+          "ru": "https://openflight.design/print/singles/F2-a4-ru.pdf"
         },
         "US_LETTER": {
-          "en": "https://openflight.design/assets/objects/flight-lab-US_LETTER-en.pdf#page=2",
-          "es": "https://openflight.design/assets/objects/flight-lab-US_LETTER-es.pdf#page=2",
-          "ru": "https://openflight.design/assets/objects/flight-lab-US_LETTER-ru.pdf#page=2"
+          "en": "https://openflight.design/print/singles/F2-letter-en.pdf",
+          "es": "https://openflight.design/print/singles/F2-letter-es.pdf",
+          "ru": "https://openflight.design/print/singles/F2-letter-ru.pdf"
         }
       },
       "lab": null,

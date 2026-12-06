@@ -1,23 +1,24 @@
 // A design page is a plate of the book: what it is, how to print it, how it
 // flies, how to make, launch and trim it, why it exists and one experiment.
 // Rendered at build time; plate-page.js adds colours, paper and figure controls.
-import { zoomMarkup, zoomWords } from './viewer-zoom.js?v=56ed043f4432'
-import { diagrams, instructions } from './assets/atlas/k3-lessons.js?v=56ed043f4432'
-import { makePlane } from './assets/planes/core.js?v=56ed043f4432'
-import { foldSvg } from './assets/planes/guide.js?v=56ed043f4432'
-import { flightObjects } from './assets/objects/activities.js?v=56ed043f4432'
-import { fieldModel, studioLink } from './atlas-guide.js?v=56ed043f4432'
-import { chapterById, plateFor, plateNeighbours } from './book/catalog.js?v=56ed043f4432'
-import { flightNoteLabels, flightNotesFor } from './book/flight-notes.js?v=56ed043f4432'
-import { plateContent, plateFigure } from './book/content.js?v=56ed043f4432'
-import { sheetIdFor, sheetPath } from './family-sheets.js?v=56ed043f4432'
-import { appearanceChoices, specimenPath } from './model-appearance.js?v=56ed043f4432'
-import { modelOrigin } from './model-origins.js?v=56ed043f4432'
-import { escapeHtml as e, publicPath } from './site-navigation.js?v=56ed043f4432'
-import { k3Facts } from './assets/atlas/k3-facts.js?v=56ed043f4432'
-import { plateWords } from './plate-words.js?v=56ed043f4432'
-import { balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=56ed043f4432'
-import { creditLine, designLicense, licenseScope } from './design-license.js?v=56ed043f4432'
+import { zoomMarkup, zoomWords } from './viewer-zoom.js?v=f39f4f7ab4d8'
+import { diagrams, instructions } from './assets/atlas/k3-lessons.js?v=f39f4f7ab4d8'
+import { makePlane } from './assets/planes/core.js?v=f39f4f7ab4d8'
+import { foldSvg } from './assets/planes/guide.js?v=f39f4f7ab4d8'
+import { flightObjects } from './assets/objects/activities.js?v=f39f4f7ab4d8'
+import { fieldModel, studioLink } from './atlas-guide.js?v=f39f4f7ab4d8'
+import { chapterById, plateFor, plateNeighbours } from './book/catalog.js?v=f39f4f7ab4d8'
+import { flightNoteLabels, flightNotesFor } from './book/flight-notes.js?v=f39f4f7ab4d8'
+import { plateContent, plateFigure } from './book/content.js?v=f39f4f7ab4d8'
+import { sheetIdFor, sheetPath } from './family-sheets.js?v=f39f4f7ab4d8'
+import { appearanceChoices, specimenPath } from './model-appearance.js?v=f39f4f7ab4d8'
+import { modelOrigin } from './model-origins.js?v=f39f4f7ab4d8'
+import { escapeHtml as e, publicPath } from './site-navigation.js?v=f39f4f7ab4d8'
+import { k3Facts } from './assets/atlas/k3-facts.js?v=f39f4f7ab4d8'
+import { plateWords } from './plate-words.js?v=f39f4f7ab4d8'
+import { balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=f39f4f7ab4d8'
+import { creditLine, designLicense, licenseScope } from './design-license.js?v=f39f4f7ab4d8'
+import { singlePath } from './print-and-play.js?v=f39f4f7ab4d8'
 
 export { plateWords }
 
@@ -29,6 +30,7 @@ const objectActivity = (model, lang) => flightObjects(lang).activities.find(item
 
 /** The default print file for a design, relative to the site root. */
 export function defaultPrintPath(model, paper, lang) {
+  if (model === 'samara') return singlePath('F2', paper, lang)
   const activity = objectActivity(model, lang)
   if (activity) return flightObjects(lang).packets[paper] + '#page=' + activity.page
   return sheetPath(sheetIdFor(model), paper, lang)
@@ -122,6 +124,7 @@ function tryBlock(model, lang, base, content) {
   const compare = base + 'compare.html?' + new URLSearchParams({ lang, left: model, right: model === 'morpho' ? 'monarch' : 'morpho' })
   const body = trial
     ? `<p class="plate-question">${e(trial.question)}</p>
+      ${['samara', 'tupolev-tu144'].includes(model) ? `<p>${w('Before you predict: what will change, what will stay the same, and what will you count or mark?', 'Antes de predecir: ¿qué cambiará, qué mantendrás igual y qué contarás o marcarás?', 'До прогноза решите: что изменится, что останется неизменным и что вы будете считать или отмечать?')[lang]}</p>` : ''}
       <p><strong>${t('predict', lang)}</strong> ${e(trial.prediction)}</p>
       <ol class="plate-try-steps">${trial.steps.map(step => '<li>' + e(step) + '</li>').join('')}</ol>
       <p><strong>${t('look', lang)}.</strong> ${e(trial.lookFor)}</p>`
@@ -129,6 +132,7 @@ function tryBlock(model, lang, base, content) {
   return `<section class="plate-section plate-try" aria-labelledby="try-title">
     <h2 id="try-title">${t('try', lang)}</h2>${body}
     <p><a class="text-link" href="${e(compare)}">${t('compare', lang)} ↗</a></p>
+    ${['samara', 'tupolev-tu144'].includes(model) ? `<p><a class="text-link" href="${base}${publicPath('contact', lang)}?topic=school">${w('Which step needed a demonstration?', '¿Qué paso tuviste que demostrar?', 'Какой шаг пришлось показать?')[lang]}</a></p>` : ''}
   </section>`
 }
 
@@ -206,6 +210,7 @@ export function plateMarkup(model, lang, base) {
       ${choices.length > 1 ? `<fieldset class="model-palette"><legend>${t('colors', lang)}</legend><div class="paint-grid">${choices.map(({ id, label, colors }, i) => `<button type="button" data-paint="${e(id)}" aria-pressed="${i === 0}"><span class="palette-chip" aria-hidden="true" style="background:linear-gradient(120deg,${colors[0]} 48%,${colors[1]} 48% 76%,${colors[2]} 76%)"></span>${e(label)}</button>`).join('')}</div></fieldset>` : ''}
       <label class="plate-paper">${t('paper', lang)}<select class="size"><option value="A4">A4</option><option value="US_LETTER">${t('letter', lang)}</option></select></label>
       <a class="button primary model-print" data-print href="${e(print)}">${t('print', lang)}</a>
+      ${['samara', 'tupolev-tu144'].includes(model) ? `<p><a class="text-link" href="${base}${publicPath('teachers', lang)}#${model}">${w('Classroom packet and experiment', 'Ficha y experimento para clase', 'Материалы и опыт для класса')[lang]}</a></p>` : ''}
       <p class="print-reminder" data-print-reminder></p>
       <p class="plate-add"><a class="text-link" data-add-print href="${e(base + publicPath('print', lang) + '#add=' + plate.id)}">+ ${t('add', lang)}</a></p>
       <p class="plate-license"><a href="#use">${e(licenseScope.short[lang])} · ${designLicense.short}</a></p>

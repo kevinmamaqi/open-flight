@@ -2,11 +2,11 @@
 // the print export lays it out (packages/print-export/quick-guide.js).
 // Nothing here is a flight or a measurement. Launch and trim lines come from
 // book/flight-notes.js, with its note that they are not yet tested on this design.
-import { resolvePlate, shortURL, designURL } from './print-and-play.js?v=56ed043f4432'
-import { flightNoteLabels, flightNotesFor } from './book/flight-notes.js?v=56ed043f4432'
-import { baselines } from './assets/atlas/baselines.js?v=56ed043f4432'
-import { planeCatalog } from './assets/planes/catalog.js?v=56ed043f4432'
-import { objects } from './assets/objects/activities.js?v=56ed043f4432'
+import { resolvePlate, shortURL, designURL } from './print-and-play.js?v=f39f4f7ab4d8'
+import { flightNoteLabels, flightNotesFor } from './book/flight-notes.js?v=f39f4f7ab4d8'
+import { baselines } from './assets/atlas/baselines.js?v=f39f4f7ab4d8'
+import { planeCatalog } from './assets/planes/catalog.js?v=f39f4f7ab4d8'
+import { objects } from './assets/objects/activities.js?v=f39f4f7ab4d8'
 
 const w = (en, es, ru) => ({ en, es, ru })
 
@@ -63,6 +63,7 @@ export function materialsFor(plateId, lang, edge = 'cut') {
 export function quickGuideContent(plateId, lang, { edge = 'cut' } = {}) {
   const plate = resolvePlate(plateId)
   const notes = flightNotesFor(plate.model, lang, 3)
+  const deltaTrial = plate.id === 'A4' && edge === 'cut'
   return {
     id: plate.id,
     model: plate.model,
@@ -73,7 +74,11 @@ export function quickGuideContent(plateId, lang, { edge = 'cut' } = {}) {
     evidence: plate.evidence[lang],
     statusLine: [...new Set([...plate.kind[lang].split(' · '), ...plate.evidence[lang].split(' · ')])].join(' · '),
     materials: { label: guideCopy.materials[lang], text: materialsFor(plate.id, lang, edge) },
-    launch: { label: flightNoteLabels.launch[lang], text: notes.launch },
+    launch: { label: flightNoteLabels.launch[lang], text: deltaTrial ? w(
+      'Use the same launcher, line and gentle, level push. A: flat back edges. B: bend up 15 mm of each back edge near the body by about 2 mm. Alternate for five flights each; mark first floor contact. Keep slips and wall hits.',
+      'Misma persona, línea e impulso suave y horizontal. A: bordes traseros planos. B: levanta unos 2 mm un tramo de 15 mm de cada borde junto al fuselaje. Alterna hasta hacer cinco vuelos por ajuste. Marca el primer contacto con el suelo; anota también los fallos.',
+      'Один участник запускает с одной линии мягким горизонтальным толчком. A: кромки ровные. B: на участке 15 мм у корпуса подогните обе задние кромки вверх примерно на 2 мм. Чередуйте A и B, по пять запусков. Отмечайте первое касание пола и неудачные попытки.',
+    )[lang] : notes.launch },
     trim: {
       label: flightNoteLabels.trim[lang],
       seeLabel: flightNoteLabels.see[lang],
@@ -81,7 +86,13 @@ export function quickGuideContent(plateId, lang, { edge = 'cut' } = {}) {
       rows: notes.trim,
       note: notes.note,
     },
-    tally: guideCopy.tally[lang],
+    tallies: deltaTrial ? [
+      w('A · Flat edges', 'A · Bordes planos', 'A · Ровные кромки')[lang],
+      w('B · Raised edges', 'B · Bordes levantados', 'B · Подогнутые кромки')[lang],
+    ] : plate.id === 'F2' ? [
+      w('A · Full turns', 'A · Vueltas completas', 'A · Полные обороты')[lang],
+      w('B · Full turns', 'B · Vueltas completas', 'B · Полные обороты')[lang],
+    ] : [guideCopy.tally[lang]],
     scan: guideCopy.scan[lang],
     url: designURL(plate.id, lang),
     shortUrl: shortURL(plate.id, lang),

@@ -208,7 +208,7 @@ What to try. These fixes follow how paper gliders behave. They have not yet been
 ### Try this
 
 What do the back edges do?
-Predict: Predict first. Will bending both back edges up change where the dart first touches the floor?
+Predict: Will bending both back edges up change where the dart first touches the floor?
 - Fold one Delta Comet.
 - Call the flat back edges A. For B, bend up a 15 mm section of each back edge next to the body by about 2 mm.
 - Alternate A and B until you have five flights with each setting.
@@ -686,7 +686,7 @@ A paper maple seed that spins as it falls. Spinner · drop from high.
 
 - Page: https://openflight.design/flying-objects/samara/ (Spanish https://openflight.design/es/flying-objects/samara/, Russian https://openflight.design/ru/flying-objects/samara/)
 - JSON: https://openflight.design/api/v1/models/samara.json
-- Print (A4): https://openflight.design/assets/objects/flight-lab-A4-en.pdf#page=2 · US Letter: https://openflight.design/assets/objects/flight-lab-US_LETTER-en.pdf#page=2
+- Print (A4): https://openflight.design/print/singles/F2-a4-en.pdf · US Letter: https://openflight.design/print/singles/F2-letter-en.pdf
 - Credit: Maple spinner (F2) by Open Flight, after the maple seed activity by Gregory Vogt, NASA Glenn. openflight.design/flying-objects/samara/ · CC BY-NC 4.0
 - You need: The maple wing template, scissors and one small metal paper clip. A helper can cut the outline.
 
@@ -699,7 +699,7 @@ A paper maple seed that spins as it falls. Spinner · drop from high.
 
 ### Launch and trim
 
-Hold the tip of the wing with the clip pointing down. Hold it as high as you safely can: a tall helper with an arm raised, about 2 m, never less than 1.5 m. Open your fingers without pushing. Watch from the side, then lie down and watch from below.
+An adult standing on the floor holds the wing tip with the clip pointing down. Release from the same height each time (at least 1.5 m) without pushing. Watch from the side, outside the drop zone. Count complete turns, including zero.
 
 - Falls straight down: Drop it from higher. Then curl the dotted edge a little more.
 - Flutters or tumbles: Put the clip at A, nearer the front edge.

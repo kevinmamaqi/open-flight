@@ -6,7 +6,9 @@ import { PDFDocument } from "pdf-lib";
 import { flightObjects, objectLocales, objectPapers, packetPath } from "../apps/editor/assets/objects/activities.js";
 import { calibrationWords, fontFiles, fontNotice as printFontNotice, print } from "../apps/editor/assets/brand/print.js";
 import { color } from "../apps/editor/assets/brand/tokens.js";
-import { balloonGuidePath, balloonReferences, balloonText } from "../apps/editor/book/chapters/paper-balloons.js";
+import { balloonGuidePath, balloonReferences, balloonRoute, balloonText } from "../apps/editor/book/chapters/paper-balloons.js";
+import { workshopHome } from "../apps/editor/assets/workshop-address.js";
+import { publicPath } from "../apps/editor/site-navigation.js";
 import { balloonFigure } from "../apps/editor/book/figures/paper-balloons.js";
 
 import { objectDrawing, objectPalettes, coloredPacket } from '../apps/editor/assets/objects/appearance.js';
@@ -274,8 +276,10 @@ async function buildBalloonGuides() {
         if (page) y = paragraph(doc, t.helper + " " + t.future.handling, margin, y, textWidth, 10) + 3;
         if (y > height - 30) throw new Error(`Balloon guide content exceeds page ${page + 1}: ${paper} ${locale}`);
         textStyle(doc, 9, "normal", muted);
-        linkedText(doc, "American Museum of Natural History · Waterbomb", origin.url, margin, height - 20);
-        paragraph(doc, t.rights, margin, height - 13, textWidth, 9, "normal", muted);
+        linkedText(doc, "American Museum of Natural History · Waterbomb", origin.url, margin, height - 24);
+        const lesson = workshopHome + publicPath(balloonRoute, locale);
+        linkedText(doc, lesson.replace(/^https:\/\//, ""), lesson, margin, height - 17);
+        paragraph(doc, t.rights, margin, height - 10, textWidth, 9, "normal", muted);
       }
       await writeFile(new URL(balloonGuidePath(paper, locale), editor), Buffer.from(doc.output("arraybuffer")));
     }

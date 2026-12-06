@@ -85,7 +85,7 @@ export default {
   tryThis: {
     en: {
       question: 'What do the back edges do?',
-      prediction: 'Predict first. Will bending both back edges up change where the dart first touches the floor?',
+      prediction: 'Will bending both back edges up change where the dart first touches the floor?',
       steps: [
         'Fold one Delta Comet.',
         'Call the flat back edges A. For B, bend up a 15 mm section of each back edge next to the body by about 2 mm.',
@@ -97,7 +97,7 @@ export default {
     },
     es: {
       question: '¿Qué hacen los bordes traseros?',
-      prediction: 'Predice primero. ¿Cambiará el primer contacto con el suelo si doblas ambos bordes traseros hacia arriba?',
+      prediction: '¿Cambiará el primer contacto con el suelo si doblas ambos bordes traseros hacia arriba?',
       steps: [
         'Pliega un Cometa delta.',
         'En A, deja los bordes traseros planos. En B, dobla unos 2 mm hacia arriba un tramo de 15 mm de cada borde, junto al cuerpo.',
@@ -109,7 +109,7 @@ export default {
     },
     ru: {
       question: 'Что делают задние кромки?',
-      prediction: 'Сначала предположите, изменится ли место первого касания пола, если отогнуть обе задние кромки вверх.',
+      prediction: 'Изменится ли место первого касания пола, если отогнуть обе задние кромки вверх?',
       steps: [
         'Сложите одну «Дельта-комету».',
         'В варианте A оставьте задние кромки ровными. В варианте B отогните обе кромки примерно на 2 мм вверх на участках по 15 мм у корпуса.',

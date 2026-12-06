@@ -37,14 +37,14 @@
   "image": "https://openflight.design/assets/viewer/samara-field.webp",
   "printable": {
     "A4": {
-      "en": "https://openflight.design/assets/objects/flight-lab-A4-en.pdf#page=2",
-      "es": "https://openflight.design/assets/objects/flight-lab-A4-es.pdf#page=2",
-      "ru": "https://openflight.design/assets/objects/flight-lab-A4-ru.pdf#page=2"
+      "en": "https://openflight.design/print/singles/F2-a4-en.pdf",
+      "es": "https://openflight.design/print/singles/F2-a4-es.pdf",
+      "ru": "https://openflight.design/print/singles/F2-a4-ru.pdf"
     },
     "US_LETTER": {
-      "en": "https://openflight.design/assets/objects/flight-lab-US_LETTER-en.pdf#page=2",
-      "es": "https://openflight.design/assets/objects/flight-lab-US_LETTER-es.pdf#page=2",
-      "ru": "https://openflight.design/assets/objects/flight-lab-US_LETTER-ru.pdf#page=2"
+      "en": "https://openflight.design/print/singles/F2-letter-en.pdf",
+      "es": "https://openflight.design/print/singles/F2-letter-es.pdf",
+      "ru": "https://openflight.design/print/singles/F2-letter-ru.pdf"
     }
   },
   "lab": null,
@@ -116,9 +116,9 @@
     ]
   },
   "launch": {
-    "en": "Hold the tip of the wing with the clip pointing down. Hold it as high as you safely can: a tall helper with an arm raised, about 2 m, never less than 1.5 m. Open your fingers without pushing. Watch from the side, then lie down and watch from below.",
-    "es": "Sujeta la punta del ala con el clip hacia abajo. Sostenla lo más alto que puedas sin peligro: una persona alta con el brazo en alto, a unos 2 m, y nunca a menos de 1,5 m. Abre los dedos sin empujar. Mírala de lado y después túmbate y mírala desde abajo.",
-    "ru": "Возьмите крыло за кончик, скрепкой вниз. Поднимите его как можно выше без риска: помощник повыше — с поднятой рукой, примерно на 2 м, и никогда ниже 1,5 м. Разожмите пальцы, не толкая. Посмотрите сбоку, а потом лягте на пол и посмотрите снизу."
+    "en": "An adult standing on the floor holds the wing tip with the clip pointing down. Release from the same height each time (at least 1.5 m) without pushing. Watch from the side, outside the drop zone. Count complete turns, including zero.",
+    "es": "Un adulto de pie en el suelo sujeta la punta del ala con el clip hacia abajo. La suelta sin empujar, siempre desde la misma altura (al menos 1,5 m). Observa de lado, fuera de la zona de caída. Cuenta las vueltas completas, incluso si son cero.",
+    "ru": "Взрослый, стоя на полу, держит крыло за кончик, скрепкой вниз. Каждый раз отпускает с одной высоты (не менее 1,5 м), без толчка. Наблюдайте сбоку, вне зоны падения. Считайте полные обороты, записывая и нули."
   },
   "trim": {
     "en": {

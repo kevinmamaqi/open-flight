@@ -167,15 +167,17 @@ function layout(doc, content, plan, page, size, box, render) {
   const qrSize = 27;
   const bandTop = footer - 5 - qrSize;
   const tallyY = bandTop - box - 4;
+  const paired = content.tallies.length === 2;
   if (render) {
-    put(content.tally, MARGIN, tallyY + box / 2 + 1.4, body + 1.5, "bold");
-    useFont(doc, "bold");
-    doc.setFontSize(body + 1.5);
-    const tallyX = MARGIN + doc.getTextWidth(content.tally) + 4;
-    for (let n = 1; n <= 5; n++) {
-      const x = tallyX + (n - 1) * (box + 2);
-      doc.setDrawColor(ink).setLineWidth(0.3).rect(x, tallyY, box, box, "S");
-      put(String(n), x + 1.6, tallyY + 4, 9, "text", ink);
+    for (const [group, label] of content.tallies.entries()) {
+      const labelX = MARGIN + group * width / 2;
+      put(label, labelX, paired ? tallyY - 2 : tallyY + box / 2 + 1.4, body + 1.5, "bold");
+      const tallyX = paired ? labelX : labelX + doc.getTextWidth(label) + 4;
+      for (let n = 1; n <= 5; n++) {
+        const x = tallyX + (n - 1) * (box + 2);
+        doc.setDrawColor(ink).setLineWidth(0.3).rect(x, tallyY, box, box, "S");
+        put(String(n), x + 1.6, tallyY + 4, 9, "text", ink);
+      }
     }
     const stage = calibration(MARGIN, bandTop + 5, content.lang, { note: false });
     drawShapes(doc, stage);
@@ -189,7 +191,7 @@ function layout(doc, content, plan, page, size, box, render) {
     put(content.licence, MARGIN, footer, 9, "text", muted);
     put(content.pageLabel, w - MARGIN, footer, 9, "bold", ink, "right");
   }
-  return { bottom: y, limit: tallyY - 3 };
+  return { bottom: y, limit: tallyY - (paired ? 9 : 3) };
 }
 
 /**

@@ -507,6 +507,12 @@
 }
 
 @media print {
+  body:has(.contest-scorecard) :is(.mast, .breadcrumbs, .site-footer, .skip-link, .actions) { display: none; }
+  .contest-scorecard .chapter-table-wrap { overflow: visible; }
+  .contest-scorecard .chapter-table { min-width: 0; width: 100%; }
+  .contest-scorecard .chapter-table :is(td, th) { border: 1px solid; }
+  .contest-scorecard .chapter-table td { height: 11mm; }
+  .contest-scorecard { break-inside: avoid; }
   .chapter-figure-frame,
   .chapter-log-sheet {
     background: none;

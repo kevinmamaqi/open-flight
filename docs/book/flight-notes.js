@@ -242,9 +242,9 @@ export const flightNotes = {
   },
   samara: {
     launch: w(
-      'Hold the tip of the wing with the clip pointing down. Hold it as high as you safely can: a tall helper with an arm raised, about 2 m, never less than 1.5 m. Open your fingers without pushing. Watch from the side, then lie down and watch from below.',
-      'Sujeta la punta del ala con el clip hacia abajo. Sostenla lo más alto que puedas sin peligro: una persona alta con el brazo en alto, a unos 2 m, y nunca a menos de 1,5 m. Abre los dedos sin empujar. Mírala de lado y después túmbate y mírala desde abajo.',
-      'Возьмите крыло за кончик, скрепкой вниз. Поднимите его как можно выше без риска: помощник повыше — с поднятой рукой, примерно на 2 м, и никогда ниже 1,5 м. Разожмите пальцы, не толкая. Посмотрите сбоку, а потом лягте на пол и посмотрите снизу.',
+      'An adult standing on the floor holds the wing tip with the clip pointing down. Release from the same height each time (at least 1.5 m) without pushing. Watch from the side, outside the drop zone. Count complete turns, including zero.',
+      'Un adulto de pie en el suelo sujeta la punta del ala con el clip hacia abajo. La suelta sin empujar, siempre desde la misma altura (al menos 1,5 m). Observa de lado, fuera de la zona de caída. Cuenta las vueltas completas, incluso si son cero.',
+      'Взрослый, стоя на полу, держит крыло за кончик, скрепкой вниз. Каждый раз отпускает с одной высоты (не менее 1,5 м), без толчка. Наблюдайте сбоку, вне зоны падения. Считайте полные обороты, записывая и нули.',
     ),
     trim: [
       row(w('Falls straight down', 'Cae en línea recta', 'Падает отвесно'),

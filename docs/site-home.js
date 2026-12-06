@@ -2,15 +2,15 @@
 // flight, where each reader starts (families, teachers, publishers and press, the curious), every
 // model, and the chapters. Chapter 1, "One sheet", is set on the page itself. The header comes
 // from site-navigation.js at build time.
-import { appendix, book, chapterLabel, chapters, plates } from './book/catalog.js?v=56ed043f4432'
-import { balloonArt, balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=56ed043f4432'
-import { openerPhoto } from './book/render-chapter.js?v=56ed043f4432'
-import { photoCredit, photoFor, photoPath } from './book/photos.js?v=56ed043f4432'
-import { fieldModel } from './atlas-guide.js?v=56ed043f4432'
-import { specimenPath } from './model-appearance.js?v=56ed043f4432'
-import { readySetById } from './print-and-play.js?v=56ed043f4432'
-import { workshopHome } from './assets/workshop-address.js?v=56ed043f4432'
-import { escapeHtml as e, publicPath, siteFooter, siteLabels, siteLocales } from './site-navigation.js?v=56ed043f4432'
+import { appendix, book, chapterLabel, chapters, plates } from './book/catalog.js?v=f39f4f7ab4d8'
+import { balloonArt, balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=f39f4f7ab4d8'
+import { openerPhoto } from './book/render-chapter.js?v=f39f4f7ab4d8'
+import { photoCredit, photoFor, photoPath } from './book/photos.js?v=f39f4f7ab4d8'
+import { fieldModel } from './atlas-guide.js?v=f39f4f7ab4d8'
+import { specimenPath } from './model-appearance.js?v=f39f4f7ab4d8'
+import { readySetById } from './print-and-play.js?v=f39f4f7ab4d8'
+import { workshopHome } from './assets/workshop-address.js?v=f39f4f7ab4d8'
+import { escapeHtml as e, publicPath, siteFooter, siteLabels, siteLocales } from './site-navigation.js?v=f39f4f7ab4d8'
 
 const w = (en, es, ru) => ({ en, es, ru })
 const copy = {
@@ -42,13 +42,13 @@ const copy = {
         'Sigue los pasos numerados. Pliega por las líneas discontinuas y recorta solo por las continuas.',
         'Следуйте пронумерованным шагам. Сгибайте по пунктирным линиям, режьте только по сплошным.')],
     [w('Fly', 'Lanza', 'Запустите'),
-      w('Launch it five times from the same spot and mark where each flight lands.',
-        'Lánzalo cinco veces desde el mismo sitio y marca dónde aterriza cada vuelo.',
-        'Запустите модель пять раз с одного места и каждый раз отмечайте, где она приземлилась.')],
+      w('With a dart, mark the first touch of the floor. With the maple seed, count full turns as it falls.',
+        'Con un dardo, marca el primer contacto con el suelo. Con la semilla de arce, cuenta las vueltas completas durante la caída.',
+        'Для дротика отмечайте первое касание пола. У крылатки клёна считайте полные обороты при падении.')],
     [w('Change one thing', 'Cambia una cosa', 'Измените что-то одно'),
-      w('Bend the back edges or add a paper clip, then fly five more. What changed?',
-        'Dobla un poco los bordes traseros o añade un clip y haz otros cinco vuelos. ¿Qué ha cambiado?',
-        'Подогните задние кромки или добавьте скрепку и сделайте ещё пять запусков. Что изменилось?')],
+      w('Bend the dart’s back edges or move the maple seed’s clip. Try five times with each setting. What changed?',
+        'Dobla los bordes traseros del dardo o cambia de sitio el clip de la semilla. Haz cinco intentos con cada ajuste. ¿Qué ha cambiado?',
+        'Подогните задние кромки дротика или переставьте скрепку на крылатке. Сделайте по пять попыток с каждой настройкой. Что изменилось?')],
   ],
   // Where to start
   startTitle: w('Where to start', 'Por dónde empezar', 'С чего начать'),
@@ -59,10 +59,10 @@ const copy = {
     'Распечатайте набор «Первый полёт»: бабочку, самолёт и кольцо. Понадобятся ножницы и две скрепки.'),
   familiesAction: w('Print the First flight set', 'Imprime el juego Primer vuelo', 'Распечатать набор «Первый полёт»'),
   teachersTitle: w('A fair test for the whole class', 'Una prueba justa para toda la clase', 'Честный опыт для всего класса'),
-  teachers: w('Plan copies for your class, print a fair-test sheet and run a contest together.',
-    'Calcula las copias para tu clase, imprime una hoja de prueba justa y organiza una competición en clase.',
-    'Рассчитайте, сколько копий нужно классу, распечатайте лист честного опыта и устройте соревнование всем классом.'),
-  teachersAction: w('Plan a class', 'Planifica una clase', 'Спланировать урок'),
+  teachers: w('Have a clear lane? Compare where a dart lands. Have a table and a safe drop zone? Count a maple seed’s turns. Get the pattern and guide for either experiment.',
+    '¿Tienes una zona de lanzamiento? Compara dónde aterriza un dardo. ¿Una mesa y espacio para dejar caer una semilla de arce? Cuenta sus vueltas. Descarga la plantilla y la guía de cada experimento.',
+    'Есть свободная полоса? Сравните места посадки дротика. Есть стол и место для падения? Посчитайте обороты крылатки. Для каждого опыта есть шаблон и инструкция.'),
+  teachersAction: w('Choose a classroom activity', 'Elige una actividad para clase', 'Выбрать опыт для класса'),
   publishers: w('Publishers and press', 'Editoriales y prensa', 'Издательства и пресса'),
   publishersTitle: w('A book looking for its publisher', 'Un libro que busca editorial', 'Книга ищет издателя'),
   publishersText: w('{title} is being prepared as a printed book for readers aged 8 to 12, in English, Spanish and Russian. Rights in the printed edition and its translations are available.',
@@ -75,9 +75,9 @@ const copy = {
     'Начните с подъёмной силы, веса, балансировки и сопротивления, а затем проследите полёт в природе, истории и космосе.'),
   // The fleet
   fleetTitle: w('Fourteen flyers, one sheet each', 'Catorce modelos, una hoja cada uno', 'Четырнадцать моделей, каждая из одного листа'),
-  fleetText: w('A slow glider, a classic dart, a butterfly or a spinning seed. Every plate has a 3D view, a printable sheet and step-by-step folds.',
-    'Un planeador lento, un dardo clásico, una mariposa o una semilla que gira. Cada lámina tiene vista en 3D, una hoja para imprimir y los pliegues paso a paso.',
-    'Медленный планёр, классический дротик, бабочка или вращающееся семечко. На каждой таблице есть 3D-вид, лист для печати и пошаговая схема сгибов.'),
+  fleetText: w('Explore 14 flying models, each with a printable pattern and illustrated steps, plus a separate paper balloon lesson.',
+    'Explora 14 modelos voladores con plantillas para imprimir y pasos ilustrados, más una lección aparte para plegar un globo de papel.',
+    'Здесь 14 летающих моделей с шаблонами и пошаговыми рисунками, а также отдельный урок о бумажном шаре.'),
   show: w('Show', 'Mostrar', 'Показать'),
   all: w('All', 'Todos', 'Все'),
   // Contents

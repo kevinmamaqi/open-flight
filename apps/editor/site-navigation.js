@@ -45,7 +45,7 @@ export const siteLabels = {
   skip: words('Skip to content', 'Ir al contenido', 'Перейти к содержанию'),
   footer: words('Free to read and print at home and in class. No account.', 'Gratis para leer e imprimir en casa y en el aula. Sin cuenta.', 'Бесплатно читать и печатать дома и в классе. Без регистрации.'),
   source: words('Source code', 'Código fuente', 'Исходный код'),
-  feedback: words('Share a flight observation', 'Comparte una observación de vuelo', 'Поделиться наблюдением'),
+  feedback: words('Public flight report on GitHub', 'Informe público de vuelo en GitHub', 'Публичный отчёт о полёте на GitHub'),
 }
 
 // Every tool and lab belongs to a chapter or an appendix page.

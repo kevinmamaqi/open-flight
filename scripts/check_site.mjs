@@ -79,7 +79,18 @@ for (const route of routes) {
     if (route !== 'home' && route !== 'print') {
       // Every page loads the navigation script; a plate adds its own.
       const isPlate = route.includes('/') && route !== balloonRoute
-      assert.equal(got.externalScripts, route === 'contact' ? 3 : isPlate ? 2 : 1, canonical + ' unexpected script count')
+      assert.equal(got.externalScripts, route === 'contact' ? 3 : isPlate || route === 'contest-scorecard' ? 2 : 1, canonical + ' unexpected script count')
+      if (route === 'teachers') {
+        for (const id of ['A4', 'F2']) for (const paper of ['a4', 'letter'])
+          assert.ok(got.resources.some(href => href.endsWith(`print/singles/${id}-${paper}-${lang}.pdf`)), canonical + ' missing classroom packet')
+      }
+      if (route === 'contact') assert.match(document, /class="cf-turnstile"[^>]+data-size="compact"/, canonical)
+      if (route === 'contest-scorecard') {
+        assert.ok(document.includes('data-print-scorecard') && document.includes('chapter-log'), canonical)
+        assert.ok(got.resources.some(href => new URL(href, canonical).href === workshopHome + publicPath('contests', lang) + '#your-contest'), canonical)
+      }
+      if (route === 'contests')
+        assert.ok(got.resources.some(href => new URL(href, canonical).href === workshopHome + publicPath('contest-scorecard', lang)), canonical)
       if (isPlate) {
         assert.ok(document.includes('data-plate-page=') && document.includes('plate-page.js'), canonical)
         assert.ok(got.resources.some(path=>path.includes('.pdf')), canonical+' needs a printable fallback')
@@ -104,13 +115,18 @@ for (const route of routes) {
 // credited, and linking only to files in this build.
 const readJson = path => JSON.parse(readFileSync(join(output, path), 'utf8'))
 const { models } = readJson('api/v1/models.json')
+const { files: printFiles } = readJson('print/manifest.json')
 assert.equal(models.length, 14)
+for (const id of ['A4', 'F2']) for (const paper of ['a4', 'letter']) for (const lang of siteLocales)
+  assert.equal(printFiles[`singles/${id}-${paper}-${lang}.pdf`]?.pages, 2, 'The classroom packet needs a build sheet and a guide')
 assert.ok(agentGuide.includes(workshopHome + 'api/v1/models.json'), 'llms.txt must point at the design catalog')
 for (const item of models) {
   const detail = readJson('api/v1/models/' + item.slug + '.json')
   assert.equal(detail.license, 'CC-BY-NC-4.0', item.slug)
   for (const lang of siteLocales) {
     assert.ok(detail.credit[lang].includes('Open Flight') && detail.credit[lang].includes('CC BY-NC 4.0'), item.slug + ' credit ' + lang)
+    if (item.slug === 'samara') for (const paper of ['A4', 'US_LETTER'])
+      assert.equal(detail.printable[paper][lang], detail.printAndPlay.single[paper][lang], 'Maple Spinner should default to the single-model packet')
     for (const url of [detail.page[lang], detail.printable.A4[lang], detail.printable.US_LETTER[lang], detail.printAndPlay.single.A4[lang], detail.image])
       checkLocalResource(url, workshopHome, false)
   }

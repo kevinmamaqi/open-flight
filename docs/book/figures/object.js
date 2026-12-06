@@ -3,8 +3,8 @@
 // dashed line = path or air, red = the one thing you change. Pure and deterministic;
 // geometry comes from object-data.js (scripts/build_nature_figures.ts). Spanish and
 // Russian need a native read.
-import { color, print } from '../../assets/brand/tokens.js?v=56ed043f4432'
-import { objectData } from './object-data.js?v=56ed043f4432'
+import { color, print } from '../../assets/brand/tokens.js?v=f39f4f7ab4d8'
+import { objectData } from './object-data.js?v=f39f4f7ab4d8'
 
 const w = (en, es, ru) => ({ en, es, ru })
 const words = {

@@ -61,9 +61,10 @@ export function balloonBody(lang, base) {
     <h1>${e(t.title)}</h1>
     <p class="chapter-standfirst">${e(t.description)}</p>
     <p class="plate-badges"><span class="chip">${e(t.kind)}</span></p>
-    ${photo(balloonPhotos.opener)}
     <div class="actions"><a class="button primary" href="#fold">${e(t.start)}</a>
-      <a class="text-link" href="#print-guide">${e(t.print)}</a></div>
+      ${[['A4','A4'], ['US_LETTER',lang === 'es' ? 'Carta' : 'US Letter']].map(([paper, label]) =>
+        `<a class="button secondary" href="${base}${balloonGuidePath(paper, lang)}">${e(label)} PDF</a>`).join('')}</div>
+    ${photo(balloonPhotos.opener)}
     <nav class="chapter-toc" aria-labelledby="toc-paper-balloons"><h2 id="toc-paper-balloons">${e(t.contents)}</h2>
       <ol>${sections.map(([id, title]) => `<li><a href="#${id}">${e(title)}</a></li>`).join('')}</ol></nav>
   </header>

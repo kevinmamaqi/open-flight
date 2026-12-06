@@ -5,6 +5,7 @@ import { appearanceChoices, specimenPath } from './model-appearance.js'
 import { flightObjects } from './assets/objects/activities.js'
 import { coloredPacket, objectIds } from './assets/objects/appearance.js'
 import { sheetIdFor, sheetPath } from './family-sheets.js'
+import { singlePath } from './print-and-play.js'
 import { plateWords } from './plate-words.js'
 import { mountZoom } from './viewer-zoom.js'
 import { deliverFile, exposeTools } from './agent-tools.js'
@@ -305,10 +306,15 @@ export function mountPlate(root) {
       button.setAttribute('aria-pressed', String(button.dataset.paint === paint))
     if (paint) $('.plate-poster').src = base + specimenPath(model, paint)
     void turntable.update()
-    const href = base + (object
+    const samara = model === 'samara'
+    const single = samara && paint === 'field'
+    const href = base + (single ? singlePath('F2', paper.value, lang) : object
       ? coloredPacket(flightObjects(lang).packets[paper.value], paint) + '#page=' + activity.page
       : sheetPath(sheet, paper.value, lang))
-    for (const print of prints) print.href = href
+    for (const print of prints) {
+      print.href = href
+      if (samara) print.textContent = plateWords[single ? 'print' : 'printFlightLab'][lang]
+    }
     void syncSteps().catch(() => { status.textContent = plateWords.failed[lang] })
     const url = new URL(location.href)
     if (updateURL) {

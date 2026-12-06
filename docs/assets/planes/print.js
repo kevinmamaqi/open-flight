@@ -1,5 +1,5 @@
-import { planePdfBytes } from './pdf.js?v=56ed043f4432'
-import { fontFiles } from '../brand/print.js?v=56ed043f4432'
+import { planePdfBytes } from './pdf.js?v=f39f4f7ab4d8'
+import { fontFiles } from '../brand/print.js?v=f39f4f7ab4d8'
 
 let pdfLibrary, typeface
 

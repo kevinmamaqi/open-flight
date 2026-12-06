@@ -3,7 +3,8 @@ import { fieldModel } from './atlas-guide.js'
 import { specimenPath } from './model-appearance.js'
 import { workshopHome } from './assets/workshop-address.js'
 import { defaultPrintPath, plateMarkup, plateSteps } from './plate.js'
-import { chapterBody as writtenChapter } from './book/render-chapter.js'
+import { chapterBody as writtenChapter, contestScorecard, contestWords } from './book/render-chapter.js'
+import { singlePath } from './print-and-play.js'
 import { balloonArt, balloonRoute, balloonText } from './book/chapters/paper-balloons.js'
 import { balloonBody } from './book/render-paper-balloons.js'
 import { breadcrumbs, escapeHtml as e, navHref, pageLabel, publicPath, siteFooter, siteHeader, siteLabels, siteLocales } from './site-navigation.js'
@@ -11,8 +12,43 @@ import { readingTogether } from './site-home.js'
 import { useBody, useWords } from './use-page.js'
 import { basedOn, creditLine, designLicense, designPage } from './design-license.js'
 import { specimenPath as specimen } from './model-appearance.js'
+import { plateContent } from './book/content.js'
 
 const w = (en, es, ru) => ({ en, es, ru })
+
+// Search titles name what a reader looks for; the page H1 keeps the book's chapter name.
+const chapterSearchTitles = {
+  'how-it-flies': w('How paper airplanes fly: lift, weight, balance and drag', 'Cómo vuela un avión de papel: sustentación, peso, equilibrio y resistencia', 'Как летает бумажный самолёт: подъёмная сила, вес, балансировка и сопротивление'),
+  nature: w('How nature flies: seeds, insects, birds and bats', 'Cómo vuela la naturaleza: semillas, insectos, aves y murciélagos', 'Как летает природа: семена, насекомые, птицы и летучие мыши'),
+  airplanes: w('Printable paper airplanes: eight models to build and fly', 'Aviones de papel para imprimir: ocho modelos para montar y volar', 'Бумажные самолёты для печати: восемь моделей для сборки и запуска'),
+  butterflies: w('Paper butterfly gliders: three to cut, fold and fly', 'Mariposas de papel que planean: tres para recortar, plegar y volar', 'Бумажные бабочки-планеры: три модели, чтобы вырезать, сложить и запустить'),
+  'flying-objects': w('Paper ring glider, maple seed spinner and tandem glider', 'Planeador de anillo, semilla de arce giratoria y planeador tándem de papel', 'Бумажные кольцеплан, кленовая крылатка и планёр-тандем'),
+  history: w('History of flight for kids: from kites to the Wright brothers', 'Historia del vuelo para niños: de las cometas a los hermanos Wright', 'История полёта для детей: от воздушных змеев до братьев Райт'),
+  space: w('Flight beyond the sky: the Space Shuttle glide and flying on Mars', 'Volar más allá del cielo: el planeo del transbordador y el vuelo en Marte', 'Полёт за пределами неба: планирование шаттла и полёты на Марсе'),
+  experiments: w('Paper flight science experiments for kids: the flight lab', 'Experimentos de vuelo con papel para niños: el laboratorio de vuelo', 'Опыты с бумажными моделями для детей: лётная лаборатория'),
+}
+const modelSearchNoun = {
+  airplanes: w('printable paper airplane', 'avión de papel para imprimir', 'бумажный самолёт для печати'),
+  butterflies: w('printable paper butterfly glider', 'mariposa de papel planeadora para imprimir', 'бумажная бабочка-планер для печати'),
+  ring: w('printable paper ring airplane', 'avión de anillo de papel para imprimir', 'бумажный кольцевой самолётик для печати'),
+  tandem: w('printable two-wing paper glider', 'planeador de papel de dos alas para imprimir', 'двукрылый бумажный планёр для печати'),
+}
+const modelPrintLine = w('Free pattern and illustrated steps for A4 or US Letter.', 'Plantilla gratuita y pasos ilustrados en A4 o Carta.', 'Бесплатный шаблон и пошаговые рисунки для A4 или US Letter.')
+// The two classroom experiments get titles that name the experiment, not only the object.
+const modelSearchPages = {
+  'tupolev-tu144': {
+    title: w('Delta Comet paper airplane: printable template and experiment', 'Cometa delta, avión de papel: plantilla para imprimir y experimento', 'Дельта-комета, бумажный самолёт: шаблон для печати и опыт'),
+    description: w('Print, cut and fold a classic delta dart, then test one change: do raised back edges move where it lands? Free A4 and US Letter packet for ages 8–12.',
+      'Imprime, recorta y pliega un clásico avión en flecha y prueba un cambio: ¿aterriza en otro sitio si levantas los bordes traseros? Ficha gratuita en A4 y Carta para 8 a 12 años.',
+      'Распечатайте, вырежьте и сложите классический бумажный дротик и проверьте одно изменение: меняется ли место посадки, если подогнуть задние кромки? Бесплатный комплект A4 и US Letter для 8–12 лет.'),
+  },
+  samara: {
+    title: w('Maple seed paper helicopter: printable spinner experiment', 'Helicóptero de papel con forma de semilla de arce: experimento para imprimir', 'Бумажная кленовая крылатка-вертолётик: опыт для печати'),
+    description: w('Cut one curved wing, add a paper clip and drop it from the same height. Does moving the clip change the turns? Free A4 and US Letter packet for ages 8–12.',
+      'Recorta un ala curva, pon un clip y suéltala siempre desde la misma altura. ¿Cambian las vueltas si mueves el clip? Ficha gratuita en A4 y Carta para 8 a 12 años.',
+      'Вырежьте одно изогнутое крыло, наденьте скрепку и отпускайте с одной высоты. Меняется ли число оборотов, если передвинуть скрепку? Бесплатный комплект A4 и US Letter для 8–12 лет.'),
+  },
+}
 const copy = {
   print: w('Print & Play', 'Imprime y vuela', 'Распечатать и запустить'),
   printChapter: w(
@@ -75,16 +111,16 @@ const products = {
       'Печатное издание книги «Форма полёта»: главы, формат и состояние работы. Все модели из неё уже можно бесплатно распечатать дома или в классе.',
     ),
   },
+  'contest-scorecard': {},
   teachers: {
-    image: lang => 'assets/atlas/book-log-' + lang + '.png', tool: 'classroom',
-    action: w('Plan classroom copies', 'Planifica las copias para el aula', 'Рассчитать копии для класса'),
     description: w(
-      'Plan a paper-flight lesson for your class. Choose a team size and paper format, calculate the copies you need, and give teams a simple test to run together.',
-      'Prepara una clase de vuelo en papel. Elige cuántos alumnos habrá en cada equipo y el formato de papel, calcula las copias y asigna a los equipos una prueba sencilla.',
-      'Подготовьте урок о полёте бумажных моделей. Выберите размер команды и формат бумаги, рассчитайте количество копий и предложите командам простой опыт.',
+      'Choose a paper airplane or a spinning maple seed for ages 8–12. Print the pattern and guide, then help pairs change one thing and compare what they observe.',
+      'Elige un avión de papel o una semilla de arce giratoria para niños de 8 a 12 años. Imprime la plantilla y la guía para que, por parejas, cambien una sola cosa y comparen lo observado.',
+      'Выберите бумажный самолёт или крылатку клёна для детей 8–12 лет. Распечатайте шаблон и инструкцию: дети в парах изменят одно условие и сравнят результаты.',
     ),
     links: [
-      [w('Open the printable lesson', 'Abre la ficha para imprimir', 'Открыть задание для печати'), lang => 'library/family-lesson-' + lang + '.html'],
+      [w('Calculate classroom copies', 'Calcula las copias para la clase', 'Рассчитать копии для класса'), lang => navHref('classroom', lang, '')],
+      [w('Printable butterfly lesson', 'Ficha de la mariposa', 'Задание с бабочкой для печати'), lang => 'library/family-lesson-' + lang + '.html'],
       [copy.print, lang => publicPath('print', lang)],
     ],
   },
@@ -148,7 +184,11 @@ function designData(model, lang, description) {
       '@type': 'MediaObject', name: field.name + ' · ' + paper.replace('_', ' '),
       contentUrl: workshopHome + defaultPrintPath(model, paper, lang).replace(/#.*$/, ''), encodingFormat: 'application/pdf',
     })),
-    subjectOf: { '@type': 'Dataset', name: field.name + ' · Open Flight design data', encodingFormat: 'application/json', url: workshopHome + 'api/v1/models/' + model + '.json' },
+    subjectOf: {
+      '@type': 'Dataset', name: field.name + ' · Open Flight', creator: openFlight, license: designLicense.url,
+      description: field.name + ': ' + w('design data, materials, build steps and printable files.', 'datos del modelo, materiales, pasos de montaje y archivos imprimibles.', 'данные модели, материалы, шаги сборки и файлы для печати.')[lang],
+      encodingFormat: 'application/json', url: workshopHome + 'api/v1/models/' + model + '.json',
+    },
   }
 }
 
@@ -393,7 +433,7 @@ function contactBody(lang, base) {
     ${field('organisation', t('organisation'), '<input id="contact-organisation" name="organisation" autocomplete="organization" maxlength="160">')}
     ${field('topic', t('topic'), '<select id="contact-topic" name="topic">' + contactWords.topics.map(([value, label]) => `<option value="${value}">${e(label[lang])}</option>`).join('') + '</select>')}
     ${field('message', t('message'), '<textarea id="contact-message" name="message" rows="8" minlength="10" maxlength="5000" required aria-describedby="contact-message-hint contact-message-error"></textarea>', t('messageHint'))}
-    <div class="cf-turnstile" data-sitekey="${turnstileSiteKey}" data-language="${lang}" data-theme="light" data-size="flexible"></div>
+    <div class="cf-turnstile" data-sitekey="${turnstileSiteKey}" data-language="${lang}" data-theme="light" data-size="compact"></div>
     <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
     <p class="hint">${e(t('kids'))}</p>
     <p class="hint">${e(t('privacy'))}</p>
@@ -418,67 +458,85 @@ function productBody(route, lang, base) {
     `<div class="actions">${product.links.map(([label, path]) => link(base + path(lang), label[lang], 'button secondary')).join('')}</div>`
 }
 
-// The teachers page: one fair test in five moves, what a team needs, first models and printables.
-// The moves and materials follow the printable lesson (library/family-lesson-*.html).
 const teacherWords = {
-  lessonTitle: w('One lesson, five moves', 'Una clase en cinco pasos', 'Урок в пять шагов'),
-  lessonLede: w('The same fair test works with any model in the book: predict, launch, change one thing, compare.',
-    'La misma prueba justa sirve para cualquier modelo del libro: predecir, lanzar, cambiar una cosa y comparar.',
-    'Один и тот же честный опыт подходит для любой модели из книги: прогноз, запуск, одно изменение, сравнение.'),
-  moves: [
-    [w('Predict', 'Predecid', 'Прогноз'),
-      w('Each team points to where it thinks the model will land.', 'Cada equipo señala dónde cree que aterrizará el modelo.', 'Каждая команда показывает, где, по её мнению, приземлится модель.')],
-    [w('Launch five', 'Cinco lanzamientos', 'Пять запусков'),
-      w('Release it gently five times from the same line and mark where it first touches the floor.',
-        'Soltadlo con suavidad cinco veces desde la misma línea y marcad dónde toca el suelo por primera vez.',
-        'Мягко запустите модель пять раз с одной линии и отметьте, где она впервые коснулась пола.')],
-    [w('Change one thing', 'Cambiad una cosa', 'Одно изменение'),
-      w('Raise one tab, bend the back edges or add a clip. Keep everything else the same.',
-        'Levantad una aleta, doblad los bordes traseros o añadid un clip. Todo lo demás se queda igual.',
-        'Поднимите один язычок, подогните задние кромки или добавьте скрепку. Всё остальное оставьте как было.')],
-    [w('Launch five more', 'Cinco más', 'Ещё пять'),
-      w('Predict again, then fly five more from the same spot.', 'Predecid otra vez y haced otros cinco vuelos desde el mismo sitio.', 'Сделайте новый прогноз и ещё пять запусков с того же места.')],
-    [w('Compare', 'Comparad', 'Сравнение'),
-      w('Did the marks move? Ask the class: which mark makes you think so?', '¿Se han movido las marcas? Pregunta a la clase: ¿qué marca os lo hace pensar?', 'Сдвинулись ли отметки? Спросите класс: по какой отметке это видно?')],
+  title: w('Paper flight activities for teachers', 'Actividades de vuelo en papel para docentes', 'Бумажные модели для опытов в классе'),
+  searchTitle: w('Paper airplane and maple seed experiments for teachers, ages 8–12', 'Experimentos con aviones de papel y semillas de arce para docentes, de 8 a 12 años', 'Опыты с бумажными самолётами и крылатками для учителей, 8–12 лет'),
+  setup: w('Start with one model per pair. Print the two-page PDF single-sided at 100%. Measure the 50 mm line before making copies. Each pair needs scissors, a ruler and a pencil.',
+    'Empieza con un modelo por pareja. Imprime el PDF de dos páginas a una cara, al 100 %. Mide la línea de 50 mm antes de hacer copias. Cada pareja necesita tijeras, regla y lápiz.',
+    'Начните с одной модели на пару. Распечатайте две страницы PDF на отдельных листах в масштабе 100%. Перед тиражированием измерьте линию 50 мм. Каждой паре нужны ножницы, линейка и карандаш.'),
+  choose: w('Choose an experiment for your space', 'Elige un experimento para tu espacio', 'Выберите опыт под своё помещение'),
+  guide: w('Illustrated steps', 'Pasos ilustrados', 'Пошаговая инструкция'),
+  packets: [
+    { model: 'tupolev-tu144', room: w('Clear throwing lane', 'Zona de lanzamiento despejada', 'Свободная полоса для запуска'),
+      question: w('Do raised back edges change where the dart lands?', '¿Dónde aterriza el avión si levantas los bordes traseros?', 'Изменится ли место посадки, если подогнуть задние кромки?'),
+      run: w('One person launches; the other marks the first floor contact. Keep everyone behind the line. Compare flat edges (A) with a 15 mm section bent up about 2 mm on each side near the body (B). Alternate A and B, five flights each. Use the same line, launcher and gentle, level push; note slips and wall hits too.',
+        'Una persona lanza y la otra marca el primer contacto con el suelo. Todos detrás de la línea. En A, deja los bordes planos; en B, levanta unos 2 mm un tramo de 15 mm de cada borde junto al fuselaje. Alterna A y B hasta hacer cinco vuelos de cada tipo. Misma persona, línea e impulso suave y horizontal. Anota también los resbalones y choques.',
+        'Один запускает, другой отмечает первое касание пола. Все стоят за линией. В варианте A кромки ровные; в B подогните их вверх примерно на 2 мм на участках по 15 мм рядом с корпусом. Чередуйте A и B: по пять запусков с одной линии, одной рукой, с одинаковым мягким горизонтальным толчком. Отмечайте и срывы, и удары о стену.') },
+    { model: 'samara', room: w('Table and clear drop zone', 'Mesa y zona de caída despejada', 'Стол и свободное место для падения'),
+      question: w('Which clip position gives more complete turns?', '¿Con qué posición del clip da más vueltas completas?', 'В каком положении скрепки получится больше полных оборотов?'),
+      run: w('Cut one curved wing and add one small metal paper clip. An adult standing on the floor releases it without pushing from the same height (at least 1.5 m). Observers stand to the side. Count turns for five drops at A, then five at B. Move only the clip; keep the curl fixed and record zeros.',
+        'Recorta un ala curva y pon un clip metálico pequeño. Un adulto de pie en el suelo la suelta sin empujar, siempre desde la misma altura (al menos 1,5 m). El grupo observa de lado. Cuenta las vueltas de cinco caídas con el clip en A y cinco en B. Mueve solo el clip; conserva la curvatura y anota los ceros.',
+        'Вырежьте одно изогнутое крыло и наденьте маленькую металлическую скрепку. Взрослый, стоя на полу, отпускает модель без толчка с одной высоты (не менее 1,5 м). Дети наблюдают сбоку. Считайте обороты при пяти падениях со скрепкой в точке A, затем при пяти в точке B. Не меняйте изгиб крыла; записывайте и нули.') },
   ],
-  needTitle: w('What each team needs', 'Qué necesita cada equipo', 'Что нужно каждой команде'),
-  need: [
-    w('A pattern printed at 100% on A4 or US Letter', 'Un patrón impreso al 100 % en A4 o Carta', 'Шаблон, распечатанный в масштабе 100% на A4 или US Letter'),
-    w('Scissors and a ruler', 'Tijeras y una regla', 'Ножницы и линейка'),
-    w('A small blunt paper clip for a butterfly or the maple seed', 'Un clip pequeño y romo para una mariposa o la semilla de arce', 'Маленькая тупая скрепка для бабочки или крылатки'),
-    w('A pencil and ten slips of paper to mark landings', 'Un lápiz y diez papelitos para marcar los aterrizajes', 'Карандаш и десять бумажек, чтобы отмечать приземления'),
-    w('A clear indoor space and a launch line, such as a seam in the floor', 'Un espacio interior despejado y una línea de lanzamiento, como una junta del suelo', 'Свободное место в помещении и линия запуска, например шов на полу'),
+  plan: w('Before you predict', 'Antes de predecir', 'До прогноза'),
+  prompts: [
+    w('What will we change? What must stay the same?', '¿Qué cambiaremos? ¿Qué debe mantenerse igual?', 'Что мы изменим? Что должно остаться одинаковым?'),
+    w('What will we measure? Now predict what will happen.', '¿Qué mediremos? Ahora sí: ¿qué creéis que ocurrirá?', 'Что будем измерять? А теперь предположите, что произойдёт.'),
+    w('Keep every result. Which marks or counts support your explanation? Older learners can graph every attempt, not just the best.', 'Conservad todos los resultados. ¿Qué marcas o recuentos apoyan vuestra explicación? Los mayores pueden representar cada intento, no solo el mejor.', 'Запишите все результаты. Какие отметки или числа подтверждают ваше объяснение? Старшие могут построить график всех попыток, а не только лучшей.'),
   ],
   agesTitle: w('By age', 'Por edades', 'По возрасту'),
-  modelsTitle: w('Good first models for a class', 'Buenos primeros modelos para una clase', 'Модели для первого урока'),
-  modelsLede: w('Pick one design for the whole class, so every team runs the same test.',
-    'Elige un solo modelo para toda la clase, para que todos los equipos hagan la misma prueba.',
-    'Выберите одну модель для всего класса, чтобы все команды проводили одинаковый опыт.'),
-  models: ['A4', 'F2', 'F1', 'B1'],
+  modelsTitle: w('After your first experiment', 'Después del primer experimento', 'После первого опыта'),
+  modelsLede: w('When the class has run one test, try a ring wing or a butterfly glider next. Keep one design for the whole class, so every team runs the same test.',
+    'Cuando la clase haya hecho una prueba, probad después un anillo o una mariposa planeadora. Usad un solo modelo para toda la clase, para que todos los equipos hagan la misma prueba.',
+    'Когда класс проведёт первый опыт, попробуйте кольцевое крыло или бабочку-планер. Берите одну модель на весь класс, чтобы все команды проводили одинаковый опыт.'),
+  buildTime: w('Build', 'Montaje', 'Сборка'),
+  estimate: w('estimate', 'estimación', 'оценка'),
+  listed: w('Where to find it', 'Dónde aparece', 'Где о нём пишут'),
+  listedText: w('The Maple Spinner is listed in the <a href="https://scitechinstitute.org/k12/listing/353477/">SciTech Institute K–12 STEM resource directory</a> and in the <a href="https://creativebrainsgrowhere.org/educational-activities-hub/plants-and-trees-activities/">Creative Brains Grow Here plants and trees activities</a>.',
+    'La semilla giratoria aparece en el <a href="https://scitechinstitute.org/k12/listing/353477/">directorio de recursos STEM K–12 de SciTech Institute</a> y en las <a href="https://creativebrainsgrowhere.org/educational-activities-hub/plants-and-trees-activities/">actividades de plantas y árboles de Creative Brains Grow Here</a> (en inglés).',
+    'Кленовая крылатка есть в <a href="https://scitechinstitute.org/k12/listing/353477/">каталоге STEM-ресурсов K–12 SciTech Institute</a> и в <a href="https://creativebrainsgrowhere.org/educational-activities-hub/plants-and-trees-activities/">занятиях о растениях и деревьях Creative Brains Grow Here</a> (на английском).'),
+  kittyTitle: w('Kitty Hawk challenge', 'Reto Kitty Hawk', 'Задание «Китти-Хок»'),
+  kittyText: w('On 17 December 1903, Orville Wright’s first powered flight lasted about 12 seconds and covered about 37 m. After the Delta Comet test, add up every pair’s best throw. How many paper pilots does it take to cover Kitty Hawk?',
+    'El 17 de diciembre de 1903, el primer vuelo con motor de Orville Wright duró unos 12 segundos y recorrió unos 37 m. Después de la prueba del Cometa delta, sumad el mejor lanzamiento de cada pareja. ¿Cuántos pilotos de papel hacen falta para cubrir Kitty Hawk?',
+    '17 декабря 1903 года первый полёт Орвилла Райта на самолёте с мотором длился около 12 секунд, и самолёт пролетел около 37 м. После опыта с «Дельта-кометой» сложите лучшие броски всех пар. Сколько бумажных пилотов нужно, чтобы покрыть расстояние Китти-Хок?'),
+  kittyLink: w('Read about the first flights', 'Lee sobre los primeros vuelos', 'Прочитать о первых полётах'),
+  models: ['F1', 'B1'],
   printTitle: w('Print for the class', 'Imprime para la clase', 'Печать для класса'),
   printText: w('Every sheet is free to print and copy for your class. Print at 100% and check the 50 mm line before you copy a stack.',
     'Todas las hojas se pueden imprimir y copiar gratis para tu clase. Imprime al 100 % y comprueba la línea de 50 mm antes de hacer todas las copias.',
     'Все листы можно бесплатно печатать и копировать для класса. Печатайте в масштабе 100% и проверьте линию 50 мм, прежде чем делать много копий.'),
-  report: w('Tell us how the lesson went', 'Cuéntanos cómo fue la clase', 'Расскажите, как прошёл урок'),
+  report: w('Send a teaching note', 'Envía una observación docente', 'Отправить отзыв о задании'),
+  invite: w('Try the sheet yourself first. Which numbered step would you show rather than read aloud? Reply to your invitation or send Kevin the model and step. No class booking, names or photos of children needed.',
+    'Prueba primero la ficha por tu cuenta. ¿Qué paso numerado mostrarías en vez de leerlo en voz alta? Responde a la invitación o indica a Kevin el modelo y el paso. No hace falta reservar una clase ni enviar nombres o fotos de menores.',
+    'Сначала попробуйте сами. Какой шаг вы бы показали, а не прочитали вслух? Ответьте на приглашение или напишите Кевину название модели и номер шага. Записывать класс, присылать имена или фотографии детей не нужно.'),
 }
 
 function teachersBody(lang, base) {
   const t = key => teacherWords[key][lang]
   const chapterLink = id => link(base + publicPath(id, lang), pageLabel(id, lang), 'button secondary')
-  return `${productHero('teachers', lang, base)}
-  <section class="lesson-moves" aria-labelledby="moves-title">
-    <h2 id="moves-title">${t('lessonTitle')}</h2><p class="lede">${t('lessonLede')}</p>
-    <ol class="moves">${teacherWords.moves.map(([name, text], i) => `<li><span class="move-number">${i + 1}</span><h3>${e(name[lang])}</h3><p>${e(text[lang])}</p></li>`).join('')}</ol>
-  </section>
+  return `<header class="product-hero product-hero-text"><div><p class="eyebrow">${siteLabels.teachers[lang]} · 8–12</p><h1>${t('title')}</h1><p class="lede">${products.teachers.description[lang]}</p></div></header>
+  <section aria-labelledby="packet-title"><h2 id="packet-title">${t('choose')}</h2><p>${t('setup')}</p>
+    <div class="teacher-packets">${teacherWords.packets.map(({ model, room, question, run }) => {
+      const plate = plateFor(model)
+      const name = fieldModel(model, lang).name
+      const time = plateContent(plate.id)?.glance?.find(row => row.label.en === 'Build time')
+      return `<article class="teacher-packet panel" id="${model}"><img src="${base}${specimenPath(model)}" alt="" width="140" height="100">
+        <p class="eyebrow">${plate.id} · ${room[lang]}</p><h3>${e(name)}</h3><p><strong>${question[lang]}</strong></p>${time ? `<p class="teacher-time">${t('buildTime')}: ${e(time.value[lang])} (${t('estimate')})</p>` : ''}<p>${run[lang]}</p>
+        <div class="actions">${['A4','US_LETTER'].map(paper => link(base + singlePath(plate.id, paper, lang), (paper === 'A4' ? 'A4' : lang === 'es' ? 'Carta' : 'US Letter') + ' PDF', 'button secondary')).join('')}</div>
+        ${link(base + publicPath(plate.chapter + '/' + model, lang), t('guide'), 'text-link')}</article>`
+    }).join('')}</div>
+    <p class="teacher-listed"><strong>${t('listed')}.</strong> ${t('listedText')}</p></section>
   <section class="product-sections">
-    <div><h2>${t('needTitle')}</h2><ul class="need-list">${teacherWords.need.map(item => '<li>' + e(item[lang]) + '</li>').join('')}</ul></div>
+    <div><h2>${t('plan')}</h2><ul class="need-list">${teacherWords.prompts.map(item => '<li>' + e(item[lang]) + '</li>').join('')}</ul>
+      <h3 id="kitty-hawk">${t('kittyTitle')}</h3><p>${t('kittyText')}</p><p>${link(base + publicPath('history', lang) + '#wrights', t('kittyLink'), 'text-link')}</p></div>
     <div><h2>${t('agesTitle')}</h2><dl class="plate-glance age-bands">${readingTogether.map(([label, text]) => '<div><dt>' + e(label[lang]) + '</dt><dd>' + e(text[lang]) + '</dd></div>').join('')}</dl></div>
   </section>
   <section class="first-models" aria-labelledby="models-title"><h2 id="models-title">${t('modelsTitle')}</h2><p>${t('modelsLede')}</p>
     <ol class="plate-list">${teacherWords.models.map(id => plateCard(plates.find(plate => plate.id === id), lang, base)).join('')}</ol></section>
   <section class="teacher-print panel" aria-labelledby="print-title"><h2 id="print-title">${t('printTitle')}</h2><p>${t('printText')}</p>
     <div class="actions">${products.teachers.links.map(([label, path]) => link(base + path(lang), label[lang], 'button secondary')).join('')}${chapterLink('experiments')}${chapterLink('contests')}</div>
-    <p>${link(base + publicPath('contact', lang) + '?topic=school', t('report') + ' →', 'text-link')}</p></section>`
+    <p>${t('invite')}</p><p>${link(base + publicPath('contact', lang) + '?topic=school', t('report') + ' →', 'text-link')}</p>
+    ${link(base + publicPath('use', lang), siteLabels.use[lang], 'text-link')}</section>`
 }
 
 function redirectPage(lang, base) {
@@ -509,27 +567,43 @@ export function renderProduct(route, lang, assetKey = '') {
   if (route === balloonRoute) {
     const t = balloonText[lang]
     trail.push({ label: chapterLabel(chapter, lang), route: category }, { label: t.title, route })
-    title = t.title + ' · Open Flight'
-    description = t.description
+    title = w('Origami paper balloon instructions: A4 & US Letter PDF', 'Globo de papel de origami: instrucciones en PDF A4 y Carta', 'Бумажный шар оригами: инструкция в PDF для A4 и US Letter')[lang] + ' · Open Flight'
+    description = w('Fold a paper balloon from a square in six illustrated steps. Print the free folding guide for A4 or US Letter and check each fold as you go.',
+      'Haz un globo de papel a partir de un cuadrado en seis pasos ilustrados. Imprime la guía gratuita en A4 o Carta y comprueba cada pliegue.',
+      'Сложите из квадрата бумажный шар за шесть шагов с рисунками. Распечатайте бесплатную инструкцию на A4 или US Letter и проверяйте каждый сгиб.')[lang]
     body = balloonBody(lang, base) + balloonPager(lang, base)
     styles = ['product.css', 'plate.css', 'chapter.css']
   } else if (plate) {
     const field = fieldModel(model, lang)
     trail.push({ label: chapterLabel(chapter, lang), route: category }, { label: plate.id + ' ' + field.name, route })
-    title = field.name + ', ' + plate.lineage[lang].charAt(0).toLowerCase() + plate.lineage[lang].slice(1) + ' · Open Flight'
-    description = plate.lineage[lang] + '. ' + plate.kind[lang] + '.'
+    const search = modelSearchPages[model]
+    // Keep the source aircraft or record plane ("after the Boeing 747") in the title: readers search for it.
+    const after = plate.lineage[lang].match(/(?:\bafter|inspirado en|basado en|по мотивам) .+$/)?.[0] ?? ''
+    title = (search ? search.title[lang] : field.name + ': ' + (modelSearchNoun[model] ?? modelSearchNoun[category])[lang] + (after ? ' ' + after : '')) + ' · Open Flight'
+    description = search ? search.description[lang] : plate.lineage[lang] + '. ' + modelPrintLine[lang] + ' ' + plate.kind[lang] + '.'
     body = plateMarkup(model, lang, base)
     styles = ['product.css', 'plate.css']
     script = 'plate-page.js'
+  } else if (route === 'contest-scorecard') {
+    trail.push({ label: pageLabel('contests', lang), route: 'contests' }, { label: contestWords.sheet[lang], route })
+    title = contestWords.sheet[lang] + ' · Open Flight'
+    description = contestWords.sheetIntro[lang]
+    body = contestScorecard(lang, base + publicPath('contests', lang))
+    styles = ['product.css', 'chapter.css']
+    script = 'contest-print.js'
   } else if (chapter && !chapter.family) {
     trail.push({ label: chapterLabel(chapter, lang), route })
-    title = chapterLabel(chapter, lang) + ' · ' + book.title[lang] + ' · Open Flight'
+    title = (chapterSearchTitles[route] ? chapterSearchTitles[route][lang] : chapterLabel(chapter, lang) + ' · ' + book.title[lang]) + ' · Open Flight'
     description = chapter.standfirst[lang] + ' ' + book.subtitle[lang] + '.'
+    if (route === 'contests') {
+      title = contestWords.title[lang] + ' · Open Flight'
+      description = contestWords.summary[lang]
+    }
     body = writtenChapter(chapter.id, lang, base) + chapterPager(chapter, lang, base)
     styles = ['product.css', 'plate.css', 'chapter.css']
   } else if (chapter) {
     trail.push({ label: chapterLabel(chapter, lang), route })
-    title = chapterLabel(chapter, lang) + ' · ' + book.title[lang] + ' · Open Flight'
+    title = (chapterSearchTitles[route] ? chapterSearchTitles[route][lang] : chapterLabel(chapter, lang) + ' · ' + book.title[lang]) + ' · Open Flight'
     description = chapter.standfirst[lang]
     body = chapterBody(chapter, lang, base)
     styles = ['product.css', 'plate.css']
@@ -553,7 +627,7 @@ export function renderProduct(route, lang, assetKey = '') {
     styles = ['product.css', 'plate.css']
   } else {
     trail.push({ label: pageLabel(route, lang), route })
-    title = pageLabel(route, lang) + ' · Open Flight'
+    title = (route === 'teachers' ? teacherWords.searchTitle[lang] : pageLabel(route, lang)) + ' · Open Flight'
     description = products[route].description[lang]
     body = route === 'teachers' ? teachersBody(lang, base) : productBody(route, lang, base)
     if (route === 'teachers') styles = ['product.css', 'plate.css']

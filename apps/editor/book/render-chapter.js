@@ -17,8 +17,22 @@ import games from './chapters/games.js'
 import * as figuresHow from './figures/chapter-how-it-flies.js'
 import * as figuresContests from './figures/chapter-contests.js'
 import * as figuresExperiments from './figures/chapter-experiments.js'
+import { publicPath } from '../site-navigation.js'
 
 const w = (en, es, ru) => ({ en, es, ru })
+export const contestWords = {
+  title: w('Paper airplane competition rules and records', 'Reglas y récords de los concursos de aviones de papel', 'Бумажные самолёты: правила соревнований и рекорды'),
+  summary: w('For classroom distance and time aloft contests, each pilot folds one sheet without scissors or tape and gets two throws. Measure distance to first floor contact or time in the air. The better throw counts. Use these house rules for a classroom contest.',
+    'Para las pruebas de distancia y tiempo en el aire, cada piloto dobla una hoja sin tijeras ni cinta y hace dos lanzamientos. Mide la distancia hasta el primer contacto con el suelo o el tiempo en el aire. Cuenta el mejor intento. Usa estas reglas para un concurso en clase.',
+    'Для соревнований на дальность и время в воздухе каждый пилот складывает модель из одного листа без ножниц и клейкой ленты и делает два броска. Измеряйте расстояние до первого касания пола или время в воздухе. В зачёт идёт лучший бросок. Эти правила подходят для соревнований в классе.'),
+  records: w('See the records and sources', 'Ver los récords y sus fuentes', 'Рекорды и источники'),
+  rules: w('Classroom rules', 'Reglas para el aula', 'Правила для класса'),
+  sheet: w('Printable contest score sheet', 'Hoja de puntuación para imprimir', 'Таблица результатов для печати'),
+  print: w('Print this sheet', 'Imprimir esta hoja', 'Распечатать лист'),
+  sheetIntro: w('Give each pilot a number. Choose one event for the group. Use metres for distance or seconds for time aloft. Record both throws and enter the better result in the last column.',
+    'Asigna un número a cada piloto. Elige una prueba para todo el grupo. Usa metros para la distancia o segundos para el tiempo en el aire. Anota ambos lanzamientos y pon el mejor en la última columna.',
+    'Присвойте каждому пилоту номер. Выберите одну дисциплину для группы. Записывайте дальность в метрах или время в воздухе в секундах. Запишите обе попытки и внесите лучший результат в последнюю колонку.'),
+}
 export const chapterModules = { 'how-it-flies': howItFlies, nature, history, space, games, contests, experiments }
 const figureModules = [figuresHow, figuresContests, figuresExperiments, figuresNature, figuresHistory, figuresSpace]
 export { records }
@@ -216,6 +230,17 @@ export function recordSheet(record, lang) {
   return `<div class="chapter-table-wrap" tabindex="0" role="region" aria-label="${say(ui.scrollTable, lang)}"><table class="chapter-table chapter-log"><thead><tr>${record.columns.map((c) => `<th scope="col">${e(c)}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div>`
 }
 
+export function contestScorecard(lang, chapterUrl) {
+  const { record, safety } = contests.sections.find(s => s.kind === 'contest').text[lang]
+  return `<article class="chapter contest-scorecard"><header class="chapter-head">
+    <p class="eyebrow">Open Flight · L3</p><h1>${contestWords.sheet[lang]}</h1>
+    <p>${contestWords.sheetIntro[lang]}</p></header>
+    ${recordSheet({ columns: record, rows: Array(8).fill('') }, lang)}
+    <p><strong>${ui.safety[lang]}:</strong> ${e(safety)}</p>
+    <div class="actions"><button type="button" class="button primary" data-print-scorecard hidden>${contestWords.print[lang]}</button>
+    <a class="text-link" href="${e(chapterUrl)}#your-contest">${contestWords.rules[lang]}</a></div></article>`
+}
+
 export function logSheet(log) {
   const rows = Array.from({ length: log.rows }, (_, i) => `<tr><th scope="row">${i + 1}</th>${log.columns.slice(1).map(() => '<td></td>').join('')}</tr>`).join('')
   return `<div class="chapter-log-sheet"><p class="chapter-log-title">${e(log.title)}</p><dl class="chapter-log-fields">${log.fields.map((f) => `<div><dt>${e(f)}</dt><dd></dd></div>`).join('')}</dl><div class="chapter-table-wrap" tabindex="0" role="region" aria-label="${e(log.title)}"><table class="chapter-table chapter-log"><thead><tr>${log.columns.map((c) => `<th scope="col">${e(c)}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div><dl class="chapter-log-fields">${log.after.map((f) => `<div><dt>${e(f)}</dt><dd></dd></div>`).join('')}</dl><ol class="chapter-log-notes">${log.notes.map((note) => `<li>${e(note)}</li>`).join('')}</ol></div>`
@@ -260,7 +285,8 @@ function sectionBody(section, t, lang, chapter, base) {
   if (section.kind === 'contest') {
     parts.push(`<div class="chapter-events">${t.events.map((ev) => `<section class="chapter-event"><h3>${e(ev.name)}</h3>${list(ev.rules, lang, chapter, 'ol')}</section>`).join('')}</div>`)
     parts.push(`<h3>${e(t.classroomTitle)}</h3>${list(t.classroom, lang, chapter)}`)
-    parts.push(`<h3>${e(t.recordTitle)}</h3>${recordSheet({ columns: t.record, rows: ['', '', ''] }, lang)}`)
+    parts.push(`<h3>${e(t.recordTitle)}</h3>${recordSheet({ columns: t.record, rows: ['', '', ''] }, lang)}
+      <a class="button secondary" href="${base + publicPath('contest-scorecard', lang)}">${contestWords.sheet[lang]} →</a>`)
     parts.push(`<p class="chapter-safety"><strong>${say(ui.safety, lang)}:</strong> ${e(t.safety)}</p>`)
   }
   if (t.watch) parts.push(`<aside class="chapter-box chapter-watch"><h3>${e(t.watchTitle)}</h3><ul>${t.watch.map((item) => {
@@ -289,6 +315,10 @@ export function chapterBody(chapterId, lang, base = './') {
     <p class="eyebrow">${meta.n ? say(ui.chapter, lang) + ' ' + meta.n : say(ui.interlude, lang)}</p>
     <h1>${e(meta.title[lang])}</h1>
     <p class="chapter-standfirst">${e(meta.standfirst[lang])}</p>
+    ${chapterId === 'contests' ? `<p>${contestWords.summary[lang]}</p><div class="actions">
+      <a class="button primary" href="#your-contest">${contestWords.rules[lang]}</a>
+      <a class="button secondary" href="${base + publicPath('contest-scorecard', lang)}">${contestWords.sheet[lang]}</a>
+      <a class="text-link" href="#records">${contestWords.records[lang]}</a></div>` : ''}
     <p class="lede chapter-intro"${opener.lang !== lang ? ` lang="${opener.lang}"` : ''}>${inline(opener.t.intro, opener.lang, chapter)}</p>
     ${photoBlock(openerPhoto(chapterId, chapter.opener.photo), lang, base)}
     ${chapter.opener.figure ? figureBlock(chapter.opener.figure, opener.t.caption, opener.lang, chapter) : ''}

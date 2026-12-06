@@ -18,7 +18,7 @@
    "pages": 2
   },
   "singles/A4-a4-en.pdf": {
-   "bytes": 87174,
+   "bytes": 87236,
    "pages": 2
   },
   "singles/A5-a4-en.pdf": {
@@ -54,7 +54,7 @@
    "pages": 2
   },
   "singles/F2-a4-en.pdf": {
-   "bytes": 212597,
+   "bytes": 212518,
    "pages": 2
   },
   "singles/F3-a4-en.pdf": {
@@ -70,7 +70,7 @@
    "pages": 6
   },
   "sets/spin-and-glide-a4-en.pdf": {
-   "bytes": 606689,
+   "bytes": 606610,
    "pages": 6
   },
   "singles/A1-a4-es.pdf": {
@@ -86,7 +86,7 @@
    "pages": 2
   },
   "singles/A4-a4-es.pdf": {
-   "bytes": 88427,
+   "bytes": 88687,
    "pages": 2
   },
   "singles/A5-a4-es.pdf": {
@@ -122,7 +122,7 @@
    "pages": 2
   },
   "singles/F2-a4-es.pdf": {
-   "bytes": 214277,
+   "bytes": 214370,
    "pages": 2
   },
   "singles/F3-a4-es.pdf": {
@@ -138,7 +138,7 @@
    "pages": 6
   },
   "sets/spin-and-glide-a4-es.pdf": {
-   "bytes": 610642,
+   "bytes": 610735,
    "pages": 6
   },
   "singles/A1-a4-ru.pdf": {
@@ -154,7 +154,7 @@
    "pages": 2
   },
   "singles/A4-a4-ru.pdf": {
-   "bytes": 96556,
+   "bytes": 96771,
    "pages": 2
   },
   "singles/A5-a4-ru.pdf": {
@@ -190,7 +190,7 @@
    "pages": 2
   },
   "singles/F2-a4-ru.pdf": {
-   "bytes": 223710,
+   "bytes": 223744,
    "pages": 2
   },
   "singles/F3-a4-ru.pdf": {
@@ -206,7 +206,7 @@
    "pages": 6
   },
   "sets/spin-and-glide-a4-ru.pdf": {
-   "bytes": 629516,
+   "bytes": 629550,
    "pages": 6
   },
   "singles/A1-letter-en.pdf": {
@@ -222,7 +222,7 @@
    "pages": 2
   },
   "singles/A4-letter-en.pdf": {
-   "bytes": 87125,
+   "bytes": 87183,
    "pages": 2
   },
   "singles/A5-letter-en.pdf": {
@@ -258,7 +258,7 @@
    "pages": 2
   },
   "singles/F2-letter-en.pdf": {
-   "bytes": 212523,
+   "bytes": 212472,
    "pages": 2
   },
   "singles/F3-letter-en.pdf": {
@@ -274,7 +274,7 @@
    "pages": 6
   },
   "sets/spin-and-glide-letter-en.pdf": {
-   "bytes": 606488,
+   "bytes": 606437,
    "pages": 6
   },
   "singles/A1-letter-es.pdf": {
@@ -290,7 +290,7 @@
    "pages": 2
   },
   "singles/A4-letter-es.pdf": {
-   "bytes": 88382,
+   "bytes": 88633,
    "pages": 2
   },
   "singles/A5-letter-es.pdf": {
@@ -326,7 +326,7 @@
    "pages": 2
   },
   "singles/F2-letter-es.pdf": {
-   "bytes": 214221,
+   "bytes": 214337,
    "pages": 2
   },
   "singles/F3-letter-es.pdf": {
@@ -342,7 +342,7 @@
    "pages": 6
   },
   "sets/spin-and-glide-letter-es.pdf": {
-   "bytes": 610471,
+   "bytes": 610587,
    "pages": 6
   },
   "singles/A1-letter-ru.pdf": {
@@ -358,7 +358,7 @@
    "pages": 2
   },
   "singles/A4-letter-ru.pdf": {
-   "bytes": 96543,
+   "bytes": 96767,
    "pages": 2
   },
   "singles/A5-letter-ru.pdf": {
@@ -394,7 +394,7 @@
    "pages": 2
   },
   "singles/F2-letter-ru.pdf": {
-   "bytes": 223635,
+   "bytes": 223699,
    "pages": 2
   },
   "singles/F3-letter-ru.pdf": {
@@ -410,7 +410,7 @@
    "pages": 6
   },
   "sets/spin-and-glide-letter-ru.pdf": {
-   "bytes": 629286,
+   "bytes": 629350,
    "pages": 6
   }
  }
