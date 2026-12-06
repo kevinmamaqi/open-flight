@@ -49,7 +49,8 @@ const backWords = {
     check: 'Mira la hoja a contraluz: cada par de cruces debe coincidir.',
   },
 }
-export function backFaceWords(locale, landscape = false) {
+export function backFaceWords(locale, landscape = false, translate) {
   const w = backWords[locale] ?? backWords.en
-  return { title: w.title, lines: [w.flip(landscape), w.swap, w.check] }
+  const t = translate ?? (text => text)
+  return { title: t(w.title), lines: [w.flip(landscape), w.swap, w.check].map(t) }
 }

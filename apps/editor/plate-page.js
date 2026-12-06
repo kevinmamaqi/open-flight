@@ -9,6 +9,8 @@ import { singlePath } from './print-and-play.js'
 import { plateWords } from './plate-words.js'
 import { mountZoom } from './viewer-zoom.js'
 import { deliverFile, exposeTools } from './agent-tools.js'
+import { labExportLocale } from './lab-print-browser.js'
+import { localizedPrintURL } from './web-locale.js'
 
 const figureModules = {
   airplane: () => import('./book/figures/airplane.js'),
@@ -337,7 +339,7 @@ export function mountPlate(root) {
 
   // Default colors print the static sheet; other colors are drawn in the browser.
   const drawnInBrowser = () => !object && !!paint && paint !== choices[0].id
-  const sheetFile = () => [sheet, paint, paper.value, lang].join('-') + '.pdf'
+  const sheetFile = () => [sheet, paint, paper.value, labExportLocale ?? lang].join('-') + '.pdf'
   async function drawSheet() {
     const { loadAppearanceSheet } = await import('./appearance-sheet-browser.js')
     return loadAppearanceSheet(sheet, paper.value, lang, paint)
@@ -399,7 +401,7 @@ export function mountPlate(root) {
     },
     openflight_page_print: async ({ deliver = 'download' }) => {
       if (!drawnInBrowser()) {
-        const url = design().print.url
+        const url = localizedPrintURL(design().print.url)
         if (deliver === 'return') return { url, type: 'application/pdf', note: 'A published PDF. Print at 100% (actual size).' }
         const link = Object.assign(document.createElement('a'), { href: url, download: '' })
         document.body.append(link)

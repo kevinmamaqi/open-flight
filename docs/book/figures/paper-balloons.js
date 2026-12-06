@@ -1,6 +1,6 @@
 // Original Open Flight diagrams for the traditional origami fold and its physics.
-import { color } from '../../assets/brand/tokens.js?v=11667e821c10'
-import { lineStyle } from '../../assets/brand/print.js?v=11667e821c10'
+import { color } from '../../assets/brand/tokens.js?v=b38fc8f0b44e'
+import { lineStyle } from '../../assets/brand/print.js?v=b38fc8f0b44e'
 
 const strokes = { ink: color.text, mut: color.textMuted, acc: color.diagramArrow }
 const w = (en, es, ru) => ({ en, es, ru })

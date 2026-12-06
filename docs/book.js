@@ -1,7 +1,7 @@
-import { coloredPacket, objectIds } from "./assets/objects/appearance.js?v=11667e821c10";
-import { flightObjects } from "./assets/objects/activities.js?v=11667e821c10";
-import { currentLocale, homeURL, localizedLinks } from "./atlas-nav.js?v=11667e821c10";
-import { recordBookEvent } from "./book-metrics.js?v=11667e821c10";
+import { coloredPacket, objectIds } from "./assets/objects/appearance.js?v=b38fc8f0b44e";
+import { flightObjects } from "./assets/objects/activities.js?v=b38fc8f0b44e";
+import { currentLocale, homeURL, localizedLinks } from "./atlas-nav.js?v=b38fc8f0b44e";
+import { recordBookEvent } from "./book-metrics.js?v=b38fc8f0b44e";
 import {
   bookFilename,
   bookPlan,
@@ -13,25 +13,25 @@ import {
   normalizeBook,
   pilotLimit,
   readBookURL,
-} from "./book-model.js?v=11667e821c10";
+} from "./book-model.js?v=b38fc8f0b44e";
 import {
   loadBookServices,
   recoverBookCheckout,
   supportChoices,
-} from "./book-support.js?v=11667e821c10";
-import { estimateBookBytes } from "./book-size.js?v=11667e821c10";
-import { mountBookReader } from "./book-reader.js?v=11667e821c10";
-import { applyStudioColors, studioForBookSheet } from "./model-studio.js?v=11667e821c10";
-import { mountModelMap } from "./model-map.js?v=11667e821c10";
-import { appearanceArtPath, appearanceChoices } from "./model-appearance.js?v=11667e821c10";
-import { builderCopy } from "./book-ui-copy.js?v=11667e821c10";
-import { localizedPrintURL, printDictionary, printLocale } from "./web-locale.js?v=11667e821c10";
+} from "./book-support.js?v=b38fc8f0b44e";
+import { estimateBookBytes } from "./book-size.js?v=b38fc8f0b44e";
+import { mountBookReader } from "./book-reader.js?v=b38fc8f0b44e";
+import { applyStudioColors, studioForBookSheet } from "./model-studio.js?v=b38fc8f0b44e";
+import { mountModelMap } from "./model-map.js?v=b38fc8f0b44e";
+import { appearanceArtPath, appearanceChoices } from "./model-appearance.js?v=b38fc8f0b44e";
+import { builderCopy } from "./book-ui-copy.js?v=b38fc8f0b44e";
+import { localizedPrintURL, printDictionary, printLocale } from "./web-locale.js?v=b38fc8f0b44e";
 import {
   sheetCatalog,
   sheetIdFor,
   sheetName,
   sheetPath,
-} from "./family-sheets.js?v=11667e821c10";
+} from "./family-sheets.js?v=b38fc8f0b44e";
 
 const sheetVersion = new URL(import.meta.url).search;
 const byId = (id) => document.getElementById(id);
@@ -770,8 +770,8 @@ function readyPDF(book) {
   const key = JSON.stringify(book);
   if (activePDF?.key === key) return activePDF.promise;
   const promise = Promise.all([
-    import("./book-engine.js?v=11667e821c10"),
-    import("./assets/planes/vendor/jspdf.js?v=11667e821c10"),
+    import("./book-engine.js?v=b38fc8f0b44e"),
+    import("./assets/planes/vendor/jspdf.js?v=b38fc8f0b44e"),
   ]).then(async ([{ createBook }]) => {
     const font = printLocale === 'ja' ? 'assets/fonts/NotoSansJP-Print.ttf'
       : printLocale === 'zh-Hans' ? 'assets/fonts/NotoSansSC-Print.ttf' : undefined;

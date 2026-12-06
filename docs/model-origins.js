@@ -1,6 +1,6 @@
-import localizedCopy from "./assets/copy/model-origins.json?v=11667e821c10" with { type: "json" }
-import flyingObjectCopy from './assets/copy/flying-object-map.json?v=11667e821c10' with { type: 'json' };
-import { aircraftHeritage } from './assets/planes/heritage.js?v=11667e821c10';
+import localizedCopy from "./assets/copy/model-origins.json?v=b38fc8f0b44e" with { type: "json" }
+import flyingObjectCopy from './assets/copy/flying-object-map.json?v=b38fc8f0b44e' with { type: 'json' };
+import { aircraftHeritage } from './assets/planes/heritage.js?v=b38fc8f0b44e';
 
 const location = (id, kind, lat, lon, label, place, date) => ({
   id, kind, lat, lon, label, place, date,

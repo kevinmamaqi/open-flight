@@ -1,7 +1,7 @@
-import { planeCredits, creditText, creditLinks } from './credits.js?v=11667e821c10'
-import { backFaceWords, backKind, printSafeMm } from '../print-faces.js?v=11667e821c10'
-import { keelAt } from './geometry.js?v=11667e821c10'
-import { atLeastText, calibration, calibrationShort, ink as paperInk, lineStyle, muted as paperMuted, textMm } from '../brand/print.js?v=11667e821c10'
+import { planeCredits, creditText, creditLinks } from './credits.js?v=b38fc8f0b44e'
+import { backFaceWords, backKind, printSafeMm } from '../print-faces.js?v=b38fc8f0b44e'
+import { keelAt } from './geometry.js?v=b38fc8f0b44e'
+import { atLeastText, calibration, calibrationShort, ink as paperInk, lineStyle, muted as paperMuted, textMm } from '../brand/print.js?v=b38fc8f0b44e'
 
 export const esc = (value) =>
   String(value).replace(
@@ -370,9 +370,11 @@ function registrationMarks(plan, back) {
 }
 
 // Place at most two small numbered targets per action, on different slopes when possible.
-function stepTargets(plan) {
+function stepTargets(plan, localized = false) {
   const { width_mm: w, height_mm: h } = plan.dimensions,
     keep = printSafeMm + 4
+  // Keep markers clear of the localized credits and calibration band on both faces.
+  const bottom = h - (localized ? 47 : 21)
   const taken = [],
     targets = []
   for (const s of plan.steps) {
@@ -396,7 +398,7 @@ function stepTargets(plan) {
           at[0] < keep ||
           at[0] > w - keep ||
           at[1] < keep ||
-          at[1] > h - 21 ||
+          at[1] > bottom ||
           taken.some((a) => Math.hypot(a[0] - at[0], a[1] - at[1]) < 8)
         )
           continue
@@ -411,7 +413,7 @@ function stepTargets(plan) {
       const [p, q] = list[0].line
       for (const f of [0.35, 0.53, 0.67, 0.22]) {
         const raw = [p[0] + (q[0] - p[0]) * f, p[1] + (q[1] - p[1]) * f]
-        const at = [Math.min(w - keep, Math.max(keep, raw[0])), Math.min(h - 21, Math.max(keep, raw[1]))]
+        const at = [Math.min(w - keep, Math.max(keep, raw[0])), Math.min(bottom, Math.max(keep, raw[1]))]
         if (taken.some((a) => Math.hypot(a[0] - at[0], a[1] - at[1]) < 8)) continue
         taken.push(at)
         targets.push({ at, index: s.index })
@@ -461,7 +463,7 @@ function clipArtwork(parts, w, h) {
     .filter((e) => e.type !== 'polygon' || e.points.length >= 3)
 }
 
-export function sheetScene(plan) {
+export function sheetScene(plan, translate) {
   const { width_mm: w, height_mm: h } = plan.dimensions,
     ru = plan.locale === 'ru'
   const trimmed = !!plan.trim_mm
@@ -470,10 +472,10 @@ export function sheetScene(plan) {
     ...(trimmed ? cutBorder(w, h) : cornerMarks(w, h)),
     ...creaseScene(plan, false),
     ...registrationMarks(plan, false),
-    ...targetParts(stepTargets(plan)),
+    ...targetParts(stepTargets(plan, Boolean(translate))),
   ]
   const ink = guideInk
-  const credit = creditText(plan.locale, plan)
+  const credit = creditText(plan.locale, plan, translate)
   // Bottom band: the model's credits on the left, the 50 mm calibration line on the right.
   const scaleX = w - 82,
     scaleY = h - 21
@@ -491,7 +493,7 @@ export function sheetScene(plan) {
     ...(trimmed
       ? [
           poly([[21, h - 43.5], [w - 86, h - 43.5], [w - 86, h - 38.5], [21, h - 38.5]], '#ffffff'),
-          label([22, h - 39.8], cutWords[plan.locale] ?? cutWords.en, textMm.min, paperInk, 'start', 'bold'),
+          label([22, h - 39.8], translate ? translate(cutWords.en) : cutWords[plan.locale] ?? cutWords.en, textMm.min, paperInk, 'start', 'bold'),
         ]
       : []),
     label([22, h - 34.5], plan.name, textMm.body, paperInk, 'start', 'display'),
@@ -509,39 +511,56 @@ export function sheetScene(plan) {
       [[scaleX - 2, h - 33], [w - 16, h - 33], [w - 16, h - 15.7], [scaleX - 2, h - 15.7]],
       '#ffffff',
     ),
-    label([scaleX, h - 28.5], calibrationShort(plan.locale), textMm.min, paperInk),
+    label([scaleX, h - 28.5], translate ? translate('Print at 100%: 50 mm') : calibrationShort(plan.locale), textMm.min, paperInk),
     ...cal.lines.map((l) => line(l.points, l.stroke, l.weight)),
-    ...cal.labels.map((l) => label([l.x, l.y], l.text, l.size, l.color, 'start', l.font)),
+    ...(translate ? [] : cal.labels.map((l) => label([l.x, l.y], l.text, l.size, l.color, 'start', l.font))),
   )
   return onPage(plan, parts)
 }
 // The back face for double-sided printing: the same folds seen from behind, no artwork.
-export function backScene(plan) {
+export function backScene(plan, translate) {
   const { width_mm: w, height_mm: h } = plan.dimensions
-  const words = backFaceWords(plan.locale)
+  const words = backFaceWords(plan.locale, false, translate)
   const flip = (p) => [w - p[0], p[1]]
   const parts = [
     ...(plan.trim_mm ? cutBorder(w, h) : cornerMarks(w, h)),
     ...creaseScene(plan, true),
     ...registrationMarks(plan, true),
-    ...targetParts(stepTargets(plan), flip),
+    ...targetParts(stepTargets(plan, Boolean(translate)), flip),
     poly([[21, h - 35.5], [w - 21, h - 35.5], [w - 21, h - 15.7], [21, h - 15.7]], '#ffffff'),
     label([22, h - 31], plan.name + '  ·  ' + words.title, textMm.body, paperInk, 'start', 'display'),
   ]
   words.lines.forEach((text, i) => parts.push(label([22, h - 26.6 + i * 4.1], text, textMm.min)))
   return onPage(plan, parts)
 }
-export function planeBackSvg(plan) {
+export function planeBackSvg(plan, localization) {
   const [w, h] = pageSize(plan)
   return (
     '<svg xmlns="http://www.w3.org/2000/svg" width="' + w + 'mm" height="' + h + 'mm" viewBox="0 0 ' + w + ' ' + h +
-    '" overflow="hidden" role="img" xml:lang="' + plan.locale + '"><title>' + esc(plan.name) + '</title>' +
-    svgParts(backScene(plan)) + '</svg>'
+    '" overflow="hidden" role="img" xml:lang="' + (localization?.locale ?? plan.locale) + '"><title>' + esc(plan.name) + '</title>' +
+    svgParts(backScene(plan, localization?.translate)) + '</svg>'
   )
 }
-export function planeSvg(plan) {
+export function planeSvg(plan, localization) {
   const [w, h] = pageSize(plan)
-  const credit = creditText(plan.locale, plan)
+  const { locale = plan.locale, translate } = localization ?? {}
+  const credit = creditText(plan.locale, plan, translate)
+  const describe = {
+    en: plan.trim_mm
+      ? 'Printed face. Cut out the sheet along the thick border, which sits ' + plan.trim_mm + ' mm inside the paper. The fold lines run to that border. Fold along the numbered dashed lines.'
+      : 'Printed face. Print at actual size. Guides stay 6 mm inside the paper, and corner brackets point to the real corners. Fold along the numbered dashed lines.',
+    ru: plan.trim_mm
+      ? 'Лицевая сторона. Вырежьте лист по толстой рамке: она в ' + plan.trim_mm + ' мм от края. Линии сгибов доходят до рамки. Сгибайте по пронумерованным пунктирным линиям.'
+      : 'Лицевая сторона. Печатайте в масштабе 100%. Все линии отстоят на 6 мм от края, а уголки указывают на настоящие углы листа. Сгибайте по пронумерованным пунктирным линиям.',
+    es: plan.trim_mm
+      ? 'Cara impresa. Recorta la hoja por el borde grueso, que está a ' + plan.trim_mm + ' mm del borde del papel. Las líneas de doblez llegan hasta ese borde. Dobla por las líneas discontinuas numeradas.'
+      : 'Cara impresa. Imprime a tamaño real. Las guías quedan a 6 mm del borde, y las esquinas marcadas señalan las esquinas reales. Dobla por las líneas discontinuas numeradas.',
+  }[plan.locale]
+  const shape = plan.offset_mm ? {
+    en: 'The border gives the A4 shape this design needs, so it sits further in at the sides.',
+    ru: 'Рамка задаёт форму листа A4, нужную этой модели, поэтому по бокам она дальше от края.',
+    es: 'El borde da la forma A4 que necesita este modelo, por eso queda más adentro a los lados.',
+  }[plan.locale] : ''
   return (
     '<svg xmlns="http://www.w3.org/2000/svg" width="' +
     w +
@@ -552,30 +571,11 @@ export function planeSvg(plan) {
     ' ' +
     h +
     '" overflow="hidden" role="img" xml:lang="' +
-    plan.locale +
+    locale +
     '"><title>' +
     esc(plan.name) +
     '</title><desc>' +
-    esc(
-      {
-        en: plan.trim_mm
-          ? 'Printed face. Cut out the sheet along the thick border, which sits ' + plan.trim_mm + ' mm inside the paper. The fold lines run to that border. Fold along the numbered dashed lines.'
-          : 'Printed face. Print at actual size. Guides stay 6 mm inside the paper, and corner brackets point to the real corners. Fold along the numbered dashed lines.',
-        ru: plan.trim_mm
-          ? 'Лицевая сторона. Вырежьте лист по толстой рамке: она в ' + plan.trim_mm + ' мм от края. Линии сгибов доходят до рамки. Сгибайте по пронумерованным пунктирным линиям.'
-          : 'Лицевая сторона. Печатайте в масштабе 100%. Все линии отстоят на 6 мм от края, а уголки указывают на настоящие углы листа. Сгибайте по пронумерованным пунктирным линиям.',
-        es: plan.trim_mm
-          ? 'Cara impresa. Recorta la hoja por el borde grueso, que está a ' + plan.trim_mm + ' mm del borde del papel. Las líneas de doblez llegan hasta ese borde. Dobla por las líneas discontinuas numeradas.'
-          : 'Cara impresa. Imprime a tamaño real. Las guías quedan a 6 mm del borde, y las esquinas marcadas señalan las esquinas reales. Dobla por las líneas discontinuas numeradas.',
-      }[plan.locale] +
-        (plan.offset_mm
-          ? {
-              en: ' The border gives the A4 shape this design needs, so it sits further in at the sides.',
-              ru: ' Рамка задаёт форму листа A4, нужную этой модели, поэтому по бокам она дальше от края.',
-              es: ' El borde da la forma A4 que necesita este modelo, por eso queda más adentro a los lados.',
-            }[plan.locale]
-          : ''),
-    ) +
+    esc((translate ? translate(describe) : describe) + (shape ? ' ' + (translate ? translate(shape) : shape) : '')) +
     ' ' +
     esc([credit.creator, credit.geometry, credit.artwork, credit.credits].join('. ')) +
     '</desc>' +
@@ -592,7 +592,7 @@ export function planeSvg(plan) {
       }),
     ) +
     '</metadata>' +
-    svgParts(sheetScene(plan)) +
+    svgParts(sheetScene(plan, translate)) +
     '</svg>'
   )
 }

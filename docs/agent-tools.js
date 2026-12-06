@@ -7,16 +7,15 @@
 //
 // Arguments are checked against the tool's schema here, because browsers do not validate them.
 // A problem comes back as { error } with the allowed values, never as a thrown exception.
-import { siteTools, toolSpecs } from './agent-tool-specs.js?v=11667e821c10'
+import { siteTools, toolLocales, toolSpecs } from './agent-tool-specs.js?v=b38fc8f0b44e'
 
 const siteRoot = typeof document === 'undefined' ? null : new URL('./', import.meta.url)
 const registry = new Map()
-const languages = ['en', 'es', 'ru']
 
 /** The page language, or English. */
 export const pageLanguage = () => {
   const lang = typeof document === 'undefined' ? 'en' : document.documentElement.lang
-  return languages.includes(lang) ? lang : 'en'
+  return toolLocales.includes(lang) ? lang : 'en'
 }
 
 /**
@@ -50,12 +49,13 @@ export function checkArguments(schema, input) {
   return { args }
 }
 
-/** Replace every { en, es, ru } value with one language, so a tool answers in the page language. */
+/** Select the requested translation in each language map in the catalog. */
 export function localize(value, lang) {
   if (Array.isArray(value)) return value.map(item => localize(item, lang))
   if (!value || typeof value !== 'object') return value
   const keys = Object.keys(value)
-  if (keys.length === 3 && languages.every(key => keys.includes(key))) return localize(value[lang], lang)
+  if (['en', 'es', 'ru'].every(key => Object.hasOwn(value, key)) && keys.every(key => toolLocales.includes(key)))
+    return localize(Object.hasOwn(value, lang) ? value[lang] : value.en, lang)
   return Object.fromEntries(keys.map(key => [key, localize(value[key], lang)]))
 }
 
@@ -153,7 +153,8 @@ const site = {
   openflight_credit_line: async ({ model, lang = pageLanguage(), format = 'text' }) => {
     const found = await findModel(model)
     const detail = await catalogFile('api/v1/models/' + found.slug + '.json')
-    return { model: found.id, credit: (format === 'html' ? detail.creditHtml : detail.credit)[lang], license: detail.licenseTerms.short, licenseUrl: detail.licenseTerms.url, howToCredit: new URL((lang === 'en' ? '' : lang + '/') + 'use/', siteRoot).href }
+    const credit = localize(format === 'html' ? detail.creditHtml : detail.credit, lang)
+    return { model: found.id, credit, license: detail.licenseTerms.short, licenseUrl: detail.licenseTerms.url, howToCredit: new URL((lang === 'en' ? '' : lang.toLowerCase() + '/') + 'use/', siteRoot).href }
   },
 }
 

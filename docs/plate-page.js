@@ -1,19 +1,21 @@
 // Brings a plate to life: colors and paper update the picture and the print
 // link, figure controls redraw the "How it flies" figure, and the fold diagrams
 // follow the paper size. Everything works as plain links without this script.
-import { appearanceChoices, specimenPath } from './model-appearance.js?v=11667e821c10'
-import { flightObjects } from './assets/objects/activities.js?v=11667e821c10'
-import { coloredPacket, objectIds } from './assets/objects/appearance.js?v=11667e821c10'
-import { sheetIdFor, sheetPath } from './family-sheets.js?v=11667e821c10'
-import { singlePath } from './print-and-play.js?v=11667e821c10'
-import { plateWords } from './plate-words.js?v=11667e821c10'
-import { mountZoom } from './viewer-zoom.js?v=11667e821c10'
-import { deliverFile, exposeTools } from './agent-tools.js?v=11667e821c10'
+import { appearanceChoices, specimenPath } from './model-appearance.js?v=b38fc8f0b44e'
+import { flightObjects } from './assets/objects/activities.js?v=b38fc8f0b44e'
+import { coloredPacket, objectIds } from './assets/objects/appearance.js?v=b38fc8f0b44e'
+import { sheetIdFor, sheetPath } from './family-sheets.js?v=b38fc8f0b44e'
+import { singlePath } from './print-and-play.js?v=b38fc8f0b44e'
+import { plateWords } from './plate-words.js?v=b38fc8f0b44e'
+import { mountZoom } from './viewer-zoom.js?v=b38fc8f0b44e'
+import { deliverFile, exposeTools } from './agent-tools.js?v=b38fc8f0b44e'
+import { labExportLocale } from './lab-print-browser.js?v=b38fc8f0b44e'
+import { localizedPrintURL } from './web-locale.js?v=b38fc8f0b44e'
 
 const figureModules = {
-  airplane: () => import('./book/figures/airplane.js?v=11667e821c10'),
-  butterfly: () => import('./book/figures/butterfly.js?v=11667e821c10'),
-  object: () => import('./book/figures/object.js?v=11667e821c10'),
+  airplane: () => import('./book/figures/airplane.js?v=b38fc8f0b44e'),
+  butterfly: () => import('./book/figures/butterfly.js?v=b38fc8f0b44e'),
+  object: () => import('./book/figures/object.js?v=b38fc8f0b44e'),
 }
 
 // A CAD-style view gizmo: an orbit ring and three named axes that follow the
@@ -196,7 +198,7 @@ function mountTurntable(root, model, lang, settings) {
   async function load() {
     const { paint, paper } = settings()
     try {
-      opening ??= import('./model-viewer.js?v=11667e821c10').then(({ createViewer }) => createViewer(slot, model, lang, () => {}))
+      opening ??= import('./model-viewer.js?v=b38fc8f0b44e').then(({ createViewer }) => createViewer(slot, model, lang, () => {}))
       viewer = await opening
       await viewer.setModel(paint, paper)
       if (!shown) gizmo?.show()
@@ -288,7 +290,7 @@ export function mountPlate(root) {
   async function syncSteps() {
     if (family !== 'airplane' || lessonPaper === paper.value) return
     const requested = paper.value
-    const [{ makePlane }, { foldSvg }] = await Promise.all([import('./assets/planes/core.js?v=11667e821c10'), import('./assets/planes/guide.js?v=11667e821c10')])
+    const [{ makePlane }, { foldSvg }] = await Promise.all([import('./assets/planes/core.js?v=b38fc8f0b44e'), import('./assets/planes/guide.js?v=b38fc8f0b44e')])
     if (paper.value !== requested) return
     const plan = makePlane({ model_id: model, paper: requested }, lang)
     for (const [i, item] of root.querySelectorAll('.plate-steps li').entries()) {
@@ -337,9 +339,9 @@ export function mountPlate(root) {
 
   // Default colors print the static sheet; other colors are drawn in the browser.
   const drawnInBrowser = () => !object && !!paint && paint !== choices[0].id
-  const sheetFile = () => [sheet, paint, paper.value, lang].join('-') + '.pdf'
+  const sheetFile = () => [sheet, paint, paper.value, labExportLocale ?? lang].join('-') + '.pdf'
   async function drawSheet() {
-    const { loadAppearanceSheet } = await import('./appearance-sheet-browser.js?v=11667e821c10')
+    const { loadAppearanceSheet } = await import('./appearance-sheet-browser.js?v=b38fc8f0b44e')
     return loadAppearanceSheet(sheet, paper.value, lang, paint)
   }
   const download = async event => {
@@ -399,7 +401,7 @@ export function mountPlate(root) {
     },
     openflight_page_print: async ({ deliver = 'download' }) => {
       if (!drawnInBrowser()) {
-        const url = design().print.url
+        const url = localizedPrintURL(design().print.url)
         if (deliver === 'return') return { url, type: 'application/pdf', note: 'A published PDF. Print at 100% (actual size).' }
         const link = Object.assign(document.createElement('a'), { href: url, download: '' })
         document.body.append(link)

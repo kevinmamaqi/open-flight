@@ -5525,7 +5525,14 @@
             "enum": [
               "en",
               "ru",
-              "es"
+              "es",
+              "pt-BR",
+              "zh-Hans",
+              "de",
+              "fr",
+              "it",
+              "ja",
+              "tr"
             ],
             "default": "en"
           },
@@ -5636,7 +5643,14 @@
                     "enum": [
                       "en",
                       "ru",
-                      "es"
+                      "es",
+                      "pt-BR",
+                      "zh-Hans",
+                      "de",
+                      "fr",
+                      "it",
+                      "ja",
+                      "tr"
                     ]
                   },
                   "evidence_state": {
@@ -7788,7 +7802,14 @@
             "enum": [
               "en",
               "ru",
-              "es"
+              "es",
+              "pt-BR",
+              "zh-Hans",
+              "de",
+              "fr",
+              "it",
+              "ja",
+              "tr"
             ],
             "default": "en"
           },
@@ -7872,7 +7893,14 @@
                     "enum": [
                       "en",
                       "ru",
-                      "es"
+                      "es",
+                      "pt-BR",
+                      "zh-Hans",
+                      "de",
+                      "fr",
+                      "it",
+                      "ja",
+                      "tr"
                     ]
                   },
                   "evidence_state": {

@@ -2,7 +2,8 @@ import { foldArtwork, showFoldStep } from './fold-lesson.js'
 import { makePlane, planeCatalog, planeSource, sheetSizes, liveries, sheetEdges, revision } from './assets/planes/core.js'
 import { planeSvg, planeSpecimen, esc, stripes } from './assets/planes/drawing.js'
 import { foldSvg, planeGuide } from './assets/planes/guide.js'
-import { planeBrowserPdf } from './assets/planes/print.js'
+import { planeBrowserPdf, planePrintPlan } from './assets/planes/print.js'
+import { labExportLocale } from './lab-print-browser.js'
 import { appearanceChoices } from './model-appearance.js'
 import { deliverFile, exposeTools } from './agent-tools.js'
 import { plateById, plateFor } from './book/catalog.js'
@@ -634,19 +635,28 @@ $('share').onclick = async () => {
     announce(tr('copyManually'))
   }
 }
-function download(content, type, ext, suffix = '', copy = plan) {
+function download(content, type, ext, suffix = '', copy = plan, lang = labExportLocale ?? copy.locale) {
   const url = URL.createObjectURL(new Blob([content], { type }))
   const a = document.createElement('a')
   a.href = url
-  a.download = copy.model_id + '-' + copy.paper.toLowerCase() + '-' + copy.locale + suffix + '.' + ext
+  a.download = copy.model_id + '-' + copy.paper.toLowerCase() + '-' + lang + suffix + '.' + ext
   document.body.append(a)
   a.click()
   a.remove()
   setTimeout(() => URL.revokeObjectURL(url), 10000)
 }
-$('svg').onclick = () => download(planeSvg(plan), 'image/svg+xml', 'svg')
-$('guide-file').onclick = () => download(planeGuide(plan), 'text/html;charset=utf-8', 'html', '-guide')
-$('source').onclick = () => download(planeSource(plan), 'application/json', 'json')
+const planeTextFile = async (plan, format) => {
+  const { plan: print, localization } = await planePrintPlan(plan)
+  return format === 'svg' ? planeSvg(print, localization) : planeGuide(print, localization)
+}
+const downloadText = async (format, type, extension, suffix) => {
+  const copy = plan
+  try { download(await planeTextFile(copy, format), type, extension, suffix, copy) }
+  catch { announce(tr('pdfError')) }
+}
+$('svg').onclick = () => downloadText('svg', 'image/svg+xml', 'svg', '')
+$('guide-file').onclick = () => downloadText('guide', 'text/html;charset=utf-8', 'html', '-guide')
+$('source').onclick = () => download(planeSource(plan), 'application/json', 'json', '', plan, plan.locale)
 document.querySelectorAll('.pdf').forEach((el) => {
   el.onclick = async () => {
     const buttons = document.querySelectorAll('.pdf')
@@ -721,11 +731,11 @@ exposeTools({
     return { step, steps: plan.steps.length, title: current.title, instruction: current.instruction }
   },
   openflight_plane_export: async ({ format, deliver = 'download' }) => {
-    const name = (suffix, ext) => plan.model_id + '-' + plan.paper.toLowerCase() + '-' + plan.locale + suffix + '.' + ext
-    if (format === 'svg') return deliverFile(planeSvg(plan), 'image/svg+xml', name('', 'svg'), deliver)
-    if (format === 'guide') return deliverFile(planeGuide(plan), 'text/html;charset=utf-8', name('-guide', 'html'), deliver)
-    if (format === 'settings') return deliverFile(planeSource(plan), 'application/json', name('', 'json'), deliver)
     const copy = plan
+    const name = (suffix, ext, lang = labExportLocale ?? copy.locale) => copy.model_id + '-' + copy.paper.toLowerCase() + '-' + lang + suffix + '.' + ext
+    if (format === 'svg') return deliverFile(await planeTextFile(copy, format), 'image/svg+xml', name('', 'svg'), deliver)
+    if (format === 'guide') return deliverFile(await planeTextFile(copy, format), 'text/html;charset=utf-8', name('-guide', 'html'), deliver)
+    if (format === 'settings') return deliverFile(planeSource(copy), 'application/json', name('', 'json', copy.locale), deliver)
     return deliverFile(new Blob([await planeBrowserPdf(copy)], { type: 'application/pdf' }), 'application/pdf', name('', 'pdf'), deliver)
   },
 })

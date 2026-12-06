@@ -9,6 +9,7 @@ import { escapeHtml as e } from './site-navigation.js'
 import { sketchMarkup, mountSketch } from './model-sketch.js'
 import { studioOrigins } from './studio-origins.js'
 import { k3Facts, k3SpanRange } from './assets/atlas/k3-facts.js'
+import { browserK3Pdf, labExportLocale } from './lab-print-browser.js'
 
 const benchLabels = {
   en: ['Model', 'Flight path', 'Customize', 'Wingspan', 'Book uses the standard span', 'Build settings'],
@@ -397,7 +398,7 @@ export function mountWorkbench(root) {
     try {
       const { loadAppearanceSheet } = await import('./appearance-sheet-browser.js')
       const name =
-        [sheet, paint, ...(customSpan() ? [span.value + 'mm'] : []), paper.value, lang].join('-') + '.pdf'
+        [sheet, paint, ...(customSpan() ? [span.value + 'mm'] : []), paper.value, labExportLocale ?? lang].join('-') + '.pdf'
       let bytes
       if (customSpan()) {
         const api = await import('./browser-workshop.js')
@@ -408,8 +409,7 @@ export function mountWorkbench(root) {
           paper: paper.value,
           locale: lang,
         })
-        await api.prepareFoldedPdf()
-        bytes = api.k3Pdf(plan)
+        bytes = await browserK3Pdf(api, plan)
       } else bytes = await loadAppearanceSheet(sheet, paper.value, lang, paint)
       const url = URL.createObjectURL(new Blob([bytes], { type: 'application/pdf' })),
         a = document.createElement('a')

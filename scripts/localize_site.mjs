@@ -10,7 +10,7 @@ export const localePath = locale => locale.toLowerCase()
 const languageNames = { en:'English', es:'Español', ru:'Русский', 'pt-BR':'Português (Brasil)', 'zh-Hans':'简体中文',
   de:'Deutsch', fr:'Français', it:'Italiano', ja:'日本語', tr:'Türkçe' }
 const existingLocales = ['en', 'es', 'ru']
-const openGraphLocales = { 'pt-BR':'pt_BR', 'zh-Hans':'zh_CN', de:'de_DE', fr:'fr_FR', it:'it_IT', ja:'ja_JP', tr:'tr_TR' }
+const openGraphLocales = { es:'es_ES', ru:'ru_RU', 'pt-BR':'pt_BR', 'zh-Hans':'zh_CN', de:'de_DE', fr:'fr_FR', it:'it_IT', ja:'ja_JP', tr:'tr_TR' }
 const domain = new URL(workshopHome).origin
 const langPrefix = locale => locale === 'en' ? '' : '/' + localePath(locale)
 const pageUrl = file => '/' + file.replace(/(^|\/)index\.html$/, '$1')
@@ -107,7 +107,7 @@ function urlsFor(source, indexed) {
   const urls = { en: source }
   for (const locale of existingLocales.slice(1)) {
     if (home) urls[locale] = '/' + locale
-    else if (indexed || source === '/designs/') urls[locale] = '/' + locale + source
+    else if (indexed || source === '/designs/' || source.startsWith('/agents/')) urls[locale] = '/' + locale + source
     else if (source.endsWith('.html') && !source.startsWith('/agents/')) urls[locale] = source.startsWith('/library/')
       ? source.replace('-en.html', '-' + locale + '.html')
       : source + '?lang=' + locale
@@ -125,13 +125,14 @@ function localHref(href, base, paths, locale, downloads) {
   const path = paths.has(file) ? file : paths.has(file + '/') ? file + '/' : null
   if (path && !url.searchParams.has('previous')) {
     if (url.searchParams.get('lang') === 'en') url.searchParams.delete('lang')
-    return langPrefix(locale) + path + url.search + url.hash
+    const destination = path === '/' && existingLocales.includes(locale) ? langPrefix(locale) : langPrefix(locale) + path
+    return destination + url.search + url.hash
   }
   return url.pathname + url.search + url.hash
 }
 
 function decorate(html, { locale, source, paths, urls, indexed, translate, assetKey, downloads }) {
-  const localized = webLocales.includes(locale)
+  const localized = Boolean(translate)
   const canonical = urls[locale].split('?')[0]
   const alternates = Object.entries(urls).map(([code, href]) =>
     `<link rel="alternate" hreflang="${code}" href="${domain + href}">`).join('') +
@@ -242,11 +243,14 @@ export function publishLocalized(out, assetKey) {
       write(file, decorate(readFileSync(join(out, file), 'utf8'), { ...info, locale }))
     }
   }
-  for (const locale of webLocales) {
+  const agentPaths = new Set([...paths].filter(path => path.startsWith('/agents/') || ['/', '/references/', '/use/'].includes(path)))
+  for (const locale of [...webLocales, 'es', 'ru']) {
     const dictionary = JSON.parse(readFileSync(join(folder, locale + '.json'), 'utf8'))
     const manifest = join(out, 'downloads', localePath(locale), 'manifest.json')
     const downloads = existsSync(manifest) ? JSON.parse(readFileSync(manifest, 'utf8')) : undefined
+    const agentOnly = existingLocales.includes(locale)
     for (const info of sources) {
+      if (agentOnly && !info.source.startsWith('/agents/')) continue
       const missing = new Set()
       const translate = (text, required = false) => {
         if (Object.hasOwn(dictionary, text)) return dictionary[text]
@@ -255,8 +259,9 @@ export function publishLocalized(out, assetKey) {
       }
       const html = transformCopy(info.html, text => translate(text, true))
       if (missing.size) throw Error(`${locale} ${info.file}: ${missing.size} missing translation entries. First: ${[...missing][0]}`)
-      write(localePath(locale) + '/' + info.file, decorate(html, { ...info, locale, translate, downloads }))
+      write(localePath(locale) + '/' + info.file, decorate(html, { ...info, locale, translate, downloads, paths: agentOnly ? agentPaths : paths }))
     }
+    if (agentOnly) continue
     const home = langPrefix(locale) + '/'
     const title = labels.notFound[locale]
     write(localePath(locale) + '/404.html', `<!doctype html><html lang="${locale}"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>${title} · Open Flight</title><link rel="stylesheet" href="/tokens.css${assetKey}"><link rel="stylesheet" href="/system.css${assetKey}"><main class="wrap"><h1>${title}</h1><p><a href="${home}">Open Flight</a></p></main></html>\n`)

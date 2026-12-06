@@ -1,8 +1,8 @@
-import localizedCopy from "../../assets/copy/book/plates/B-shared.json?v=11667e821c10" with { type: "json" }
+import localizedCopy from "../../assets/copy/book/plates/B-shared.json?v=b38fc8f0b44e" with { type: "json" }
 // Blocks shared by the three butterfly plates (B1-B3). Numbers come from the same
 // generated module as the figure, so the plate and the figure cannot disagree.
 // Spanish (tú) and Russian (вы, «язычки» for the tabs) need a native read before release.
-import { butterflyData } from '../figures/butterfly-data.js?v=11667e821c10'
+import { butterflyData } from '../figures/butterfly-data.js?v=b38fc8f0b44e'
 
 export const w = (en, es, ru) => ({ en, es, ru })
 const dec = v => w(v.toFixed(1), v.toFixed(1).replace('.', ','), v.toFixed(1).replace('.', ','))

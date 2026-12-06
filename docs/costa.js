@@ -1,12 +1,13 @@
 // Butterfly lab for K3, the dart butterfly: choose a species, span, colors and paper, read the
 // balance estimate and download the three-page sheet. Everything is drawn in the browser.
 // The page keeps its /costa address so links to the earlier K2 lab still open it.
-import { currentLocale, localizedLinks } from './atlas-nav.js?v=11667e821c10'
-import * as api from './browser-workshop.js?v=11667e821c10'
-import { sheetName } from './family-sheets.js?v=11667e821c10'
-import { appearanceChoices } from './model-appearance.js?v=11667e821c10'
-import { bookFromStudio } from './model-studio.js?v=11667e821c10'
-import { deliverFile, exposeTools } from './agent-tools.js?v=11667e821c10'
+import { currentLocale, localizedLinks } from './atlas-nav.js?v=b38fc8f0b44e'
+import * as api from './browser-workshop.js?v=b38fc8f0b44e'
+import { sheetName } from './family-sheets.js?v=b38fc8f0b44e'
+import { appearanceChoices } from './model-appearance.js?v=b38fc8f0b44e'
+import { bookFromStudio } from './model-studio.js?v=b38fc8f0b44e'
+import { deliverFile, exposeTools } from './agent-tools.js?v=b38fc8f0b44e'
+import { browserK3Pdf, labExportLocale } from './lab-print-browser.js?v=b38fc8f0b44e'
 
 const languages = ['en', 'es', 'ru']
 const copy = {
@@ -153,8 +154,9 @@ $('controls').addEventListener('input', (event) => {
 })
 
 async function butterflyPdf(deliver = 'download') {
-  await api.prepareFoldedPdf()
-  return deliverFile(new Blob([api.k3Pdf(plan)], { type: 'application/pdf' }), 'application/pdf', `${plan.species}-k3-${plan.paper}-${locale}.pdf`, deliver)
+  const copy = plan
+  const bytes = await browserK3Pdf(api, copy)
+  return deliverFile(new Blob([bytes], { type: 'application/pdf' }), 'application/pdf', `${copy.species}-k3-${copy.paper}-${labExportLocale ?? locale}.pdf`, deliver)
 }
 
 $('download').addEventListener('click', async () => {

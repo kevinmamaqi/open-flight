@@ -7,6 +7,7 @@ import { sheetName } from './family-sheets.js'
 import { appearanceChoices } from './model-appearance.js'
 import { bookFromStudio } from './model-studio.js'
 import { deliverFile, exposeTools } from './agent-tools.js'
+import { browserK3Pdf, labExportLocale } from './lab-print-browser.js'
 
 const languages = ['en', 'es', 'ru']
 const copy = {
@@ -153,8 +154,9 @@ $('controls').addEventListener('input', (event) => {
 })
 
 async function butterflyPdf(deliver = 'download') {
-  await api.prepareFoldedPdf()
-  return deliverFile(new Blob([api.k3Pdf(plan)], { type: 'application/pdf' }), 'application/pdf', `${plan.species}-k3-${plan.paper}-${locale}.pdf`, deliver)
+  const copy = plan
+  const bytes = await browserK3Pdf(api, copy)
+  return deliverFile(new Blob([bytes], { type: 'application/pdf' }), 'application/pdf', `${copy.species}-k3-${copy.paper}-${labExportLocale ?? locale}.pdf`, deliver)
 }
 
 $('download').addEventListener('click', async () => {

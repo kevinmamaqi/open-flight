@@ -3,10 +3,35 @@ import { zipSync } from "fflate";
 import { makeKit, artifact } from "../apps/maker-agent/maker.js";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { createHash } from "node:crypto";
 import { models } from "../apps/maker-agent/catalog.js";
 const root = fileURLToPath(new URL("../", import.meta.url));
 
 export async function buildMaker(out) {
+  const index = JSON.parse(readFileSync(join(out, 'api/v1/index.json'), 'utf8'));
+  const makerCopy = Object.fromEntries(index.languages.slice(3).map((tag) => {
+    const root = join(out, 'assets/copy');
+    const copy = JSON.parse(readFileSync(join(root, 'lab-print', tag + '.json'), 'utf8'));
+    const web = JSON.parse(readFileSync(join(root, 'web', tag + '.json'), 'utf8'));
+    const layout = [
+      'Print or save PDF',
+      'Print or save as PDF using your browser. For double-sided printing, flip on the long edge. Print at actual size (100%). Measure the 50 mm scale before folding.',
+    ];
+    for (const key of layout) {
+      if (!web[key]) throw Error(`Missing maker print copy (${tag}): ${key}`);
+      copy[key] = web[key];
+    }
+    return [tag, copy];
+  }));
+  const runtimeModels = models.map((model) => {
+    const localized = JSON.parse(readFileSync(join(out, 'api/v1/models', model.slug + '.json'), 'utf8'));
+    const copy = Object.fromEntries(['name', 'materials', 'steps', 'launch', 'trim', 'tryThis', 'evidence', 'credit', 'page', 'printable']
+      .map((key) => [key, localized[key]]));
+    const localizedRevisions = Object.fromEntries(Object.entries(makerCopy).map(([tag, strings]) => [tag,
+      createHash('sha256').update(model.revision).update(tag).update(JSON.stringify([copy, strings])).digest('hex').slice(0, 16),
+    ]));
+    return { ...model, ...copy, localizedRevisions };
+  });
   // The published Pages root is docs/. Bundle a web-standard handler with the
   // catalog folded in so the release needs no filesystem or dependency install.
   const result = await Bun.build({
@@ -20,7 +45,7 @@ export async function buildMaker(out) {
         name: "public-maker-catalog",
         setup(build) {
           build.onLoad({ filter: /apps\/maker-agent\/catalog\.js$/ }, () => ({
-            contents: "export const models=" + JSON.stringify(models),
+            contents: "export const models=" + JSON.stringify(runtimeModels) + ";export const makerCopy=" + JSON.stringify(makerCopy),
             loader: "js",
           }));
         },
@@ -46,6 +71,9 @@ export async function buildMaker(out) {
     join(out, "functions/api/maker/v1/[operation].js"),
     "export { onRequest } from '../../../_maker-runtime/handler.js'\n",
   );
+}
+
+export async function buildMakerSamples(out) {
   mkdirSync(join(out, "agents"), { recursive: true });
   cpSync(join(root, "guides/maker-index.html"), join(out, "agents/index.html"));
   const plugin = join(root, "agent-plugin");

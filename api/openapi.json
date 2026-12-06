@@ -4555,7 +4555,7 @@
             "$ref": "#/components/schemas/AirplaneSettings"
           },
           "locale": {
-            "$ref": "#/components/schemas/AirplaneLocale",
+            "$ref": "#/components/schemas/LabPrintLocale",
             "default": "en"
           },
           "output": {
@@ -4686,7 +4686,7 @@
             "$ref": "#/components/schemas/AirplaneSource"
           },
           "locale": {
-            "$ref": "#/components/schemas/AirplaneLocale"
+            "$ref": "#/components/schemas/LabPrintLocale"
           },
           "evidence_state": {
             "const": "concept"
@@ -7465,7 +7465,7 @@
             "$ref": "#/components/schemas/DartButterflySettings"
           },
           "locale": {
-            "$ref": "#/components/schemas/AirplaneLocale",
+            "$ref": "#/components/schemas/LabPrintLocale",
             "default": "en"
           },
           "output": {
@@ -7607,7 +7607,7 @@
             "pattern": "^[0-9a-f]{10}$"
           },
           "locale": {
-            "$ref": "#/components/schemas/AirplaneLocale"
+            "$ref": "#/components/schemas/LabPrintLocale"
           },
           "evidence_state": {
             "const": "concept"
@@ -7681,6 +7681,21 @@
           "evidence_state",
           "estimate",
           "output"
+        ]
+      },
+      "LabPrintLocale": {
+        "type": "string",
+        "enum": [
+          "en",
+          "ru",
+          "es",
+          "pt-BR",
+          "zh-Hans",
+          "de",
+          "fr",
+          "it",
+          "ja",
+          "tr"
         ]
       }
     }

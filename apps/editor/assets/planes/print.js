@@ -1,5 +1,8 @@
 import { planePdfBytes } from './pdf.js'
 import { fontFiles } from '../brand/print.js'
+import { makePlane } from './core.js'
+import { localizePlanePrint } from '../lab-print.js'
+import { loadLabPrint } from '../../lab-print-browser.js'
 
 let pdfLibrary, typeface
 
@@ -44,6 +47,15 @@ function fontData() {
 }
 
 export async function planeBrowserPdf(plan) {
-  const [JsPDF, fonts] = await Promise.all([pdfScripts(), fontData()])
-  return planePdfBytes(plan, JsPDF, fonts)
+  const { plan: print, localization } = await planePrintPlan(plan)
+  const font = localization && await localization.loadFont()
+  const [JsPDF, fonts] = await Promise.all([pdfScripts(), font ? { text: font, bold: font, display: font } : fontData()])
+  return planePdfBytes(print, JsPDF, fonts, localization)
+}
+
+export async function planePrintPlan(plan) {
+  const localization = await loadLabPrint()
+  if (!localization) return { plan }
+  const english = plan.locale === 'en' ? plan : makePlane(plan.source, 'en')
+  return { plan: localizePlanePrint(english, localization), localization }
 }

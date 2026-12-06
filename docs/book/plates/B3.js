@@ -1,8 +1,8 @@
-import localizedCopy from "../../assets/copy/book/plates/B3.json?v=11667e821c10" with { type: "json" }
+import localizedCopy from "../../assets/copy/book/plates/B3.json?v=b38fc8f0b44e" with { type: "json" }
 // Plate B3, Old World swallowtail. Spanish uses «macaón» throughout. Spanish and Russian
 // need a native read before release.
-import { butterflyData } from '../figures/butterfly-data.js?v=11667e821c10'
-import { butterflyFlight, butterflyGlance, butterflyReferences, w } from './B-shared.js?v=11667e821c10'
+import { butterflyData } from '../figures/butterfly-data.js?v=b38fc8f0b44e'
+import { butterflyFlight, butterflyGlance, butterflyReferences, w } from './B-shared.js?v=b38fc8f0b44e'
 
 const ar = model => butterflyData[model].aspect_ratio.toFixed(1)
 const arEs = model => ar(model).replace('.', ',')

@@ -87,7 +87,7 @@ function drawFrame(parts, frame, before, pos) {
     addArrow(parts, between(0.13), between(0.82))
   }
 }
-function rearSection(plan, end) {
+function rearSection(plan, end, translate) {
   const parts = [],
     centre = 194,
     base = 117,
@@ -116,7 +116,7 @@ function rearSection(plan, end) {
   parts.push(
     text(
       [centre, 179],
-      { en: 'TAIL VIEW', ru: 'ВИД С ХВОСТА', es: 'VISTA DESDE LA COLA' }[plan.locale],
+      translate ? translate('TAIL VIEW') : { en: 'TAIL VIEW', ru: 'ВИД С ХВОСТА', es: 'VISTA DESDE LA COLA' }[plan.locale],
       9.5,
       ink,
       'middle',
@@ -127,7 +127,7 @@ function rearSection(plan, end) {
     parts.push(text([55, base - rise - tips - 8], plan.winglet_mm + (ru ? ' мм' : ' mm'), 10, ink, 'middle'))
   return parts
 }
-export function foldScene(plan, step) {
+export function foldScene(plan, step, translate) {
   const ru = plan.locale === 'ru',
     frame = step.frame,
     parts = []
@@ -157,7 +157,7 @@ export function foldScene(plan, step) {
     parts.push(
       text(
         [93, 17],
-        {
+        translate ? translate('ONE WING AT A TIME') : {
           en: 'ONE WING AT A TIME',
           ru: 'ПО ОДНОМУ КРЫЛУ',
           es: 'UN ALA A LA VEZ',
@@ -168,7 +168,7 @@ export function foldScene(plan, step) {
       ),
       text(
         [91, 185],
-        plan.keel_mm +
+        translate ? translate(plan.root ? '{distance} mm from spine at the tail' : '{distance} mm from spine').replace('{distance}', String(plan.keel_mm)) : plan.keel_mm +
           (plan.root
             ? { en: ' mm from spine at the tail', ru: ' мм от сгиба у хвоста', es: ' mm desde el centro en la cola' }
             : { en: ' mm from spine', ru: ' мм от сгиба', es: ' mm desde el centro' })[plan.locale],
@@ -178,7 +178,7 @@ export function foldScene(plan, step) {
       ),
     )
     addArrow(parts, [149, 104], [178, 104])
-    const section = rearSection(plan, false).map((e) => {
+    const section = rearSection(plan, false, translate).map((e) => {
       const shift = ([px, py]) => [185 + px * 0.5, 48 + py * 0.5]
       return e.type === 'text'
         ? { ...e, pos: shift(e.pos), size: e.size * 0.9 }
@@ -187,37 +187,38 @@ export function foldScene(plan, step) {
     return [...parts, ...section]
   }
   if (frame.kind === 'tips') {
+    const caption = plan.tipsHeading ?? {
+      en: 'Match the height of both tips',
+      ru: 'Высота законцовок должна совпадать',
+      es: 'Iguala la altura de los extremos',
+    }[plan.locale]
     parts.push(
       text(
         [194, 18],
-        plan.tipsHeading ??
-          {
-            en: 'Match the height of both tips',
-            ru: 'Высота законцовок должна совпадать',
-            es: 'Iguala la altura de los extremos',
-          }[plan.locale],
+        translate ? translate(caption) : caption,
         12,
         ink,
         'middle',
       ),
     )
-    return [...parts, ...rearSection(plan, true)]
+    return [...parts, ...rearSection(plan, true, translate)]
   }
+  const action = ({
+    turn: { en: 'TURN OVER', ru: 'ПЕРЕВЕРНИТЕ', es: 'DA LA VUELTA' },
+    open: { en: 'OPEN', ru: 'РАСКРОЙТЕ', es: 'ABRE' },
+    shape: { en: 'SHAPE', ru: 'ПРИДАЙТЕ ФОРМУ', es: 'DA FORMA' },
+  }[frame.view] ?? { en: 'FOLD', ru: 'СЛОЖИТЕ', es: 'DOBLA' })[plan.locale]
   parts.push(
     text(
       [98, 17],
-      ({
-        turn: { en: 'TURN OVER', ru: 'ПЕРЕВЕРНИТЕ', es: 'DA LA VUELTA' },
-        open: { en: 'OPEN', ru: 'РАСКРОЙТЕ', es: 'ABRE' },
-        shape: { en: 'SHAPE', ru: 'ПРИДАЙТЕ ФОРМУ', es: 'DA FORMA' },
-      }[frame.view] ?? { en: 'FOLD', ru: 'СЛОЖИТЕ', es: 'DOBLA' })[plan.locale],
+      translate ? translate(action) : action,
       10,
       ink,
       'middle',
     ),
     text(
       [291, 17],
-      frame.reopen
+      translate ? translate(frame.reopen ? 'REOPEN' : 'CHECK') : frame.reopen
         ? { en: 'REOPEN', ru: 'РАСКРОЙТЕ', es: 'ABRE' }[plan.locale]
         : { en: 'CHECK', ru: 'ПРОВЕРЬТЕ', es: 'COMPRUEBA' }[plan.locale],
       10,
@@ -242,20 +243,21 @@ export function foldScene(plan, step) {
     )
   return parts
 }
-export function foldSvg(plan, step) {
+export function foldSvg(plan, step, translate) {
   return (
     '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 388 198" role="img"><title>' +
     esc(step.title) +
     '</title><desc>' +
     esc(step.instruction) +
     '</desc>' +
-    svgParts(foldScene(plan, step)) +
+    svgParts(foldScene(plan, step, translate)) +
     '</svg>'
   )
 }
-export function planeGuide(plan) {
-  const credit = creditText(plan.locale, plan)
-  const t = (en, ruText, es) => ({ en, ru: ruText, es })[plan.locale]
+export function planeGuide(plan, localization) {
+  const { locale = plan.locale, translate } = localization ?? {}
+  const credit = creditText(plan.locale, plan, translate)
+  const t = (en, ruText, es) => translate ? translate(en) : ({ en, ru: ruText, es })[plan.locale]
   const { field } = plan
   const tiles = plan.steps
     .map(
@@ -265,7 +267,7 @@ export function planeGuide(plan) {
         '</span> ' +
         esc(s.title) +
         '</h2>' +
-        foldSvg(plan, s) +
+        foldSvg(plan, s, translate) +
         '<p>' +
         esc(s.instruction) +
         '</p></article>',
@@ -273,7 +275,7 @@ export function planeGuide(plan) {
     .join('')
   return (
     '<!doctype html><html lang="' +
-    plan.locale +
+    locale +
     '"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>' +
     esc(plan.name) +
     ' · Open Flight</title><style>*{box-sizing:border-box}body{background:#faf7ed;color:#213b44;font:16px/1.5 system-ui,sans-serif;max-width:1030px;margin:auto;padding:24px}header,article,footer{background:#fffefa;border:1px solid #b8c9c7;border-radius:14px;padding:18px}header{display:grid;grid-template-columns:1fr 30%;gap:12px;align-items:center}h1{margin:0;font-size:clamp(2rem,6vw,3.7rem);line-height:1}h2{font-size:1.1em;margin:0}h2 span{display:inline-block;text-align:center;background:#204650;border-radius:50%;color:white;width:1.65em}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px;margin:14px 0}article{break-inside:avoid}article p{margin:0}svg{display:block;width:100%}.field{display:grid;grid-template-columns:34% 1fr;gap:16px;align-items:start;margin-top:20px}.field img{width:100%;height:auto;border-radius:6px}.field p{margin:.35em 0}@media(max-width:550px){.field{grid-template-columns:1fr}.field img{max-width:470px}}footer a{color:#18546b;overflow-wrap:anywhere}small{color:#475e64} @media print{body{padding:0;background:white;font-size:9pt}header,article,footer{padding:7px}section{grid-template-columns:1fr 1fr}h1{font-size:24pt}article svg{height:32mm}a{color:black}footer{break-inside:avoid}}</style><header><div><small>OPEN FLIGHT / ' +

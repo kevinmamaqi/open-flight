@@ -11,6 +11,7 @@ import { svg } from '../print-export/sheets.ts'
 import { printFonts } from '../print-export/fonts.ts'
 import { brandMark, calibration, fontNotice, ink, lineStyle, muted, registerFonts, textMm, useFont, atLeastLine, atLeastText } from '../../apps/editor/assets/brand/print.js'
 import { backFaceWords, printSafeMm } from '../../apps/editor/assets/print-faces.js'
+import { labPrintFont, localizedPrintLines, setLabPdfLanguage, type LabPrintLocalization } from '../../apps/editor/assets/lab-print.js'
 import type { Species } from '../geometry/workshop-models.ts'
 import {
   estimateK3,
@@ -312,6 +313,28 @@ const words: Record<K3Locale, Words> = {
 }
 export const k3Names = (locale: K3Locale) => words[locale].names
 
+type PrintLayout = LabPrintLocalization & {
+  wrap: (text: string, width: number) => string[]
+  width: (text: string) => number
+}
+
+function printWords(plan: K3Plan, layout?: PrintLayout): Words {
+  if (!layout) return words[plan.locale]
+  const { translate: t, number } = layout
+  const { names, note, cutHint, span, mm, print, legend, paperLine, strip, guide, steps } = words.en
+  return {
+    names: { monarch: t(names.monarch), morpho: t(names.morpho), swallowtail: t(names.swallowtail) },
+    note: t(note), cutHint: t(cutHint), span: t(span), mm, print: t(print),
+    legend: [t(legend[0]), t(legend[1]), t(legend[2]), t(legend[3])],
+    paperLine: t(paperLine), strip: t(strip), guide: t(guide),
+    predicted: (p) => t('Estimate for {span} mm on 120 g/m² with one clip: balance {balance} mm behind the head, glide about {speed} m/s. Not yet measured.')
+      .replace('{span}', number(p.span_mm)).replace('{balance}', number(p.balance_from_nose_mm))
+      .replace('{speed}', number(Number(p.prediction.glide_speed_m_s.toFixed(1)))),
+    stripHelp: (height) => t('Stand it beside a wingtip: tip at {height} mm.').replace('{height}', number(height)),
+    steps: steps.map(({ title, action, check }) => ({ title: t(title), action: t(action), check: t(check) })),
+  }
+}
+
 const circle = (cx: number, cy: number, r: number, n = 20): Point[] =>
   Array.from({ length: n }, (_, i): Point => [rounded(cx + r * Math.cos((i / n) * 2 * Math.PI)), rounded(cy + r * Math.sin((i / n) * 2 * Math.PI))])
 const place = (lines: Line[], x0: number, y0: number, s = 1): Line[] =>
@@ -517,9 +540,9 @@ function registrationCrosses(width: number, back: boolean): Line[] {
 }
 const sheetTop = 14
 
-export function k3CutPage(plan: K3Plan): Drawing {
+export function k3CutPage(plan: K3Plan, layout?: PrintLayout): Drawing {
   const [width, height] = pageSize[plan.paper]
-  const text = words[plan.locale]
+  const text = printWords(plan, layout)
   const sheet = k3SheetLines(plan)
   const ys = sheet.flat.outline.map(([, y]) => y)
   const top = sheetTop
@@ -535,7 +558,7 @@ export function k3CutPage(plan: K3Plan): Drawing {
   label(9, 23.5, `${plan.span_mm} ${text.mm} ${text.span}`, textMm.min)
   let ty = 29
   for (const copy of [text.note, text.cutHint])
-    for (const part of wrap(copy, 26)) (label(9, ty, part, textMm.min, copy === text.note ? muted : ink), (ty += 4.2))
+    for (const part of layout ? layout.wrap(copy, 58) : wrap(copy, 26)) (label(9, ty, part, textMm.min, copy === text.note ? muted : ink), (ty += 4.2))
 
   // Fold numbers beside the creases, in build order.
   const at = (p: Point): Point => [width / 2 + p[0], top - Math.min(...ys) + p[1]]
@@ -562,7 +585,7 @@ export function k3CutPage(plan: K3Plan): Drawing {
   for (const [i, key] of keys.entries()) {
     lines.push({ ...key, points: [[kx, base], [kx + 10, base]] })
     label(kx + 12, base + 1, text.legend[i], textMm.min)
-    kx += 18 + text.legend[i].length * 1.75
+    kx += 18 + (layout?.width(text.legend[i]) ?? text.legend[i].length * 1.75)
   }
   lines.push({ id: 'k-ring', points: circle(kx + 4, base, 2.3), closed: true, fill: halo, stroke: green, weight: 0.55 }, { id: 'k-dot', points: circle(kx + 4, base, 0.85, 12), closed: true, fill: green })
   label(kx + 9, base + 1, text.legend[3], textMm.min)
@@ -571,9 +594,11 @@ export function k3CutPage(plan: K3Plan): Drawing {
   labels.push(...(cal.labels as PrintLabel[]))
   const stripX = width - 62
   const limit = Math.floor((stripX - 14) / 1.95)
-  for (const [i, part] of wrap(text.print, Math.floor((stripX - 82) / 1.95)).entries()) label(76, base + 9.5 + i * 4.2, part, textMm.min)
-  let ny = base + 17 + (wrap(text.print, Math.floor((stripX - 82) / 1.95)).length - 1) * 4.2
-  for (const n of [text.paperLine, text.predicted(plan)]) for (const part of wrap(n, limit)) (label(9, ny, part, textMm.min, n === text.paperLine ? ink : muted), (ny += 4.2))
+  const printLines = layout ? layout.wrap(text.print, stripX - 82) : wrap(text.print, Math.floor((stripX - 82) / 1.95))
+  for (const [i, part] of printLines.entries()) label(76, base + 9.5 + i * 4.2, part, textMm.min)
+  let ny = base + 17 + (printLines.length - 1) * 4.2
+  for (const n of [text.paperLine, text.predicted(plan)])
+    for (const part of layout ? layout.wrap(n, stripX - 14) : wrap(n, limit)) (label(9, ny, part, textMm.min, n === text.paperLine ? ink : muted), (ny += 4.2))
 
   // Tip-height strip: stands on the table beside a wingtip.
   const tipHeight = plan.tip_height_mm
@@ -586,17 +611,18 @@ export function k3CutPage(plan: K3Plan): Drawing {
     { id: 'strip-mark', points: [[sx - 1.5, sy + sh - tipHeight], [sx + sw + 1.5, sy + sh - tipHeight]], stroke: green, weight: 0.8 },
   )
   label(sx, sy - 2.5, text.strip, 2.8, green)
-  for (const [i, part] of wrap(text.stripHelp(tipHeight), 20).entries()) label(sx + sw + 3, sy + sh - tipHeight + 1 + i * 3.6, part, 2.4)
+  const stripHelp = text.stripHelp(tipHeight)
+  for (const [i, part] of (layout ? layout.wrap(stripHelp, width - sx - sw - 10) : wrap(stripHelp, 20)).entries()) label(sx + sw + 3, sy + sh - tipHeight + 1 + i * 3.6, part, 2.4)
   label(9, height - printSafeMm - 1.5, footer, 2.2)
   return { width, height, lines, labels }
 }
 
 // Back of the landscape cut sheet. Printed double-sided with a short-edge flip, every fold lands
 // behind its twin: left and right swap and valleys become mountains.
-export function k3BackPage(plan: K3Plan): Drawing {
+export function k3BackPage(plan: K3Plan, layout?: PrintLayout): Drawing {
   const [width, height] = pageSize[plan.paper]
-  const text = words[plan.locale]
-  const back = backFaceWords(plan.locale, true)
+  const text = printWords(plan, layout)
+  const back = backFaceWords(plan.locale, true, layout?.translate)
   const sheet = k3SheetLines(plan)
   const minY = Math.min(...sheet.flat.outline.map(([, y]) => y))
   const mirror = (line: Line): Line => ({ ...line, points: line.points.map(([x, y]): Point => [-x, y]) })
@@ -611,7 +637,7 @@ export function k3BackPage(plan: K3Plan): Drawing {
   const lines = [...place(out, width / 2, sheetTop - minY), ...registrationCrosses(width, true)]
   const labels: PrintLabel[] = [
     { x: 40, y: 10, text: 'Open Flight  ·  K3', size: textMm.min, color: muted, font: 'display' },
-    { x: 40, y: 17.5, text: text.names[plan.species] + '  ·  ' + back.title, size: 5, color: ink },
+    { x: layout ? 9 : 40, y: layout ? 20 : 17.5, text: text.names[plan.species] + '  ·  ' + back.title, size: layout ? textMm.body : 5, color: ink },
     ...back.lines.map((line, i) => ({ x: 9, y: height - 30 + i * 4.2, text: line, size: 2.8, color: ink })),
     { x: 9, y: height - printSafeMm - 1.5, text: footer, size: 2.2, color: ink },
   ]
@@ -700,9 +726,9 @@ function stepPicture(index: number, plan: K3Plan): Line[] {
   return place(L, 2, 2)
 }
 
-export function k3GuidePage(plan: K3Plan): Drawing {
+export function k3GuidePage(plan: K3Plan, layout?: PrintLayout): Drawing {
   const [width, height] = pageSize[plan.paper]
-  const text = words[plan.locale]
+  const text = printWords(plan, layout)
   const lines: Line[] = []
   const labels: PrintLabel[] = []
   const label = (x: number, y: number, copy: string, size: number, color = ink, font: PrintLabel['font'] = 'text') => labels.push({ x, y, text: copy, size, color, font })
@@ -715,11 +741,14 @@ export function k3GuidePage(plan: K3Plan): Drawing {
     const x = 9 + (i % cols) * colW
     const y = 26 + Math.floor(i / cols) * ((height - 40) / 2)
     lines.push(...place(stepPicture(i, plan), x + 2, y))
-    label(x, y + 32, `${i + 1}. ${step.title}`, textMm.body, ink, 'bold')
-    let b = y + 37
-    for (const part of wrap(step.action, chars)) (label(x, b, part, textMm.min), (b += 4.1))
+    const title = `${i + 1}. ${step.title}`
+    const titleLines = layout ? layout.wrap(title, colW - 5) : [title]
+    let b = y + 32
+    for (const part of titleLines) (label(x, b, part, textMm.body, ink, 'bold'), (b += 5))
+    const linesFor = (copy: string) => layout ? layout.wrap(copy, colW - 5) : wrap(copy, chars)
+    for (const part of linesFor(step.action)) (label(x, b, part, textMm.min), (b += 4.1))
     b += 0.8
-    for (const part of wrap(step.check, chars)) (label(x, b, part, textMm.min, muted), (b += 4.1))
+    for (const part of linesFor(step.check)) (label(x, b, part, textMm.min, muted), (b += 4.1))
   }
   label(9, height - printSafeMm - 1.5, footer, 2.2)
   return { width, height, lines, labels }
@@ -783,14 +812,27 @@ export function k3ReviewPage(plan: K3Plan): Drawing {
   return { width, height, lines, labels }
 }
 
-function writePdf(pages: Drawing[], plan: K3Plan, title: string): Buffer {
+function preparePrintLayout(doc: jsPDF, localization?: LabPrintLocalization): PrintLayout | undefined {
+  const font = localization?.font
+  registerFonts(doc, font ? { text: font, bold: font, display: font } : printFonts())
+  if (!localization) return undefined
+  doc.setFontSize(textMm.min * 72 / 25.4)
+  return {
+    ...localization,
+    wrap: (text, width) => localizedPrintLines(doc, text, width, localization.locale),
+    width: (text) => doc.getTextWidth(text),
+  }
+}
+
+function writePdf(drawPages: (layout?: PrintLayout) => Drawing[], plan: K3Plan, title: string, localization?: LabPrintLocalization): Buffer {
   const [w, h] = pageSize[plan.paper]
   const doc = new jsPDF({ unit: 'mm', format: [w, h], orientation: 'landscape', compress: true, putOnlyUsedFonts: true, precision: 5 })
+  const pages = drawPages(preparePrintLayout(doc, localization))
   doc.setCreationDate("D:20000101000000+00'00'")
   doc.setFileId(sha256(JSON.stringify(pages)).slice(0, 32))
-  doc.setLanguage(plan.locale)
-  doc.setProperties({ title, author: 'Open Flight contributors', subject: 'Original design: CERN-OHL-W-2.0. Artwork and text: © Open Flight, CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/): free for non-commercial use with credit to Open Flight, openflight.design. ' + fontNotice })
-  registerFonts(doc, printFonts())
+  if (localization) setLabPdfLanguage(doc, localization.locale)
+  else doc.setLanguage(plan.locale)
+  doc.setProperties({ title, author: 'Open Flight contributors', subject: 'Original design: CERN-OHL-W-2.0. Artwork and text: © Open Flight, CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/): free for non-commercial use with credit to Open Flight, openflight.design. ' + (localization?.font ? `${labPrintFont(localization.locale)} · SIL Open Font License 1.1.` : fontNotice) })
   doc.viewerPreferences({ PrintScaling: 'None' })
   for (const [index, pg] of pages.entries()) {
     if (index) doc.addPage([w, h], 'landscape')
@@ -818,12 +860,13 @@ function writePdf(pages: Drawing[], plan: K3Plan, title: string): Buffer {
 }
 
 // The printed sheet: cut page, its back face for double-sided printing, and the guide.
-export function k3Pdf(plan: K3Plan): Buffer {
-  return writePdf([k3CutPage(plan), k3BackPage(plan), k3GuidePage(plan)], plan, 'Open Flight - K3 dart butterfly')
+export function k3Pdf(plan: K3Plan, localization?: LabPrintLocalization): Buffer {
+  const name = localization ? localization.translate(words.en.names[plan.species]) + ' · K3' : 'K3 dart butterfly'
+  return writePdf((layout) => [k3CutPage(plan, layout), k3BackPage(plan, layout), k3GuidePage(plan, layout)], plan, 'Open Flight - ' + name, localization)
 }
 // The design record: the sheet plus the review page.
 export function k3ReviewPdf(plan: K3Plan): Buffer {
-  return writePdf([k3CutPage(plan), k3GuidePage(plan), k3ReviewPage(plan)], plan, 'Open Flight - K3 dart butterfly design review')
+  return writePdf(() => [k3CutPage(plan), k3GuidePage(plan), k3ReviewPage(plan)], plan, 'Open Flight - K3 dart butterfly design review')
 }
 
 // ---------------------------------------------------------------------------------------
@@ -832,9 +875,10 @@ export function k3ReviewPdf(plan: K3Plan): Buffer {
 const svgPath = (l: Line) =>
   `<path d="M${l.points.map((p) => p.join(' ')).join(' L')}${l.closed ? ' Z' : ''}" fill="${l.fill ?? 'none'}" stroke="${l.stroke ?? 'none'}" stroke-width="${l.weight ?? 0}"${l.dash ? ` stroke-dasharray="${l.dash.join(' ')}"` : ''}/>`
 
-export function k3BuildSteps(plan: K3Plan) {
+export function k3BuildSteps(plan: K3Plan, translate?: (text: string) => string) {
+  const t = translate ?? (text => text)
   return words[plan.locale].steps.map((step, index) => ({
-    ...step,
+    title: t(step.title), action: t(step.action), check: t(step.check),
     diagram: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 26" aria-hidden="true">' + stepPicture(index, plan).map(svgPath).join('') + '</svg>',
   }))
 }
@@ -865,8 +909,10 @@ export function k3Preview(plan: K3Plan): string {
     .toString('utf8')
     .replace(` width="${box.width}mm" height="${box.height}mm"`, '')
 }
-export function k3PageSvg(plan: K3Plan, page: 0 | 1 | 2 = 0): string {
-  return svg([k3CutPage, k3BackPage, k3GuidePage][page](plan)).toString('utf8')
+export function k3PageSvg(plan: K3Plan, page: 0 | 1 | 2 = 0, localization?: LabPrintLocalization): string {
+  const layout = localization && preparePrintLayout(new jsPDF({ unit: 'mm' }), localization)
+  const source = svg([k3CutPage, k3BackPage, k3GuidePage][page](plan, layout)).toString('utf8')
+  return localization ? source.replace('<svg ', `<svg xml:lang="${localization.locale}" `) : source
 }
 
 // Finished model for the 3D specimen. Each face lists its points on the flat sheet (for the

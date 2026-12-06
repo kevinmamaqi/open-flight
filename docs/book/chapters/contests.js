@@ -1,4 +1,4 @@
-import localizedCopy from "../../assets/copy/book/chapters/contests.json?v=11667e821c10" with { type: "json" }
+import localizedCopy from "../../assets/copy/book/chapters/contests.json?v=b38fc8f0b44e" with { type: "json" }
 // Chapter 9 · Contests and records. One source for the chapter page (/contests/) and
 // the book (One Sheet; spreads in packages/one-sheet/flatplan.json). Same contract as how-it-flies.js.
 //

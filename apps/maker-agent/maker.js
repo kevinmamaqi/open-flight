@@ -1,7 +1,8 @@
 import { z } from "zod";
 import { zipSync, strToU8 } from "fflate";
-import { models } from "./catalog.js";
+import { models, makerCopy } from "./catalog.js";
 import { makePlane } from "../editor/assets/planes/core.js";
+import { labPrintTranslation, localizePlanePrint } from "../editor/assets/lab-print.js";
 import {
   planeSvg,
   planeBackSvg,
@@ -10,7 +11,7 @@ import {
 } from "../editor/assets/planes/drawing.js";
 import { foldSvg, planeGuide } from "../editor/assets/planes/guide.js";
 
-export const language = z.enum(["en", "es", "ru"]);
+export const language = z.enum(["en", "es", "ru", ...Object.keys(makerCopy)]);
 const paper = z.enum(["A4", "US_LETTER"]);
 const modelId = z.enum(models.map((m) => m.id));
 const palette = z.array(z.string().regex(/^#[0-9a-fA-F]{6}$/)).length(3);
@@ -60,13 +61,14 @@ export function findModels({ family, language }) {
 export function resolveRecipe(input) {
   const args = recipeSchema.parse(input);
   const model = models.find((m) => m.id === args.model);
-  if (args.revision && args.revision !== model.revision)
+  const revision = model.localizedRevisions?.[args.language] ?? model.revision;
+  if (args.revision && args.revision !== revision)
     throw new RangeError(
       "This edition changed. Use your saved files or request a new kit without the old revision.",
     );
   const recipe = {
     model: model.id,
-    revision: model.revision,
+    revision,
     language: args.language,
     paper: args.paper,
   };
@@ -80,7 +82,9 @@ export function resolveRecipe(input) {
       );
     return { model, recipe };
   }
-  const plan = makePlane(
+  const localization = Object.hasOwn(makerCopy, args.language)
+    ? labPrintTranslation(args.language, makerCopy[args.language]) : undefined;
+  const basePlan = makePlane(
     {
       model_id: model.slug,
       paper: args.paper,
@@ -89,8 +93,9 @@ export function resolveRecipe(input) {
       winglet_mm,
       livery,
     },
-    args.language,
+    localization ? 'en' : args.language,
   );
+  const plan = localization ? localizePlanePrint(basePlan, localization) : basePlan;
   if (plan.trim_mm && plan.edge === "whole")
     throw new RangeError(
       "This model needs its original sheet ratio. Choose cut for this paper size, switch to A4 or choose another model for a whole sheet.",
@@ -105,7 +110,7 @@ export function resolveRecipe(input) {
     plan.colors = palette.map((c) => c.toLowerCase());
     recipe.palette = plan.colors;
   }
-  return { model, recipe, plan };
+  return { model, recipe, plan, localization };
 }
 
 function artifactUrl(base, recipe, file) {
@@ -127,7 +132,9 @@ export function makeKit(input, base) {
     name: model.name[lang],
     materials:
       model.materials[lang] +
-      (plan?.trim_mm
+      (plan?.trim_mm && Object.hasOwn(makerCopy, lang)
+        ? ' ' + makerCopy[lang]['Use scissors for the printed border.']
+        : plan?.trim_mm
         ? {
             en: " Use scissors for the printed border.",
             es: " Usa tijeras para recortar el borde impreso.",
@@ -151,7 +158,7 @@ export function makeKit(input, base) {
           guide: model.page[lang],
           "recipe.json": artifactUrl(base, recipe, "recipe.json"),
         },
-    print: plan
+    print: Object.hasOwn(makerCopy, lang) ? makerCopy[lang][printText.en] : plan
       ? printText[lang]
       : {
           en: "Print the selected paper size at 100%.",
@@ -215,7 +222,7 @@ export function artifact(request) {
         args[key] = Number(args[key]);
       }
     if ("palette" in args) args.palette = args.palette.split(",");
-    const { model, recipe, plan } = resolveRecipe(args);
+    const { model, recipe, plan, localization } = resolveRecipe(args);
     if (file === "recipe.json")
       return Response.json({
         recipe,
@@ -226,10 +233,10 @@ export function artifact(request) {
     if (!plan) return new Response(null, { status: 404 });
     if (file === "kit.zip") {
       const files = {
-        "print.html": printPage(plan, recipe),
-        "sheet.svg": planeSvg(plan),
-        "back.svg": planeBackSvg(plan),
-        "guide.html": planeGuide(plan),
+        "print.html": printPage(plan, recipe, localization),
+        "sheet.svg": planeSvg(plan, localization),
+        "back.svg": planeBackSvg(plan, localization),
+        "guide.html": planeGuide(plan, localization),
         "preview.svg": planeSpecimen(plan),
         "recipe.json": JSON.stringify(
           {
@@ -268,15 +275,15 @@ export function artifact(request) {
       });
     }
     let body;
-    if (file === "sheet.svg") body = planeSvg(plan);
-    else if (file === "back.svg") body = planeBackSvg(plan);
-    else if (file === "guide.html") body = planeGuide(plan);
+    if (file === "sheet.svg") body = planeSvg(plan, localization);
+    else if (file === "back.svg") body = planeBackSvg(plan, localization);
+    else if (file === "guide.html") body = planeGuide(plan, localization);
     else if (file === "preview.svg") body = planeSpecimen(plan);
-    else if (file === "print.html") body = printPage(plan, recipe);
+    else if (file === "print.html") body = printPage(plan, recipe, localization);
     else {
       const step = plan.steps[Number(file.match(/\d+/)[0]) - 1];
       if (!step) return new Response(null, { status: 404 });
-      body = foldSvg(plan, step);
+      body = foldSvg(plan, step, localization?.translate);
     }
     return new Response(body, {
       headers: {
@@ -296,13 +303,21 @@ export function artifact(request) {
     );
   }
 }
-function printPage(plan, recipe) {
+function printPage(plan, recipe, localization) {
   const { width_mm: w, height_mm: h } = plan.page;
   const instructions = {
     en: "Print or save as PDF using your browser. For double-sided printing, flip on the long edge.",
     es: "Imprime o guarda como PDF desde tu navegador. Para imprimir a doble cara, gira por el borde largo.",
     ru: "Распечатайте или сохраните в PDF через браузер. При двусторонней печати переворачивайте по длинному краю.",
   };
+  const button = {
+    en: "Print or save PDF",
+    es: "Imprimir o guardar PDF",
+    ru: "Печать или сохранение PDF",
+  };
+  const lang = recipe.language;
+  const printLabel = localization ? esc(localization.translate(button.en)) : button[lang];
+  const note = localization ? esc(localization.translate(instructions.en + ' ' + printText.en)) : instructions[lang] + ' ' + printText[lang];
   return (
     '<!doctype html><html lang="' +
     recipe.language +
@@ -321,19 +336,13 @@ function printPage(plan, recipe) {
     "mm;break-after:page}section:last-child{break-after:auto}}</style><header><h1>" +
     esc(plan.name) +
     '</h1><button id="print" type="button">' +
-    {
-      en: "Print or save PDF",
-      es: "Imprimir o guardar PDF",
-      ru: "Печать или сохранение PDF",
-    }[recipe.language] +
+    printLabel +
     "</button><script>document.getElementById('print').addEventListener('click',()=>window.print())</script><p>" +
-    instructions[recipe.language] +
-    " " +
-    printText[recipe.language] +
+    note +
     "</p></header><section>" +
-    planeSvg(plan) +
+    planeSvg(plan, localization) +
     "</section><section>" +
-    planeBackSvg(plan) +
+    planeBackSvg(plan, localization) +
     "</section></html>"
   );
 }

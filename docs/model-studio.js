@@ -1,8 +1,8 @@
-import { objectIds } from './assets/objects/appearance.js?v=11667e821c10'
-import { foldedLink, studioLink } from './atlas-guide.js?v=11667e821c10'
-import { defaultSheets } from './book-model.js?v=11667e821c10'
-import { sheetCatalog } from './family-sheets.js?v=11667e821c10'
-import { appearanceChoices } from './model-appearance.js?v=11667e821c10'
+import { objectIds } from './assets/objects/appearance.js?v=b38fc8f0b44e'
+import { foldedLink, studioLink } from './atlas-guide.js?v=b38fc8f0b44e'
+import { defaultSheets } from './book-model.js?v=b38fc8f0b44e'
+import { sheetCatalog } from './family-sheets.js?v=b38fc8f0b44e'
+import { appearanceChoices } from './model-appearance.js?v=b38fc8f0b44e'
 
 const sheets = new Map(sheetCatalog.map(entry => [entry.id, entry]))
 

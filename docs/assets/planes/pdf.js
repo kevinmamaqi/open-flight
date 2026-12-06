@@ -1,8 +1,9 @@
-import { aircraftPortrait } from './field-portraits.js?v=11667e821c10'
-import { backScene, pageSize, sheetScene, specimenScene } from './drawing.js?v=11667e821c10'
-import { foldScene } from './guide.js?v=11667e821c10'
-import { planeCredits, creditText, creditLinks } from './credits.js?v=11667e821c10'
-import { atLeastLine, atLeastText, fontNotice as printFontNotice, ink, muted, registerFonts, textMm, useFont } from '../brand/print.js?v=11667e821c10'
+import { aircraftPortrait } from './field-portraits.js?v=b38fc8f0b44e'
+import { backScene, pageSize, sheetScene, specimenScene } from './drawing.js?v=b38fc8f0b44e'
+import { foldScene } from './guide.js?v=b38fc8f0b44e'
+import { planeCredits, creditText, creditLinks } from './credits.js?v=b38fc8f0b44e'
+import { atLeastLine, atLeastText, fontNotice as printFontNotice, ink, muted, registerFonts, textMm, useFont } from '../brand/print.js?v=b38fc8f0b44e'
+import { labPrintFont, localizedPrintLines, setLabPdfLanguage } from '../lab-print.js?v=b38fc8f0b44e'
 
 // Shared with the one-page quick guide (packages/print-export/quick-guide.js).
 export function draw(doc, parts, offset = [0, 0], scale = 1) {
@@ -48,12 +49,13 @@ function fixedId(value) {
     .join('')
 }
 // jsPDF and the embedded typeface are supplied by the local Node package or the offline browser bundle.
-export function planePdfBytes(plan, JsPDF, fonts) {
+export function planePdfBytes(plan, JsPDF, fonts, localization) {
   // Pages are always the real paper size. In revision 2 the sheet to fold sits inside it.
   const [w, h] = pageSize(plan)
-  const ru = plan.locale === 'ru',
-    t = (en, ruText, es) => ({ en, ru: ruText, es })[plan.locale]
-  const credit = creditText(plan.locale, plan)
+  const { locale = plan.locale, translate } = localization ?? {}
+  const ru = locale === 'ru',
+    t = (en, ruText, es) => translate ? translate(en) : ({ en, ru: ruText, es })[locale]
+  const credit = creditText(plan.locale, plan, translate)
   const doc = new JsPDF({
     orientation: 'portrait',
     unit: 'mm',
@@ -63,7 +65,8 @@ export function planePdfBytes(plan, JsPDF, fonts) {
     precision: 5,
   })
   registerFonts(doc, fonts)
-  doc.setLanguage(plan.locale)
+  if (localization) setLabPdfLanguage(doc, locale)
+  else doc.setLanguage(locale)
   doc.viewerPreferences({ PrintScaling: 'None', Duplex: 'DuplexFlipLongEdge' })
   doc.setProperties({
     title: plan.name + ' · Open Flight',
@@ -78,15 +81,15 @@ export function planePdfBytes(plan, JsPDF, fonts) {
       [credit.creator, credit.geometry, credit.artwork, planeCredits.url].join('. ') +
       (plan.rights ? '\n' + plan.rights : '') +
       '\n' +
-      printFontNotice,
+      (localization?.font ? `${labPrintFont(locale)} · SIL Open Font License 1.1.` : printFontNotice),
     keywords: ['Open Flight', credit.geometry, credit.artwork].join(', '),
   })
   doc.setCreationDate("D:20260101000000+00'00'")
-  doc.setFileId(fixedId('airplane-print-safe/' + JSON.stringify(plan.source) + plan.locale + planeCredits.url))
-  draw(doc, sheetScene(plan))
+  doc.setFileId(fixedId('airplane-print-safe/' + JSON.stringify(plan.source) + locale + planeCredits.url))
+  draw(doc, sheetScene(plan, translate))
   // Page 2 is the back of the same sheet, for double-sided printing.
   doc.addPage([w, h], 'portrait')
-  draw(doc, backScene(plan))
+  draw(doc, backScene(plan, translate))
   const write = (value, x, y, size, color = ink, font = 'text') => {
     useFont(doc, font)
     doc.setFontSize(Math.max(size, textMm.min * 72 / 25.4))
@@ -97,10 +100,10 @@ export function planePdfBytes(plan, JsPDF, fonts) {
     useFont(doc, 'text')
     doc.setFontSize(Math.max(size, 9))
     doc.setTextColor(ink)
-    const lines = doc.splitTextToSize(value, width)
+    const lines = localization ? localizedPrintLines(doc, value, width, locale) : doc.splitTextToSize(value, width)
     doc.text(lines, x, y, { lineHeightFactor: 1.38 })
   }
-  const notebook = (y) => {
+  const notebook = (y, compact = false) => {
     const x = w * 0.44
     draw(doc, specimenScene(plan), [12, y + 4], (w * 0.36) / 420)
     write(t('Flight notebook', 'Лётный дневник', 'Cuaderno de vuelo'), x, y + 8, 14, ink, 'display')
@@ -129,39 +132,41 @@ export function planePdfBytes(plan, JsPDF, fonts) {
       9,
     )
     for (let trial = 1; trial <= 5; trial++) {
-      const lineY = y + 59 + trial * 6
+      const lineY = y + 59 + trial * (compact ? 5 : 6)
       write(String(trial), 15, lineY - 1, 9)
       doc.setDrawColor(muted)
       doc.setLineWidth(0.3)
       doc.line(35, lineY, w - 12, lineY)
     }
     const { field } = plan
-    const portraitWidth = w * 0.34
+    const portraitWidth = w * (compact ? 0.30 : 0.34)
+    const fieldOffset = compact ? -5 : 0
+    const creditOffset = compact ? -10 : 0
     doc.addImage(
       aircraftPortrait(plan.model_id),
       'JPEG',
       12,
-      y + 94,
+      y + 94 + fieldOffset,
       portraitWidth,
       (portraitWidth * 210) / 470,
     )
-    write(field.landmark, x, y + 98, 11, ink, 'bold')
-    block([field.fold, field.finish].join(' '), x, y + 104, w - x - 12, 9)
+    write(field.landmark, x, y + 98 + fieldOffset, 11, ink, 'bold')
+    block([field.fold, field.finish].join(' '), x, y + 104 + fieldOffset, w - x - 12, 9)
     useFont(doc, 'text')
     doc.setFontSize(9)
     doc.setTextColor(muted)
-    doc.textWithLink(field.museum.label, x, y + 122, { url: field.museum.url })
-    write(credit.creator, 12, y + 130, 9, muted)
+    doc.textWithLink(field.museum.label, x, y + 122 + fieldOffset, { url: field.museum.url })
+    write(credit.creator, 12, y + 130 + creditOffset, 9, muted)
     useFont(doc, 'text')
     doc.setFontSize(9)
     doc.setTextColor(muted)
-    doc.textWithLink(credit.geometry, 12, y + 135, {
+    doc.textWithLink(credit.geometry, 12, y + 135 + creditOffset, {
       url: creditLinks(plan).geometry,
     })
-    doc.textWithLink(credit.artwork, w * 0.5, y + 135, {
+    doc.textWithLink(credit.artwork, w * 0.5, y + 135 + creditOffset, {
       url: planeCredits.artwork.url,
     })
-    doc.textWithLink(credit.credits, 12, y + 140, { url: planeCredits.url })
+    doc.textWithLink(credit.credits, 12, y + 140 + creditOffset, { url: planeCredits.url })
     // A record plane names its original and says what Open Flight made.
     if (plan.rights) {
       write(t('Where it comes from', 'Откуда эта модель', 'De dónde viene'), 12, y + 150, 11, ink, 'bold')
@@ -169,7 +174,8 @@ export function planePdfBytes(plan, JsPDF, fonts) {
       useFont(doc, 'text')
       doc.setFontSize(9)
       doc.setTextColor(muted)
-      doc.text(doc.splitTextToSize(plan.rights, w - 24), 12, y + 192, { lineHeightFactor: 1.38 })
+      const rights = localization ? localizedPrintLines(doc, plan.rights, w - 24, locale) : doc.splitTextToSize(plan.rights, w - 24)
+      doc.text(rights, 12, y + 192, { lineHeightFactor: 1.38 })
     }
   }
   const perPage = 3,
@@ -232,11 +238,11 @@ export function planePdfBytes(plan, JsPDF, fonts) {
       doc.setTextColor(ink)
       doc.text(String(step.index + 1), 16, y + 8.8, { align: 'center' })
       write(step.title, 23, y + 9, 12, ink, 'bold')
-      draw(doc, foldScene(plan, step), [8, y + 14], picture)
+      draw(doc, foldScene(plan, step, translate), [8, y + 14], picture)
       block(step.instruction, x, y + 22, w - x - 14, 9.3)
     })
     // A record plane's notebook carries its history and credits, so it always gets its own page.
-    if (panels.length === 1 && !plan.rights) notebook(62 + lane)
+    if (panels.length === 1 && !plan.rights) notebook(62 + lane, Boolean(localization && plan.paper === 'US_LETTER'))
     const footer = t(
       'White: printed side  ·  Pale: reverse  ·  Shaded: flap that moves  ·  Dashes: crease',
       'Белое: печать  ·  Светлое: оборот  ·  Тёмное: клапан  ·  Пунктир: сгиб',

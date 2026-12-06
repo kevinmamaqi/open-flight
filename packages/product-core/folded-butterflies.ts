@@ -4,6 +4,8 @@ import { workshopEditable, workshopModels } from '../geometry/workshop.ts'
 import { workshopSheet } from '../print-export/workshop.ts'
 import { pdf, type Locale } from '../print-export/sheets.ts'
 import { k3BuildSteps, k3FinishedSvg, k3PageSvg, k3Pdf, makeK3, type K3Settings } from '../folded-butterfly/k3-sheet.ts'
+import type { LabPrintLocale } from '../../apps/editor/assets/lab-print.js'
+import { loadLabLocalization } from '../print-export/lab-localization.ts'
 
 export function classicComparisonPdf(plan: FoldedPlan) {
   const model = workshopModels.find(item => item.species === plan.species)!
@@ -42,8 +44,9 @@ export function foldedButterflyPlan(settings:FoldedSettings = {}, locale:Locale 
 
 // K3 dart butterfly, the current folded butterfly. Every number in the plan is a model estimate.
 export type DartOutput = 'plan' | 'svg' | 'finished_svg' | 'pdf'
-export function dartButterflyPlan(settings: K3Settings = {}, locale: Locale = 'en', format: DartOutput = 'plan') {
-  const plan = makeK3({ ...settings, locale: locale as K3Settings['locale'] })
+export function dartButterflyPlan(settings: K3Settings = {}, locale: Locale | LabPrintLocale = 'en', format: DartOutput = 'plan') {
+  const localization = loadLabLocalization(locale, format === 'pdf' || format === 'svg')
+  const plan = makeK3({ ...settings, locale: localization ? 'en' : locale as Locale })
   const e = plan.estimate
   const summary = {
     span_mm: plan.span_mm, sweep_deg: e.sweep_deg, area_cm2: +e.area_cm2.toFixed(1),
@@ -53,10 +56,10 @@ export function dartButterflyPlan(settings: K3Settings = {}, locale: Locale = 'e
     static_margin_two_clips: +plan.estimateTwoClips.static_margin.toFixed(3), glide_speed_m_s: +e.glide_speed_m_s.toFixed(2),
   }
   const render = {
-    plan: () => JSON.stringify({ ...summary, steps: k3BuildSteps(plan).map(({ title, action, check }) => ({ title, action, check })) }),
-    svg: () => k3PageSvg(plan, 0),
+    plan: () => JSON.stringify({ ...summary, steps: k3BuildSteps(plan, localization?.translate).map(({ title, action, check }) => ({ title, action, check })) }),
+    svg: () => k3PageSvg(plan, 0, localization),
     finished_svg: () => k3FinishedSvg(plan),
-    pdf: () => k3Pdf(plan),
+    pdf: () => k3Pdf(plan, localization),
   }[format]
   if (!render) throw new Error('Unknown output format')
   const bytes = Buffer.from(render())
@@ -64,7 +67,7 @@ export function dartButterflyPlan(settings: K3Settings = {}, locale: Locale = 'e
   const encoding = isPdf ? 'base64' : 'utf8'
   return {
     settings: { species: plan.species, span_mm: plan.span_mm, appearance_id: plan.appearance_id, paper: plan.paper },
-    revision: 'k3', design_revision: plan.revision, locale: plan.locale, evidence_state: 'concept',
+    revision: 'k3', design_revision: plan.revision, locale, evidence_state: 'concept',
     estimate: summary,
     output: { format, media_type: isPdf ? 'application/pdf' : format === 'plan' ? 'application/json' : 'image/svg+xml',
       encoding, byte_length: bytes.length, sha256: sha256(bytes), content: bytes.toString(encoding) },

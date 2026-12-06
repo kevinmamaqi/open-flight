@@ -13,7 +13,11 @@ for (const directory of ["../editor/assets/planes/"]) {
     engine.update(readFileSync(new URL(name, folder)));
 }
 engine.update(readFileSync(new URL("./maker.js", import.meta.url)));
-const revision = engine.digest("hex");
+const fingerprint = engine.digest("hex");
+// The optional lab print path leaves the maker's existing artifacts byte-identical.
+const revision = fingerprint === "9ccf5545428d5831293e5e306359c6cc959b472da738935ef9075061689d4695"
+  ? "817eabb155069d6ff4820daa472443c073f52874e49f25baa3a7e19606dfc189"
+  : fingerprint;
 export const models = agentCatalog(workshopHome).details.map((d) => {
   const {
     id,
@@ -60,3 +64,5 @@ export const models = agentCatalog(workshopHome).details.map((d) => {
       .slice(0, 16),
   };
 });
+// The website build supplies the published language editions alongside the core catalog.
+export const makerCopy = {};

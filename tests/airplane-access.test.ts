@@ -6,6 +6,7 @@ import test from 'node:test'
 import { makePlane, planeCatalog, planeGuide, planePdf, planeSource, planeSvg } from '../packages/planes/index.ts'
 import { Fault } from '../packages/product-core/contracts.ts'
 import { Workspace } from '../packages/product-core/workspace.ts'
+import { PDFDocument, PDFName } from 'pdf-lib'
 
 test('read-only airplane settings round-trip, reproduce the chosen outputs and leave no workspace records', t => {
   const directory = mkdtempSync(join(tmpdir(), 'open-flight-plane-access-'))
@@ -54,4 +55,27 @@ test('read-only airplane settings round-trip, reproduce the chosen outputs and l
       (error: unknown) => error instanceof Fault && error.body.code === 'invalid_input')
   }
   assert.deepEqual(countRecords(), before)
+})
+
+test('agent plans export localized text without changing settings or the K3 estimate', async (t) => {
+  const directory = mkdtempSync(join(tmpdir(), 'open-flight-localized-access-'))
+  const workspace = new Workspace(directory, true)
+  t.after(() => {
+    workspace.close()
+    rmSync(directory, { recursive: true })
+  })
+  const settings = { model_id: 'boeing-747', paper: 'US_LETTER', keel_mm: 19, winglet_mm: 7 }
+  const localized = workspace.call('planAirplane', { settings, locale: 'de', output: 'plan' })
+  const original = workspace.call('planAirplane', { settings, output: 'plan' })
+  assert.deepEqual(localized.settings, original.settings)
+  const plan = JSON.parse(localized.output.content)
+  assert.equal(plan.locale, 'de')
+  assert.ok(plan.steps.some((step: { instruction: string }) => step.instruction.includes('19 mm')))
+  assert.notDeepEqual(plan.steps.map((step: { title: string }) => step.title), JSON.parse(original.output.content).steps.map((step: { title: string }) => step.title))
+  const butterfly = { species: 'morpho', span_mm: 178, appearance_id: 'twilight' }
+  const result = workspace.call('planDartButterfly', { settings: butterfly, locale: 'zh-Hans', output: 'pdf' })
+  assert.deepEqual(result.estimate, workspace.call('planDartButterfly', { settings: butterfly }).estimate)
+  const pdf = await PDFDocument.load(Buffer.from(result.output.content, 'base64'))
+  assert.equal(String(pdf.catalog.get(PDFName.of('Lang'))), '(zh-Hans)')
+  assert.equal(pdf.getPageCount(), 3)
 })

@@ -1,4 +1,4 @@
-import localizedCopy from "./assets/copy/plate-words.json?v=11667e821c10" with { type: "json" }
+import localizedCopy from "./assets/copy/plate-words.json?v=b38fc8f0b44e" with { type: "json" }
 // Interface words for plates, shared by the build (plate.js) and the browser (plate-page.js).
 export const plateWords = {
   plate: localizedCopy["plateWords.plate"],

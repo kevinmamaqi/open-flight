@@ -14,12 +14,13 @@ export const planeCredits = {
 }
 // A record plane is Open Flight's version of someone else's fold. The original and its designer are
 // credited first, and the fold line links to the tutorial the sequence was reconstructed from.
-export function creditText(locale, plan) {
-  const t = (en, ru, es) => ({ en, ru, es })[locale]
+export function creditText(locale, plan, translate) {
+  const t = (en, ru, es) => translate ? translate(en) : ({ en, ru, es })[locale]
   const designer = plan?.designer?.[locale]
+  const author = translate && designer === 'Designer not established' ? translate(designer) : designer
   return {
     creator: designer
-      ? t('Original: ', 'Оригинал: ', 'Original: ') + plan.original + ' · ' + designer
+      ? t('Original: ', 'Оригинал: ', 'Original: ') + plan.original + ' · ' + author
       : t('© Open Flight contributors', '© Авторы Open Flight', '© Colaboradores de Open Flight'),
     geometry: designer
       ? t('Folds derived from the original', 'Сгибы по оригинальной модели', 'Dobleces derivados del original')
