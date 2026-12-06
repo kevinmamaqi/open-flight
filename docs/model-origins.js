@@ -1,4 +1,4 @@
-import { aircraftHeritage } from './assets/planes/heritage.js?v=f39f4f7ab4d8';
+import { aircraftHeritage } from './assets/planes/heritage.js?v=428ef7cb414b';
 
 const tr = (en, es, ru) => ({en, es, ru});
 

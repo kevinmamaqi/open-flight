@@ -1,6 +1,6 @@
 // Figures for Chapter 7 · The flight lab. Both are diagrams of the method: the marks are
 // placed by a fixed pattern, not taken from launches, and each figure says so inside it.
-import { blue, frame, ink, kite, line, muted, poly, text } from './chapter-kit.js?v=f39f4f7ab4d8'
+import { blue, frame, ink, kite, line, muted, poly, text } from './chapter-kit.js?v=428ef7cb414b'
 
 const w = (en, es, ru) => ({ en, es, ru })
 const words = {

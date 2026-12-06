@@ -1,9 +1,9 @@
-import { mountWorkbench, workbenchMarkup } from './model-workbench.js?v=f39f4f7ab4d8'
-import { objectDrawing, coloredPacket } from './assets/objects/appearance.js?v=f39f4f7ab4d8'
-import { bookFromStudio } from './model-studio.js?v=f39f4f7ab4d8'
-import { currentLocale, localizedLinks } from './atlas-nav.js?v=f39f4f7ab4d8'
-import { flightObjects } from './assets/objects/activities.js?v=f39f4f7ab4d8'
-import { objectCopy } from './flight-objects-copy.js?v=f39f4f7ab4d8'
+import { mountWorkbench, workbenchMarkup } from './model-workbench.js?v=428ef7cb414b'
+import { objectDrawing, coloredPacket } from './assets/objects/appearance.js?v=428ef7cb414b'
+import { bookFromStudio } from './model-studio.js?v=428ef7cb414b'
+import { currentLocale, localizedLinks } from './atlas-nav.js?v=428ef7cb414b'
+import { flightObjects } from './assets/objects/activities.js?v=428ef7cb414b'
+import { objectCopy } from './flight-objects-copy.js?v=428ef7cb414b'
 
 const $ = id => document.getElementById(id)
 const lang = currentLocale()

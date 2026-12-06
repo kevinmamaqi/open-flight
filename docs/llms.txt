@@ -39,6 +39,8 @@ Model pages and chapters are plain HTML that reads without JavaScript; the labs 
 
 Also: [The Art of Floating](https://openflight.design/flying-objects/paper-balloons/), a paper balloon lesson with folding guides.
 
+Classroom workshops (plain HTML, printable, en/es/ru): [Spin Detectives](https://openflight.design/teachers/spin-detectives/) (45 min, Maple Spinner), [Comet Lane](https://openflight.design/teachers/comet-lane/) (45 min, Delta Comet), [Can a Ring Fly?](https://openflight.design/teachers/ring-lane/) (30 min, Ring glider), [Can a Butterfly Turn?](https://openflight.design/teachers/butterfly-turn/) (60 min, Monarch). Each has a timed plan, materials, a team log and a follow-up question. [All workshops](https://openflight.design/teachers/).
+
 ## Change a design
 
 - Model pages accept `?colors=<id>&paper=A4|US_LETTER`. The print button then gives the matching PDF.

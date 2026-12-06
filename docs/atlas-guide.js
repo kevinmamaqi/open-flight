@@ -1,9 +1,9 @@
-import { k3Facts } from './assets/atlas/k3-facts.js?v=f39f4f7ab4d8'
-import { appearanceArtPath } from './model-appearance.js?v=f39f4f7ab4d8'
-import { objects } from './assets/objects/activities.js?v=f39f4f7ab4d8'
-import { flightPhysics } from './atlas-physics.js?v=f39f4f7ab4d8'
-import { baselines } from './assets/atlas/baselines.js?v=f39f4f7ab4d8'
-import { planeCatalog } from './assets/planes/catalog.js?v=f39f4f7ab4d8'
+import { k3Facts } from './assets/atlas/k3-facts.js?v=428ef7cb414b'
+import { appearanceArtPath } from './model-appearance.js?v=428ef7cb414b'
+import { objects } from './assets/objects/activities.js?v=428ef7cb414b'
+import { flightPhysics } from './atlas-physics.js?v=428ef7cb414b'
+import { baselines } from './assets/atlas/baselines.js?v=428ef7cb414b'
+import { planeCatalog } from './assets/planes/catalog.js?v=428ef7cb414b'
 
 export const languages = ['en', 'es', 'ru']
 export const words = (en, es, ru) => ({ en, es, ru })

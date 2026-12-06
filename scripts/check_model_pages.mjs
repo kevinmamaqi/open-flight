@@ -2,6 +2,7 @@
 import assert from 'node:assert/strict'
 import { chromium } from 'playwright-core'
 import { productRoutes } from '../apps/editor/site-pages.js'
+import { workshopRoutes } from '../apps/editor/workshops.js'
 import { publicPath } from '../apps/editor/site-navigation.js'
 import { appearanceChoices } from '../apps/editor/model-appearance.js'
 import { PDFDocument } from 'pdf-lib'
@@ -17,7 +18,7 @@ const errors = []
 page.on('pageerror', (err) => errors.push(err.message))
 try {
   for (const lang of ['en', 'es', 'ru'])
-    for (const route of productRoutes.filter((route) => route.includes('/'))) {
+    for (const route of productRoutes.filter((route) => route.includes('/') && !workshopRoutes.includes(route))) {
       await page.goto(new URL(publicPath(route, lang), base).href)
       const [family, id] = route.split('/')
       if (process.env.OPENFLIGHT_SCREENSHOTS && lang === 'en' && id === 'monarch') {
@@ -93,7 +94,7 @@ try {
       await page.goto('about:blank')
     }
   await page.setViewportSize({ width: 1280, height: 900 })
-  for (const route of productRoutes.filter((route) => route.includes('/'))) {
+  for (const route of productRoutes.filter((route) => route.includes('/') && !workshopRoutes.includes(route))) {
     await page.goto(new URL(publicPath(route, 'en'), base).href)
     await page.locator('[data-model-workbench][data-ready]').waitFor()
     const [specimen, controls, lesson, origin] = await page

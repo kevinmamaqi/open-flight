@@ -10,6 +10,7 @@
 //
 // Everything comes from the modules that render the pages, so the catalog cannot drift from the
 // site. The build fails if a file the catalog links to is missing.
+import { workshops } from '../apps/editor/workshops.js'
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { book, plates } from '../apps/editor/book/catalog.js'
@@ -279,6 +280,8 @@ Model pages and chapters are plain HTML that reads without JavaScript; the labs 
 ${families.map(([family, title]) => '### ' + title + '\n\n' + models.filter(item => item.family === family).map(line).join('\n')).join('\n\n')}
 
 Also: [The Art of Floating](${domain}${publicPath(balloonRoute, 'en')}), a paper balloon lesson with folding guides.
+
+Classroom workshops (plain HTML, printable, en/es/ru): ${workshops.map(item => `[${item.name.en}](${domain}${publicPath('teachers/' + item.slug, 'en')}) (${item.facts.time.en}, ${item.model.en})`).join(', ')}. Each has a timed plan, materials, a team log and a follow-up question. [All workshops](${domain}${publicPath('teachers', 'en')}).
 
 ## Change a design
 

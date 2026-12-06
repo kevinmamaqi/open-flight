@@ -2,7 +2,7 @@
 // Numbers come from figures/airplane-balance.js (A4, cut border, 80 g/m²): estimates, not measurements.
 // Spanish (tú) and Russian (вы) are drafts and need a native read before release.
 // Editor: source the near-vertical airtime launch before adding it to print.
-import { references as shared } from './A-references.js?v=f39f4f7ab4d8'
+import { references as shared } from './A-references.js?v=428ef7cb414b'
 const w = (en, es, ru) => ({ en, es, ru })
 
 export default {

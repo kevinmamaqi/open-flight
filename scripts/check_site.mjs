@@ -6,6 +6,7 @@ import { workshopHome } from '../apps/editor/assets/workshop-address.js'
 import { languageAlternates, sitemapRoutes } from '../apps/editor/site-pages.js'
 import { publicPath, siteLocales } from '../apps/editor/site-navigation.js'
 import { balloonGuidePath, balloonRoute } from '../apps/editor/book/chapters/paper-balloons.js'
+import { workshopRoutes } from '../apps/editor/workshops.js'
 
 const output = resolve(process.argv[2] ?? 'dist/site')
 const sitemap = readFileSync(join(output, 'sitemap.xml'), 'utf8')
@@ -78,10 +79,16 @@ for (const route of routes) {
       assert.ok(sitemapEntries.get(canonical).includes(`hreflang="${locale}" href="${href}"`), canonical)
     if (route !== 'home' && route !== 'print') {
       // Every page loads the navigation script; a plate adds its own.
-      const isPlate = route.includes('/') && route !== balloonRoute
-      assert.equal(got.externalScripts, route === 'contact' ? 3 : isPlate || route === 'contest-scorecard' ? 2 : 1, canonical + ' unexpected script count')
+      const isPlate = route.includes('/') && route !== balloonRoute && !workshopRoutes.includes(route)
+      assert.equal(got.externalScripts, route === 'contact' ? 3 : isPlate || route === 'contest-scorecard' || workshopRoutes.includes(route) ? 2 : 1, canonical + ' unexpected script count')
+      if (workshopRoutes.includes(route)) {
+        assert.ok(document.includes('data-print-page') && document.includes('workshop-tally'), canonical + ' needs the printable team log')
+        assert.ok(got.resources.some(href => href.includes('print/singles/')), canonical + ' needs its build sheet')
+      }
       if (route === 'teachers') {
-        for (const id of ['A4', 'F2']) for (const paper of ['a4', 'letter'])
+        for (const route of workshopRoutes)
+          assert.ok(got.resources.some(href => new URL(href, canonical).href === workshopHome + publicPath(route, lang)), canonical + ' missing ' + route)
+        for (const id of ['A4', 'F2', 'F1', 'B1']) for (const paper of ['a4', 'letter'])
           assert.ok(got.resources.some(href => href.endsWith(`print/singles/${id}-${paper}-${lang}.pdf`)), canonical + ' missing classroom packet')
       }
       if (route === 'contact') assert.match(document, /class="cf-turnstile"[^>]+data-size="compact"/, canonical)

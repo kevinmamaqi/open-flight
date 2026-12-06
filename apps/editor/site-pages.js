@@ -1,4 +1,4 @@
-import { book, chapterById, chapterLabel, chapters, plateFor, plates } from './book/catalog.js'
+import { book, chapterById, chapterLabel, chapters, plateById, plateFor, plates } from './book/catalog.js'
 import { fieldModel } from './atlas-guide.js'
 import { specimenPath } from './model-appearance.js'
 import { workshopHome } from './assets/workshop-address.js'
@@ -12,7 +12,7 @@ import { readingTogether } from './site-home.js'
 import { useBody, useWords } from './use-page.js'
 import { basedOn, creditLine, designLicense, designPage } from './design-license.js'
 import { specimenPath as specimen } from './model-appearance.js'
-import { plateContent } from './book/content.js'
+import { workshopBody, workshopCard, workshopFor, workshopRoutes, workshops, workshopWords, hostQuestions } from './workshops.js'
 
 const w = (en, es, ru) => ({ en, es, ru })
 
@@ -114,9 +114,9 @@ const products = {
   'contest-scorecard': {},
   teachers: {
     description: w(
-      'Choose a paper airplane or a spinning maple seed for ages 8–12. Print the pattern and guide, then help pairs change one thing and compare what they observe.',
-      'Elige un avión de papel o una semilla de arce giratoria para niños de 8 a 12 años. Imprime la plantilla y la guía para que, por parejas, cambien una sola cosa y comparen lo observado.',
-      'Выберите бумажный самолёт или крылатку клёна для детей 8–12 лет. Распечатайте шаблон и инструкцию: дети в парах изменят одно условие и сравнят результаты.',
+      'Four ready-to-run paper flight workshops for classrooms, libraries and clubs: a spinning maple seed, a paper dart, a ring that glides and a butterfly that turns. Each guide has a minute-by-minute plan, a team log and a follow-up card.',
+      'Cuatro talleres de vuelo en papel listos para aulas, bibliotecas y clubes: una semilla de arce que gira, un avión de papel, un anillo que planea y una mariposa que gira. Cada guía trae un plan minuto a minuto, un registro del equipo y una tarjeta de repaso.',
+      'Четыре готовых занятия с бумажными моделями для классов, библиотек и кружков: крутящаяся крылатка, бумажный самолёт, планирующее кольцо и бабочка, которая поворачивает. В каждом сценарии — план по минутам, журнал команды и карточка для повторения.',
     ),
     links: [
       [w('Calculate classroom copies', 'Calcula las copias para la clase', 'Рассчитать копии для класса'), lang => navHref('classroom', lang, '')],
@@ -147,6 +147,7 @@ export const productRoutes = [
   ...textChapters,
   ...plates.map(plate => plate.chapter + '/' + plate.model),
   balloonRoute,
+  ...workshopRoutes,
 ]
 /** Routes that belong in the sitemap: redirects are left out. */
 export const sitemapRoutes = productRoutes.filter(route => !products[route]?.redirect)
@@ -459,48 +460,77 @@ function productBody(route, lang, base) {
 }
 
 const teacherWords = {
-  title: w('Paper flight activities for teachers', 'Actividades de vuelo en papel para docentes', 'Бумажные модели для опытов в классе'),
+  title: w('Paper flight workshops for teachers and educators', 'Talleres de vuelo en papel para docentes y educadores', 'Занятия с бумажными моделями для учителей и педагогов'),
   searchTitle: w('Paper airplane and maple seed experiments for teachers, ages 8–12', 'Experimentos con aviones de papel y semillas de arce para docentes, de 8 a 12 años', 'Опыты с бумажными самолётами и крылатками для учителей, 8–12 лет'),
-  setup: w('Start with one model per pair. Print the two-page PDF single-sided at 100%. Measure the 50 mm line before making copies. Each pair needs scissors, a ruler and a pencil.',
-    'Empieza con un modelo por pareja. Imprime el PDF de dos páginas a una cara, al 100 %. Mide la línea de 50 mm antes de hacer copias. Cada pareja necesita tijeras, regla y lápiz.',
-    'Начните с одной модели на пару. Распечатайте две страницы PDF на отдельных листах в масштабе 100%. Перед тиражированием измерьте линию 50 мм. Каждой паре нужны ножницы, линейка и карандаш.'),
-  choose: w('Choose an experiment for your space', 'Elige un experimento para tu espacio', 'Выберите опыт под своё помещение'),
-  guide: w('Illustrated steps', 'Pasos ilustrados', 'Пошаговая инструкция'),
-  packets: [
-    { model: 'tupolev-tu144', room: w('Clear throwing lane', 'Zona de lanzamiento despejada', 'Свободная полоса для запуска'),
-      question: w('Do raised back edges change where the dart lands?', '¿Dónde aterriza el avión si levantas los bordes traseros?', 'Изменится ли место посадки, если подогнуть задние кромки?'),
-      run: w('One person launches; the other marks the first floor contact. Keep everyone behind the line. Compare flat edges (A) with a 15 mm section bent up about 2 mm on each side near the body (B). Alternate A and B, five flights each. Use the same line, launcher and gentle, level push; note slips and wall hits too.',
-        'Una persona lanza y la otra marca el primer contacto con el suelo. Todos detrás de la línea. En A, deja los bordes planos; en B, levanta unos 2 mm un tramo de 15 mm de cada borde junto al fuselaje. Alterna A y B hasta hacer cinco vuelos de cada tipo. Misma persona, línea e impulso suave y horizontal. Anota también los resbalones y choques.',
-        'Один запускает, другой отмечает первое касание пола. Все стоят за линией. В варианте A кромки ровные; в B подогните их вверх примерно на 2 мм на участках по 15 мм рядом с корпусом. Чередуйте A и B: по пять запусков с одной линии, одной рукой, с одинаковым мягким горизонтальным толчком. Отмечайте и срывы, и удары о стену.') },
-    { model: 'samara', room: w('Table and clear drop zone', 'Mesa y zona de caída despejada', 'Стол и свободное место для падения'),
-      question: w('Which clip position gives more complete turns?', '¿Con qué posición del clip da más vueltas completas?', 'В каком положении скрепки получится больше полных оборотов?'),
-      run: w('Cut one curved wing and add one small metal paper clip. An adult standing on the floor releases it without pushing from the same height (at least 1.5 m). Observers stand to the side. Count turns for five drops at A, then five at B. Move only the clip; keep the curl fixed and record zeros.',
-        'Recorta un ala curva y pon un clip metálico pequeño. Un adulto de pie en el suelo la suelta sin empujar, siempre desde la misma altura (al menos 1,5 m). El grupo observa de lado. Cuenta las vueltas de cinco caídas con el clip en A y cinco en B. Mueve solo el clip; conserva la curvatura y anota los ceros.',
-        'Вырежьте одно изогнутое крыло и наденьте маленькую металлическую скрепку. Взрослый, стоя на полу, отпускает модель без толчка с одной высоты (не менее 1,5 м). Дети наблюдают сбоку. Считайте обороты при пяти падениях со скрепкой в точке A, затем при пяти в точке B. Не меняйте изгиб крыла; записывайте и нули.') },
+  chooseTitle: w('What room and time do you have?', '¿Qué espacio y cuánto tiempo tienes?', 'Какое у вас помещение и сколько времени?'),
+  chooseLede: w('Four workshops, each built around one question a child wants answered. Every guide prints with a host sheet and minute-by-minute plan, a team log, a sample answer and a follow-up card.',
+    'Cuatro talleres, cada uno en torno a una pregunta que un niño quiere responder. Cada guía se imprime con una hoja para quien dirige y un plan minuto a minuto, un registro del equipo, una respuesta de ejemplo y una tarjeta de repaso.',
+    'Четыре занятия, и в основе каждого — вопрос, на который ребёнку хочется ответить. В каждом сценарии для печати есть лист ведущего с планом по минутам, журнал команды, пример ответа и карточка для повторения.'),
+  setup: w('Print at 100% and measure the 50 mm line before copying. Times, group sizes and preparation are planning figures: no session has been observed yet, so tell us how yours went.',
+    'Imprime al 100 % y mide la línea de 50 mm antes de copiar. Los tiempos, grupos y preparación son cifras de planificación: aún no hemos observado ninguna sesión, así que cuéntanos cómo fue la tuya.',
+    'Печатайте в масштабе 100% и измерьте линию 50 мм до тиража. Время, размер группы и подготовка — ориентировочные: ни одно занятие ещё не наблюдалось, поэтому расскажите, как прошло ваше.'),
+  askLede: w('Everyone can answer the first, even a child whose model failed. The second makes the comparison fair. The third lets the child own the conclusion.',
+    'Todos pueden responder a la primera, incluso quien tiene un modelo que no vuela. La segunda hace justa la comparación. La tercera hace que la conclusión sea del niño.',
+    'На первый может ответить каждый, даже тот, чья модель не полетела. Второй делает сравнение честным. Третий делает вывод собственным выводом ребёнка.'),
+  whyTitle: w('Why it works', 'Por qué funciona', 'Почему это работает'),
+  principles: [
+    [w('A surprise worth predicting', 'Una sorpresa que merece una predicción', 'Сюрприз, который хочется предсказать'),
+      w('Each session opens by flying a finished model before anyone explains it. Research on learning outside school treats interest and excitement as the first strand of science learning.', 'Cada sesión empieza haciendo volar un modelo terminado antes de explicar nada. La investigación sobre aprendizaje fuera de la escuela sitúa el interés y la emoción como primer componente del aprendizaje científico.', 'Каждое занятие начинается с запуска готовой модели, до всяких объяснений. Исследования обучения вне школы называют интерес и увлечённость первой составляющей освоения науки.'),
+      [['National Research Council (2009)', 'https://nap.nationalacademies.org/catalog/12190']]],
+    [w('Teach the fair test, don’t hope for it', 'Enseña la prueba justa, no esperes que surja', 'Учите честному опыту, а не надейтесь на него'),
+      w('Each guide names what changes, what stays the same and what to count. Guided inquiry beats unguided discovery on average, and explicitly teaching third and fourth graders to change one thing at a time helped more of them learn it.', 'Cada guía dice qué cambia, qué se mantiene y qué se cuenta. La indagación guiada da, de media, mejores resultados que el descubrimiento sin guía, y enseñar de forma explícita a niños de 8 y 9 años a cambiar una sola cosa ayudó a que más lo aprendieran.', 'В каждом сценарии сказано, что меняем, что оставляем и что считаем. Исследование с подсказками в среднем эффективнее свободного открытия, а прямое обучение третье- и четвероклассников правилу «меняем одно» помогло освоить его большему числу детей.'),
+      [['Lazonder & Harmsen (2016)', 'https://doi.org/10.3102/0034654315627366'], ['Klahr & Nigam (2004)', 'https://doi.org/10.1111/j.0956-7976.2004.00737.x']]],
+    [w('A role and a decision for every child', 'Un papel y una decisión para cada niño', 'Роль и решение для каждого ребёнка'),
+      w('Teams rotate dropping, counting and recording. A child can point, call or draw instead of write, and pre-cut parts keep everyone in the experiment.', 'Los equipos rotan entre soltar, contar y anotar. Se puede señalar, decir o dibujar en vez de escribir, y las piezas ya recortadas mantienen a todos dentro del experimento.', 'В командах по очереди отпускают, считают и записывают. Можно показать, сказать или нарисовать вместо того, чтобы писать, а готовые детали позволяют участвовать всем.'),
+      [['CAST UDL Guidelines', 'https://udlguidelines.cast.org/']]],
+    [w('Talk about evidence, not just results', 'Hablar de pruebas, no solo de resultados', 'Обсуждать доказательства, а не только результаты'),
+      w('The log ends in a claim, the tries that support it and one that does not fit. The Education Endowment Foundation recommends having pupils explain their thinking and guiding them to work scientifically.', 'El registro termina con una afirmación, los intentos que la apoyan y uno que no encaja. La Education Endowment Foundation recomienda que el alumnado explique su razonamiento y guiarlo para trabajar de forma científica.', 'Журнал заканчивается выводом, попытками, которые его подтверждают, и одной, которая не вписывается. Education Endowment Foundation советует просить учеников объяснять своё мышление и направлять их работать по-научному.'),
+      [['EEF, Improving Primary Science (2023)', 'https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/primary-science-ks1-ks2']]],
+    [w('A second encounter a few days later', 'Un segundo encuentro unos días después', 'Вторая встреча через несколько дней'),
+      w('A two-minute follow-up card asks the class to repair someone else’s test. Recalling from memory is one of the best-supported ways to make learning last.', 'Una tarjeta de dos minutos pide a la clase que arregle la prueba de otra persona. Recordar de memoria es una de las formas mejor respaldadas de afianzar lo aprendido.', 'Двухминутная карточка просит класс исправить чужой опыт. Вспоминание по памяти — один из самых надёжно подтверждённых способов закрепить знания.'),
+      [['Agarwal, Nunes & Blunt (2021)', 'https://doi.org/10.1007/s10648-021-09595-9']]],
   ],
-  plan: w('Before you predict', 'Antes de predecir', 'До прогноза'),
-  prompts: [
-    w('What will we change? What must stay the same?', '¿Qué cambiaremos? ¿Qué debe mantenerse igual?', 'Что мы изменим? Что должно остаться одинаковым?'),
-    w('What will we measure? Now predict what will happen.', '¿Qué mediremos? Ahora sí: ¿qué creéis que ocurrirá?', 'Что будем измерять? А теперь предположите, что произойдёт.'),
-    w('Keep every result. Which marks or counts support your explanation? Older learners can graph every attempt, not just the best.', 'Conservad todos los resultados. ¿Qué marcas o recuentos apoyan vuestra explicación? Los mayores pueden representar cada intento, no solo el mejor.', 'Запишите все результаты. Какие отметки или числа подтверждают ваше объяснение? Старшие могут построить график всех попыток, а не только лучшей.'),
+  outcomesTitle: w('How to tell it worked', 'Cómo saber si ha funcionado', 'Как понять, что получилось'),
+  outcomes: [
+    [w('Enjoyment', 'Disfrute', 'Интерес'), w('After the required tries, ask who wants another round. Watch who tests an idea of their own.', 'Tras los intentos previstos, pregunta quién quiere otra ronda. Fíjate en quién prueba una idea propia.', 'После обязательных попыток спросите, кто хочет ещё. Заметьте, кто проверяет свою идею.')],
+    [w('Understanding', 'Comprensión', 'Понимание'), w('Ask one child alone: what changed, what stayed the same, which try supports your answer? A team sheet can hide a child who did not follow.', 'Pregunta a un niño a solas: ¿qué cambió, qué se mantuvo, qué intento apoya tu respuesta? Una hoja de equipo puede ocultar a quien no lo siguió.', 'Спросите одного ребёнка: что изменилось, что осталось прежним, какая попытка подтверждает ответ? Общий лист может скрыть того, кто не понял.')],
+    [w('Memory', 'Memoria', 'Запоминание'), w('Use the follow-up card three to seven days later. Can the class repair the test without the sheet?', 'Usa la tarjeta de repaso entre tres y siete días después. ¿Sabe la clase arreglar la prueba sin la ficha?', 'Через три–семь дней используйте карточку для повторения. Сможет ли класс исправить опыт без листа?')],
+    [w('For you', 'Para ti', 'Для вас'), w('Note your preparation time and the first step where someone needed help. Would you run it again? That note is the most useful thing you can send us.', 'Anota tu tiempo de preparación y el primer paso en que alguien necesitó ayuda. ¿Lo repetirías? Esa nota es lo más útil que puedes enviarnos.', 'Запишите время подготовки и первый шаг, где понадобилась помощь. Провели бы ещё раз? Эта заметка — самое полезное, что вы можете нам прислать.')],
   ],
+  curriculumTitle: w('Where it fits in the curriculum', 'Dónde encaja en el currículo', 'Место в программе'),
+  curriculum: [
+    [w('England, Key Stage 2', 'Inglaterra, Key Stage 2', 'Англия, Key Stage 2'), w('Working scientifically: comparative and fair tests, careful observation, recording in tables. Year 5 forces: air resistance.', 'Working scientifically: pruebas comparativas y justas, observación cuidadosa, registro en tablas. Year 5, fuerzas: resistencia del aire.', 'Working scientifically: сравнительные и честные опыты, внимательное наблюдение, запись в таблицы. Year 5, силы: сопротивление воздуха.'),
+      'https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study'],
+    [w('Spain, Primary (LOMLOE)', 'España, Primaria (LOMLOE)', 'Испания, начальная школа (LOMLOE)'), w('Knowledge of the Environment, specific competence 2: questions, predictions, guided experiments, recording observations and comparing them with predictions.', 'Conocimiento del Medio, competencia específica 2: preguntas, predicciones, experimentos guiados, registro de observaciones y comparación con lo predicho.', 'Conocimiento del Medio, специфическая компетенция 2: вопросы, прогнозы, опыты под руководством, запись наблюдений и сравнение с прогнозом.'),
+      'https://www.boe.es/eli/es/rd/2022/03/01/157/con'],
+    [w('United States, NGSS', 'Estados Unidos, NGSS', 'США, NGSS'), w('3-5-ETS1-3: fair tests in which variables are controlled and failure points are considered. 3-PS2-1: effects of forces on motion.', '3-5-ETS1-3: pruebas justas con variables controladas y puntos de fallo. 3-PS2-1: efecto de las fuerzas en el movimiento.', '3-5-ETS1-3: честные опыты с контролем переменных и учётом слабых мест. 3-PS2-1: влияние сил на движение.'),
+      'https://www.nextgenscience.org/pe/3-5-ets1-3-engineering-design'],
+  ],
+  orgTitle: w('Libraries, museums, clubs and after-school programmes', 'Bibliotecas, museos, clubes y actividades extraescolares', 'Библиотеки, музеи, кружки и продлёнка'),
+  orgItems: [
+    w('Drop-in sessions: put three ready-made models on the table. A family arriving late flies first and builds second, without restarting the introduction. Can a Ring Fly? needs no printer at all.', 'Sesiones abiertas: deja tres modelos ya hechos en la mesa. Una familia que llega tarde vuela primero y monta después, sin repetir la introducción. ¿Puede volar un anillo? no necesita impresora.', 'Свободный формат: положите на стол три готовые модели. Опоздавшая семья сначала запускает, потом собирает, и вступление повторять не нужно. Для «Может ли кольцо летать?» принтер не нужен вовсе.'),
+    w('Volunteers: give each helper the host sheet and one job, such as one drop spot or one lane. The three questions are all they need to remember.', 'Voluntariado: da a cada persona la hoja para quien dirige y una sola tarea, como un punto de caída o una pista. Las tres preguntas son lo único que deben recordar.', 'Волонтёры: дайте каждому лист ведущего и одну задачу, например одно место сброса или одну дорожку. Запомнить нужно только три вопроса.'),
+    w('Mixed ages: younger children predict, call and place markers; older ones run the fair test and keep the log. Adults and children can be one team.', 'Edades mezcladas: los pequeños predicen, cantan el resultado y colocan las marcas; los mayores llevan la prueba y el registro. Adultos y niños pueden formar un equipo.', 'Разный возраст: младшие предсказывают, называют результат и раскладывают метки; старшие проводят опыт и ведут журнал. Взрослые и дети могут быть одной командой.'),
+  ],
+  listingHint: w('Click the text once to select it all, then copy.', 'Haz clic una vez en el texto para seleccionarlo entero y cópialo.', 'Щёлкните по тексту один раз, чтобы выделить его целиком, и скопируйте.'),
+  listingTitle: w('Event listing you can copy', 'Texto para anunciar la actividad', 'Текст анонса для копирования'),
+  listing: w('Paper Flight Lab: can a paper seed spin? Build a paper maple seed, change one thing and count what happens. Ages 8–12, younger children with an adult. 45 minutes. Free, all materials provided.',
+    'Laboratorio de vuelo en papel: ¿puede girar una semilla de papel? Construye una semilla de arce de papel, cambia una cosa y cuenta lo que pasa. De 8 a 12 años; los más pequeños, con un adulto. 45 minutos. Gratis, con todo el material.',
+    'Бумажная лётная лаборатория: может ли бумажное семечко крутиться? Сделайте бумажную крылатку клёна, измените одно условие и посчитайте, что получится. 8–12 лет, младшие — со взрослым. 45 минут. Бесплатно, все материалы на месте.'),
+  orgTerms: w('Free sessions at a school, club, library, museum or free event can print and run every workshop, with the credit line on the guide. Charging for the workshop or running it as a paid provider? Write to us first.',
+    'Las sesiones gratuitas en escuelas, clubes, bibliotecas, museos o actividades gratuitas pueden imprimir y usar todos los talleres, con la línea de créditos de la guía. ¿Vas a cobrar por el taller o lo ofreces como empresa? Escríbenos antes.',
+    'На бесплатных занятиях в школе, кружке, библиотеке, музее или на бесплатном мероприятии можно печатать и проводить все занятия с указанием авторства из сценария. Если занятие платное или вы проводите его как организация за деньги, сначала напишите нам.'),
+  orgContact: w('Planning a series or an event? Write to us', '¿Preparas una serie de sesiones o un evento? Escríbenos', 'Планируете цикл занятий или мероприятие? Напишите нам'),
   agesTitle: w('By age', 'Por edades', 'По возрасту'),
-  modelsTitle: w('After your first experiment', 'Después del primer experimento', 'После первого опыта'),
-  modelsLede: w('When the class has run one test, try a ring wing or a butterfly glider next. Keep one design for the whole class, so every team runs the same test.',
-    'Cuando la clase haya hecho una prueba, probad después un anillo o una mariposa planeadora. Usad un solo modelo para toda la clase, para que todos los equipos hagan la misma prueba.',
-    'Когда класс проведёт первый опыт, попробуйте кольцевое крыло или бабочку-планер. Берите одну модель на весь класс, чтобы все команды проводили одинаковый опыт.'),
-  buildTime: w('Build', 'Montaje', 'Сборка'),
-  estimate: w('estimate', 'estimación', 'оценка'),
   listed: w('Where to find it', 'Dónde aparece', 'Где о нём пишут'),
   listedText: w('The Maple Spinner is listed in the <a href="https://scitechinstitute.org/k12/listing/353477/">SciTech Institute K–12 STEM resource directory</a> and in the <a href="https://creativebrainsgrowhere.org/educational-activities-hub/plants-and-trees-activities/">Creative Brains Grow Here plants and trees activities</a>.',
     'La semilla giratoria aparece en el <a href="https://scitechinstitute.org/k12/listing/353477/">directorio de recursos STEM K–12 de SciTech Institute</a> y en las <a href="https://creativebrainsgrowhere.org/educational-activities-hub/plants-and-trees-activities/">actividades de plantas y árboles de Creative Brains Grow Here</a> (en inglés).',
     'Кленовая крылатка есть в <a href="https://scitechinstitute.org/k12/listing/353477/">каталоге STEM-ресурсов K–12 SciTech Institute</a> и в <a href="https://creativebrainsgrowhere.org/educational-activities-hub/plants-and-trees-activities/">занятиях о растениях и деревьях Creative Brains Grow Here</a> (на английском).'),
   kittyTitle: w('Kitty Hawk challenge', 'Reto Kitty Hawk', 'Задание «Китти-Хок»'),
-  kittyText: w('On 17 December 1903, Orville Wright’s first powered flight lasted about 12 seconds and covered about 37 m. After the Delta Comet test, add up every pair’s best throw. How many paper pilots does it take to cover Kitty Hawk?',
-    'El 17 de diciembre de 1903, el primer vuelo con motor de Orville Wright duró unos 12 segundos y recorrió unos 37 m. Después de la prueba del Cometa delta, sumad el mejor lanzamiento de cada pareja. ¿Cuántos pilotos de papel hacen falta para cubrir Kitty Hawk?',
-    '17 декабря 1903 года первый полёт Орвилла Райта на самолёте с мотором длился около 12 секунд, и самолёт пролетел около 37 м. После опыта с «Дельта-кометой» сложите лучшие броски всех пар. Сколько бумажных пилотов нужно, чтобы покрыть расстояние Китти-Хок?'),
+  kittyText: w('On 17 December 1903, Orville Wright’s first powered flight lasted about 12 seconds and covered about 37 m. After Comet Lane, add up every pair’s best throw. How many paper pilots does it take to cover Kitty Hawk?',
+    'El 17 de diciembre de 1903, el primer vuelo con motor de Orville Wright duró unos 12 segundos y recorrió unos 37 m. Después de la Pista del cometa, sumad el mejor lanzamiento de cada pareja. ¿Cuántos pilotos de papel hacen falta para cubrir Kitty Hawk?',
+    '17 декабря 1903 года первый полёт Орвилла Райта на самолёте с мотором длился около 12 секунд, и самолёт пролетел около 37 м. После «Дорожки кометы» сложите лучшие броски всех пар. Сколько бумажных пилотов нужно, чтобы покрыть расстояние Китти-Хок?'),
   kittyLink: w('Read about the first flights', 'Lee sobre los primeros vuelos', 'Прочитать о первых полётах'),
-  models: ['F1', 'B1'],
   printTitle: w('Print for the class', 'Imprime para la clase', 'Печать для класса'),
   printText: w('Every sheet is free to print and copy for your class. Print at 100% and check the 50 mm line before you copy a stack.',
     'Todas las hojas se pueden imprimir y copiar gratis para tu clase. Imprime al 100 % y comprueba la línea de 50 mm antes de hacer todas las copias.',
@@ -514,29 +544,32 @@ const teacherWords = {
 function teachersBody(lang, base) {
   const t = key => teacherWords[key][lang]
   const chapterLink = id => link(base + publicPath(id, lang), pageLabel(id, lang), 'button secondary')
-  return `<header class="product-hero product-hero-text"><div><p class="eyebrow">${siteLabels.teachers[lang]} · 8–12</p><h1>${t('title')}</h1><p class="lede">${products.teachers.description[lang]}</p></div></header>
-  <section aria-labelledby="packet-title"><h2 id="packet-title">${t('choose')}</h2><p>${t('setup')}</p>
-    <div class="teacher-packets">${teacherWords.packets.map(({ model, room, question, run }) => {
-      const plate = plateFor(model)
-      const name = fieldModel(model, lang).name
-      const time = plateContent(plate.id)?.glance?.find(row => row.label.en === 'Build time')
-      return `<article class="teacher-packet panel" id="${model}"><img src="${base}${specimenPath(model)}" alt="" width="140" height="100">
-        <p class="eyebrow">${plate.id} · ${room[lang]}</p><h3>${e(name)}</h3><p><strong>${question[lang]}</strong></p>${time ? `<p class="teacher-time">${t('buildTime')}: ${e(time.value[lang])} (${t('estimate')})</p>` : ''}<p>${run[lang]}</p>
-        <div class="actions">${['A4','US_LETTER'].map(paper => link(base + singlePath(plate.id, paper, lang), (paper === 'A4' ? 'A4' : lang === 'es' ? 'Carta' : 'US Letter') + ' PDF', 'button secondary')).join('')}</div>
-        ${link(base + publicPath(plate.chapter + '/' + model, lang), t('guide'), 'text-link')}</article>`
-    }).join('')}</div>
+  const sources = items => items.map(([label, url]) => `<a href="${e(url)}">${e(label)}</a>`).join('')
+  return `<header class="product-hero product-hero-text"><div><p class="eyebrow">${siteLabels.teachers[lang]} · 5–14</p><h1>${t('title')}</h1><p class="lede">${products.teachers.description[lang]}</p></div></header>
+  <section aria-labelledby="packet-title"><h2 id="packet-title">${t('chooseTitle')}</h2><p>${t('chooseLede')}</p>
+    <ul class="workshop-chooser">${workshops.map(item => `<li><a href="#${plateById(item.plate).model}"><img src="${base}${specimen(plateById(item.plate).model)}" alt="" width="56" height="40"><span><strong>${e(item.choose[lang])}</strong> ${e(item.name[lang])}</span></a></li>`).join('')}</ul>
+    <div class="teacher-packets">${workshops.map(item => workshopCard(item, lang, base)).join('')}</div>
+    <p class="workshop-plan-note teacher-note">${t('setup')}</p>
     <p class="teacher-listed"><strong>${t('listed')}.</strong> ${t('listedText')}</p></section>
   <section class="product-sections">
-    <div><h2>${t('plan')}</h2><ul class="need-list">${teacherWords.prompts.map(item => '<li>' + e(item[lang]) + '</li>').join('')}</ul>
-      <h3 id="kitty-hawk">${t('kittyTitle')}</h3><p>${t('kittyText')}</p><p>${link(base + publicPath('history', lang) + '#wrights', t('kittyLink'), 'text-link')}</p></div>
+    <div><h2>${workshopWords.ask[lang]}</h2><ol class="host-questions">${hostQuestions.map(item => '<li>' + e(item[lang]) + '</li>').join('')}</ol><p>${t('askLede')}</p>
+      <aside class="kitty-hawk panel" aria-labelledby="kitty-hawk"><p class="eyebrow">17 · 12 · 1903</p><h3 id="kitty-hawk">${t('kittyTitle')}</h3><p>${t('kittyText')}</p><p>${link(base + publicPath('history', lang) + '#wrights', t('kittyLink'), 'text-link')}</p></aside></div>
+    <div><h2>${t('outcomesTitle')}</h2><dl class="plate-glance age-bands">${teacherWords.outcomes.map(([label, text]) => '<div><dt>' + e(label[lang]) + '</dt><dd>' + e(text[lang]) + '</dd></div>').join('')}</dl></div>
+  </section>
+  <section aria-labelledby="why-title"><h2 id="why-title">${t('whyTitle')}</h2>
+    <ol class="principles">${teacherWords.principles.map(([head, text, refs]) => `<li><h3>${e(head[lang])}</h3><p>${e(text[lang])}</p><p class="principle-sources">${sources(refs)}</p></li>`).join('')}</ol></section>
+  <section class="product-sections">
+    <div><h2>${t('curriculumTitle')}</h2><dl class="plate-glance age-bands">${teacherWords.curriculum.map(([label, text, url]) => `<div><dt><a href="${e(url)}">${e(label[lang])}</a></dt><dd>${e(text[lang])}</dd></div>`).join('')}</dl></div>
     <div><h2>${t('agesTitle')}</h2><dl class="plate-glance age-bands">${readingTogether.map(([label, text]) => '<div><dt>' + e(label[lang]) + '</dt><dd>' + e(text[lang]) + '</dd></div>').join('')}</dl></div>
   </section>
-  <section class="first-models" aria-labelledby="models-title"><h2 id="models-title">${t('modelsTitle')}</h2><p>${t('modelsLede')}</p>
-    <ol class="plate-list">${teacherWords.models.map(id => plateCard(plates.find(plate => plate.id === id), lang, base)).join('')}</ol></section>
+  <section class="teacher-orgs panel" id="organizations" aria-labelledby="org-title"><h2 id="org-title">${t('orgTitle')}</h2>
+    <div class="org-grid"><ul class="need-list">${teacherWords.orgItems.map(item => '<li>' + e(item[lang]) + '</li>').join('')}</ul>
+    <div><h3>${t('listingTitle')}</h3><blockquote class="workshop-sample listing-copy"><p>${t('listing')}</p></blockquote><p class="workshop-plan-note">${t('listingHint')}</p>
+    <p>${t('orgTerms')}</p>
+    <p class="org-links">${link(base + publicPath('contact', lang) + '?topic=museum', t('orgContact') + ' →', 'button secondary')}${link(base + publicPath('use', lang), siteLabels.use[lang], 'text-link')}</p></div></div></section>
   <section class="teacher-print panel" aria-labelledby="print-title"><h2 id="print-title">${t('printTitle')}</h2><p>${t('printText')}</p>
     <div class="actions">${products.teachers.links.map(([label, path]) => link(base + path(lang), label[lang], 'button secondary')).join('')}${chapterLink('experiments')}${chapterLink('contests')}</div>
-    <p>${t('invite')}</p><p>${link(base + publicPath('contact', lang) + '?topic=school', t('report') + ' →', 'text-link')}</p>
-    ${link(base + publicPath('use', lang), siteLabels.use[lang], 'text-link')}</section>`
+    <p>${t('invite')}</p><p>${link(base + publicPath('contact', lang) + '?topic=school', t('report') + ' →', 'text-link')}</p></section>`
 }
 
 function redirectPage(lang, base) {
@@ -584,6 +617,14 @@ export function renderProduct(route, lang, assetKey = '') {
     body = plateMarkup(model, lang, base)
     styles = ['product.css', 'plate.css']
     script = 'plate-page.js'
+  } else if (workshopFor(route)) {
+    const item = workshopFor(route)
+    trail.push({ label: siteLabels.teachers[lang], route: 'teachers' }, { label: item.name[lang], route })
+    title = item.title[lang] + ' · Open Flight'
+    description = item.description[lang]
+    body = workshopBody(item, lang, base)
+    styles = ['product.css', 'plate.css']
+    script = 'contest-print.js'
   } else if (route === 'contest-scorecard') {
     trail.push({ label: pageLabel('contests', lang), route: 'contests' }, { label: contestWords.sheet[lang], route })
     title = contestWords.sheet[lang] + ' · Open Flight'

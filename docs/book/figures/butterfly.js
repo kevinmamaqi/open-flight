@@ -4,8 +4,8 @@
 // three side views (tail-heavy, balanced, nose-heavy) and the tab inset. Pure and
 // deterministic: numbers come from butterfly-data.js, generated from makeK3 by
 // scripts/build_nature_figures.ts. Spanish and Russian need a native read.
-import { color, print } from '../../assets/brand/tokens.js?v=f39f4f7ab4d8'
-import { butterflyData } from './butterfly-data.js?v=f39f4f7ab4d8'
+import { color, print } from '../../assets/brand/tokens.js?v=428ef7cb414b'
+import { butterflyData } from './butterfly-data.js?v=428ef7cb414b'
 
 const w = (en, es, ru) => ({ en, es, ru })
 const names = {

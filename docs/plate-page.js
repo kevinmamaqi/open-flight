@@ -1,19 +1,19 @@
 // Brings a plate to life: colors and paper update the picture and the print
 // link, figure controls redraw the "How it flies" figure, and the fold diagrams
 // follow the paper size. Everything works as plain links without this script.
-import { appearanceChoices, specimenPath } from './model-appearance.js?v=f39f4f7ab4d8'
-import { flightObjects } from './assets/objects/activities.js?v=f39f4f7ab4d8'
-import { coloredPacket, objectIds } from './assets/objects/appearance.js?v=f39f4f7ab4d8'
-import { sheetIdFor, sheetPath } from './family-sheets.js?v=f39f4f7ab4d8'
-import { singlePath } from './print-and-play.js?v=f39f4f7ab4d8'
-import { plateWords } from './plate-words.js?v=f39f4f7ab4d8'
-import { mountZoom } from './viewer-zoom.js?v=f39f4f7ab4d8'
-import { deliverFile, exposeTools } from './agent-tools.js?v=f39f4f7ab4d8'
+import { appearanceChoices, specimenPath } from './model-appearance.js?v=428ef7cb414b'
+import { flightObjects } from './assets/objects/activities.js?v=428ef7cb414b'
+import { coloredPacket, objectIds } from './assets/objects/appearance.js?v=428ef7cb414b'
+import { sheetIdFor, sheetPath } from './family-sheets.js?v=428ef7cb414b'
+import { singlePath } from './print-and-play.js?v=428ef7cb414b'
+import { plateWords } from './plate-words.js?v=428ef7cb414b'
+import { mountZoom } from './viewer-zoom.js?v=428ef7cb414b'
+import { deliverFile, exposeTools } from './agent-tools.js?v=428ef7cb414b'
 
 const figureModules = {
-  airplane: () => import('./book/figures/airplane.js?v=f39f4f7ab4d8'),
-  butterfly: () => import('./book/figures/butterfly.js?v=f39f4f7ab4d8'),
-  object: () => import('./book/figures/object.js?v=f39f4f7ab4d8'),
+  airplane: () => import('./book/figures/airplane.js?v=428ef7cb414b'),
+  butterfly: () => import('./book/figures/butterfly.js?v=428ef7cb414b'),
+  object: () => import('./book/figures/object.js?v=428ef7cb414b'),
 }
 
 // A CAD-style view gizmo: an orbit ring and three named axes that follow the
@@ -196,7 +196,7 @@ function mountTurntable(root, model, lang, settings) {
   async function load() {
     const { paint, paper } = settings()
     try {
-      opening ??= import('./model-viewer.js?v=f39f4f7ab4d8').then(({ createViewer }) => createViewer(slot, model, lang, () => {}))
+      opening ??= import('./model-viewer.js?v=428ef7cb414b').then(({ createViewer }) => createViewer(slot, model, lang, () => {}))
       viewer = await opening
       await viewer.setModel(paint, paper)
       if (!shown) gizmo?.show()
@@ -288,7 +288,7 @@ export function mountPlate(root) {
   async function syncSteps() {
     if (family !== 'airplane' || lessonPaper === paper.value) return
     const requested = paper.value
-    const [{ makePlane }, { foldSvg }] = await Promise.all([import('./assets/planes/core.js?v=f39f4f7ab4d8'), import('./assets/planes/guide.js?v=f39f4f7ab4d8')])
+    const [{ makePlane }, { foldSvg }] = await Promise.all([import('./assets/planes/core.js?v=428ef7cb414b'), import('./assets/planes/guide.js?v=428ef7cb414b')])
     if (paper.value !== requested) return
     const plan = makePlane({ model_id: model, paper: requested }, lang)
     for (const [i, item] of root.querySelectorAll('.plate-steps li').entries()) {
@@ -339,7 +339,7 @@ export function mountPlate(root) {
   const drawnInBrowser = () => !object && !!paint && paint !== choices[0].id
   const sheetFile = () => [sheet, paint, paper.value, lang].join('-') + '.pdf'
   async function drawSheet() {
-    const { loadAppearanceSheet } = await import('./appearance-sheet-browser.js?v=f39f4f7ab4d8')
+    const { loadAppearanceSheet } = await import('./appearance-sheet-browser.js?v=428ef7cb414b')
     return loadAppearanceSheet(sheet, paper.value, lang, paint)
   }
   const download = async event => {

@@ -11,6 +11,7 @@ import { chapterById, plateFor, plateNeighbours } from './book/catalog.js'
 import { flightNoteLabels, flightNotesFor } from './book/flight-notes.js'
 import { plateContent, plateFigure } from './book/content.js'
 import { sheetIdFor, sheetPath } from './family-sheets.js'
+import { workshops } from './workshops.js'
 import { appearanceChoices, specimenPath } from './model-appearance.js'
 import { modelOrigin } from './model-origins.js'
 import { escapeHtml as e, publicPath } from './site-navigation.js'
@@ -182,6 +183,7 @@ function useBlock(model, lang, base) {
 export function plateMarkup(model, lang, base) {
   const plate = plateFor(model)
   if (!plate) throw new RangeError('No plate for ' + model)
+  const classWorkshop = workshops.find(item => item.plate === plate.id)
   const chapter = chapterById(plate.chapter)
   const family = familyOf(model)
   const field = fieldModel(model, lang)
@@ -210,7 +212,7 @@ export function plateMarkup(model, lang, base) {
       ${choices.length > 1 ? `<fieldset class="model-palette"><legend>${t('colors', lang)}</legend><div class="paint-grid">${choices.map(({ id, label, colors }, i) => `<button type="button" data-paint="${e(id)}" aria-pressed="${i === 0}"><span class="palette-chip" aria-hidden="true" style="background:linear-gradient(120deg,${colors[0]} 48%,${colors[1]} 48% 76%,${colors[2]} 76%)"></span>${e(label)}</button>`).join('')}</div></fieldset>` : ''}
       <label class="plate-paper">${t('paper', lang)}<select class="size"><option value="A4">A4</option><option value="US_LETTER">${t('letter', lang)}</option></select></label>
       <a class="button primary model-print" data-print href="${e(print)}">${t('print', lang)}</a>
-      ${['samara', 'tupolev-tu144'].includes(model) ? `<p><a class="text-link" href="${base}${publicPath('teachers', lang)}#${model}">${w('Classroom packet and experiment', 'Ficha y experimento para clase', 'Материалы и опыт для класса')[lang]}</a></p>` : ''}
+      ${classWorkshop ? `<p><a class="text-link" href="${base}${publicPath('teachers/' + classWorkshop.slug, lang)}">${w('Classroom workshop guide', 'Guía del taller para clase', 'Сценарий занятия для класса')[lang]}: ${classWorkshop.name[lang]}</a></p>` : ''}
       <p class="print-reminder" data-print-reminder></p>
       <p class="plate-add"><a class="text-link" data-add-print href="${e(base + publicPath('print', lang) + '#add=' + plate.id)}">+ ${t('add', lang)}</a></p>
       <p class="plate-license"><a href="#use">${e(licenseScope.short[lang])} · ${designLicense.short}</a></p>

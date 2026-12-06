@@ -660,7 +660,7 @@
 }
 .teacher-packets {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr));
   gap: var(--space-4);
 }
 .teacher-packet { display: grid; align-content: start; gap: var(--space-3); padding: var(--space-5); }
@@ -668,8 +668,195 @@
 .teacher-packet img { width: 100%; height: 7rem; object-fit: contain; }
 .teacher-packet h3 { font-size: var(--text-2xl); }
 .teacher-packet > .text-link { justify-self: start; }
-.teacher-time { font-size: var(--text-sm); font-variant-numeric: tabular-nums; }
 .teacher-listed { margin-top: var(--space-4); font-size: var(--text-sm); }
+
+/* Workshops: chooser, cards and the printable guide (host sheet, team log, follow-up).
+ * Grouping follows proximity and common region: one card or sheet per idea, facts read as
+ * label/value rows, actions sit together at the bottom of a card. */
+.workshop-chooser {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: var(--space-3);
+  margin: var(--space-5) 0 var(--space-6);
+  padding: 0;
+  list-style: none;
+}
+.workshop-chooser a {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  height: 100%;
+  padding: var(--space-3) var(--space-4);
+  border: var(--line-hair) solid var(--color-rule);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-sheet);
+  color: var(--color-text);
+  font-weight: var(--weight-bold);
+  text-decoration: none;
+  transition: transform var(--duration-quick) var(--ease-standard), box-shadow var(--duration-quick) var(--ease-standard);
+}
+.workshop-chooser a:hover { transform: translateY(-2px); box-shadow: var(--shadow-float); }
+.workshop-chooser img { flex: none; width: 3.5rem; height: 2.5rem; object-fit: contain; }
+.workshop-chooser span { display: grid; gap: var(--space-1); }
+.workshop-chooser strong { color: var(--color-poster); font-size: var(--text-sm); font-weight: var(--weight-bold); }
+.workshop-card { grid-template-rows: auto auto auto auto auto auto 1fr; gap: var(--space-3); border-top: var(--space-1) solid var(--color-poster); }
+.workshop-card img { height: 6rem; }
+.workshop-card h3 { font-size: var(--text-2xl); }
+.workshop-chips { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.workshop-chips .chip { padding: var(--space-1) var(--space-3); border-radius: var(--radius-round); color: var(--color-text); font-size: var(--text-sm); font-weight: var(--weight-bold); }
+.workshop-rows { display: grid; gap: 0; margin: 0; font-size: var(--text-sm); }
+.workshop-rows > div { display: grid; grid-template-columns: 8.5rem 1fr; gap: var(--space-3); padding-block: var(--space-2); border-top: var(--line-hair) solid var(--color-rule); }
+.workshop-rows dt { color: var(--color-text-muted); }
+.workshop-rows dd { margin: 0; }
+.workshop-card-actions { display: grid; gap: var(--space-3); align-self: end; padding-top: var(--space-2); }
+.workshop-card-actions > .button { justify-content: center; }
+.workshop-pdfs { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); font-size: var(--text-sm); color: var(--color-text-muted); }
+.workshop-pdfs > span { margin-inline-end: var(--space-1); }
+.workshop-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+  gap: var(--space-3) var(--space-4);
+  margin: 0;
+  font-size: var(--text-sm);
+}
+.workshop-facts dt { color: var(--color-text-muted); }
+.workshop-facts dd { margin: 0; font-weight: var(--weight-bold); }
+.workshop-plan-note { font-size: var(--text-sm); color: var(--color-text-muted); max-width: var(--measure); }
+.teacher-note { margin-top: var(--space-5); }
+.host-questions { display: grid; gap: var(--space-3); margin: var(--space-4) 0; padding: 0; list-style: none; counter-reset: ask; }
+.host-questions li {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-lg) var(--radius-lg) var(--radius-lg) var(--radius-sm);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-sheet);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-bold);
+  counter-increment: ask;
+}
+.host-questions li::before {
+  content: counter(ask);
+  flex: none;
+  color: var(--color-poster);
+  font-family: var(--font-poster);
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-heavy);
+  line-height: var(--leading-poster);
+}
+.kitty-hawk { margin-top: var(--space-5); padding: var(--space-4) var(--space-5); border-left: var(--space-1) solid var(--color-poster); }
+.kitty-hawk :is(h3, p) { margin: 0 0 var(--space-2); }
+.principles { display: flex; flex-wrap: wrap; gap: var(--space-4); margin: var(--space-4) 0 0; padding: 0; list-style: none; }
+.principles li { flex: 1 1 19rem; display: flex; flex-direction: column; padding: var(--space-4) var(--space-5); border-top: var(--space-1) solid var(--color-text); border-radius: 0 0 var(--radius-md) var(--radius-md); background: var(--color-surface); box-shadow: var(--shadow-sheet); }
+.principles :is(h3, p) { margin: 0 0 var(--space-2); }
+.principles p { line-height: var(--leading-body); }
+.principle-sources { display: flex; flex-wrap: wrap; gap: 0 var(--space-4); margin-top: auto !important; font-size: var(--text-sm); }
+/* Standalone source links are not inside a sentence: give them a full-size tap target. */
+:is(.principle-sources, .age-bands dt) a { display: inline-block; padding-block: var(--space-3); }
+.teacher-orgs { padding: var(--space-6); border-top: var(--space-1) solid var(--color-poster); }
+.teacher-orgs h2 { margin-bottom: var(--space-5); }
+.teacher-orgs p { max-width: var(--measure); }
+.org-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: var(--space-6); align-items: start; }
+.org-grid .need-list { gap: var(--space-4); }
+.org-grid h3 { margin-top: 0; }
+.listing-copy { user-select: all; cursor: copy; }
+.org-links { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3) var(--space-5); }
+.workshop-sample { margin: var(--space-3) 0; padding: var(--space-3) var(--space-4); border-left: var(--space-1) solid var(--color-poster); border-radius: 0 var(--radius-md) var(--radius-md) 0; background: var(--color-surface-sunken); max-width: var(--measure); }
+.workshop-sample p { margin: 0; }
+.workshop-hero { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); align-items: center; }
+.workshop-hero .lede { margin-bottom: var(--space-5); }
+.workshop-hero-art { margin: 0; display: grid; place-items: center; padding: var(--space-5); border-radius: var(--radius-lg); background: var(--color-surface-stage); }
+.workshop-hero-art img { width: 100%; max-width: 18rem; height: auto; }
+.workshop-hero-facts { grid-column: 1 / -1; padding: var(--space-4) var(--space-5); border: var(--line-hair) solid var(--color-rule); border-radius: var(--radius-md); background: var(--color-surface); }
+.workshop-hero-facts .workshop-plan-note { margin: var(--space-3) 0 0; }
+.workshop-print-hint { margin-top: var(--space-3); font-size: var(--text-sm); color: var(--color-text-muted); }
+.workshop-sheet {
+  padding: var(--space-6);
+  border: var(--line-hair) solid var(--color-rule);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-sheet);
+}
+.sheet-title { display: flex; align-items: center; gap: var(--space-3); margin: 0 0 var(--space-5); }
+.sheet-number {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: var(--radius-round);
+  background: var(--color-poster);
+  color: var(--color-text-inverse);
+  font-size: var(--text-lg);
+}
+.workshop-sheet h3 { margin: var(--space-5) 0 var(--space-2); }
+.workshop-sheet p, .workshop-sheet li { line-height: var(--leading-body); }
+.workshop-columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: var(--space-2) var(--space-6); }
+.workshop-columns > div > h3:first-child { margin-top: var(--space-4); }
+.workshop-run, .workshop-tally { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.workshop-run :is(th, td), .workshop-tally :is(th, td) { padding: var(--space-2) var(--space-3); border: var(--line-hair) solid var(--color-border); text-align: start; vertical-align: top; }
+.workshop-run tbody th { white-space: nowrap; color: var(--color-poster); font-family: var(--font-poster); }
+.workshop-run tbody tr:nth-child(even) { background: var(--color-surface-sunken); }
+.workshop-tally td { height: var(--space-7); }
+.workshop-tally th[scope='row'] { overflow-wrap: anywhere; }
+.workshop-tally caption { caption-side: bottom; padding-top: var(--space-2); font-size: var(--text-sm); color: var(--color-text-muted); text-align: start; }
+.choice-row, .tick-row { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-5); margin: 0 0 var(--space-3); padding: 0; list-style: none; }
+.choice-row li::before { content: '○ '; }
+.tick-row li::before { content: '□ '; }
+.write-line { min-height: var(--space-6); padding-bottom: var(--space-1); border-bottom: var(--line-hair) solid var(--color-border); }
+.exit-tickets { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: var(--space-3); }
+.exit-ticket { padding: var(--space-3); border: var(--line-hair) dashed var(--color-border); border-radius: var(--radius-sm); }
+.exit-ticket .write-line { margin: 0 0 var(--space-2); font-size: var(--text-sm); }
+.workshop-later { margin: var(--space-3) 0; padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); background: var(--color-surface-attention); font-size: var(--text-lg); font-weight: var(--weight-bold); max-width: var(--measure); }
+.draw-box { min-height: 10rem; margin-top: var(--space-4); padding: var(--space-2) var(--space-3); border: var(--line-hair) dashed var(--color-border); border-radius: var(--radius-sm); }
+.draw-box p { margin: 0; font-size: var(--text-sm); color: var(--color-text-muted); }
+@media (max-width: 680px) {
+  .workshop-hero { grid-template-columns: minmax(0, 1fr); }
+  .workshop-hero-art { order: -1; padding: var(--space-3); }
+  .workshop-hero-art img { max-width: 10rem; }
+  .workshop-sheet, .teacher-orgs { padding: var(--space-4); }
+  .workshop-rows > div { grid-template-columns: 1fr; gap: 0; }
+}
+@media print {
+  .workshop-links, .workshop-print-hint, .workshop-hero-art { display: none; }
+  .workshop-hero { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .workshop-hero-facts { padding: 0; border: 0; }
+  .sheet-title { margin: 0 0 2mm; }
+  .product-page:has(.workshop-hero) { gap: 3mm; }
+  .sheet-title { display: block; }
+  .sheet-number { display: inline; width: auto; height: auto; color: var(--print-ink); font-size: inherit; }
+  .sheet-number::after { content: ' ·'; }
+  .workshop-columns > div > h3:first-child { margin-top: 3mm; }
+  .workshop-hero-facts .workshop-plan-note { margin-top: 1mm; }
+  .workshop-later { padding: 0; }
+  .host-questions li { padding: 0; }
+  .host-questions li::before { font-size: var(--print-text-body); }
+  .workshop-hero .lede { font-size: var(--print-text-step); margin: 0; }
+  .workshop-hero .workshop-facts { grid-template-columns: repeat(6, 1fr); gap: 2mm; margin-block: 2mm; font-size: var(--print-text-min); }
+  .workshop-sheet { break-before: page; margin: 0; border: 0; padding: 0; }
+  .workshop-hero + .workshop-sheet { break-before: auto; padding-top: 3mm; }
+  .workshop-sheet h3 { margin: 3mm 0 1mm; }
+  .workshop-sheet :is(p, li, td, th, caption) { font-size: var(--print-text-min); line-height: var(--print-leading); }
+  .workshop-sheet :is(ol, ul) { margin-block: 0; }
+  .workshop-sheet li { margin: 0; }
+  .workshop-run :is(th, td) { padding: 1mm 2mm; }
+  .workshop-run, .workshop-tally, .exit-ticket, .workshop-columns > div { break-inside: avoid; }
+  .workshop-run :is(th, td), .workshop-tally :is(th, td), .write-line, .exit-ticket { border-color: var(--print-ink); }
+  .workshop-tally td { height: 14mm; }
+  .workshop-log .write-line { min-height: 12mm; }
+  .host-questions { font-size: var(--print-text-body); }
+  .workshop-later { font-size: var(--print-text-body); }
+  .workshop-sample { padding: 2mm 3mm; }
+  .exit-tickets { grid-template-columns: 1fr 1fr; gap: 3mm; }
+  .exit-ticket { padding: 2mm 3mm; }
+  .exit-ticket .write-line { min-height: 8mm; margin: 0; font-size: var(--print-text-min); }
+  .workshop-sheet .text-link { display: none; }
+  .draw-box { min-height: 60mm; }
+}
+
 .teacher-print p {
   max-width: var(--measure);
 }

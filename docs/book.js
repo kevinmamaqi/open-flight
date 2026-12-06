@@ -1,7 +1,7 @@
-import { coloredPacket, objectIds } from "./assets/objects/appearance.js?v=f39f4f7ab4d8";
-import { flightObjects } from "./assets/objects/activities.js?v=f39f4f7ab4d8";
-import { currentLocale, homeURL, localizedLinks } from "./atlas-nav.js?v=f39f4f7ab4d8";
-import { recordBookEvent } from "./book-metrics.js?v=f39f4f7ab4d8";
+import { coloredPacket, objectIds } from "./assets/objects/appearance.js?v=428ef7cb414b";
+import { flightObjects } from "./assets/objects/activities.js?v=428ef7cb414b";
+import { currentLocale, homeURL, localizedLinks } from "./atlas-nav.js?v=428ef7cb414b";
+import { recordBookEvent } from "./book-metrics.js?v=428ef7cb414b";
 import {
   bookFilename,
   bookPlan,
@@ -13,24 +13,24 @@ import {
   normalizeBook,
   pilotLimit,
   readBookURL,
-} from "./book-model.js?v=f39f4f7ab4d8";
+} from "./book-model.js?v=428ef7cb414b";
 import {
   loadBookServices,
   recoverBookCheckout,
   supportChoices,
-} from "./book-support.js?v=f39f4f7ab4d8";
-import { estimateBookBytes } from "./book-size.js?v=f39f4f7ab4d8";
-import { mountBookReader } from "./book-reader.js?v=f39f4f7ab4d8";
-import { applyStudioColors, studioForBookSheet } from "./model-studio.js?v=f39f4f7ab4d8";
-import { mountModelMap } from "./model-map.js?v=f39f4f7ab4d8";
-import { appearanceArtPath, appearanceChoices } from "./model-appearance.js?v=f39f4f7ab4d8";
-import { builderCopy } from "./book-ui-copy.js?v=f39f4f7ab4d8";
+} from "./book-support.js?v=428ef7cb414b";
+import { estimateBookBytes } from "./book-size.js?v=428ef7cb414b";
+import { mountBookReader } from "./book-reader.js?v=428ef7cb414b";
+import { applyStudioColors, studioForBookSheet } from "./model-studio.js?v=428ef7cb414b";
+import { mountModelMap } from "./model-map.js?v=428ef7cb414b";
+import { appearanceArtPath, appearanceChoices } from "./model-appearance.js?v=428ef7cb414b";
+import { builderCopy } from "./book-ui-copy.js?v=428ef7cb414b";
 import {
   sheetCatalog,
   sheetIdFor,
   sheetName,
   sheetPath,
-} from "./family-sheets.js?v=f39f4f7ab4d8";
+} from "./family-sheets.js?v=428ef7cb414b";
 
 const sheetVersion = new URL(import.meta.url).search;
 const byId = (id) => document.getElementById(id);
@@ -768,8 +768,8 @@ function readyPDF(book) {
   const key = JSON.stringify(book);
   if (activePDF?.key === key) return activePDF.promise;
   const promise = Promise.all([
-    import("./book-engine.js?v=f39f4f7ab4d8"),
-    import("./assets/planes/vendor/jspdf.js?v=f39f4f7ab4d8"),
+    import("./book-engine.js?v=428ef7cb414b"),
+    import("./assets/planes/vendor/jspdf.js?v=428ef7cb414b"),
   ]).then(async ([{ createBook }]) => {
     const data = await createBook(book, { loadAsset });
     return new File([data], bookFilename(book), { type: "application/pdf" });

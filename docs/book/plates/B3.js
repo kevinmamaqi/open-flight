@@ -1,7 +1,7 @@
 // Plate B3, Old World swallowtail. Spanish uses «macaón» throughout. Spanish and Russian
 // need a native read before release.
-import { butterflyData } from '../figures/butterfly-data.js?v=f39f4f7ab4d8'
-import { butterflyFlight, butterflyGlance, butterflyReferences, w } from './B-shared.js?v=f39f4f7ab4d8'
+import { butterflyData } from '../figures/butterfly-data.js?v=428ef7cb414b'
+import { butterflyFlight, butterflyGlance, butterflyReferences, w } from './B-shared.js?v=428ef7cb414b'
 
 const ar = model => butterflyData[model].aspect_ratio.toFixed(1)
 const arEs = model => ar(model).replace('.', ',')
