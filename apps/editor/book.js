@@ -488,7 +488,7 @@ function renderPayments() {
 
 function renderLocale() {
   const t = copy();
-  document.documentElement.lang = state.lang;
+  if (!document.documentElement.dataset.webLocale) document.documentElement.lang = state.lang;
   document.title = `${t.title} · Open Flight`;
   localizedLinks(state.lang);
   for (const locale of locales) {
@@ -529,6 +529,8 @@ function applySheets(sheets, coverModel = state.coverModel) {
 
 for (const anchor of document.querySelectorAll(".lang a")) {
   anchor.addEventListener("click", (event) => {
+    if (document.documentElement.dataset.webLocale || !locales.includes(anchor.id))
+      return;
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)
       return;
     event.preventDefault();
@@ -543,7 +545,7 @@ for (const anchor of document.querySelectorAll(".lang a")) {
   });
   anchor.addEventListener("pointerdown", () => {
     if (currentBook())
-      anchor.href = bookURL({ ...state, lang: anchor.id }, anchor.href);
+      anchor.href = bookURL({ ...state, lang: locales.includes(anchor.id) ? anchor.id : state.lang }, anchor.href);
   });
 }
 function setWideReading(wide) {

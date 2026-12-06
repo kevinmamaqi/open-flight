@@ -1,3 +1,4 @@
+import localizedCopy from "./assets/copy/model-map.json" with { type: "json" }
 import {modelOrigin, originModelIds, pilotStories} from './model-origins.js';
 import {planeCatalog} from './assets/planes/catalog.js';
 
@@ -19,74 +20,7 @@ const labelPositions = {
   'sky-king': [[94, 27], [90, 17]],
 };
 
-const labels = {
-  en: {
-    title: 'Where flight stories happen',
-    help: 'Pick a mark on the map or choose from the list.',
-    list: 'Choose from the list',
-    butterflies: 'Butterflies',
-    airplanes: 'Civil airplanes',
-    records: 'Record paper planes',
-    pilots: 'Pilot stories',
-    sources: 'Sources',
-    locations: 'Places on the map',
-    map: 'World map of flight stories',
-    credits: 'Map data by Natural Earth',
-    clue: 'Look closer',
-    route: 'The dashed line links the endpoints of Project Bullet.',
-    pilotStory: 'Pilot story',
-    seeAlso: 'More history',
-    back: 'Back to',
-    il62: 'Il-62',
-    tu144: 'Tu-144',
-    gagarin: 'Gagarin',
-    glenn: 'Glenn',
-  },
-  es: {
-    title: 'Dónde ocurren las historias de vuelo',
-    help: 'Toca una marca del mapa o elige en la lista.',
-    list: 'Elegir en la lista',
-    butterflies: 'Mariposas',
-    airplanes: 'Aviones civiles',
-    records: 'Aviones de papel de récord',
-    pilots: 'Historias de pilotos',
-    sources: 'Fuentes',
-    locations: 'Lugares en el mapa',
-    map: 'Mapa mundial de historias de vuelo',
-    credits: 'Datos cartográficos de Natural Earth',
-    clue: 'Mira de cerca',
-    route: 'La línea de puntos une el inicio y el final del Proyecto Bullet.',
-    pilotStory: 'Historia de un piloto',
-    seeAlso: 'Más historia',
-    back: 'Volver a',
-    il62: 'Il-62',
-    tu144: 'Tu-144',
-    gagarin: 'Gagarin',
-    glenn: 'Glenn',
-  },
-  ru: {
-    title: 'Где происходили истории полёта',
-    help: 'Выбери метку на карте или открой список.',
-    list: 'Выбрать из списка',
-    butterflies: 'Бабочки',
-    airplanes: 'Пассажирские самолёты',
-    records: 'Рекордные бумажные самолёты',
-    pilots: 'Истории лётчиков',
-    sources: 'Источники',
-    locations: 'Места на карте',
-    map: 'Карта мира с историями полёта',
-    credits: 'Картографические данные Natural Earth',
-    clue: 'Присмотрись',
-    route: 'Пунктир соединяет начало и конец перелёта Project Bullet.',
-    pilotStory: 'История лётчика',
-    seeAlso: 'Ещё одна история',
-    back: 'Вернуться к модели',
-    il62: 'Ил-62',
-    tu144: 'Ту-144',
-    gagarin: 'Гагарин',
-    glenn: 'Гленн',
-  },
-};
+const labels = localizedCopy["labels"];
 
 const svgNS = 'http://www.w3.org/2000/svg';
 const asset = file => new URL(`./assets/origins/${file}`, import.meta.url).href;
@@ -314,12 +248,11 @@ export function mountModelMap(element, {model, lang = 'en', onSelect} = {}) {
     sources.append(sourceList);
     detail.append(sources);
 
-    if (record.country) {
+    if (record.kind === 'pilot') {
+      detail.append(button('of-model-map__related', selectedModel, `${t.back} ${byId.get(selectedModel).model}`));
+    } else if (record.country) {
       const related = records.find(pilot => pilot.kind === 'pilot' && pilot.country === record.country);
-      const link = record.kind === 'pilot'
-        ? button('of-model-map__related', selectedModel, `${t.back} ${byId.get(selectedModel).model}`)
-        : button('of-model-map__related', related.id, `${t.seeAlso} · ${related.model}`);
-      detail.append(link);
+      if (related) detail.append(button('of-model-map__related', related.id, `${t.seeAlso} · ${related.model}`));
     }
   }
 

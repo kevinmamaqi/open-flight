@@ -1,47 +1,32 @@
+import localizedCopy from "./assets/copy/print-guide-content.json?v=f622ac1bf4f9" with { type: "json" }
 // What the one-page quick guide says. Pure data in English, Spanish and Russian:
 // the print export lays it out (packages/print-export/quick-guide.js).
 // Nothing here is a flight or a measurement. Launch and trim lines come from
 // book/flight-notes.js, with its note that they are not yet tested on this design.
-import { resolvePlate, shortURL, designURL } from './print-and-play.js?v=099cc88ee9fc'
-import { flightNoteLabels, flightNotesFor } from './book/flight-notes.js?v=099cc88ee9fc'
-import { baselines } from './assets/atlas/baselines.js?v=099cc88ee9fc'
-import { planeCatalog } from './assets/planes/catalog.js?v=099cc88ee9fc'
-import { objects } from './assets/objects/activities.js?v=099cc88ee9fc'
+import { resolvePlate, shortURL, designURL } from './print-and-play.js?v=f622ac1bf4f9'
+import { flightNoteLabels, flightNotesFor } from './book/flight-notes.js?v=f622ac1bf4f9'
+import { baselines } from './assets/atlas/baselines.js?v=f622ac1bf4f9'
+import { planeCatalog } from './assets/planes/catalog.js?v=f622ac1bf4f9'
+import { objects } from './assets/objects/activities.js?v=f622ac1bf4f9'
 
 const w = (en, es, ru) => ({ en, es, ru })
 
 export const guideCopy = {
-  materials: w('You need', 'Necesitas', 'Понадобится'),
-  tally: w('Mark five landings:', 'Marca cinco aterrizajes:', 'Отметьте пять посадок:'),
-  scan: w('Step pictures and more', 'Imágenes de los pasos y más', 'Картинки шагов и многое другое'),
-  licence: w(
-    'Art and text © Open Flight · CC BY-NC 4.0 · Geometry CERN-OHL-W-2.0 · openflight.design',
-    'Arte y texto © Open Flight · CC BY-NC 4.0 · Geometría CERN-OHL-W-2.0 · openflight.design',
-    'Рисунки и текст © Open Flight · CC BY-NC 4.0 · Геометрия CERN-OHL-W-2.0 · openflight.design',
-  ),
+  materials: localizedCopy["guideCopy.materials"],
+  tally: localizedCopy["guideCopy.tally"],
+  scan: localizedCopy["guideCopy.scan"],
+  licence: localizedCopy["guideCopy.licence"],
   // Open Flight's art and text are CC BY-NC 4.0 (30 November 2026). A record plane's folds are derived
   // from its credited original, so they carry no Open Flight licence.
-  recordLicence: w(
-    'Art and text © Open Flight · CC BY-NC 4.0 · Folds derived from the original · openflight.design',
-    'Arte y texto © Open Flight · CC BY-NC 4.0 · Dobleces derivados del original · openflight.design',
-    'Рисунки и текст © Open Flight · CC BY-NC 4.0 · Сгибы по оригинальной модели · openflight.design',
-  ),
+  recordLicence: localizedCopy["guideCopy.recordLicence"],
 }
 
 // Tools come from the sheets' own text: the K3 sheet (paper, clips, scoring pen, glue stick), the airplane
 // sheets (scissors for the cut border) and the activity cards (objects).
-const butterflyTools = w(
-  '120 g/m² paper, scissors and one 33 mm paper clip, with a spare for trim. A ruler and an empty ballpoint pen for the folds, a glue stick for the front edges.',
-  'Papel de 120 g/m², tijeras y un clip de 33 mm, con otro de repuesto para ajustar. Una regla y un bolígrafo sin tinta para los dobleces, pegamento de barra para los bordes delanteros.',
-  'Бумага 120 г/м², ножницы и скрепка 33 мм, а также запасная для балансировки. Линейка и шариковая ручка без чернил для сгибов, клей-карандаш для передних кромок.',
-)
+const butterflyTools = localizedCopy["butterflyTools"]
 const airplaneTools = {
-  cut: w('One sheet of paper and scissors. A paper clip for trimming.',
-    'Una hoja de papel y tijeras. Un clip para ajustar.',
-    'Лист бумаги и ножницы. Скрепка для настройки.'),
-  whole: w('One sheet of paper. No scissors. A paper clip for trimming.',
-    'Una hoja de papel. Sin tijeras. Un clip para ajustar.',
-    'Лист бумаги. Без ножниц. Скрепка для настройки.'),
+  cut: localizedCopy["airplaneTools.cut"],
+  whole: localizedCopy["airplaneTools.whole"],
 }
 
 /** The design's own name: the original fold name first, never the aircraft's. */

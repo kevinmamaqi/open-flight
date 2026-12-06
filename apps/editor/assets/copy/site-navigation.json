@@ -1,0 +1,172 @@
+{
+  "siteLabels.home": {
+    "en": "Open Flight",
+    "es": "Open Flight",
+    "ru": "Open Flight"
+  },
+  "siteLabels.contents": {
+    "en": "Contents",
+    "es": "Índice",
+    "ru": "Содержание"
+  },
+  "siteLabels.printShort": {
+    "en": "Print & Play",
+    "es": "Imprime y vuela",
+    "ru": "Печать"
+  },
+  "siteLabels.flight-book": {
+    "en": "The book",
+    "es": "El libro",
+    "ru": "Книга"
+  },
+  "siteLabels.teachers": {
+    "en": "For teachers",
+    "es": "Para docentes",
+    "ru": "Для учителей"
+  },
+  "siteLabels.contact": {
+    "en": "Contact",
+    "es": "Contacto",
+    "ru": "Контакты"
+  },
+  "siteLabels.reserve": {
+    "en": "Reserve the printed book",
+    "es": "Reserva el libro impreso",
+    "ru": "Забронировать печатную книгу"
+  },
+  "siteLabels.reserveNote": {
+    "en": "Free and no payment. We write once, when it can be ordered.",
+    "es": "Gratis y sin pago. Te escribimos una vez, cuando se pueda pedir.",
+    "ru": "Бесплатно и без оплаты. Напишем один раз, когда книгу можно будет заказать."
+  },
+  "siteLabels.use": {
+    "en": "Use our designs",
+    "es": "Usa nuestros diseños",
+    "ru": "Используйте наши модели"
+  },
+  "siteLabels.references": {
+    "en": "Sources and credits",
+    "es": "Fuentes y créditos",
+    "ru": "Источники и авторы"
+  },
+  "siteLabels.designs": {
+    "en": "Contents",
+    "es": "Índice",
+    "ru": "Содержание"
+  },
+  "siteLabels.studio": {
+    "en": "Earlier fold: rear tabs",
+    "es": "Pliegue anterior: aletas traseras",
+    "ru": "Ранний вариант: задние язычки"
+  },
+  "siteLabels.keel": {
+    "en": "Earlier fold: pinched spine",
+    "es": "Pliegue anterior: lomo pinzado",
+    "ru": "Ранний вариант: сжатый корпус"
+  },
+  "siteLabels.costa": {
+    "en": "Butterfly lab",
+    "es": "Laboratorio de mariposas",
+    "ru": "Лаборатория бабочек"
+  },
+  "siteLabels.planes": {
+    "en": "Airplane lab",
+    "es": "Laboratorio de aviones",
+    "ru": "Лаборатория самолётов"
+  },
+  "siteLabels.book": {
+    "en": "Make a booklet",
+    "es": "Crea un cuadernillo",
+    "ru": "Собрать буклет"
+  },
+  "siteLabels.classroom": {
+    "en": "Classroom planner",
+    "es": "Planificador de aula",
+    "ru": "Планировщик урока"
+  },
+  "siteLabels.flight-objects": {
+    "en": "Flying objects studio",
+    "es": "Estudio de objetos voladores",
+    "ru": "Студия летающих моделей"
+  },
+  "siteLabels.motor": {
+    "en": "Motor workbench",
+    "es": "Banco de motores",
+    "ru": "Стенд для мотора"
+  },
+  "siteLabels.compare": {
+    "en": "Compare two designs",
+    "es": "Comparar dos modelos",
+    "ru": "Сравнить две модели"
+  },
+  "siteLabels.circuit": {
+    "en": "Flight circuit on screen",
+    "es": "Circuito de vuelo en pantalla",
+    "ru": "Лётная трасса на экране"
+  },
+  "siteLabels.next": {
+    "en": "Next steps",
+    "es": "Próximos pasos",
+    "ru": "Следующие шаги"
+  },
+  "siteLabels.library": {
+    "en": "Print & Play",
+    "es": "Imprime y vuela",
+    "ru": "Распечатать и запустить"
+  },
+  "siteLabels.menu": {
+    "en": "Contents",
+    "es": "Índice",
+    "ru": "Содержание"
+  },
+  "siteLabels.chapters": {
+    "en": "Chapters",
+    "es": "Capítulos",
+    "ru": "Главы"
+  },
+  "siteLabels.more": {
+    "en": "Print, read and teach",
+    "es": "Imprimir, leer y enseñar",
+    "ru": "Печать, чтение и уроки"
+  },
+  "siteLabels.primary": {
+    "en": "Main navigation",
+    "es": "Navegación principal",
+    "ru": "Главная навигация"
+  },
+  "siteLabels.language": {
+    "en": "Language",
+    "es": "Idioma",
+    "ru": "Язык"
+  },
+  "siteLabels.breadcrumb": {
+    "en": "Breadcrumb",
+    "es": "Ruta de navegación",
+    "ru": "Путь к странице"
+  },
+  "siteLabels.skip": {
+    "en": "Skip to content",
+    "es": "Ir al contenido",
+    "ru": "Перейти к содержанию"
+  },
+  "siteLabels.footer": {
+    "en": "Free to read and print at home and in class. No account.",
+    "es": "Gratis para leer e imprimir en casa y en el aula. Sin cuenta.",
+    "ru": "Бесплатно читать и печатать дома и в классе. Без регистрации."
+  },
+  "siteLabels.source": {
+    "en": "Source code",
+    "es": "Código fuente",
+    "ru": "Исходный код"
+  },
+  "siteLabels.feedback": {
+    "en": "Public flight report on GitHub",
+    "es": "Informe público de vuelo en GitHub",
+    "ru": "Публичный отчёт о полёте на GitHub"
+  },
+  "languages": {
+    "en": "English",
+    "es": "Español",
+    "ru": "Русский"
+  }
+}

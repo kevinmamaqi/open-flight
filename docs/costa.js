@@ -1,12 +1,12 @@
 // Butterfly lab for K3, the dart butterfly: choose a species, span, colors and paper, read the
 // balance estimate and download the three-page sheet. Everything is drawn in the browser.
 // The page keeps its /costa address so links to the earlier K2 lab still open it.
-import { currentLocale, localizedLinks } from './atlas-nav.js?v=099cc88ee9fc'
-import * as api from './browser-workshop.js?v=099cc88ee9fc'
-import { sheetName } from './family-sheets.js?v=099cc88ee9fc'
-import { appearanceChoices } from './model-appearance.js?v=099cc88ee9fc'
-import { bookFromStudio } from './model-studio.js?v=099cc88ee9fc'
-import { deliverFile, exposeTools } from './agent-tools.js?v=099cc88ee9fc'
+import { currentLocale, localizedLinks } from './atlas-nav.js?v=f622ac1bf4f9'
+import * as api from './browser-workshop.js?v=f622ac1bf4f9'
+import { sheetName } from './family-sheets.js?v=f622ac1bf4f9'
+import { appearanceChoices } from './model-appearance.js?v=f622ac1bf4f9'
+import { bookFromStudio } from './model-studio.js?v=f622ac1bf4f9'
+import { deliverFile, exposeTools } from './agent-tools.js?v=f622ac1bf4f9'
 
 const languages = ['en', 'es', 'ru']
 const copy = {
@@ -138,7 +138,7 @@ function render() {
 }
 
 for (const node of document.querySelectorAll('[data-word]')) node.textContent = tr(node.dataset.word)
-document.documentElement.lang = locale
+if (!document.documentElement.dataset.webLocale) document.documentElement.lang = locale
 localizedLinks(locale)
 
 $('controls').addEventListener('input', (event) => {

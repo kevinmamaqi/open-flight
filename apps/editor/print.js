@@ -5,6 +5,7 @@ import { breadcrumbs, navHref, siteHeader, siteLabels, siteLocales } from './sit
 import { printFooterHtml, printPageHtml } from './print-page.js'
 import { counted, printCopy, printName } from './print-copy.js'
 import { designName } from './print-guide-content.js'
+import { webCount, webLocale, webText } from './web-locale.js'
 import {
   bookletLink, defaultPaper, formatBytes, maxDesigns, pageCount, printFilename, readSelection,
   readySetById, readySetFor, resolvePlate, selectionHash, setPath, singlePath, staticPath, toggleDesign,
@@ -15,8 +16,12 @@ const $ = (id) => document.getElementById(id)
 const params = new URLSearchParams(location.search)
 const lang = [params.get('lang'), document.documentElement.lang].find((value) => siteLocales.includes(value)) || 'en'
 const base = document.body.dataset.base || './'
-document.documentElement.lang = lang
-const t = (key) => printCopy[key][lang]
+if (!webLocale) document.documentElement.lang = lang
+const t = (key) => webText(printCopy[key][lang])
+const designCount = count => webLocale ? webCount(count, 'design')
+  : counted(count, lang, printCopy.designOne, printCopy.designMany, printCopy.designMany5)
+const pageCountText = count => webLocale ? webCount(count, 'page')
+  : counted(count, lang, printCopy.pageOne, printCopy.pageMany, printCopy.pageMany5)
 
 // Pages from the build arrive complete. The development server serves the bare template.
 const root = $('print-root')
@@ -32,7 +37,7 @@ if (trail && !trail.firstElementChild)
 const footer = $('footer')
 if (footer && !footer.firstElementChild) footer.innerHTML = printFooterHtml(lang, base)
 const skip = document.querySelector('[data-site-skip]')
-if (skip) skip.textContent = siteLabels.skip[lang]
+if (skip) skip.textContent = webText(siteLabels.skip[lang])
 
 // ---- State: kept in the hash (shareable, opens as a booklet) and in sessionStorage -----------
 function loadState() {
@@ -98,15 +103,14 @@ function render() {
   if (!info) summary.textContent = t('empty')
   else {
     const size = info.bytes == null ? '' : ' · ' + (info.exact ? '' : t('about') + ' ') + formatBytes(info.bytes)
-    summary.textContent = counted(state.plates.length, lang, printCopy.designOne, printCopy.designMany, printCopy.designMany5) +
-      ' · ' + counted(info.pages, lang, printCopy.pageOne, printCopy.pageMany, printCopy.pageMany5) + size
+    summary.textContent = designCount(state.plates.length) + ' · ' + pageCountText(info.pages) + size
   }
   $('get').setAttribute('aria-disabled', String(!state.plates.length))
   $('booklet').href = bookletLink(selection(), base + 'book.html')
   for (const meta of root.querySelectorAll('[data-set-meta]')) {
     const set = readySetById(meta.dataset.setMeta)
     const row = manifestRow(setPath(set.id, state.paper, lang))
-    meta.textContent = counted(pageCount(set.plates), lang, printCopy.pageOne, printCopy.pageMany, printCopy.pageMany5) +
+    meta.textContent = pageCountText(pageCount(set.plates)) +
       (row ? ' · ' + formatBytes(row.bytes) : '')
   }
   const hash = state.plates.length ? selectionHash(state) : ''

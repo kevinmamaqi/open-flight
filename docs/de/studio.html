@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="de" data-web-locale="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#fbf9f4" />
+    <title>Schmetterlings-Studio · Open Flight</title><base href="/studio.html"><script type="application/json" id="web-locale-paths">["/","/designs/","/use/","/contact/","/flight-book/","/contest-scorecard/","/teachers/","/motor-lab/","/airplanes/","/butterflies/","/flying-objects/","/how-it-flies/","/nature/","/history/","/space/","/contests/","/experiments/","/airplanes/boeing-747/","/airplanes/douglas-dc3/","/airplanes/ilyushin-il62/","/airplanes/tupolev-tu144/","/airplanes/red-dart/","/airplanes/shaheen-shin/","/airplanes/crescent-boomerang/","/airplanes/sky-king/","/butterflies/monarch/","/butterflies/morpho/","/butterflies/swallowtail/","/flying-objects/ring/","/flying-objects/samara/","/flying-objects/tandem/","/flying-objects/paper-balloons/","/teachers/spin-detectives/","/teachers/comet-lane/","/teachers/ring-lane/","/teachers/butterfly-turn/","/print/","/agents/","/agents/example/guide.html","/agents/example/print.html","/library/family-lesson-en.html","/compare.html","/motor.html","/planes.html","/keel.html","/costa.html","/studio.html","/book.html","/next.html","/flight-objects.html","/references.html","/classroom.html"]</script><link rel="stylesheet" href="/web-locale.css?v=f622ac1bf4f9"><script type="module" src="/web-locale.js?v=f622ac1bf4f9"></script>
+    <link rel="icon" href="./assets/brand/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="./assets/brand/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./assets/brand/apple-touch-icon.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <link rel="preload" href="./assets/fonts/OpenFlightText-Regular.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="./tokens.css?v=f622ac1bf4f9" />
+    <link rel="stylesheet" href="./system.css?v=f622ac1bf4f9" />
+    <link rel="stylesheet" href="./editor.css?v=f622ac1bf4f9" />
+    <link rel="stylesheet" href="./flight-viewer.css?v=f622ac1bf4f9" />
+    <script type="module" src="./editor.js?v=f622ac1bf4f9"></script>
+<meta name="robots" content="noindex"></head>
+  <body>
+    <a class="skip-link" href="/de/studio.html#worktable" data-i18n="skip">Zur Werkbank springen</a>
+    <header class="mast" data-site-page="studio"><div class="mast-in">
+    <a class="wordmark" href="/de/"><img src="./assets/brand/logo.svg" width="245" height="59" alt="Open Flight"></a>
+    <nav class="primary-links" aria-label="Hauptnavigation"><a href="/de/print/">Drucken &amp; Spielen</a><a href="/de/teachers/">Für Lehrkräfte</a><a href="/de/flight-book/">Das Buch</a></nav>
+    <details class="workshop-menu"><summary><span>Inhalt</span></summary>
+      <nav class="workshop-links" aria-label="Inhalt"><p class="menu-group">Kapitel</p><a href="/de/how-it-flies/">2 · Wie Fliegen funktioniert</a><a href="/de/nature/">3 · Flieger der Natur</a><a href="/de/airplanes/">4 · Flugzeuge</a><a href="/de/butterflies/" aria-current="page">5 · Schmetterlinge</a><a href="/de/flying-objects/">6 · Flugobjekte</a><a href="/de/history/">7 · Eine kurze Geschichte des Fliegens</a><a href="/de/space/">8 · Jenseits des Himmels</a><a href="/de/contests/">9 · Wettbewerbe und Rekorde</a><a href="/de/experiments/">10 · Das Fluglabor</a><p class="menu-group">Drucken, lesen und unterrichten</p><a href="/de/print/">Drucken &amp; Spielen</a><a href="/de/flight-book/">Das Buch</a><a href="/de/teachers/">Für Lehrkräfte</a><a href="/de/use/">Unsere Designs nutzen</a><a href="/de/references.html">Quellen und Danksagungen</a><a href="/de/motor-lab/">Über Papier hinaus</a><a href="/de/contact/">Kontakt</a></nav>
+    </details>
+    <details class="locale-picker"><summary aria-label="DE · Sprache">DE</summary><nav class="lang" aria-label="Sprache"><a id="en" lang="en" hreflang="en" href="/studio.html">English</a><a id="es" lang="es" hreflang="es" href="/studio.html?lang=es">Español</a><a id="ru" lang="ru" hreflang="ru" href="/studio.html?lang=ru">Русский</a><a id="pt-BR" lang="pt-BR" hreflang="pt-BR" href="/pt-br/studio.html">Português (Brasil)</a><a id="zh-Hans" lang="zh-Hans" hreflang="zh-Hans" href="/zh-hans/studio.html">简体中文</a><a id="de" lang="de" hreflang="de" href="/de/studio.html" aria-current="true">Deutsch</a><a id="fr" lang="fr" hreflang="fr" href="/fr/studio.html">Français</a><a id="it" lang="it" hreflang="it" href="/it/studio.html">Italiano</a><a id="ja" lang="ja" hreflang="ja" href="/ja/studio.html">日本語</a><a id="tr" lang="tr" hreflang="tr" href="/tr/studio.html">Türkçe</a></nav></details>
+  </div></header>
+    <div data-site-trail><nav class="breadcrumbs wrap" aria-label="Brotkrümelnavigation"><ol><li><a href="/de/">Open Flight</a></li><li><a href="/de/butterflies/">5 · Schmetterlinge</a></li><li aria-current="page">Frühere Faltung: hintere Laschen</li></ol></nav></div>
+    <main id="studio">
+      <div class="intro">
+        <div>
+          <h1 data-i18n="studioTitle">Schmetterlings-Studio</h1>
+          <p data-i18n="intro">Wähle einen Schmetterling, gestalte seine Flügel und falte ihn für den Flug.</p>
+          <div id="construction" class="view-switch construction-switch segmented" role="group" data-aria="construction" aria-label="Konstruktion" hidden>
+            <button type="button" id="tabbed-body" data-i18n="tabbedBody" aria-pressed="true">Flügel mit Laschen</button>
+            <button type="button" id="folded-body" data-i18n="foldedBody" aria-pressed="false">Gefalteter Körper</button>
+          </div>
+        </div>
+        <div class="studio-actions">
+          <button type="button" class="button small" id="open-library">
+            <svg class="icon" aria-hidden="true"><use href="./editor-art.svg#folder" /></svg><span data-i18n="myDesigns">Meine Entwürfe</span>
+          </button>
+          <button class="button primary" type="button" id="print-design" disabled>
+            <svg class="icon" aria-hidden="true"><use href="./editor-art.svg#print" /></svg>
+            <span data-i18n="buildPrint">Bauen &amp; drucken</span>
+          </button>
+        </div>
+      </div>
+      <section aria-label="Wähle deinen Schmetterling" data-aria="chooseButterfly" id="species-picker" class="species-picker"></section>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+      <div id="worktable" class="worktable" tabindex="-1">
+        <section class="preview-card panel" data-species="monarch" aria-labelledby="title">
+          <div class="preview-header">
+            <div class="model-title">
+              <h2 id="title">Monarchfalter</h2>
+              <p id="scientific" lang="la"></p>
+            </div>
+            <div class="view-switch segmented" role="group" aria-label="Vorschauansicht" data-aria="previewView">
+              <button type="button" id="wing-view" class="selected" aria-pressed="true">
+                <svg class="icon" aria-hidden="true"><use href="./editor-art.svg#wings" /></svg
+                ><span data-i18n="wings">Flügel</span>
+              </button>
+              <button type="button" id="glide-view" aria-pressed="false">
+                <svg class="icon" aria-hidden="true"><use href="./editor-art.svg#flight" /></svg
+                ><span data-i18n="glideSketch">Gleitflug-Skizze</span>
+              </button>
+            </div>
+          </div>
+          <div id="art-board" class="art-board">
+            <span class="orientation"
+              ><svg class="small-icon" aria-hidden="true"><use href="./editor-art.svg#north" /></svg
+              ><span data-i18n="nose">Nase</span></span
+            >
+            <button type="button" class="photo-peek" id="meet-butterfly" hidden>
+              <img id="peek-photo" alt="" /><span data-i18n="realButterfly">Echter Schmetterling</span
+              ><svg class="small-icon" aria-hidden="true"><use href="./editor-art.svg#next" /></svg>
+            </button>
+            <div class="art-frame"><img id="preview" alt="" /><div id="folded-preview" role="img" hidden></div></div>
+            <div class="span-rule"><i></i><span id="span">—</span><i></i></div>
+          </div>
+          <div id="glide-board" class="glide-board" hidden>
+            <svg
+              id="glide-map"
+              viewBox="0 0 500 270"
+              preserveAspectRatio="xMidYMid meet"
+              role="img"
+              aria-labelledby="glide-desc"
+            >
+              <title id="glide-desc"></title>
+              <defs>
+                <marker
+                  id="glide-arrow"
+                  viewBox="0 0 10 10"
+                  refX="7"
+                  refY="5"
+                  markerWidth="4"
+                  markerHeight="4"
+                  orient="auto-start-reverse"
+                >
+                  <path
+                    d="M1 1l7 4-7 4"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </marker>
+              </defs>
+              <g id="cue-monarch" class="experiment-cue" aria-hidden="true" hidden>
+                <g transform="translate(199 138)">
+                  <ellipse cx="0" cy="0" rx="22" ry="7" />
+                  <path d="M0 0v-29l17 6-17 7" class="flag coral" />
+                </g>
+                <g transform="translate(296 77)">
+                  <ellipse cx="0" cy="0" rx="22" ry="7" />
+                  <path d="M0 0v-29l17 6-17 7" class="flag yellow" />
+                </g>
+              </g>
+              <g
+                id="cue-morpho"
+                class="experiment-cue"
+                aria-hidden="true"
+                hidden
+                transform="translate(347 65)"
+              >
+                <rect x="-9" y="-17" width="103" height="51" rx="8" class="rear-card" />
+                <path d="M-2 17h87" class="level-line" />
+                <path d="m3 4 34 13 9 0L80 4" class="level-wing" />
+                <path d="m5 21 32-4 9 0 31-22" class="tilted-wing" />
+                <circle cx="42" cy="16" r="3.2" class="rear-body" />
+              </g>
+              <g id="cue-swallowtail" class="experiment-cue" aria-hidden="true" hidden>
+                <g transform="translate(118 95)">
+                  <path d="M0 18v-34h36v34" class="gate" />
+                  <path d="M0-16v-10l13 4-13 3" class="flag coral" />
+                  <ellipse cx="18" cy="20" rx="24" ry="5" />
+                </g>
+                <g transform="translate(346 95)">
+                  <path d="M0 18v-34h36v34" class="gate" />
+                  <path d="M36-16v-10l-13 4 13 3" class="flag yellow" />
+                  <ellipse cx="18" cy="20" rx="24" ry="5" />
+                </g>
+              </g>
+              <path class="glide-centerline" d="M250 245V25" />
+              <path id="glide-path" class="glide-path" marker-end="url(#glide-arrow)" />
+              <circle class="glide-source" cx="250" cy="232" r="5" />
+              <g id="glider-token"><image id="glider-image" x="-34" y="-21" width="68" height="42" /></g>
+            </svg>
+            <span class="challenge-label"
+              ><svg class="small-icon" aria-hidden="true"><use href="./editor-art.svg#target" /></svg
+              ><span id="challenge-label"></span
+            ></span>
+            <span class="sketch-scale" data-i18n="unscaled">Unmaßstäbliche Skizze</span>
+            <button type="button" class="play-btn" id="play-glide">
+              <svg class="small-icon" aria-hidden="true"><use href="./editor-art.svg#play" /></svg
+              ><span data-i18n="playSketch">Skizze abspielen</span>
+            </button>
+            <span id="trim-prediction"></span>
+          </div>
+          <div class="preview-footer">
+            <div class="preview-note">
+              <svg class="icon" aria-hidden="true">
+                <use id="note-icon" href="./editor-art.svg#leaf" />
+              </svg>
+              <span id="board-note"></span>
+            </div>
+            <button type="button" id="spatial-open" class="spatial-entry" hidden>
+              <svg class="small-icon" aria-hidden="true"><use href="./editor-art.svg#fold" /></svg>
+              <span data-i18n="openSpatial">In 3D erkunden</span>
+            </button>
+            <span class="evidence" id="evidence"></span>
+          </div>
+        </section>
+        <section class="controls panel" data-species="monarch" aria-labelledby="controls-title">
+          <div class="controls-heading">
+            <span class="tool-icon"
+              ><svg class="icon" aria-hidden="true"><use href="./editor-art.svg#sliders" /></svg
+            ></span>
+            <h2 id="controls-title" data-i18n="tuneWings">Flügel abstimmen</h2>
+          </div>
+          <fieldset class="colors control-group">
+            <legend data-i18n="wingColors">Flügelfarben</legend>
+            <div id="palette-list" class="palette-list"></div>
+          </fieldset>
+          <a id="book-colors" class="button secondary" href="/de/book.html">Diese Farben in meinem Flugbuch verwenden</a>
+          <fieldset class="span-control control-group">
+            <legend class="sr-only" data-i18n="wingspan">Spannweite</legend>
+            <div class="control-title">
+              <label for="wing" data-i18n="wingspan">Spannweite</label
+              ><output for="wing" class="value-chip" id="wing-value">—</output>
+            </div>
+            <input id="wing" type="range" />
+            <div class="range-endpoints" aria-hidden="true">
+              <span id="span-min"></span><span id="span-max"></span>
+            </div>
+          </fieldset>
+          <fieldset class="trim-controls control-group" id="trim-controls">
+            <legend data-i18n="flightTrim">Flugtrimmung</legend>
+            <p class="control-hint" data-i18n="trimHint">Biege jede hintere Lasche nach oben (+) oder unten (−).</p>
+            <div class="turn-presets" role="group" aria-label="Trimmung testen" data-aria="tryTrim">
+              <button type="button" data-preset="left">
+                <svg class="small-icon" aria-hidden="true"><use href="./editor-art.svg#turn-left" /></svg
+                ><span data-i18n="tryLeft">Links testen</span>
+              </button>
+              <button type="button" data-preset="neutral">
+                <svg class="small-icon" aria-hidden="true"><use href="./editor-art.svg#north" /></svg
+                ><span data-i18n="even">Waagerecht</span>
+              </button>
+              <button type="button" data-preset="right">
+                <svg class="small-icon" aria-hidden="true"><use href="./editor-art.svg#turn-right" /></svg
+                ><span data-i18n="tryRight">Rechts testen</span>
+              </button>
+            </div>
+            <div class="trim-sliders">
+              <div>
+                <div class="trim-label">
+                  <label for="left-trim" data-i18n="leftTab">Linke Lasche</label
+                  ><output for="left-trim" id="left-value">0°</output>
+                </div>
+                <input type="range" id="left-trim" />
+              </div>
+              <div>
+                <div class="trim-label">
+                  <label for="right-trim" data-i18n="rightTab">Rechte Lasche</label
+                  ><output for="right-trim" id="right-value">0°</output>
+                </div>
+                <input type="range" id="right-trim" />
+              </div>
+            </div>
+          </fieldset>
+          <p id="read-only-note" class="control-hint" hidden data-i18n="readOnly">
+            Dieser Arbeitsbereich ist schreibgeschützt. Du kannst hier jede Einstellung testen. Öffne einen bearbeitbaren Arbeitsbereich zum
+            Speichern und Drucken.
+          </p>
+          <div class="save-row">
+            <button type="button" class="button secondary" id="save-design" disabled>
+              <svg class="icon" aria-hidden="true"><use href="./editor-art.svg#save" /></svg
+              ><span id="save-label" data-i18n="saveDesign">Entwurf speichern</span></button
+            ><button type="button" class="text-button" id="reset-design" disabled data-i18n="reset">
+              Änderungen zurücksetzen
+            </button>
+          </div>
+        </section>
+      </div>
+      <div class="learning-grid">
+        <section id="build-guide" class="build-card panel" aria-labelledby="build-title">
+          <div class="section-heading">
+            <span class="section-icon fold-icon"
+              ><svg class="icon" aria-hidden="true"><use href="./editor-art.svg#fold" /></svg
+            ></span>
+            <h2 id="build-title" data-i18n="buildGuide">Bauanleitung</h2>
+          </div>
+          <div class="step-content" id="step-content">
+            <div id="diagram-board" class="diagram-board fold-lesson-figure"></div>
+            <div class="step-instructions">
+              <span id="step-count" class="step-count" aria-live="polite"></span>
+              <h3 id="step-title"></h3>
+              <p id="step-body"></p>
+              <p id="folded-check" hidden><strong data-i18n="checkFold">Prüfen</strong> <span id="step-check"></span></p>
+              <div class="step-navigation fold-lesson-actions">
+                <button type="button" class="arrow-btn" id="prev-step" aria-label="Vorheriger Schritt" data-aria="previous">
+                  <svg class="icon" aria-hidden="true"><use href="./editor-art.svg#prev" /></svg>
+                </button>
+                <button type="button" class="button small" id="next-step">
+                  <span data-i18n="next">Nächster Schritt</span
+                  ><svg class="small-icon" aria-hidden="true"><use href="./editor-art.svg#next" /></svg>
+                </button>
+                <button type="button" id="spatial-step" class="text-button" data-i18n="turnFold" hidden>Diese Faltung in 3D ansehen</button>
+              </div>
+            </div>
+          </div>
+          <p id="folded-options" hidden><a class="other-construction" id="folded-edition" data-i18n="foldedFiles" href="/de/keel.html">Dateien für gefalteten Körper und passendes Original</a></p>
+          <div id="activities" class="activities" aria-label="Aktivitäten" data-aria="activities"></div>
+        </section>
+        <section id="field-guide" class="field-card panel" aria-labelledby="field-title">
+          <div class="section-heading">
+            <span class="section-icon field-icon"
+              ><svg class="icon" aria-hidden="true"><use href="./editor-art.svg#leaf" /></svg
+            ></span>
+            <h2 id="field-title" data-i18n="inTheWild">In der Natur</h2>
+          </div>
+          <div class="field-content">
+            <button type="button" id="photo-box" class="photo-box" aria-label="Foto vergrößern" data-aria="enlarge">
+              <img id="reference-photo" alt="" loading="lazy" />
+            </button>
+            <div>
+              <h3 id="field-name"></h3>
+              <p id="observation"></p>
+            </div>
+          </div>
+          <details class="fold-physics" id="origin-atlas"><summary>Weltkarte erkunden</summary><div data-map></div></details>
+          <details class="fold-physics" id="butter-physics"><summary></summary><p></p></details>
+          <div class="reference-links">
+            <a id="pixabay-link" target="_blank" rel="noopener noreferrer"
+              ><svg class="small-icon" aria-hidden="true"><use href="./editor-art.svg#camera" /></svg
+              ><span></span
+              ><svg class="small-icon" aria-hidden="true"><use href="./editor-art.svg#out" /></svg></a
+            ><a id="nature-link" target="_blank" rel="noopener noreferrer"></a>
+          </div>
+        </section>
+      </div>
+      <footer class="workspace-foot">
+        <span>Open Flight</span
+        ><span id="revision-info"
+          ><span data-i18n="revision">Überarbeitung</span> <span id="revision"></span
+          ><span class="foot-separator">·</span><span id="area"></span
+        ></span>
+      </footer>
+    </main>
+    <dialog id="library-dialog" aria-labelledby="library-title">
+      <div class="dialog-header">
+        <h2 id="library-title" data-i18n="myDesigns">Meine Entwürfe</h2>
+        <button type="button" class="close-dialog" data-close aria-label="Schließen" data-aria="close">
+          <svg class="icon" aria-hidden="true"><use href="./editor-art.svg#close" /></svg>
+        </button>
+      </div>
+      <label class="form-label" for="design-list" data-i18n="workspaceDesigns">Entwürfe im Arbeitsbereich</label
+      ><select id="design-list"></select>
+      <button type="button" class="button primary dialog-action" id="load-design" data-i18n="openDesign">
+        Entwurf öffnen
+      </button>
+    </dialog>
+    <dialog id="save-dialog" aria-labelledby="save-title">
+      <div class="dialog-header">
+        <h2 id="save-title" data-i18n="saveDesign">Entwurf speichern</h2>
+        <button type="button" class="close-dialog" data-close aria-label="Schließen" data-aria="close">
+          <svg class="icon" aria-hidden="true"><use href="./editor-art.svg#close" /></svg>
+        </button>
+      </div>
+      <form id="save-form">
+        <label class="form-label" for="design-name" data-i18n="designName">Entwurfsname</label
+        ><input id="design-name" type="text" maxlength="120" required />
+        <button id="confirm-save" class="button primary dialog-action">
+          <svg class="icon" aria-hidden="true"><use href="./editor-art.svg#save" /></svg
+          ><span data-i18n="saveDesign">Entwurf speichern</span>
+        </button>
+        <p id="save-status" class="dialog-status" role="status"></p>
+      </form>
+    </dialog>
+    <dialog id="print-dialog" aria-labelledby="print-title">
+      <div class="dialog-header">
+        <h2 id="print-title" data-i18n="buildPrint">Bauen &amp; drucken</h2>
+        <button type="button" class="close-dialog" data-close aria-label="Schließen" data-aria="close">
+          <svg class="icon" aria-hidden="true"><use href="./editor-art.svg#close" /></svg>
+        </button>
+      </div>
+      <p class="dialog-caption" id="print-summary"></p>
+      <form id="print-form">
+        <div class="print-options">
+          <div>
+            <label class="form-label" for="paper" data-i18n="paper">Papierformat</label
+            ><select id="paper">
+              <option value="A4">A4</option>
+              <option value="US_LETTER" data-i18n="letter">US Letter</option>
+            </select>
+          </div>
+          <div>
+            <label class="form-label" for="print-locale" data-i18n="sheetLanguage">Bogensprache</label
+            ><select id="print-locale">
+              <option value="en">Englisch</option>
+              <option value="ru" lang="ru">Русский</option>
+              <option value="es" lang="es">Español</option>
+            </select>
+          </div>
+        </div>
+        <p class="print-hint" data-i18n="printHint">
+          Mit 100 % drucken und vor dem Schneiden die 50-mm-Linie mit einem Lineal prüfen.
+        </p>
+        <button id="prepare-print" class="button primary dialog-action">
+          <svg class="icon" aria-hidden="true"><use href="./editor-art.svg#print" /></svg
+          ><span data-i18n="prepareFiles">Druckdateien vorbereiten</span>
+        </button>
+      </form>
+      <p id="print-status" class="dialog-status" role="status"></p>
+      <div id="downloads"></div>
+      <p class="print-reminder" data-print-reminder></p>
+      <button type="button" id="jump-guide" class="text-button jump-guide">
+        <svg class="small-icon" aria-hidden="true"><use href="./editor-art.svg#book" /></svg
+        ><span data-i18n="showSteps">Bauschritte ansehen</span>
+      </button>
+    </dialog>
+    <dialog id="spatial-dialog" aria-labelledby="spatial-title">
+      <div class="dialog-header">
+        <h2 id="spatial-title" data-i18n="spatialTitle">Papierflug-Labor</h2>
+        <button type="button" class="close-dialog" data-close aria-label="Schließen" data-aria="close">
+          <svg class="icon" aria-hidden="true"><use href="./editor-art.svg#close" /></svg>
+        </button>
+      </div>
+      <div class="spatial-modes segmented" role="group" data-aria="previewView" aria-label="Vorschauansicht">
+        <button type="button" id="spatial-fold" data-i18n="foldLesson">Faltlektion</button>
+        <button type="button" id="spatial-flight" data-i18n="flightLab">Flugversuch</button>
+      </div>
+      <div id="spatial-surface"></div>
+    </dialog>
+    <dialog id="nature-dialog" aria-labelledby="nature-title">
+      <div class="dialog-header">
+        <h2 id="nature-title"></h2>
+        <button type="button" class="close-dialog" data-close aria-label="Schließen" data-aria="close">
+          <svg class="icon" aria-hidden="true"><use href="./editor-art.svg#close" /></svg>
+        </button>
+      </div>
+      <img class="nature-large" id="nature-photo" alt="" />
+      <p id="nature-copy" class="dialog-caption"></p>
+      <div class="reference-links">
+        <a id="nature-credit" target="_blank" rel="noopener noreferrer"></a
+        ><a id="nature-more" target="_blank" rel="noopener noreferrer"></a>
+      </div>
+    </dialog>
+    <dialog id="lesson-dialog" aria-labelledby="lesson-title">
+      <div class="dialog-header">
+        <h2 id="lesson-title"></h2>
+        <button type="button" class="close-dialog" data-close aria-label="Schließen" data-aria="close">
+          <svg class="icon" aria-hidden="true"><use href="./editor-art.svg#close" /></svg>
+        </button>
+      </div>
+      <div id="lesson-body" class="lesson-body"></div>
+    </dialog>
+    <noscript>Aktiviere JavaScript, um Flügel zu bearbeiten und Druckbögen vorzubereiten.</noscript>
+  </body>
+</html>

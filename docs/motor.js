@@ -1,8 +1,8 @@
-import { currentLocale, homeURL, localizedLinks } from "./atlas-nav.js?v=099cc88ee9fc";
+import { currentLocale, homeURL, localizedLinks } from "./atlas-nav.js?v=f622ac1bf4f9";
 
 const lang = currentLocale();
 const assetVersion = new URL(import.meta.url).search;
-document.documentElement.lang = lang;
+if (!document.documentElement.dataset.webLocale) document.documentElement.lang = lang;
 localizedLinks(lang);
 document.getElementById("foot-home").href = homeURL(lang);
 for (const id of ["upper", "prairie"]) {

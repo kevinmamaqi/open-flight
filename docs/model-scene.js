@@ -1,4 +1,4 @@
-import * as THREE from './assets/viewer/three.js?v=099cc88ee9fc'
+import * as THREE from './assets/viewer/three.js?v=f622ac1bf4f9'
 
 // The site’s minimized Three build exposes the shared vector type through its camera.
 const Vector3 = new THREE.OrthographicCamera().position.constructor

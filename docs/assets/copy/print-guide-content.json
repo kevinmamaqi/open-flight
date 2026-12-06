@@ -1,0 +1,42 @@
+{
+  "guideCopy.materials": {
+    "en": "You need",
+    "es": "Necesitas",
+    "ru": "Понадобится"
+  },
+  "guideCopy.tally": {
+    "en": "Mark five landings:",
+    "es": "Marca cinco aterrizajes:",
+    "ru": "Отметьте пять посадок:"
+  },
+  "guideCopy.scan": {
+    "en": "Step pictures and more",
+    "es": "Imágenes de los pasos y más",
+    "ru": "Картинки шагов и многое другое"
+  },
+  "guideCopy.licence": {
+    "en": "Art and text © Open Flight · CC BY-NC 4.0 · Geometry CERN-OHL-W-2.0 · openflight.design",
+    "es": "Arte y texto © Open Flight · CC BY-NC 4.0 · Geometría CERN-OHL-W-2.0 · openflight.design",
+    "ru": "Рисунки и текст © Open Flight · CC BY-NC 4.0 · Геометрия CERN-OHL-W-2.0 · openflight.design"
+  },
+  "guideCopy.recordLicence": {
+    "en": "Art and text © Open Flight · CC BY-NC 4.0 · Folds derived from the original · openflight.design",
+    "es": "Arte y texto © Open Flight · CC BY-NC 4.0 · Dobleces derivados del original · openflight.design",
+    "ru": "Рисунки и текст © Open Flight · CC BY-NC 4.0 · Сгибы по оригинальной модели · openflight.design"
+  },
+  "butterflyTools": {
+    "en": "120 g/m² paper, scissors and one 33 mm paper clip, with a spare for trim. A ruler and an empty ballpoint pen for the folds, a glue stick for the front edges.",
+    "es": "Papel de 120 g/m², tijeras y un clip de 33 mm, con otro de repuesto para ajustar. Una regla y un bolígrafo sin tinta para los dobleces, pegamento de barra para los bordes delanteros.",
+    "ru": "Бумага 120 г/м², ножницы и скрепка 33 мм, а также запасная для балансировки. Линейка и шариковая ручка без чернил для сгибов, клей-карандаш для передних кромок."
+  },
+  "airplaneTools.cut": {
+    "en": "One sheet of paper and scissors. A paper clip for trimming.",
+    "es": "Una hoja de papel y tijeras. Un clip para ajustar.",
+    "ru": "Лист бумаги и ножницы. Скрепка для настройки."
+  },
+  "airplaneTools.whole": {
+    "en": "One sheet of paper. No scissors. A paper clip for trimming.",
+    "es": "Una hoja de papel. Sin tijeras. Un clip para ajustar.",
+    "ru": "Лист бумаги. Без ножниц. Скрепка для настройки."
+  }
+}

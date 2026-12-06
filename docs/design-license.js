@@ -3,11 +3,11 @@
 // print, share, adapt and translate a design for a non-commercial purpose if they credit Open
 // Flight; commercial use needs permission. Book chapters and other text keep the © terms in
 // NOTICES.md. The website, the JSON catalog, JSON-LD and the agent tools all read this module.
-import { plateFor, plates } from './book/catalog.js?v=099cc88ee9fc'
-import { makePlane } from './assets/planes/core.js?v=099cc88ee9fc'
-import { fieldModel } from './atlas-guide.js?v=099cc88ee9fc'
-import { publicPath } from './site-navigation.js?v=099cc88ee9fc'
-import { workshopHome } from './assets/workshop-address.js?v=099cc88ee9fc'
+import { plateFor, plates } from './book/catalog.js?v=f622ac1bf4f9'
+import { makePlane } from './assets/planes/core.js?v=f622ac1bf4f9'
+import { fieldModel } from './atlas-guide.js?v=f622ac1bf4f9'
+import { publicPath } from './site-navigation.js?v=f622ac1bf4f9'
+import { workshopHome } from './assets/workshop-address.js?v=f622ac1bf4f9'
 
 const w = (en, es, ru) => ({ en, es, ru })
 

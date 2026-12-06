@@ -4,7 +4,7 @@ import { planeCatalog } from './assets/planes/catalog.js'
 const $ = (id) => document.getElementById(id)
 const lang = currentLocale()
 const ru = lang === 'ru'
-document.documentElement.lang = lang
+if (!document.documentElement.dataset.webLocale) document.documentElement.lang = lang
 localizedLinks(lang)
 const sp = {
   over: 'Biblioteca abierta',

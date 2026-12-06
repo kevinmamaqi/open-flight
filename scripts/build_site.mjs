@@ -5,6 +5,7 @@ import { monarchTrialSheets } from '../apps/editor/book-model.js'
 import { paperSizes, sheetLocales } from '../apps/editor/family-sheets.js'
 import { createBook } from '../packages/print-export/family-book.js'
 import { workshopHome as domain } from '../apps/editor/assets/workshop-address.js'
+import { publishLocalized } from './localize_site.mjs'
 import { createHash } from 'node:crypto'
 import { readFile } from 'node:fs/promises'
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
@@ -15,7 +16,7 @@ const root = fileURLToPath(new URL('../', import.meta.url)),
 const out = resolve(root, process.argv[2] ?? 'dist/site')
 // These release directories contain generated files only. Keep explicit destinations
 // such as the public checkout's docs directory, which also holds source documentation.
-if (['dist/site', 'dist/cloudflare-input'].some(path => out === resolve(root, path))) {
+if (['dist/site', 'dist/cloudflare-input', 'dist/localization-source'].some(path => out === resolve(root, path))) {
   rmSync(out, { recursive: true, force: true })
 }
 mkdirSync(out, { recursive: true })
@@ -86,7 +87,7 @@ for (const lang of sheetLocales) {
   }
 }
 // The bundled workshop has no ES imports. Third-party modules keep their published contents.
-const localModule = /(\b(?:from\s*|import\s*\(\s*|import\s+))(["'])(\.{1,2}\/[\w./-]+\.js)\2/g
+const localModule = /(\b(?:from\s*|import\s*\(\s*|import\s+))(["'])(\.{1,2}\/[\w./-]+\.(?:js|json))\2/g
 for (const name of assets) {
   if (!name.endsWith('.js') || name === 'browser-workshop.js' || name.includes('/vendor/')) continue
   const source = readFileSync(join(editor, name), 'utf8')
@@ -166,6 +167,7 @@ await (await import('./build_print_and_play.mjs')).buildPrintAndPlay(out, { asse
 const { buildAgentApi } = await import('./build_agent_api.mjs')
 buildAgentApi(out, { domain })
 await (await import('./build_maker.mjs')).buildMaker(out)
+if (!process.argv.includes('--localization-source')) publishLocalized(out, assetKey)
 for (const path of ['llms.txt', 'llms-full.txt', 'api/v1/index.json', 'api/v1/models.json', 'api/v1/openapi.json', 'api/v1/models/tupolev-tu144.json', '.well-known/api-catalog', '_headers', 'use/index.html', 'es/use/index.html', 'ru/use/index.html'])
   if (!existsSync(join(out, path))) throw Error('Missing public file ' + path)
 console.log('Static workshop ready in ' + out)

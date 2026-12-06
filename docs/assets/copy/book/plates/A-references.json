@@ -1,0 +1,52 @@
+{
+  "references.forces.2": {
+    "en": "Weight, lift, drag and thrust.",
+    "es": "Peso, sustentación, resistencia y empuje.",
+    "ru": "Вес, подъёмная сила, сопротивление и тяга."
+  },
+  "references.cg.2": {
+    "en": "Where the weight acts, and how to find it.",
+    "es": "Dónde actúa el peso y cómo encontrarlo.",
+    "ru": "Где действует вес и как его найти."
+  },
+  "references.elevator.2": {
+    "en": "How a raised back edge pitches the nose up.",
+    "es": "Cómo un borde trasero levantado sube el morro.",
+    "ru": "Как поднятая задняя кромка поднимает нос."
+  },
+  "references.gliders.2": {
+    "en": "Flight with no engine: weight against drag.",
+    "es": "Vuelo sin motor: el peso contra la resistencia.",
+    "ru": "Полёт без двигателя: вес против сопротивления."
+  },
+  "references.wing.2": {
+    "en": "Span, area, aspect ratio and dihedral.",
+    "es": "Envergadura, superficie, alargamiento y diedro.",
+    "ru": "Размах, площадь, удлинение и поперечное V."
+  },
+  "references.rotations.2": {
+    "en": "Pitch, roll and yaw.",
+    "es": "Cabeceo, alabeo y guiñada.",
+    "ru": "Тангаж, крен и рыскание."
+  },
+  "references.exploratorium.note": {
+    "en": "Balance ahead of the lift, nose folds and a bent-up back edge.",
+    "es": "El equilibrio por delante de la sustentación, los pliegues del morro y el borde trasero levantado.",
+    "ru": "Центр тяжести впереди подъёмной силы, сгибы носа и отогнутая вверх задняя кромка."
+  },
+  "references.ristroph.note": {
+    "en": "Moving the weight of a thin plate changes how it flies: tumble, glide or dive. CC BY 4.0.",
+    "es": "Mover el peso de una placa fina cambia su vuelo: da vueltas, planea o cae en picado. CC BY 4.0.",
+    "ru": "Смещение груза на тонкой пластине меняет полёт: кувыркание, планирование или пике. CC BY 4.0."
+  },
+  "references.torres.note": {
+    "en": "Measured lift and centre of pressure of short, broad wings at paper-plane speeds.",
+    "es": "Sustentación y centro de presiones medidos en alas cortas y anchas a velocidades de avión de papel.",
+    "ru": "Измеренные подъёмная сила и центр давления коротких широких крыльев на скоростях бумажных самолётов."
+  },
+  "references.polhamus.note": {
+    "en": "Extra lift from the vortices over sharp edges.",
+    "es": "La sustentación extra de los vórtices sobre bordes afilados.",
+    "ru": "Дополнительная подъёмная сила вихрей над острыми кромками."
+  }
+}

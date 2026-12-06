@@ -1,6 +1,7 @@
+import localizedCopy from "../../assets/copy/book/plates/F2.json?v=f622ac1bf4f9" with { type: "json" }
 // Plate F2, Maple spinner (after Gregory Vogt's NASA Glenn activity). Spanish and Russian
 // need a native read.
-import { objectData } from '../figures/object-data.js?v=099cc88ee9fc'
+import { objectData } from '../figures/object-data.js?v=f622ac1bf4f9'
 
 const w = (en, es, ru) => ({ en, es, ru })
 const s = objectData.samara
@@ -9,11 +10,11 @@ const len = Math.round(s.length_mm), axis = Math.round(s.balance.A.from_root_mm)
 export default {
   id: 'F2', model: 'samara',
   glance: [
-    { label: w('Wing', 'Ala', 'Крыло'), value: w(`${len} mm, cut from the sheet`, `${len} mm, recortada de la hoja`, `${len} мм, вырезается из листа`), state: null },
-    { label: w('Clip', 'Clip', 'Скрепка'), value: w('One small metal clip, at A or B', 'Un clip metálico pequeño, en A o en B', 'Одна маленькая металлическая скрепка, на A или B'), state: null },
-    { label: w('Drop height', 'Altura de caída', 'Высота'), value: w('At least 1.5 m; a tall helper with an arm raised, about 2 m', 'Al menos 1,5 m; una persona alta con el brazo en alto, unos 2 m', 'Не меньше 1,5 м; помощник повыше с поднятой рукой, около 2 м'), state: null },
-    { label: w('Spins around', 'Gira alrededor de', 'Вращается вокруг'), value: w(`a point about ${axis} mm from the root`, `un punto a unos ${axis} mm de la base`, `точки примерно в ${axis} мм от основания`), state: 'estimate' },
-    { label: w('Turns per drop', 'Vueltas por caída', 'Оборотов за падение'), value: w('Count them: no record yet', 'Cuéntalas: aún sin registro', 'Посчитайте: записей пока нет'), state: 'not-yet-measured' },
+    { label: localizedCopy["plate.glance.0.label"], value: w(`${len} mm, cut from the sheet`, `${len} mm, recortada de la hoja`, `${len} мм, вырезается из листа`), state: null },
+    { label: localizedCopy["plate.glance.1.label"], value: localizedCopy["plate.glance.1.value"], state: null },
+    { label: localizedCopy["plate.glance.2.label"], value: localizedCopy["plate.glance.2.value"], state: null },
+    { label: localizedCopy["plate.glance.3.label"], value: w(`a point about ${axis} mm from the root`, `un punto a unos ${axis} mm de la base`, `точки примерно в ${axis} мм от основания`), state: 'estimate' },
+    { label: localizedCopy["plate.glance.4.label"], value: localizedCopy["plate.glance.4.value"], state: 'not-yet-measured' },
   ],
   howItFlies: {
     en: { lead: 'A maple seed is one wing with a heavy seed at its root. Your clip is the seed. Let go, and the wing starts to spin like a helicopter blade.',
@@ -38,35 +39,12 @@ export default {
         'Лентинк с коллегами (2009) показали устойчивый вихрь у передней кромки вращающихся крылаток клёна, который увеличивает их подъёмную силу. Шеффер с коллегами (2024) обнаружили, что скорость снижения подчиняется простому балансу сопротивления по площади крыла, видимой снизу, и что крылатки продолжают вращаться, даже потеряв до 40 % площади крыла, а скорость снижения меняется меньше чем на 15 %, когда масса увеличивается более чем вдвое.',
         `Метки A и B находятся в ${s.stations_mm.A.toFixed(1).replace('.', ',')} и ${s.stations_mm.B.toFixed(1).replace('.', ',')} мм от передней кромки на основании шириной ${s.root_chord_mm.toFixed(1).replace('.', ',')} мм, поэтому скрепка смещает равновесие поперёк крыла. Со скрепкой 0,3 г на бумаге 80 г/м² по нашей оценке точка равновесия примерно в ${axis} мм от основания. Это оценки по печатной форме.`] },
   },
-  why: {
-    en: { title: 'A seed that travels',
-      body: ['Maples, sycamores and ash trees make winged seeds called samaras. A maple seed spins as it falls, so it falls slowly and the wind can carry it away from its parent tree.',
-        'Scientists found a small whirl of air along the front edge of the spinning wing. It raises the lift, as similar whirls do for hovering insects. Real samaras keep spinning even after losing up to about 40% of their wing area.'],
-      borrows: 'Our spinner borrows the heavy root and the single curved wing of a maple key.' },
-    es: { title: 'Una semilla que viaja',
-      body: ['Los arces, los sicomoros y los fresnos tienen semillas con alas llamadas sámaras. La semilla de arce gira al caer, así que cae despacio y el viento puede alejarla del árbol.',
-        'Los científicos encontraron un pequeño remolino de aire a lo largo del borde delantero del ala que gira. Aumenta la sustentación, como hacen remolinos parecidos en los insectos que vuelan quietos en el aire. Las sámaras reales siguen girando aunque pierdan hasta un 40 % de su ala.'],
-      borrows: 'Nuestra semilla giratoria toma prestadas la base pesada y el ala curvada de la sámara del arce.' },
-    ru: { title: 'Семя-путешественник',
-      body: ['У клёнов, платанов и ясеней есть крылатые семена — крылатки. Крылатка клёна вращается при падении, поэтому падает медленно, и ветер может унести её далеко от дерева.',
-        'Учёные нашли маленький воздушный вихрь вдоль передней кромки вращающегося крыла. Он увеличивает подъёмную силу, как похожие вихри у насекомых, зависающих в воздухе. Настоящие крылатки продолжают вращаться, даже потеряв до 40 % площади крыла.'],
-      borrows: 'Наша вертушка позаимствовала у кленовой крылатки тяжёлое основание и одно изогнутое крыло.' },
-  },
-  tryThis: {
-    en: { question: 'Where should the clip go?', prediction: 'Which clip position spins more often: A, nearer the front edge, or B, nearer the curled back edge? A wing balanced toward its front edge is usually steadier, so our guess is A.',
-      steps: ['Curl the dotted edge the same way for every drop.', 'Clip at A. A tall helper drops it five times from the same height, at least 1.5 m.', 'Move the same clip to B and drop five more times.', 'Count full turns each time, including zero.'],
-      lookFor: 'Which position gives more turns and a slower fall, and whether one of them tumbles.' },
-    es: { question: '¿Dónde va mejor el clip?', prediction: '¿En qué posición gira más: A, más cerca del borde delantero, o B, más cerca del borde trasero curvado? Un ala equilibrada hacia su borde delantero suele ser más estable, así que apostamos por A.',
-      steps: ['Curva el borde punteado igual en cada caída.', 'Clip en A. Una persona alta la suelta cinco veces desde la misma altura, 1,5 m como mínimo.', 'Pasa el mismo clip a B y suéltala cinco veces más.', 'Cuenta las vueltas completas cada vez, también si son cero.'],
-      lookFor: 'Qué posición da más vueltas y una caída más lenta, y si alguna da tumbos.' },
-    ru: { question: 'Куда лучше надеть скрепку?', prediction: 'Где крылатка сделает больше оборотов: со скрепкой на A, ближе к передней кромке, или на B, ближе к изогнутой задней? Крыло, уравновешенное ближе к передней кромке, обычно устойчивее, поэтому мы ставим на A.',
-      steps: ['Изгибайте край по пунктиру одинаково перед каждым падением.', 'Скрепка на A. Помощник повыше пять раз отпускает крылатку с одной высоты, не меньше 1,5 м.', 'Переставьте ту же скрепку на B и отпустите ещё пять раз.', 'Каждый раз считайте полные обороты, даже если их ноль.'],
-      lookFor: 'Где больше оборотов и медленнее падение и не кувыркается ли крылатка в одном из положений.' },
-  },
+  why: localizedCopy["plate.why"],
+  tryThis: localizedCopy["plate.tryThis"],
   references: [
-    { label: 'Vogt, G. (Oklahoma State University, Aerospace Education Services Project), ed. R. Storm, NASA Glenn: “Maple Seed” Helicopters', url: 'https://www.grc.nasa.gov/www/k-12/TRC/Aeronautics/Maple_Seed.html', note: w('The original activity, the 5 ft (1.5 m) drop and the cone. Open Flight drew a new outline. Linked.', 'La actividad original, la caída de 5 pies (1,5 m) y el cono. Open Flight dibujó un contorno nuevo. Enlazado.', 'Исходное задание, высота 5 футов (1,5 м) и конус. Open Flight нарисовал новый контур. Ссылка.') },
-    { label: 'Lentink, D., Dickson, W. B., van Leeuwen, J. L. & Dickinson, M. H. (2009). Leading-edge vortices elevate lift of autorotating plant seeds. Science 324: 1438–1440', url: 'https://doi.org/10.1126/science.1174196', note: w('The leading-edge vortex on maple seeds. Cited only; no figures reused.', 'El vórtice del borde delantero en semillas de arce. Solo citado; sin reutilizar figuras.', 'Вихрь у передней кромки крылаток. Только цитата, без рисунков.') },
-    { label: 'Schaeffer, B. M., Truman, S. S., Truscott, T. T. & Dickerson, A. K. (2024). Maple samara flight is robust to morphological perturbation and united by a classic drag model. Commun. Biol. 7: 248', url: 'https://doi.org/10.1038/s42003-024-05913-3', note: w('Robustness and the drag model; Fig. 2 may be reused with credit. CC BY 4.0.', 'Robustez y modelo de resistencia; la fig. 2 se puede reutilizar con crédito. CC BY 4.0.', 'Устойчивость и модель сопротивления; рис. 2 можно использовать с указанием авторов. CC BY 4.0.') },
-    { label: 'Acer rubrum seed keys, Dcrjsr (2012), Wikimedia Commons', url: 'https://commons.wikimedia.org/wiki/File:Acer_rubrum_seed_keys.jpg', note: w('The seed photo on this page. CC BY 3.0; resized.', 'La foto de semillas de esta página. CC BY 3.0; reducida.', 'Фото семян на этой странице. CC BY 3.0, уменьшено.') },
+    { label: 'Vogt, G. (Oklahoma State University, Aerospace Education Services Project), ed. R. Storm, NASA Glenn: “Maple Seed” Helicopters', url: 'https://www.grc.nasa.gov/www/k-12/TRC/Aeronautics/Maple_Seed.html', note: localizedCopy["plate.references.0.note"] },
+    { label: 'Lentink, D., Dickson, W. B., van Leeuwen, J. L. & Dickinson, M. H. (2009). Leading-edge vortices elevate lift of autorotating plant seeds. Science 324: 1438–1440', url: 'https://doi.org/10.1126/science.1174196', note: localizedCopy["plate.references.1.note"] },
+    { label: 'Schaeffer, B. M., Truman, S. S., Truscott, T. T. & Dickerson, A. K. (2024). Maple samara flight is robust to morphological perturbation and united by a classic drag model. Commun. Biol. 7: 248', url: 'https://doi.org/10.1038/s42003-024-05913-3', note: localizedCopy["plate.references.2.note"] },
+    { label: 'Acer rubrum seed keys, Dcrjsr (2012), Wikimedia Commons', url: 'https://commons.wikimedia.org/wiki/File:Acer_rubrum_seed_keys.jpg', note: localizedCopy["plate.references.3.note"] },
   ],
 }

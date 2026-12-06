@@ -1,7 +1,8 @@
+import localizedCopy from "../../assets/copy/book/plates/B3.json?v=f622ac1bf4f9" with { type: "json" }
 // Plate B3, Old World swallowtail. Spanish uses «macaón» throughout. Spanish and Russian
 // need a native read before release.
-import { butterflyData } from '../figures/butterfly-data.js?v=099cc88ee9fc'
-import { butterflyFlight, butterflyGlance, butterflyReferences, w } from './B-shared.js?v=099cc88ee9fc'
+import { butterflyData } from '../figures/butterfly-data.js?v=f622ac1bf4f9'
+import { butterflyFlight, butterflyGlance, butterflyReferences, w } from './B-shared.js?v=f622ac1bf4f9'
 
 const ar = model => butterflyData[model].aspect_ratio.toFixed(1)
 const arEs = model => ar(model).replace('.', ',')
@@ -17,33 +18,10 @@ export default {
   id: 'B3', model: 'swallowtail',
   glance: butterflyGlance('swallowtail'),
   howItFlies: flight,
-  why: {
-    en: { title: 'A short tail on each hindwing',
-      body: ['The Old World swallowtail lives across much of temperate Europe and Asia, and in parts of North Africa and North America. Its caterpillars eat plants of the carrot family, such as wild angelica.',
-        'Look for the short tail on each hindwing, the blue marks beside it and the red spot near the body.'],
-      borrows: 'Our paper swallowtail has the most slender wings of the three. Slender wings usually glide flatter.' },
-    es: { title: 'Una cola corta en cada ala trasera',
-      body: ['El macaón vive en gran parte de la Europa y la Asia templadas, y en zonas del norte de África y de Norteamérica. Sus orugas comen plantas de la familia de la zanahoria, como la angélica silvestre.',
-        'Busca la cola corta de cada ala trasera, las manchas azules a su lado y la mancha roja cerca del cuerpo.'],
-      borrows: 'Nuestro macaón de papel tiene las alas más esbeltas de los tres. Las alas esbeltas suelen planear más tendido.' },
-    ru: { title: 'Короткий хвостик на каждом заднем крыле',
-      body: ['Махаон живёт на большей части умеренной Европы и Азии, а также в некоторых районах Северной Африки и Северной Америки. Его гусеницы едят зонтичные растения, например дудник.',
-        'Найдите короткий хвостик на каждом заднем крыле, синие пятна рядом с ним и красное пятно у тела.'],
-      borrows: 'У нашего бумажного махаона самые узкие крылья из трёх. Узкие крылья обычно планируют более полого.' },
-  },
-  tryThis: {
-    en: { question: 'Can one tab steer it?', prediction: 'Which way will it turn when only the left tab is bent up? Bending a tab up takes a little lift off that side, so our guess is left.',
-      steps: ['Start with both tabs flat and launch five times from the same spot.', 'Bend only the left tab up 2 mm.', 'Launch five more times with the same push.', 'Mark where each one lands.'],
-      lookFor: 'Whether the second set of marks moves to one side, and which side.' },
-    es: { question: '¿Puede una sola aleta hacerla girar?', prediction: '¿Hacia dónde girará con solo la aleta izquierda doblada hacia arriba? Al subir una aleta, ese lado pierde un poco de sustentación, así que apostamos por la izquierda.',
-      steps: ['Empieza con las dos aletas planas y lánzalo cinco veces desde el mismo sitio.', 'Dobla solo la aleta izquierda 2 mm hacia arriba.', 'Lánzalo cinco veces más con el mismo empujón.', 'Marca dónde cae cada vez.'],
-      lookFor: 'Si el segundo grupo de marcas se desplaza hacia un lado, y hacia cuál.' },
-    ru: { question: 'Можно ли рулить одним язычком?', prediction: 'Куда повернёт модель, если отогнуть вверх только левый язычок? Отогнутый язычок немного уменьшает подъёмную силу на своей стороне, поэтому мы ставим на поворот влево.',
-      steps: ['Начните с ровных язычков и запустите пять раз с одного места.', 'Отогните вверх только левый язычок на 2 мм.', 'Ещё пять запусков тем же толчком.', 'Отмечайте, куда приземляется модель.'],
-      lookFor: 'Сместилась ли вторая группа отметок в сторону и в какую.' },
-  },
+  why: localizedCopy["plate.why"],
+  tryThis: localizedCopy["plate.tryThis"],
   references: [
-    { label: 'Kizhi Museum Reserve, Swallowtail', url: 'https://site.kizhi.karelia.ru/nature/babochki/74', note: w('A documented population in Karelia. Linked and paraphrased.', 'Una población registrada en Carelia. Enlazado y parafraseado.', 'Наблюдения в Карелии. Ссылка и пересказ.') },
+    { label: 'Kizhi Museum Reserve, Swallowtail', url: 'https://site.kizhi.karelia.ru/nature/babochki/74', note: localizedCopy["plate.references.0.note"] },
     ...butterflyReferences,
   ],
 }

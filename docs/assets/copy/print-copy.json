@@ -1,0 +1,182 @@
+{
+  "printCopy.documentTitle": {
+    "en": "Print & Play · Open Flight",
+    "es": "Imprime y vuela · Open Flight",
+    "ru": "Распечатать и запустить · Open Flight"
+  },
+  "printCopy.description": {
+    "en": "Pick one to three designs and get one PDF: each pattern, a one-page quick guide, trim tips and a landing tally. Free, in A4 or US Letter.",
+    "es": "Elige de uno a tres modelos y recibe un PDF: cada plantilla, una guía rápida de una página, consejos de ajuste y una tabla de aterrizajes. Gratis, en A4 o Carta.",
+    "ru": "Выберите от одной до трёх моделей и получите один PDF: выкройки, краткую инструкцию на одной странице, советы по настройке и таблицу посадок. Бесплатно, A4 или US Letter."
+  },
+  "printCopy.lead": {
+    "en": "Pick up to three designs. You get one PDF: each pattern, a one-page guide and trim tips.",
+    "es": "Elige hasta tres modelos. Recibes un PDF: cada plantilla, una guía de una página y consejos de ajuste.",
+    "ru": "Выберите до трёх моделей. Вы получите один PDF: выкройки, инструкцию на одной странице и советы по настройке."
+  },
+  "printCopy.sets": {
+    "en": "Ready sets",
+    "es": "Sets listos",
+    "ru": "Готовые наборы"
+  },
+  "printCopy.own": {
+    "en": "Or choose your own",
+    "es": "O elige los tuyos",
+    "ru": "Или выберите сами"
+  },
+  "printCopy.ownHint": {
+    "en": "Up to three designs. A fourth replaces the oldest.",
+    "es": "Hasta tres modelos. El cuarto reemplaza al más antiguo.",
+    "ru": "Не больше трёх моделей. Четвёртая заменит самую раннюю."
+  },
+  "printCopy.selected": {
+    "en": "Selected",
+    "es": "Elegido",
+    "ru": "Выбрано"
+  },
+  "printCopy.pickSet": {
+    "en": "Use this set",
+    "es": "Usar este set",
+    "ru": "Выбрать набор"
+  },
+  "printCopy.pageOne": {
+    "en": "page",
+    "es": "página",
+    "ru": "страница"
+  },
+  "printCopy.pageMany": {
+    "en": "pages",
+    "es": "páginas",
+    "ru": "страницы"
+  },
+  "printCopy.pageMany5": {
+    "en": "pages",
+    "es": "páginas",
+    "ru": "страниц"
+  },
+  "printCopy.designOne": {
+    "en": "design",
+    "es": "modelo",
+    "ru": "модель"
+  },
+  "printCopy.designMany": {
+    "en": "designs",
+    "es": "modelos",
+    "ru": "модели"
+  },
+  "printCopy.designMany5": {
+    "en": "designs",
+    "es": "modelos",
+    "ru": "моделей"
+  },
+  "printCopy.tools.scissors": {
+    "en": "scissors",
+    "es": "tijeras",
+    "ru": "ножницы"
+  },
+  "printCopy.tools.clips": {
+    "en": "a clip and a spare",
+    "es": "un clip y otro de repuesto",
+    "ru": "скрепка и запасная"
+  },
+  "printCopy.tools.clip": {
+    "en": "one clip",
+    "es": "un clip",
+    "ru": "одна скрепка"
+  },
+  "printCopy.tools.paper": {
+    "en": "paper only",
+    "es": "solo papel",
+    "ru": "только бумага"
+  },
+  "printCopy.chosen": {
+    "en": "Your PDF",
+    "es": "Tu PDF",
+    "ru": "Ваш PDF"
+  },
+  "printCopy.empty": {
+    "en": "Choose a design",
+    "es": "Elige un modelo",
+    "ru": "Выберите модель"
+  },
+  "printCopy.about": {
+    "en": "about",
+    "es": "unos",
+    "ru": "около"
+  },
+  "printCopy.paper": {
+    "en": "Paper",
+    "es": "Papel",
+    "ru": "Бумага"
+  },
+  "printCopy.paperNames.A4": {
+    "en": "A4",
+    "es": "A4",
+    "ru": "A4"
+  },
+  "printCopy.paperNames.US_LETTER": {
+    "en": "US Letter",
+    "es": "Carta",
+    "ru": "US Letter"
+  },
+  "printCopy.get": {
+    "en": "Get my PDF",
+    "es": "Descargar mi PDF",
+    "ru": "Скачать мой PDF"
+  },
+  "printCopy.clear": {
+    "en": "Clear",
+    "es": "Quitar todo",
+    "ru": "Сбросить"
+  },
+  "printCopy.busy": {
+    "en": "Making your PDF…",
+    "es": "Preparando tu PDF…",
+    "ru": "Готовим ваш PDF…"
+  },
+  "printCopy.ready": {
+    "en": "Your PDF is ready.",
+    "es": "Tu PDF está listo.",
+    "ru": "Ваш PDF готов."
+  },
+  "printCopy.failed": {
+    "en": "The PDF did not load. Check your connection and try again.",
+    "es": "No se pudo cargar el PDF. Revisa tu conexión y vuelve a intentarlo.",
+    "ru": "PDF не загрузился. Проверьте соединение и попробуйте ещё раз."
+  },
+  "printCopy.afterTitle": {
+    "en": "Fold, launch, then change one thing.",
+    "es": "Pliega, lanza y cambia una sola cosa.",
+    "ru": "Сложите, запустите, измените одно."
+  },
+  "printCopy.afterBooklet": {
+    "en": "Want a cover and a flight log?",
+    "es": "¿Quieres una portada y un registro de vuelo?",
+    "ru": "Нужны обложка и журнал полётов?"
+  },
+  "printCopy.booklet": {
+    "en": "Make it a booklet",
+    "es": "Conviértelo en un cuadernillo",
+    "ru": "Соберите буклет"
+  },
+  "printCopy.reminder": {
+    "en": "Print at 100%. Measure the 50 mm line before you cut.",
+    "es": "Imprime al 100 %. Mide la línea de 50 mm antes de recortar.",
+    "ru": "Печатайте в масштабе 100%. Перед вырезанием измерьте линию в 50 мм."
+  },
+  "printCopy.untested": {
+    "en": "Launch and trim tips follow how paper gliders behave. They have not yet been tested on these designs.",
+    "es": "Los consejos de lanzamiento y ajuste siguen cómo se comportan los planeadores de papel. Aún no se han probado en estos modelos.",
+    "ru": "Советы по запуску и настройке основаны на поведении бумажных планёров. На этих моделях их ещё не проверяли."
+  },
+  "printCopy.noscript": {
+    "en": "Choosing designs needs JavaScript. These ready sets download without it.",
+    "es": "Para elegir modelos hace falta JavaScript. Estos sets se descargan sin él.",
+    "ru": "Для выбора моделей нужен JavaScript. Эти наборы скачиваются и без него."
+  },
+  "printCopy.footerBook": {
+    "en": "Flight Book",
+    "es": "Libro de vuelo",
+    "ru": "Книга полётов"
+  }
+}

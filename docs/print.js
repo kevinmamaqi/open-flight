@@ -1,22 +1,27 @@
 // /print/: choose one to three designs, then get one PDF.
 // One design, and the three ready sets, are static files from the build. Two or three designs
 // are those singles joined here with pdf-lib, which loads only when a second design is chosen.
-import { breadcrumbs, navHref, siteHeader, siteLabels, siteLocales } from './site-navigation.js?v=099cc88ee9fc'
-import { printFooterHtml, printPageHtml } from './print-page.js?v=099cc88ee9fc'
-import { counted, printCopy, printName } from './print-copy.js?v=099cc88ee9fc'
-import { designName } from './print-guide-content.js?v=099cc88ee9fc'
+import { breadcrumbs, navHref, siteHeader, siteLabels, siteLocales } from './site-navigation.js?v=f622ac1bf4f9'
+import { printFooterHtml, printPageHtml } from './print-page.js?v=f622ac1bf4f9'
+import { counted, printCopy, printName } from './print-copy.js?v=f622ac1bf4f9'
+import { designName } from './print-guide-content.js?v=f622ac1bf4f9'
+import { webCount, webLocale, webText } from './web-locale.js?v=f622ac1bf4f9'
 import {
   bookletLink, defaultPaper, formatBytes, maxDesigns, pageCount, printFilename, readSelection,
   readySetById, readySetFor, resolvePlate, selectionHash, setPath, singlePath, staticPath, toggleDesign,
-} from './print-and-play.js?v=099cc88ee9fc'
+} from './print-and-play.js?v=f622ac1bf4f9'
 
 const storageKey = 'open-flight-print'
 const $ = (id) => document.getElementById(id)
 const params = new URLSearchParams(location.search)
 const lang = [params.get('lang'), document.documentElement.lang].find((value) => siteLocales.includes(value)) || 'en'
 const base = document.body.dataset.base || './'
-document.documentElement.lang = lang
-const t = (key) => printCopy[key][lang]
+if (!webLocale) document.documentElement.lang = lang
+const t = (key) => webText(printCopy[key][lang])
+const designCount = count => webLocale ? webCount(count, 'design')
+  : counted(count, lang, printCopy.designOne, printCopy.designMany, printCopy.designMany5)
+const pageCountText = count => webLocale ? webCount(count, 'page')
+  : counted(count, lang, printCopy.pageOne, printCopy.pageMany, printCopy.pageMany5)
 
 // Pages from the build arrive complete. The development server serves the bare template.
 const root = $('print-root')
@@ -32,7 +37,7 @@ if (trail && !trail.firstElementChild)
 const footer = $('footer')
 if (footer && !footer.firstElementChild) footer.innerHTML = printFooterHtml(lang, base)
 const skip = document.querySelector('[data-site-skip]')
-if (skip) skip.textContent = siteLabels.skip[lang]
+if (skip) skip.textContent = webText(siteLabels.skip[lang])
 
 // ---- State: kept in the hash (shareable, opens as a booklet) and in sessionStorage -----------
 function loadState() {
@@ -98,15 +103,14 @@ function render() {
   if (!info) summary.textContent = t('empty')
   else {
     const size = info.bytes == null ? '' : ' · ' + (info.exact ? '' : t('about') + ' ') + formatBytes(info.bytes)
-    summary.textContent = counted(state.plates.length, lang, printCopy.designOne, printCopy.designMany, printCopy.designMany5) +
-      ' · ' + counted(info.pages, lang, printCopy.pageOne, printCopy.pageMany, printCopy.pageMany5) + size
+    summary.textContent = designCount(state.plates.length) + ' · ' + pageCountText(info.pages) + size
   }
   $('get').setAttribute('aria-disabled', String(!state.plates.length))
   $('booklet').href = bookletLink(selection(), base + 'book.html')
   for (const meta of root.querySelectorAll('[data-set-meta]')) {
     const set = readySetById(meta.dataset.setMeta)
     const row = manifestRow(setPath(set.id, state.paper, lang))
-    meta.textContent = counted(pageCount(set.plates), lang, printCopy.pageOne, printCopy.pageMany, printCopy.pageMany5) +
+    meta.textContent = pageCountText(pageCount(set.plates)) +
       (row ? ' · ' + formatBytes(row.bytes) : '')
   }
   const hash = state.plates.length ? selectionHash(state) : ''
@@ -137,7 +141,7 @@ async function prepareMerge() {
   if (merged.has(snapshot)) return merged.get(snapshot)
   const ids = [...state.plates], { paper } = state
   const [library, ...singles] = await Promise.all([
-    engine ??= import('./print-merge-engine.js?v=099cc88ee9fc'),
+    engine ??= import('./print-merge-engine.js?v=f622ac1bf4f9'),
     ...ids.map((id) => fetchBytes(singlePath(id, paper, lang))),
   ])
   const bytes = await library.mergePdfs(singles, { title: library.setTitle(ids), lang })

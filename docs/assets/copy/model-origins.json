@@ -1,0 +1,692 @@
+{
+  "firstFlight": {
+    "en": "First flight",
+    "es": "Primer vuelo",
+    "ru": "Первый полёт"
+  },
+  "habitat": {
+    "en": "Habitat example",
+    "es": "Ejemplo de hábitat",
+    "ru": "Пример места обитания"
+  },
+  "eraNames.US": {
+    "en": "United States",
+    "es": "Estados Unidos",
+    "ru": "США"
+  },
+  "eraNames.USSR": {
+    "en": "Soviet Union (USSR)",
+    "es": "Unión Soviética (URSS)",
+    "ru": "Советский Союз (СССР)"
+  },
+  "testPilot": {
+    "en": "Pilot on the first flight",
+    "es": "Piloto del primer vuelo",
+    "ru": "Лётчик первого полёта"
+  },
+  "designLead": {
+    "en": "Led the design team",
+    "es": "Dirigió el equipo de diseño",
+    "ru": "Возглавлял команду конструкторов"
+  },
+  "origins.monarch.model": {
+    "en": "Monarch",
+    "es": "Monarca",
+    "ru": "Монарх"
+  },
+  "origins.monarch.date": {
+    "en": "Autumn migration and winter",
+    "es": "Migración de otoño e invierno",
+    "ru": "Осенний перелёт и зимовка"
+  },
+  "origins.monarch.story": {
+    "en": "In autumn, many monarchs from eastern North America fly south to spend the winter in fir forests in central Mexico.",
+    "es": "En otoño, muchas monarcas del este de Norteamérica vuelan al sur para pasar el invierno en los bosques de oyamel del centro de México.",
+    "ru": "Осенью многие монархи из восточной части Северной Америки летят на юг зимовать в пихтовых лесах центральной Мексики."
+  },
+  "origins.monarch.discovery": {
+    "en": "Milkweed feeds the caterpillars. The adults also need flowers for nectar and forest shelter in winter.",
+    "es": "El algodoncillo alimenta a las orugas. Las adultas también necesitan flores con néctar y el refugio del bosque en invierno.",
+    "ru": "Гусеницы кормятся на ваточнике. Взрослым бабочкам нужны цветы с нектаром и укрытие в лесу зимой."
+  },
+  "origins.monarch.specimen": {
+    "en": "The workshop photograph shows one adult. The map marks a wintering site for the eastern population.",
+    "es": "La foto del taller muestra una adulta. El mapa señala un lugar de invernada de la población oriental.",
+    "ru": "На фото мастерской одна взрослая бабочка. На карте отмечено место зимовки восточной популяции."
+  },
+  "origins.monarch.illustration.caption": {
+    "en": "A monarch feeding (photo location not recorded)",
+    "es": "Una monarca alimentándose (lugar de la foto no registrado)",
+    "ru": "Монарх кормится (место съёмки не записано)"
+  },
+  "origins.monarch.locations.sierra-chincua.4": {
+    "en": "Wintering site",
+    "es": "Lugar de invernada",
+    "ru": "Место зимовки"
+  },
+  "origins.monarch.locations.sierra-chincua.5": {
+    "en": "Sierra Chincua, Michoacán, Mexico",
+    "es": "Sierra Chincua, Michoacán, México",
+    "ru": "Сьерра-Чинкуа, Мичоакан, Мексика"
+  },
+  "origins.monarch.sources.0.0": {
+    "en": "U.S. Fish & Wildlife Service",
+    "es": "Servicio de Pesca y Vida Silvestre de EE. UU.",
+    "ru": "Служба охраны рыбных ресурсов и диких животных США"
+  },
+  "origins.monarch.sources.1.0": {
+    "en": "CONABIO · Monarch migration",
+    "es": "CONABIO · Migración de la monarca",
+    "ru": "CONABIO · Миграция монарха"
+  },
+  "origins.morpho.model": {
+    "en": "Blue morpho",
+    "es": "Morfo azul",
+    "ru": "Голубой морфо"
+  },
+  "origins.morpho.date": {
+    "en": "Tropical forest",
+    "es": "Bosque tropical",
+    "ru": "Тропический лес"
+  },
+  "origins.morpho.story": {
+    "en": "This blue morpho lives in tropical forests from Mexico through Central America into South America. Look for the flash of blue as it turns.",
+    "es": "Este morfo azul vive en bosques tropicales desde México, por Centroamérica, hasta Sudamérica. Fíjate en el destello azul cuando gira.",
+    "ru": "Этот голубой морфо живёт в тропических лесах от Мексики через Центральную Америку до Южной Америки. Заметь, как при повороте вспыхивает синий цвет."
+  },
+  "origins.morpho.discovery": {
+    "en": "Tiny layers in the wing scales reflect blue light. Adult morphos feed on fallen fruit in the forest.",
+    "es": "Unas capas diminutas en las escamas reflejan la luz azul. Los morfos adultos se alimentan de fruta caída en el bosque.",
+    "ru": "Тончайшие слои в чешуйках крыльев отражают синий свет. Взрослые морфо кормятся упавшими плодами в лесу."
+  },
+  "origins.morpho.specimen": {
+    "en": "The photo shows one adult in a butterfly house. Guanacaste is an example of its wild habitat. Some collections use the name Morpho helenor peleides.",
+    "es": "La foto muestra un adulto en un mariposario. Guanacaste es un ejemplo de su hábitat natural. Algunas colecciones usan el nombre Morpho helenor peleides.",
+    "ru": "На фото взрослая бабочка в павильоне бабочек. Гуанакасте — пример места, где она живёт в природе. В некоторых коллекциях используют название Morpho helenor peleides."
+  },
+  "origins.morpho.illustration.caption": {
+    "en": "A blue morpho in a butterfly house, not in the wild",
+    "es": "Un morfo azul en un mariposario, no en libertad",
+    "ru": "Голубой морфо в павильоне бабочек, а не в природе"
+  },
+  "origins.morpho.locations.guanacaste.5": {
+    "en": "Guanacaste, Costa Rica",
+    "es": "Guanacaste, Costa Rica",
+    "ru": "Гуанакасте, Коста-Рика"
+  },
+  "origins.morpho.sources.0.0": {
+    "en": "Natural History Museum · Blue morpho",
+    "es": "Museo de Historia Natural · Morfo azul",
+    "ru": "Музей естественной истории · Голубой морфо"
+  },
+  "origins.morpho.sources.1.0": {
+    "en": "Guanacaste Conservation Area",
+    "es": "Área de Conservación Guanacaste",
+    "ru": "Природоохранная территория Гуанакасте"
+  },
+  "origins.morpho.sources.2.0": {
+    "en": "Harvard Museum of Comparative Zoology · Name record",
+    "es": "Museo de Zoología Comparada de Harvard · Nombre",
+    "ru": "Музей сравнительной зоологии Гарварда · Название"
+  },
+  "origins.swallowtail.model": {
+    "en": "Old World swallowtail",
+    "es": "Macaón",
+    "ru": "Махаон"
+  },
+  "origins.swallowtail.date": {
+    "en": "Early summer at Kizhi",
+    "es": "Principios del verano en Kizhi",
+    "ru": "Начало лета в Кижах"
+  },
+  "origins.swallowtail.story": {
+    "en": "The swallowtail lives across much of temperate Eurasia and in parts of North Africa and North America. The Kizhi museum records it where forests, meadows and wetlands meet.",
+    "es": "El macaón vive en gran parte de la Eurasia templada y en zonas del norte de África y de Norteamérica. El museo de Kizhi lo registra en bosques, prados y humedales.",
+    "ru": "Махаон встречается на большей части умеренной Евразии, а также в некоторых районах Северной Африки и Северной Америки. Музей «Кижи» отмечает его в лесах, на лугах и болотах."
+  },
+  "origins.swallowtail.discovery": {
+    "en": "The caterpillars eat plants in the carrot family, such as wild angelica in Karelia. Can you spot the short tail on each hindwing?",
+    "es": "Las orugas comen plantas de la familia de la zanahoria, como la angélica silvestre en Carelia. ¿Ves la cola corta de cada ala trasera?",
+    "ru": "Гусеницы едят зонтичные растения, например лесной дудник в Карелии. Найдёте короткий хвостик на каждом заднем крыле?"
+  },
+  "origins.swallowtail.specimen": {
+    "en": "The map marks a documented population in the Kizhi archipelago. The photographed butterfly’s location is unverified.",
+    "es": "El mapa señala una población registrada en el archipiélago de Kizhi. Se desconoce el lugar de la foto.",
+    "ru": "На карте отмечено место, где махаона наблюдали в Кижских шхерах. Место съёмки неизвестно."
+  },
+  "origins.swallowtail.illustration.caption": {
+    "en": "Adult swallowtail (photo location not recorded)",
+    "es": "Macaón adulto (lugar de la foto no registrado)",
+    "ru": "Взрослый махаон (место съёмки не записано)"
+  },
+  "origins.swallowtail.locations.kizhi.5": {
+    "en": "Kizhi, Karelia, Russia",
+    "es": "Kizhi, Carelia, Rusia",
+    "ru": "Кижи, Карелия, Россия"
+  },
+  "origins.swallowtail.sources.0.0": {
+    "en": "Kizhi Museum Reserve · Swallowtail",
+    "es": "Museo-reserva de Kizhi · Macaón",
+    "ru": "Музей-заповедник «Кижи» · Махаон"
+  },
+  "origins.boeing-747.model": {
+    "en": "Boeing 747",
+    "es": "Boeing 747",
+    "ru": "Боинг 747"
+  },
+  "origins.boeing-747.story": {
+    "en": "Boeing built the first 747 in a new factory in Everett. Its broad cabin had room for two aisles. The raised flight deck gave it a hump.",
+    "es": "Boeing construyó el primer 747 en una nueva fábrica en Everett. Su cabina ancha tenía dos pasillos. La cabina de pilotos elevada le dio su joroba.",
+    "ru": "Первый 747 построили на новом заводе Boeing в Эверетте. В широком салоне поместились два прохода. Приподнятая кабина пилотов образовала характерный горб."
+  },
+  "origins.boeing-747.discovery": {
+    "en": "The 747 introduced wide-body passenger flying. Trace the hump on the paper model with your finger.",
+    "es": "El 747 inauguró los vuelos de pasajeros con fuselaje ancho. Recorre la joroba del modelo de papel con el dedo.",
+    "ru": "С 747 началась эпоха широкофюзеляжных пассажирских самолётов. Проведи пальцем по горбу бумажной модели."
+  },
+  "origins.boeing-747.people.0.0": {
+    "en": "Joe Sutter",
+    "es": "Joe Sutter",
+    "ru": "Джо Саттер"
+  },
+  "origins.boeing-747.people.1.0": {
+    "en": "Jack Waddell",
+    "es": "Jack Waddell",
+    "ru": "Джек Уодделл"
+  },
+  "origins.boeing-747.locations.everett.5": {
+    "en": "Everett, Washington, USA",
+    "es": "Everett, Washington, EE. UU.",
+    "ru": "Эверетт, штат Вашингтон, США"
+  },
+  "origins.boeing-747.sources.0.0": {
+    "en": "Boeing · Everett and the first 747",
+    "es": "Boeing · Everett y el primer 747",
+    "ru": "Boeing · Эверетт и первый 747"
+  },
+  "origins.boeing-747.sources.1.0": {
+    "en": "Museum of Flight · Waddell archive",
+    "es": "Museo del Vuelo · Archivo Waddell",
+    "ru": "Музей авиации · Архив Уодделла"
+  },
+  "origins.boeing-747.sources.2.0": {
+    "en": "Boeing · Aircraft history",
+    "es": "Boeing · Historia de los aviones",
+    "ru": "Boeing · История самолётов"
+  },
+  "origins.douglas-dc3.model": {
+    "en": "Douglas DC-3",
+    "es": "Douglas DC-3",
+    "ru": "Дуглас DC-3"
+  },
+  "origins.douglas-dc3.story": {
+    "en": "Douglas built the first version in Santa Monica with beds for overnight passengers. A daytime version with seats followed.",
+    "es": "Douglas construyó en Santa Mónica la primera versión, con camas para los pasajeros nocturnos. Después llegó una versión diurna con asientos.",
+    "ru": "В Санта-Монике компания Douglas построила первый вариант с кроватями для ночных пассажиров. Следом появился дневной вариант с креслами."
+  },
+  "origins.douglas-dc3.discovery": {
+    "en": "The DC-3 helped airlines earn money by carrying people. Feel the paper model’s doubled front edge and look for its broad wing.",
+    "es": "El DC-3 ayudó a las aerolíneas a ganar dinero transportando pasajeros. Toca el doble borde delantero y busca el ala ancha del modelo de papel.",
+    "ru": "DC-3 помог авиакомпаниям зарабатывать на перевозке пассажиров. Нащупай двойной передний край и найди широкое крыло бумажной модели."
+  },
+  "origins.douglas-dc3.people.0.0": {
+    "en": "C. R. Smith",
+    "es": "C. R. Smith",
+    "ru": "С. Р. Смит"
+  },
+  "origins.douglas-dc3.people.0.1": {
+    "en": "Airline president who asked Douglas for a sleeper airplane",
+    "es": "Presidente de la aerolínea que pidió un avión con camas",
+    "ru": "Руководитель авиакомпании, заказавший самолёт со спальными местами"
+  },
+  "origins.douglas-dc3.locations.santa-monica.5": {
+    "en": "Santa Monica, California, USA",
+    "es": "Santa Mónica, California, EE. UU.",
+    "ru": "Санта-Моника, Калифорния, США"
+  },
+  "origins.douglas-dc3.sources.0.0": {
+    "en": "Smithsonian · Douglas DC-3",
+    "es": "Smithsonian · Douglas DC-3",
+    "ru": "Смитсоновский институт · Дуглас DC-3"
+  },
+  "origins.douglas-dc3.sources.1.0": {
+    "en": "Boeing · Douglas aircraft history",
+    "es": "Boeing · Historia de los aviones Douglas",
+    "ru": "Boeing · История самолётов Douglas"
+  },
+  "origins.ilyushin-il62.model": {
+    "en": "Ilyushin Il-62",
+    "es": "Ilyushin Il-62",
+    "ru": "Ильюшин Ил-62"
+  },
+  "origins.ilyushin-il62.story": {
+    "en": "Ilyushin’s team in Moscow built a Soviet jet for long passenger routes. The prototype first flew in January 1963.",
+    "es": "El equipo de Ilyushin en Moscú construyó un reactor soviético para rutas largas de pasajeros. El prototipo voló por primera vez en enero de 1963.",
+    "ru": "Команда Ильюшина в Москве построила советский реактивный самолёт для дальних пассажирских рейсов. Опытный самолёт впервые поднялся в воздух в январе 1963 года."
+  },
+  "origins.ilyushin-il62.discovery": {
+    "en": "Four engines sat by the tail, leaving a clear wing. Two pairs of stripes on the illustrated paper wings recall those engines.",
+    "es": "Cuatro motores junto a la cola dejaban el ala despejada. Dos pares de franjas en las alas de papel ilustradas recuerdan esos motores.",
+    "ru": "Четыре двигателя разместили у хвоста, оставив крыло свободным. О них напоминают две пары полос на иллюстрированных бумажных крыльях."
+  },
+  "origins.ilyushin-il62.people.0.0": {
+    "en": "Sergei Ilyushin",
+    "es": "Serguéi Ilyushin",
+    "ru": "Сергей Ильюшин"
+  },
+  "origins.ilyushin-il62.people.1.0": {
+    "en": "Vladimir Kokkinaki",
+    "es": "Vladímir Kokkinaki",
+    "ru": "Владимир Коккинаки"
+  },
+  "origins.ilyushin-il62.locations.moscow.4": {
+    "en": "Design and prototype",
+    "es": "Diseño y prototipo",
+    "ru": "Разработка и прототип"
+  },
+  "origins.ilyushin-il62.locations.moscow.5": {
+    "en": "Moscow, USSR (now Russia)",
+    "es": "Moscú, URSS (hoy Rusia)",
+    "ru": "Москва, СССР (ныне Россия)"
+  },
+  "origins.ilyushin-il62.sources.0.0": {
+    "en": "Il design bureau recollections",
+    "es": "Recuerdos de la oficina de diseño Il",
+    "ru": "Воспоминания сотрудников ОКБ Ильюшина"
+  },
+  "origins.ilyushin-il62.sources.1.0": {
+    "en": "Engineer Genrikh Novozhilov’s memoir",
+    "es": "Memorias del ingeniero Guénrij Novozhílov",
+    "ru": "Воспоминания конструктора Генриха Новожилова"
+  },
+  "origins.tupolev-tu144.model": {
+    "en": "Tupolev Tu-144",
+    "es": "Túpolev Tu-144",
+    "ru": "Туполев Ту-144"
+  },
+  "origins.tupolev-tu144.story": {
+    "en": "The Soviet Tupolev team made the first supersonic passenger airplane to fly. The prototype took off near Moscow on the last day of 1968.",
+    "es": "El equipo soviético de Túpolev construyó el primer avión supersónico de pasajeros que llegó a volar. El prototipo despegó cerca de Moscú el último día de 1968.",
+    "ru": "Советское КБ Туполева построило первый в мире сверхзвуковой пассажирский самолёт, поднявшийся в воздух. Прототип взлетел под Москвой в последний день 1968 года."
+  },
+  "origins.tupolev-tu144.discovery": {
+    "en": "Its triangular wing was made for fast flight. The airplane first flew faster than sound in June 1969.",
+    "es": "Su ala triangular se diseñó para volar a gran velocidad. El avión superó por primera vez la velocidad del sonido en junio de 1969.",
+    "ru": "Треугольное крыло создали для скоростного полёта. Самолёт впервые превысил скорость звука в июне 1969 года."
+  },
+  "origins.tupolev-tu144.people.0.0": {
+    "en": "Eduard Elyan",
+    "es": "Eduard Elián",
+    "ru": "Эдуард Елян"
+  },
+  "origins.tupolev-tu144.locations.zhukovsky.5": {
+    "en": "Zhukovsky, USSR (now Russia)",
+    "es": "Zhukovski, URSS (hoy Rusia)",
+    "ru": "Жуковский, СССР (ныне Россия)"
+  },
+  "origins.tupolev-tu144.sources.0.0": {
+    "en": "TsAGI · Tu-144 flight and wing",
+    "es": "TsAGI · Vuelo y ala del Tu-144",
+    "ru": "ЦАГИ · Полёт и крыло Ту-144"
+  },
+  "origins.tupolev-tu144.sources.1.0": {
+    "en": "Tupolev · Aircraft history",
+    "es": "Túpolev · Historia del avión",
+    "ru": "Туполев · История самолёта"
+  },
+  "origins.red-dart.model": {
+    "en": "Red Dart · Lazar Krstić",
+    "es": "Red Dart · Lazar Krstić",
+    "ru": "Red Dart · Лазар Крстич"
+  },
+  "origins.red-dart.date": {
+    "en": "14 May 2022 · distance, 61.11 m",
+    "es": "14 de mayo de 2022 · distancia, 61,11 m",
+    "ru": "14 мая 2022 · дальность, 61,11 м"
+  },
+  "origins.red-dart.story": {
+    "en": "Lazar Krstić from Serbia threw his dart 61.11 m to win the distance final of Red Bull Paper Wings at Hangar-7 in Salzburg. He had come second in 2019 and refined the plane and his throw.",
+    "es": "Lazar Krstić, de Serbia, lanzó su dardo 61,11 m y ganó la final de distancia de Red Bull Paper Wings en el Hangar-7 de Salzburgo. En 2019 había quedado segundo y luego mejoró el avión y su lanzamiento.",
+    "ru": "Лазар Крстич из Сербии бросил свой дротик на 61,11 м и выиграл финал Red Bull Paper Wings на дальность в «Ангаре-7» в Зальцбурге. В 2019 году он был вторым, а потом доработал самолёт и бросок."
+  },
+  "origins.red-dart.discovery": {
+    "en": "Almost the whole sheet becomes body. Squeeze the needle’s nose to feel how many layers are wrapped there.",
+    "es": "Casi toda la hoja se convierte en cuerpo. Aprieta la punta de la aguja para notar cuántas capas hay envueltas.",
+    "ru": "Почти весь лист превращается в корпус. Сожми нос «Иглы» и почувствуй, сколько там слоёв."
+  },
+  "origins.red-dart.people.0.0": {
+    "en": "Lazar Krstić",
+    "es": "Lazar Krstić",
+    "ru": "Лазар Крстич"
+  },
+  "origins.red-dart.people.0.1": {
+    "en": "Designed and threw the plane",
+    "es": "Diseñó y lanzó el avión",
+    "ru": "Придумал и бросил самолёт"
+  },
+  "origins.red-dart.locations.hangar-7.4": {
+    "en": "World Final",
+    "es": "Final mundial",
+    "ru": "Мировой финал"
+  },
+  "origins.red-dart.locations.hangar-7.5": {
+    "en": "Hangar-7, Salzburg, Austria",
+    "es": "Hangar-7, Salzburgo, Austria",
+    "ru": "«Ангар-7», Зальцбург, Австрия"
+  },
+  "origins.red-dart.sources.0.0": {
+    "en": "Red Bull · World Final 2022 results",
+    "es": "Red Bull · Resultados de la final de 2022",
+    "ru": "Red Bull · Итоги финала 2022"
+  },
+  "origins.red-dart.sources.1.0": {
+    "en": "Guinness World Records · Farthest throw at the championship",
+    "es": "Guinness World Records · Lanzamiento más largo del campeonato",
+    "ru": "Guinness World Records · Самый дальний бросок чемпионата"
+  },
+  "origins.red-dart.sources.2.0": {
+    "en": "Foldable Flight · Red Dart tutorial",
+    "es": "Foldable Flight · Tutorial del Red Dart",
+    "ru": "Foldable Flight · Видеоурок Red Dart"
+  },
+  "origins.shaheen-shin.model": {
+    "en": "Shaheen Shin · Shin Moo Joon",
+    "es": "Shaheen Shin · Shin Moo Joon",
+    "ru": "Shaheen Shin · Шин Му Джун"
+  },
+  "origins.shaheen-shin.date": {
+    "en": "May 2022 · airtime, 14.86 s",
+    "es": "mayo de 2022 · tiempo de vuelo, 14,86 s",
+    "ru": "май 2022 · время полёта, 14,86 с"
+  },
+  "origins.shaheen-shin.story": {
+    "en": "Rana Muhammad Usman Saeed from Pakistan won the airtime final of Red Bull Paper Wings with a square glider: 14.86 s. Foldable Flight credits the design to Shin Moo Joon, inspired by Ken Blackburn’s glider.",
+    "es": "Rana Muhammad Usman Saeed, de Pakistán, ganó la final de tiempo de vuelo de Red Bull Paper Wings con un planeador cuadrado: 14,86 s. Foldable Flight atribuye el diseño a Shin Moo Joon, inspirado en el planeador de Ken Blackburn.",
+    "ru": "Рана Мухаммад Усман Саид из Пакистана выиграл финал Red Bull Paper Wings на время полёта с квадратным планёром: 14,86 с. Foldable Flight называет автором модели Шин Му Джуна, вдохновлённого планёром Кена Блэкберна."
+  },
+  "origins.shaheen-shin.discovery": {
+    "en": "An airtime plane must climb straight on a hard throw, then glide slowly. Feel the rolled bar that does the first job.",
+    "es": "Un avión de tiempo de vuelo debe subir recto con un lanzamiento fuerte y luego planear despacio. Toca la barra enrollada que se encarga de lo primero.",
+    "ru": "Самолёт на время полёта должен ровно взлететь после сильного броска, а потом медленно планировать. Нащупай скатанный валик: он отвечает за первое."
+  },
+  "origins.shaheen-shin.people.0.0": {
+    "en": "Shin Moo Joon",
+    "es": "Shin Moo Joon",
+    "ru": "Шин Му Джун"
+  },
+  "origins.shaheen-shin.people.0.1": {
+    "en": "Credited with the design by the tutorial",
+    "es": "Autor del diseño según el tutorial",
+    "ru": "Автор модели по данным видеоурока"
+  },
+  "origins.shaheen-shin.people.1.0": {
+    "en": "Rana Muhammad Usman Saeed",
+    "es": "Rana Muhammad Usman Saeed",
+    "ru": "Рана Мухаммад Усман Саид"
+  },
+  "origins.shaheen-shin.people.1.1": {
+    "en": "Won the airtime final with it",
+    "es": "Ganó con él la final de tiempo de vuelo",
+    "ru": "Выиграл с ней финал на время полёта"
+  },
+  "origins.shaheen-shin.locations.hangar-7.4": {
+    "en": "World Final",
+    "es": "Final mundial",
+    "ru": "Мировой финал"
+  },
+  "origins.shaheen-shin.locations.hangar-7.5": {
+    "en": "Hangar-7, Salzburg, Austria",
+    "es": "Hangar-7, Salzburgo, Austria",
+    "ru": "«Ангар-7», Зальцбург, Австрия"
+  },
+  "origins.shaheen-shin.sources.0.0": {
+    "en": "Red Bull · World Final 2022 results",
+    "es": "Red Bull · Resultados de la final de 2022",
+    "ru": "Red Bull · Итоги финала 2022"
+  },
+  "origins.shaheen-shin.sources.1.0": {
+    "en": "Guinness World Records · Longest time aloft at the championship",
+    "es": "Guinness World Records · Más tiempo en el aire en el campeonato",
+    "ru": "Guinness World Records · Дольше всех в воздухе на чемпионате"
+  },
+  "origins.shaheen-shin.sources.2.0": {
+    "en": "Foldable Flight · Shaheen Shin tutorial",
+    "es": "Foldable Flight · Tutorial del Shaheen Shin",
+    "ru": "Foldable Flight · Видеоурок Shaheen Shin"
+  },
+  "origins.crescent-boomerang.model": {
+    "en": "Crescent Boomerang · Seunghoon Lee",
+    "es": "Crescent Boomerang · Seunghoon Lee",
+    "ru": "Crescent Boomerang · Сынхун Ли"
+  },
+  "origins.crescent-boomerang.date": {
+    "en": "14 May 2022 · aerobatics, 46 points",
+    "es": "14 de mayo de 2022 · acrobacias, 46 puntos",
+    "ru": "14 мая 2022 · аэробатика, 46 баллов"
+  },
+  "origins.crescent-boomerang.story": {
+    "en": "Seunghoon Lee, a science teacher from South Korea, won the aerobatics final of Red Bull Paper Wings with a one-minute show. This boomerang flew back to his hand. No designer is named; his channel WePlay published the same fold in 2018.",
+    "es": "Seunghoon Lee, profesor de ciencias de Corea del Sur, ganó la final de acrobacias de Red Bull Paper Wings con una actuación de un minuto. Este bumerán volvía a su mano. No consta quién lo diseñó; su canal WePlay publicó el mismo plegado en 2018.",
+    "ru": "Сынхун Ли, учитель естествознания из Южной Кореи, выиграл финал Red Bull Paper Wings по аэробатике с минутным номером. Этот бумеранг возвращался ему в руку. Автор модели не указан; канал Ли WePlay показал тот же сгиб в 2018 году."
+  },
+  "origins.crescent-boomerang.discovery": {
+    "en": "Thrown on its side, its lift points into a circle. Bend the back edges up and the circle gets smaller.",
+    "es": "Lanzado de lado, su sustentación apunta hacia el centro de un círculo. Levanta los bordes de atrás y el círculo se hace más pequeño.",
+    "ru": "Если бросить модель на боку, подъёмная сила направлена внутрь круга. Отогни задние кромки вверх, и круг станет меньше."
+  },
+  "origins.crescent-boomerang.people.0.0": {
+    "en": "Seunghoon Lee",
+    "es": "Seunghoon Lee",
+    "ru": "Сынхун Ли"
+  },
+  "origins.crescent-boomerang.people.0.1": {
+    "en": "Flew it in the winning routine",
+    "es": "Lo lanzó en la actuación ganadora",
+    "ru": "Запускал её в победном номере"
+  },
+  "origins.crescent-boomerang.locations.hangar-7.4": {
+    "en": "World Final",
+    "es": "Final mundial",
+    "ru": "Мировой финал"
+  },
+  "origins.crescent-boomerang.locations.hangar-7.5": {
+    "en": "Hangar-7, Salzburg, Austria",
+    "es": "Hangar-7, Salzburgo, Austria",
+    "ru": "«Ангар-7», Зальцбург, Австрия"
+  },
+  "origins.crescent-boomerang.sources.0.0": {
+    "en": "Red Bull · World Final 2022 results",
+    "es": "Red Bull · Resultados de la final de 2022",
+    "ru": "Red Bull · Итоги финала 2022"
+  },
+  "origins.crescent-boomerang.sources.1.0": {
+    "en": "WePlay · Boomerang plane (2018)",
+    "es": "WePlay · Avión bumerán (2018)",
+    "ru": "WePlay · Самолёт-бумеранг (2018)"
+  },
+  "origins.crescent-boomerang.sources.2.0": {
+    "en": "Foldable Flight · Crescent Boomerang tutorial",
+    "es": "Foldable Flight · Tutorial del Crescent Boomerang",
+    "ru": "Foldable Flight · Видеоурок Crescent Boomerang"
+  },
+  "origins.sky-king.model": {
+    "en": "Sky King · Takuo Toda",
+    "es": "Sky King · Takuo Toda",
+    "ru": "Sky King · Такуо Тода"
+  },
+  "origins.sky-king.date": {
+    "en": "2009 · time-aloft record, 27.9 s",
+    "es": "2009 · récord de tiempo en el aire, 27,9 s",
+    "ru": "2009 · рекорд времени полёта, 27,9 с"
+  },
+  "origins.sky-king.story": {
+    "en": "Takuo Toda folds his planes from one uncut sheet. In 2009 a modified Sky King stayed up for 27.9 s and took the Guinness record; in 2010 his newer Zero Fighter reached 29.2 s.",
+    "es": "Takuo Toda pliega sus aviones con una sola hoja sin cortes. En 2009 un Sky King modificado se mantuvo 27,9 s en el aire y logró el récord Guinness; en 2010 su Zero Fighter, más nuevo, llegó a 29,2 s.",
+    "ru": "Такуо Тода складывает самолёты из одного неразрезанного листа. В 2009 году доработанный Sky King продержался в воздухе 27,9 с и установил рекорд Guinness; в 2010 году его новая модель Zero Fighter продержалась 29,2 с."
+  },
+  "origins.sky-king.discovery": {
+    "en": "The squashed nose stacks layers at the front, so the plane survives a hard throw and still glides.",
+    "es": "La punta aplastada acumula capas delante, así que el avión aguanta un lanzamiento fuerte y aun así planea.",
+    "ru": "Расплющенный нос собирает слои спереди: самолёт выдерживает сильный бросок и всё равно планирует."
+  },
+  "origins.sky-king.people.0.0": {
+    "en": "Takuo Toda",
+    "es": "Takuo Toda",
+    "ru": "Такуо Тода"
+  },
+  "origins.sky-king.people.0.1": {
+    "en": "Designed the Sky King and set the 2009 and 2010 records",
+    "es": "Diseñó el Sky King y logró los récords de 2009 y 2010",
+    "ru": "Придумал Sky King и установил рекорды 2009 и 2010 годов"
+  },
+  "origins.sky-king.locations.japan.4": {
+    "en": "Designer’s country",
+    "es": "País del diseñador",
+    "ru": "Страна автора"
+  },
+  "origins.sky-king.locations.japan.5": {
+    "en": "Japan",
+    "es": "Japón",
+    "ru": "Япония"
+  },
+  "origins.sky-king.sources.0.0": {
+    "en": "WIRED · Takuo Toda folds the Sky King (2009)",
+    "es": "WIRED · Takuo Toda pliega el Sky King (2009)",
+    "ru": "WIRED · Такуо Тода складывает Sky King (2009)"
+  },
+  "origins.sky-king.sources.1.0": {
+    "en": "TIME · Best Inventions of 2009",
+    "es": "TIME · Mejores inventos de 2009",
+    "ru": "TIME · Лучшие изобретения 2009 года"
+  },
+  "origins.sky-king.sources.2.0": {
+    "en": "Guinness World Records · Longest time flying a paper aircraft",
+    "es": "Guinness World Records · Más tiempo de vuelo de un avión de papel",
+    "ru": "Guinness World Records · Самый долгий полёт бумажного самолёта"
+  },
+  "pilots.yuri-gagarin.model": {
+    "en": "Yuri Gagarin",
+    "es": "Yuri Gagarin",
+    "ru": "Юрий Гагарин"
+  },
+  "pilots.yuri-gagarin.date": {
+    "en": "1955–1957 · Jet training",
+    "es": "1955–1957 · Instrucción de vuelo a reacción",
+    "ru": "1955–1957 · Учебные полёты на реактивном самолёте"
+  },
+  "pilots.yuri-gagarin.story": {
+    "en": "Gagarin trained at the flight school in Chkalov and progressed to the MiG-15bis jet. He graduated in 1957.",
+    "es": "Gagarin estudió en la escuela de vuelo de Chkálov y llegó a pilotar el reactor MiG-15bis. Se graduó en 1957.",
+    "ru": "Гагарин учился в лётном училище в Чкалове и на последнем этапе освоил реактивный МиГ-15бис. Он окончил училище в 1957 году."
+  },
+  "pilots.yuri-gagarin.discovery": {
+    "en": "On 12 April 1961 he launched from Baikonur aboard the Vostok spacecraft and became the first person in space.",
+    "es": "El 12 de abril de 1961 despegó de Baikonur a bordo de la nave Vostok y se convirtió en la primera persona en viajar al espacio.",
+    "ru": "12 апреля 1961 года он стартовал с Байконура на космическом корабле «Восток» и стал первым человеком в космосе."
+  },
+  "pilots.yuri-gagarin.locations.chkalov.4": {
+    "en": "Jet training",
+    "es": "Instrucción de vuelo",
+    "ru": "Лётная учёба"
+  },
+  "pilots.yuri-gagarin.locations.chkalov.5": {
+    "en": "Chkalov, USSR (now Orenburg, Russia)",
+    "es": "Chkálov, URSS (hoy Oremburgo, Rusia)",
+    "ru": "Чкалов, СССР (ныне Оренбург, Россия)"
+  },
+  "pilots.yuri-gagarin.locations.chkalov.6": {
+    "en": "1955–1957",
+    "es": "1955–1957",
+    "ru": "1955–1957"
+  },
+  "pilots.yuri-gagarin.locations.baikonur.4": {
+    "en": "Vostok launch",
+    "es": "Lanzamiento de Vostok",
+    "ru": "Старт «Востока»"
+  },
+  "pilots.yuri-gagarin.locations.baikonur.5": {
+    "en": "Baikonur, USSR (now Kazakhstan)",
+    "es": "Baikonur, URSS (hoy Kazajistán)",
+    "ru": "Байконур, СССР (ныне Казахстан)"
+  },
+  "pilots.yuri-gagarin.locations.baikonur.6": {
+    "en": "12 April 1961",
+    "es": "12 de abril de 1961",
+    "ru": "12 апреля 1961"
+  },
+  "pilots.yuri-gagarin.sources.0.0": {
+    "en": "Russian State Archive · Gagarin’s training",
+    "es": "Archivo estatal ruso · Formación de Gagarin",
+    "ru": "РГАНТД · Лётная учёба Гагарина"
+  },
+  "pilots.yuri-gagarin.sources.1.0": {
+    "en": "Presidential Library · Vostok flight",
+    "es": "Biblioteca Presidencial · Vuelo de Vostok",
+    "ru": "Президентская библиотека · Полёт «Востока»"
+  },
+  "pilots.yuri-gagarin.illustration.caption": {
+    "en": "MiG-15bis on display in Orenburg",
+    "es": "MiG-15bis expuesto en Oremburgo",
+    "ru": "МиГ-15бис на постаменте в Оренбурге"
+  },
+  "pilots.john-glenn.model": {
+    "en": "John Glenn",
+    "es": "John Glenn",
+    "ru": "Джон Гленн"
+  },
+  "pilots.john-glenn.date": {
+    "en": "16 July 1957 · Project Bullet",
+    "es": "16 de julio de 1957 · Proyecto Bullet",
+    "ru": "16 июля 1957 · Проект Bullet"
+  },
+  "pilots.john-glenn.story": {
+    "en": "For Project Bullet, test pilot John Glenn flew an F8U-1P Crusader from Los Alamitos, California, to Brooklyn, New York.",
+    "es": "En el Proyecto Bullet, el piloto de pruebas John Glenn voló en un F8U-1P Crusader desde Los Alamitos, California, hasta Brooklyn, Nueva York.",
+    "ru": "В проекте Bullet лётчик-испытатель Джон Гленн перелетел на F8U-1P Crusader из Лос-Аламитоса в Калифорнии в Бруклин, Нью-Йорк."
+  },
+  "pilots.john-glenn.discovery": {
+    "en": "The crossing took about 3 hours and 23 minutes, averaging faster than sound. Glenn’s later Earth orbits in 1962 were aboard Friendship 7.",
+    "es": "El viaje duró unas 3 horas y 23 minutos, con una velocidad media superior a la del sonido. En 1962, Glenn orbitó la Tierra a bordo de Friendship 7.",
+    "ru": "Перелёт занял около 3 часов 23 минут. Средняя скорость превысила скорость звука. В 1962 году Гленн облетел Землю на корабле Friendship 7."
+  },
+  "pilots.john-glenn.locations.los-alamitos.4": {
+    "en": "Takeoff",
+    "es": "Despegue",
+    "ru": "Взлёт"
+  },
+  "pilots.john-glenn.locations.los-alamitos.5": {
+    "en": "Los Alamitos, California, USA",
+    "es": "Los Alamitos, California, EE. UU.",
+    "ru": "Лос-Аламитос, Калифорния, США"
+  },
+  "pilots.john-glenn.locations.floyd-bennett.4": {
+    "en": "Landing",
+    "es": "Aterrizaje",
+    "ru": "Посадка"
+  },
+  "pilots.john-glenn.locations.floyd-bennett.5": {
+    "en": "Floyd Bennett Field, Brooklyn, USA",
+    "es": "Floyd Bennett Field, Brooklyn, EE. UU.",
+    "ru": "Флойд-Беннетт-Филд, Бруклин, США"
+  },
+  "pilots.john-glenn.sources.0.0": {
+    "en": "U.S. Naval History and Heritage Command",
+    "es": "Comando de Historia y Patrimonio Naval de EE. UU.",
+    "ru": "Управление истории и наследия ВМС США"
+  },
+  "pilots.john-glenn.sources.1.0": {
+    "en": "Ohio State University · John Glenn archive",
+    "es": "Universidad Estatal de Ohio · Archivo de John Glenn",
+    "ru": "Университет штата Огайо · Архив Джона Гленна"
+  },
+  "pilots.john-glenn.sources.2.0": {
+    "en": "NASA · Glenn’s aviation and space flights",
+    "es": "NASA · Vuelos de Glenn",
+    "ru": "NASA · Авиационные и космические полёты Гленна"
+  },
+  "pilots.john-glenn.illustration.caption": {
+    "en": "RF-8A (formerly F8U-1P), another airplane of the same type, c. 1963",
+    "es": "RF-8A (antes F8U-1P), otro avión del mismo tipo, hacia 1963",
+    "ru": "RF-8A (прежнее название F8U-1P), другой самолёт того же типа, около 1963 года"
+  }
+}

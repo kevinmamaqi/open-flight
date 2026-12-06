@@ -1,10 +1,10 @@
-import { currentLocale, localizedLinks } from './atlas-nav.js?v=099cc88ee9fc'
-import { studioLink } from './atlas-guide.js?v=099cc88ee9fc'
-import { planeCatalog } from './assets/planes/catalog.js?v=099cc88ee9fc'
+import { currentLocale, localizedLinks } from './atlas-nav.js?v=f622ac1bf4f9'
+import { studioLink } from './atlas-guide.js?v=f622ac1bf4f9'
+import { planeCatalog } from './assets/planes/catalog.js?v=f622ac1bf4f9'
 const $ = (id) => document.getElementById(id)
 const lang = currentLocale()
 const ru = lang === 'ru'
-document.documentElement.lang = lang
+if (!document.documentElement.dataset.webLocale) document.documentElement.lang = lang
 localizedLinks(lang)
 const sp = {
   over: 'Biblioteca abierta',

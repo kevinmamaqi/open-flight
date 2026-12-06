@@ -124,7 +124,7 @@ const translations = {
 const lang = currentLocale()
 const copy = translations[lang]
 const get = (id) => document.getElementById(id)
-document.documentElement.lang = lang
+if (!document.documentElement.dataset.webLocale) document.documentElement.lang = lang
 document.title = copy.title + ' · Open Flight'
 for (const node of document.querySelectorAll('[data-text]')) {
   if (copy[node.dataset.text]) node.textContent = copy[node.dataset.text]

@@ -38,7 +38,7 @@ const texts = {
 }
 for (const [id, txt] of Object.entries(texts)) $(id).textContent = txt
 document.title = texts.title + ' · Open Flight'
-document.documentElement.lang = lang
+if (!document.documentElement.dataset.webLocale) document.documentElement.lang = lang
 $('foot-home').href = homeURL(lang)
 $('print').onclick = () => window.print()
 const url = new URL(location.href)

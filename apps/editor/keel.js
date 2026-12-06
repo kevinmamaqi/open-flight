@@ -177,7 +177,7 @@ if (location.hash === '#comparison') get('comparison').open=true;
 let state = readState(new URLSearchParams(location.search));
 let plan;
 
-document.documentElement.lang = lang;
+if (!document.documentElement.dataset.webLocale) document.documentElement.lang = lang;
 document.title = t("title") + " · Open Flight";
 for (const el of document.querySelectorAll("[data-word]"))
   el.textContent = t(el.dataset.word);

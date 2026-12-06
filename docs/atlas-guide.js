@@ -1,63 +1,32 @@
-import { k3Facts } from './assets/atlas/k3-facts.js?v=099cc88ee9fc'
-import { appearanceArtPath } from './model-appearance.js?v=099cc88ee9fc'
-import { objects } from './assets/objects/activities.js?v=099cc88ee9fc'
-import { flightPhysics } from './atlas-physics.js?v=099cc88ee9fc'
-import { baselines } from './assets/atlas/baselines.js?v=099cc88ee9fc'
-import { planeCatalog } from './assets/planes/catalog.js?v=099cc88ee9fc'
+import localizedCopy from "./assets/copy/atlas-guide.json?v=f622ac1bf4f9" with { type: "json" }
+import { k3Facts } from './assets/atlas/k3-facts.js?v=f622ac1bf4f9'
+import { appearanceArtPath } from './model-appearance.js?v=f622ac1bf4f9'
+import { objects } from './assets/objects/activities.js?v=f622ac1bf4f9'
+import { flightPhysics } from './atlas-physics.js?v=f622ac1bf4f9'
+import { baselines } from './assets/atlas/baselines.js?v=f622ac1bf4f9'
+import { planeCatalog } from './assets/planes/catalog.js?v=f622ac1bf4f9'
 
 export const languages = ['en', 'es', 'ru']
 export const words = (en, es, ru) => ({ en, es, ru })
 const w = words
 const shapes = {
-  monarch: w(
-    'Follow the orange forewing to its long tip. The black veins help you see its sweep.',
-    'Sigue el ala naranja hasta la punta alargada. Las venas negras te ayudan a ver su forma.',
-    'Проследи за чёрными жилками до вытянутого кончика оранжевого крыла.',
-  ),
-  morpho: w(
-    'Trace the broad blue forewing and rounded hindwing. Both sides fold up from the narrow body.',
-    'Recorre el ala delantera ancha y la trasera redondeada. Ambas se levantan desde el cuerpo estrecho.',
-    'Обведи широкое синее переднее крыло и округлое заднее. Крылья поднимаются от узкого корпуса.',
-  ),
-  swallowtail: w(
-    'Find the short tail on each hindwing. The adjustable tabs sit closer to the body.',
-    'Busca la cola corta de cada ala trasera. Las aletas ajustables están más cerca del cuerpo.',
-    'Найдите короткий хвостик на каждом заднем крыле. Регулируемые язычки расположены ближе к корпусу.',
-  ),
+  monarch: localizedCopy["shapes.monarch"],
+  morpho: localizedCopy["shapes.morpho"],
+  swallowtail: localizedCopy["shapes.swallowtail"],
 }
 const copy = {
-  butterfly: w('Cut and fold', 'Recortar y plegar', 'Вырезать и сложить'),
-  plane: w('Fold a whole sheet', 'Plegar una hoja entera', 'Сложить целый лист'),
-  butterflyTools: w(
-    '120 g/m² paper, scissors, ruler, one 33 mm clip and a spare, and a glue stick',
-    'Papel de 120 g/m², tijeras, regla, un clip de 33 mm y otro de repuesto, y pegamento de barra',
-    'Бумага 120 г/м², ножницы, линейка, скрепка 33 мм и запасная, клей-карандаш',
-  ),
-  planeTools: w(
-    'One rectangular sheet and a ruler. You can start with plain paper.',
-    'Una hoja rectangular y una regla. Puedes usar papel sin imprimir.',
-    'Прямоугольный лист и линейка. Подойдёт обычная бумага без рисунка.',
-  ),
-  span: w('Wingspan', 'Envergadura', 'Размах крыльев'),
-  rootAngle: w(
-    'Wing angle (V)',
-    'Ángulo de las alas (V)',
-    'Угол крыльев (V)',
-  ),
-  tab: w('Rear tab depth', 'Profundidad de la aleta de cola', 'Глубина заднего язычка'),
-  tip: w('Wingtip height','Altura de las puntas','Высота кончиков'),
-  clip: w(
-    'Nose to rear of clip',
-    'Del morro al extremo trasero del clip',
-    'От носа до заднего конца скрепки',
-  ),
-  keel: w('Body fold depth', 'Profundidad del pliegue del fuselaje', 'Глубина сгиба корпуса'),
-  winglet: w('Wingtip fold', 'Pliegue de la punta', 'Загиб законцовки'),
-  wingTrial: w(
-    'Start with both tabs level. Raise one tab a little on a second run. Which side receives more first landings?',
-    'Empieza con las dos aletas de cola a ras. En la segunda serie sube un poco una sola. ¿En qué lado se concentran las primeras tomas de contacto?',
-    'Сначала выровняй оба язычка. Для второй серии немного подними один. С какой стороны окажется больше первых касаний?',
-  ),
+  butterfly: localizedCopy["copy.butterfly"],
+  plane: localizedCopy["copy.plane"],
+  butterflyTools: localizedCopy["copy.butterflyTools"],
+  planeTools: localizedCopy["copy.planeTools"],
+  span: localizedCopy["copy.span"],
+  rootAngle: localizedCopy["copy.rootAngle"],
+  tab: localizedCopy["copy.tab"],
+  tip: localizedCopy["copy.tip"],
+  clip: localizedCopy["copy.clip"],
+  keel: localizedCopy["copy.keel"],
+  winglet: localizedCopy["copy.winglet"],
+  wingTrial: localizedCopy["copy.wingTrial"],
 }
 export const designIds = [...Object.keys(baselines), ...planeCatalog.map((p) => p.model_id), ...objects.map(item => item.id)]
 export function foldedLink(species, locale, settings = {}) {
@@ -123,21 +92,9 @@ export function fieldModel(id, locale = 'en') {
   }
 }
 const questions = {
-  butterfly: w(
-    'Do the two wing shapes leave different clusters of landing marks?',
-    '¿Las dos formas de ala dejan grupos de marcas distintos?',
-    'Различаются ли группы отметок у двух форм крыла?',
-  ),
-  airplane: w(
-    'How often does each whole-sheet fold land inside the same broad gate?',
-    '¿Cuántas veces cae cada avión dentro de la misma puerta ancha?',
-    'Сколько раз каждый самолёт приземлится в одних и тех же широких воротах?',
-  ),
-  mixed: w(
-    'How do a clipped butterfly and a folded airplane settle after the same gentle release?',
-    '¿Cómo planean una mariposa con clip y un avión plegado cuando los sueltas igual de suave?',
-    'Как планируют бабочка со скрепкой и бумажный самолёт при одинаковом мягком запуске?',
-  ),
+  butterfly: localizedCopy["questions.butterfly"],
+  airplane: localizedCopy["questions.airplane"],
+  mixed: localizedCopy["questions.mixed"],
 }
 export function compareModels(left = 'monarch', right = 'morpho', locale = 'en') {
   if (!languages.includes(locale) || left === right)

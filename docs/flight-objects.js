@@ -1,9 +1,9 @@
-import { mountWorkbench, workbenchMarkup } from './model-workbench.js?v=099cc88ee9fc'
-import { objectDrawing, coloredPacket } from './assets/objects/appearance.js?v=099cc88ee9fc'
-import { bookFromStudio } from './model-studio.js?v=099cc88ee9fc'
-import { currentLocale, localizedLinks } from './atlas-nav.js?v=099cc88ee9fc'
-import { flightObjects } from './assets/objects/activities.js?v=099cc88ee9fc'
-import { objectCopy } from './flight-objects-copy.js?v=099cc88ee9fc'
+import { mountWorkbench, workbenchMarkup } from './model-workbench.js?v=f622ac1bf4f9'
+import { objectDrawing, coloredPacket } from './assets/objects/appearance.js?v=f622ac1bf4f9'
+import { bookFromStudio } from './model-studio.js?v=f622ac1bf4f9'
+import { currentLocale, localizedLinks } from './atlas-nav.js?v=f622ac1bf4f9'
+import { flightObjects } from './assets/objects/activities.js?v=f622ac1bf4f9'
+import { objectCopy } from './flight-objects-copy.js?v=f622ac1bf4f9'
 
 const $ = id => document.getElementById(id)
 const lang = currentLocale()
@@ -11,7 +11,7 @@ const copy = objectCopy[lang]
 const lab = flightObjects(lang)
 const url = new URL(location.href)
 const selected = lab.activities.find(item => item.id === url.searchParams.get('model')) ?? lab.activities[0]
-document.documentElement.lang = lang
+if (!document.documentElement.dataset.webLocale) document.documentElement.lang = lang
 document.title = selected.title + ' · ' + copy.title + ' · Open Flight'
 
 function element(tag, text) {

@@ -1,135 +1,101 @@
+import localizedCopy from "./assets/copy/site-home.json?v=f622ac1bf4f9" with { type: "json" }
 // The home page is the book's cover and front door. It shows the book, how a sheet becomes a
 // flight, where each reader starts (families, teachers, publishers and press, the curious), every
 // model, and the chapters. Chapter 1, "One sheet", is set on the page itself. The header comes
 // from site-navigation.js at build time.
-import { appendix, book, chapterLabel, chapters, plates } from './book/catalog.js?v=099cc88ee9fc'
-import { balloonArt, balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=099cc88ee9fc'
-import { openerPhoto } from './book/render-chapter.js?v=099cc88ee9fc'
-import { photoCredit, photoFor, photoPath } from './book/photos.js?v=099cc88ee9fc'
-import { fieldModel } from './atlas-guide.js?v=099cc88ee9fc'
-import { specimenPath } from './model-appearance.js?v=099cc88ee9fc'
-import { readySetById } from './print-and-play.js?v=099cc88ee9fc'
-import { workshopHome } from './assets/workshop-address.js?v=099cc88ee9fc'
-import { escapeHtml as e, publicPath, siteFooter, siteLabels, siteLocales } from './site-navigation.js?v=099cc88ee9fc'
+import { appendix, book, chapterLabel, chapters, plates } from './book/catalog.js?v=f622ac1bf4f9'
+import { balloonArt, balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=f622ac1bf4f9'
+import { openerPhoto } from './book/render-chapter.js?v=f622ac1bf4f9'
+import { photoCredit, photoFor, photoPath } from './book/photos.js?v=f622ac1bf4f9'
+import { fieldModel } from './atlas-guide.js?v=f622ac1bf4f9'
+import { specimenPath } from './model-appearance.js?v=f622ac1bf4f9'
+import { readySetById } from './print-and-play.js?v=f622ac1bf4f9'
+import { workshopHome } from './assets/workshop-address.js?v=f622ac1bf4f9'
+import { escapeHtml as e, publicPath, siteFooter, siteLabels, siteLocales } from './site-navigation.js?v=f622ac1bf4f9'
 
-const w = (en, es, ru) => ({ en, es, ru })
 const copy = {
   // Cover
-  start: w('Print your first three flyers', 'Imprime tus tres primeros modelos', 'Распечатайте первые три модели'),
+  start: localizedCopy["copy.start"],
   facts: [
-    w('14 flyers, one sheet each', '14 modelos, una hoja cada uno', '14 моделей, каждая из одного листа'),
-    w('Free to print on A4 or US Letter', 'Gratis para imprimir en A4 o Carta', 'Бесплатная печать на A4 или US Letter'),
-    w('Ages 5 to 95, no account', 'De 5 a 95 años, sin cuenta', 'От 5 до 95 лет, без регистрации'),
-    w('English · Español · Русский', 'English · Español · Русский', 'English · Español · Русский'),
+    localizedCopy["copy.facts.0"],
+    localizedCopy["copy.facts.1"],
+    localizedCopy["copy.facts.2"],
+    localizedCopy["copy.facts.3"],
   ],
-  printHelp: w('A butterfly, an airplane and a ring in one free PDF. You need scissors and two paper clips.',
-    'Una mariposa, un avión y un anillo en un solo PDF gratuito. Necesitas tijeras y dos clips.',
-    'Бабочка, самолёт и кольцо в одном бесплатном PDF. Понадобятся ножницы и две скрепки.'),
-  project: w('Project', 'Proyecto', 'Проект'),
-  plate: w('Plate', 'Lámina', 'Таблица'),
-  sheet: w('Sheet', 'Hoja', 'Лист'),
-  edition: w('Edition', 'Edición', 'Издание'),
-  webEdition: w('Free web edition', 'Edición web gratuita', 'Бесплатное веб-издание'),
-  previous: w('Previous plate', 'Lámina anterior', 'Предыдущая таблица'),
-  next: w('Next plate', 'Lámina siguiente', 'Следующая таблица'),
+  printHelp: localizedCopy["copy.printHelp"],
+  project: localizedCopy["copy.project"],
+  plate: localizedCopy["copy.plate"],
+  sheet: localizedCopy["copy.sheet"],
+  edition: localizedCopy["copy.edition"],
+  webEdition: localizedCopy["copy.webEdition"],
+  previous: localizedCopy["copy.previous"],
+  next: localizedCopy["copy.next"],
   // From sheet to flight
-  howTitle: w('From one sheet to a flight', 'De una hoja a un vuelo', 'От листа до полёта'),
+  howTitle: localizedCopy["copy.howTitle"],
   how: [
-    [w('Print', 'Imprime', 'Распечатайте'),
-      w('Print a sheet at 100% on A4 or US Letter. A 50 mm line on the page checks the scale.',
-        'Imprime una hoja al 100 % en A4 o Carta. Una línea de 50 mm en la página sirve para comprobar la escala.',
-        'Распечатайте лист в масштабе 100% на A4 или US Letter. Линия длиной 50 мм на странице поможет проверить масштаб.')],
-    [w('Fold', 'Pliega', 'Сложите'),
-      w('Follow the numbered steps. Fold on the dashed lines and cut only on the solid ones.',
-        'Sigue los pasos numerados. Pliega por las líneas discontinuas y recorta solo por las continuas.',
-        'Следуйте пронумерованным шагам. Сгибайте по пунктирным линиям, режьте только по сплошным.')],
-    [w('Fly', 'Lanza', 'Запустите'),
-      w('With a dart, mark the first touch of the floor. With the maple seed, count full turns as it falls.',
-        'Con un dardo, marca el primer contacto con el suelo. Con la semilla de arce, cuenta las vueltas completas durante la caída.',
-        'Для дротика отмечайте первое касание пола. У крылатки клёна считайте полные обороты при падении.')],
-    [w('Change one thing', 'Cambia una cosa', 'Измените что-то одно'),
-      w('Bend the dart’s back edges or move the maple seed’s clip. Try five times with each setting. What changed?',
-        'Dobla los bordes traseros del dardo o cambia de sitio el clip de la semilla. Haz cinco intentos con cada ajuste. ¿Qué ha cambiado?',
-        'Подогните задние кромки дротика или переставьте скрепку на крылатке. Сделайте по пять попыток с каждой настройкой. Что изменилось?')],
+    [localizedCopy["copy.how.0.0"],
+      localizedCopy["copy.how.0.1"]],
+    [localizedCopy["copy.how.1.0"],
+      localizedCopy["copy.how.1.1"]],
+    [localizedCopy["copy.how.2.0"],
+      localizedCopy["copy.how.2.1"]],
+    [localizedCopy["copy.how.3.0"],
+      localizedCopy["copy.how.3.1"]],
   ],
   // Where to start
-  startTitle: w('Where to start', 'Por dónde empezar', 'С чего начать'),
-  families: w('Families', 'Familias', 'Семьи'),
-  familiesTitle: w('Make one this afternoon', 'Haz uno esta tarde', 'Сделайте модель сегодня же'),
-  familiesText: w('Print the First flight set: a butterfly, an airplane and a ring. You need scissors and two paper clips.',
-    'Imprime el juego Primer vuelo: una mariposa, un avión y un anillo. Necesitas tijeras y dos clips.',
-    'Распечатайте набор «Первый полёт»: бабочку, самолёт и кольцо. Понадобятся ножницы и две скрепки.'),
-  familiesAction: w('Print the First flight set', 'Imprime el juego Primer vuelo', 'Распечатать набор «Первый полёт»'),
-  teachersTitle: w('A fair test for the whole class', 'Una prueba justa para toda la clase', 'Честный опыт для всего класса'),
-  teachers: w('Have a clear lane? Compare where a dart lands. Have a table and a safe drop zone? Count a maple seed’s turns. Get the pattern and guide for either experiment.',
-    '¿Tienes una zona de lanzamiento? Compara dónde aterriza un dardo. ¿Una mesa y espacio para dejar caer una semilla de arce? Cuenta sus vueltas. Descarga la plantilla y la guía de cada experimento.',
-    'Есть свободная полоса? Сравните места посадки дротика. Есть стол и место для падения? Посчитайте обороты крылатки. Для каждого опыта есть шаблон и инструкция.'),
-  teachersAction: w('Choose a classroom activity', 'Elige una actividad para clase', 'Выбрать опыт для класса'),
-  publishers: w('Publishers and press', 'Editoriales y prensa', 'Издательства и пресса'),
-  publishersTitle: w('A book looking for its publisher', 'Un libro que busca editorial', 'Книга ищет издателя'),
-  publishersText: w('{title} is being prepared as a printed book for readers aged 8 to 12, in English, Spanish and Russian. Rights in the printed edition and its translations are available.',
-    '{title} se está preparando como libro impreso para lectores de 8 a 12 años, en inglés, español y ruso. Los derechos de la edición impresa y de sus traducciones están disponibles.',
-    '{title} готовится к печати: это книга для читателей 8–12 лет на английском, испанском и русском. Права на печатное издание и переводы свободны.'),
-  curious: w('Curious minds', 'Mentes curiosas', 'Любознательным'),
-  curiousTitle: w('Why does paper fly?', '¿Por qué vuela el papel?', 'Почему бумага летает?'),
-  curiousText: w('Start with lift, weight, balance and drag, then follow flight through nature, history and space.',
-    'Empieza por la sustentación, el peso, el equilibrio y la resistencia, y sigue el vuelo por la naturaleza, la historia y el espacio.',
-    'Начните с подъёмной силы, веса, балансировки и сопротивления, а затем проследите полёт в природе, истории и космосе.'),
+  startTitle: localizedCopy["copy.startTitle"],
+  families: localizedCopy["copy.families"],
+  familiesTitle: localizedCopy["copy.familiesTitle"],
+  familiesText: localizedCopy["copy.familiesText"],
+  familiesAction: localizedCopy["copy.familiesAction"],
+  teachersTitle: localizedCopy["copy.teachersTitle"],
+  teachers: localizedCopy["copy.teachers"],
+  teachersAction: localizedCopy["copy.teachersAction"],
+  publishers: localizedCopy["copy.publishers"],
+  publishersTitle: localizedCopy["copy.publishersTitle"],
+  publishersText: localizedCopy["copy.publishersText"],
+  curious: localizedCopy["copy.curious"],
+  curiousTitle: localizedCopy["copy.curiousTitle"],
+  curiousText: localizedCopy["copy.curiousText"],
   // The fleet
-  fleetTitle: w('Fourteen flyers, one sheet each', 'Catorce modelos, una hoja cada uno', 'Четырнадцать моделей, каждая из одного листа'),
-  fleetText: w('Explore 14 flying models, each with a printable pattern and illustrated steps, plus a separate paper balloon lesson.',
-    'Explora 14 modelos voladores con plantillas para imprimir y pasos ilustrados, más una lección aparte para plegar un globo de papel.',
-    'Здесь 14 летающих моделей с шаблонами и пошаговыми рисунками, а также отдельный урок о бумажном шаре.'),
-  show: w('Show', 'Mostrar', 'Показать'),
-  all: w('All', 'Todos', 'Все'),
+  fleetTitle: localizedCopy["copy.fleetTitle"],
+  fleetText: localizedCopy["copy.fleetText"],
+  show: localizedCopy["copy.show"],
+  all: localizedCopy["copy.all"],
   // Contents
-  contentsLede: w('Ten chapters, free to read: from how flight works to flying on Mars.',
-    'Diez capítulos gratuitos: desde cómo funciona el vuelo hasta volar en Marte.',
-    'Десять бесплатных глав: от того, как устроен полёт, до полётов на Марсе.'),
-  soon: w('In preparation', 'En preparación', 'Готовится'),
-  appendix: w('Appendix', 'Apéndice', 'Приложение'),
-  photos: w('Chapter photographs', 'Fotografías de los capítulos', 'Фотографии глав'),
+  contentsLede: localizedCopy["copy.contentsLede"],
+  soon: localizedCopy["copy.soon"],
+  appendix: localizedCopy["copy.appendix"],
+  photos: localizedCopy["copy.photos"],
   // Chapter 1
   oneSheet: [
-    w('Every flyer in this book starts as one sheet of paper. Fold it, launch it, then change one thing and launch it again. That is the whole method, and it works at the kitchen table and in a classroom.',
-      'Cada modelo de este libro empieza siendo una hoja de papel. Plégala, lánzala, cambia una sola cosa y vuelve a lanzarla. Ese es todo el método, y funciona en la mesa de la cocina y en el aula.',
-      'Каждая модель в этой книге начинается с одного листа бумаги. Сложите его, запустите, измените что-то одно и запустите снова. В этом весь метод, и он работает и на кухонном столе, и в классе.'),
-    w('We say what we know and what we don’t. Numbers marked “estimate” come from the geometry. Tell us how yours fly.',
-      'Te contamos lo que sabemos y lo que no. Los números marcados como «estimación» salen de la geometría. Cuéntanos cómo vuelan los tuyos.',
-      'Мы говорим, что знаем и чего не знаем. Числа с пометкой «оценка» получены из геометрии. Расскажите, как летают ваши.'),
+    localizedCopy["copy.oneSheet.0"],
+    localizedCopy["copy.oneSheet.1"],
   ],
-  report: w('Tell us how yours flew', 'Cuéntanos cómo voló el tuyo', 'Расскажите, как летала ваша модель'),
+  report: localizedCopy["copy.report"],
   together: [
-    [w('Ages 5–7 · make it together', 'De 5 a 7 años · en compañía', '5–7 лет · делаем вместе'),
-      w('Choose a design and its colors. Two pairs of hands make the tricky folds and cuts easier. Point to where you think it will land.',
-        'Elige un modelo y sus colores. Con dos pares de manos, los pliegues y cortes difíciles salen mejor. Señala dónde crees que aterrizará.',
-        'Выберите модель и её окраску. Вдвоём сложные сгибы и надрезы получаются легче. Покажите, где, по-вашему, она приземлится.')],
-    [w('Ages 8–12 · run a flight test', 'De 8 a 12 años · una prueba de vuelo', '8–12 лет · лётное испытание'),
-      w('Mark where five flights land. Change one fold and fly five more from the same spot. What changed?',
-        'Marca dónde aterriza en cinco vuelos. Cambia un pliegue y haz otros cinco desde el mismo sitio. ¿Qué ha cambiado?',
-        'Отметьте, куда модель приземлится в пяти полётах. Измените один сгиб и сделайте ещё пять запусков с того же места. Что изменилось?')],
-    [w('Any age · go deeper', 'Cualquier edad · más a fondo', 'Любой возраст · копнём глубже'),
-      w('Open “Go deeper” on each plate: the real physics, the numbers and where they come from. Then ask what the next flight could tell you, and let the builder choose the next change.',
-        'Abre «Más a fondo» en cada lámina: la física de verdad, los números y de dónde salen. Después pregunta qué podría enseñaros el próximo vuelo y deja que quien construye elija el siguiente cambio.',
-        'Откройте раздел «Копнём глубже» на каждой таблице: настоящая физика, цифры и откуда они взялись. Потом спросите, что может показать следующий полёт, и дайте конструктору выбрать следующее изменение.')],
+    [localizedCopy["copy.together.0.0"],
+      localizedCopy["copy.together.0.1"]],
+    [localizedCopy["copy.together.1.0"],
+      localizedCopy["copy.together.1.1"]],
+    [localizedCopy["copy.together.2.0"],
+      localizedCopy["copy.together.2.1"]],
   ],
   // The printed book
-  bookEyebrow: w('The printed edition · in preparation', 'La edición impresa · en preparación', 'Печатное издание · готовится'),
-  bookTitle: w('On its way to print', 'Camino de la imprenta', 'На пути к печати'),
-  bookText: w('The Shape of Flight is becoming a printed book for readers aged 8 to 12: every model, every experiment and the science behind them in one place to keep. The current proof has 136 pages with seven chapters, an annex with every model and a section on paper balloons. Reserve a copy and we will write to you once, when it can be ordered.',
-    'La forma del vuelo será un libro impreso para lectores de 8 a 12 años: todos los modelos, todos los experimentos y la ciencia que los explica, juntos en un libro para conservar. La maqueta actual tiene 136 páginas con siete capítulos, un anexo con todos los modelos y una sección sobre globos de papel. Reserva un ejemplar y te escribiremos una vez, cuando se pueda pedir.',
-    '«Форма полёта» станет печатной книгой для читателей 8–12 лет: все модели, все опыты и наука о них в одной книге, которую можно хранить. В текущей вёрстке 136 страниц, семь глав, приложение со всеми моделями и раздел о бумажных шарах. Забронируйте экземпляр, и мы напишем вам один раз, когда книгу можно будет заказать.'),
+  bookEyebrow: localizedCopy["copy.bookEyebrow"],
+  bookTitle: localizedCopy["copy.bookTitle"],
+  bookText: localizedCopy["copy.bookText"],
   bookFacts: [
-    [w('Pages in the proof', 'Páginas en la maqueta', 'Страниц в вёрстке'), '136'],
-    [w('Reader ages', 'Edad lectora', 'Возраст читателей'), '8–12'],
-    [w('Models', 'Modelos', 'Моделей'), '14'],
-    [w('Languages', 'Idiomas', 'Языки'), 'EN · ES · RU'],
+    [localizedCopy["copy.bookFacts.0.0"], '136'],
+    [localizedCopy["copy.bookFacts.1.0"], '8–12'],
+    [localizedCopy["copy.bookFacts.2.0"], '14'],
+    [localizedCopy["copy.bookFacts.3.0"], 'EN · ES · RU'],
   ],
-  bookAction: w('About the book', 'Sobre el libro', 'О книге'),
-  bookWrite: w('Write to us about the book', 'Escríbenos sobre el libro', 'Написать нам о книге'),
-  spreads: w('Pages from an earlier English preview.', 'Páginas de una vista previa anterior en inglés.', 'Страницы раннего пробного выпуска на английском.'),
+  bookAction: localizedCopy["copy.bookAction"],
+  bookWrite: localizedCopy["copy.bookWrite"],
+  spreads: localizedCopy["copy.spreads"],
 }
-const ogLocale = { en: 'en_US', es: 'es_ES', ru: 'ru_RU' }
+const ogLocale = localizedCopy["ogLocale"]
 /** Reading together by age, shared with the teachers page: [label, advice] pairs. */
 export const readingTogether = copy.together
 
@@ -319,7 +285,7 @@ export function renderHome(lang) {
           <div class="actions"><a class="button primary" href="${firstSet}">${copy.start[lang]}</a></div>
           <p class="hint">${copy.printHelp[lang]}</p>
           <p><a class="text-link" href="${reserve}">${siteLabels.reserve[lang]} →</a></p>
-          <ul class="hero-facts">${copy.facts.map(fact => '<li>' + e(fact[lang]) + '</li>').join('')}</ul>
+          <ul class="hero-facts">${copy.facts.map((fact, index) => '<li' + (index === copy.facts.length - 1 ? ' data-language-count' : '') + '>' + e(fact[lang]) + '</li>').join('')}</ul>
         </div>
         ${cover(lang)}
       </div>

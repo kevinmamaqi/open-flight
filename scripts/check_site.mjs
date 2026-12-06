@@ -7,6 +7,7 @@ import { languageAlternates, sitemapRoutes } from '../apps/editor/site-pages.js'
 import { publicPath, siteLocales } from '../apps/editor/site-navigation.js'
 import { balloonGuidePath, balloonRoute } from '../apps/editor/book/chapters/paper-balloons.js'
 import { workshopRoutes } from '../apps/editor/workshops.js'
+import { localePath, sourcePages, webLocales } from './localize_site.mjs'
 
 const output = resolve(process.argv[2] ?? 'dist/site')
 const sitemap = readFileSync(join(output, 'sitemap.xml'), 'utf8')
@@ -14,12 +15,16 @@ assert.match(readFileSync(join(output, 'robots.txt'), 'utf8'), /^Sitemap: https:
 const agentGuide = readFileSync(join(output, 'llms.txt'), 'utf8')
 assert.match(agentGuide, /^# Open Flight$/m)
 assert.ok(agentGuide.includes(workshopHome + 'print/manifest.json'))
+const mapModule = readFileSync(join(output, 'model-map.js'), 'utf8')
+assert.match(mapModule, /['"]\.\/assets\/copy\/model-map\.json\?v=[a-f0-9]{12}['"] with \{ type: ['"]json['"] \}/)
+assert.ok(existsSync(join(output, 'assets/copy/model-map.json')))
 const titles = new Set()
 const descriptions = new Set()
 // Print & Play pages are written by scripts/build_print_and_play.mjs.
 const routes = ['home', ...sitemapRoutes, 'print']
 const indexed = [...sitemap.matchAll(/<url><loc>([^<]+)<\/loc>(.*?)<\/url>/g)]
-assert.equal(indexed.length, routes.length * siteLocales.length)
+const webRelease = existsSync(join(output, 'assets/copy/web'))
+assert.equal(indexed.length, routes.length * (siteLocales.length + (webRelease ? webLocales.length : 0)))
 const sitemapEntries = new Map(indexed.map(([, url, alternates]) => [url, alternates]))
 
 function checkLocalResource(path, canonical, product) {
@@ -70,17 +75,20 @@ for (const route of routes) {
     assert.ok(!got.robots?.includes('noindex'), canonical)
     descriptions.add(got.description)
     titles.add(got.title)
-    assert.deepEqual(got.alternates, Object.fromEntries(languageAlternates(route)), canonical)
+    const extra = webRelease ? webLocales.map(locale => [locale, workshopHome + localePath(locale) + '/' +
+      (route === 'home' ? '' : route + '/')]) : []
+    assert.deepEqual(got.alternates, Object.fromEntries([...languageAlternates(route), ...extra]), canonical)
     if (route === 'home') assert.equal(got.agentGuide, workshopHome + 'llms.txt', canonical)
     if (route === 'home' || route === 'flying-objects')
       assert.ok(got.resources.some(href => href.endsWith(publicPath(balloonRoute, lang))), canonical + ' needs the paper balloon link')
     assert.ok(sitemapEntries.has(canonical), canonical + ' is missing from the sitemap')
-    for (const [locale, href] of languageAlternates(route))
+    for (const [locale, href] of [...languageAlternates(route), ...extra])
       assert.ok(sitemapEntries.get(canonical).includes(`hreflang="${locale}" href="${href}"`), canonical)
     if (route !== 'home' && route !== 'print') {
       // Every page loads the navigation script; a plate adds its own.
       const isPlate = route.includes('/') && route !== balloonRoute && !workshopRoutes.includes(route)
-      assert.equal(got.externalScripts, route === 'contact' ? 3 : isPlate || route === 'contest-scorecard' || workshopRoutes.includes(route) ? 2 : 1, canonical + ' unexpected script count')
+      assert.equal(got.externalScripts, (webRelease ? 1 : 0) +
+        (route === 'contact' ? 3 : isPlate || route === 'contest-scorecard' || workshopRoutes.includes(route) ? 2 : 1), canonical + ' unexpected script count')
       if (workshopRoutes.includes(route)) {
         assert.ok(document.includes('data-print-page') && document.includes('workshop-tally'), canonical + ' needs the printable team log')
         assert.ok(got.resources.some(href => href.includes('print/singles/')), canonical + ' needs its build sheet')
@@ -116,6 +124,33 @@ for (const route of routes) {
     }
     ids = new Set([...document.matchAll(/\sid="([^"]+)"/g)].map(match => match[1]))
     for (const resource of got.resources) checkLocalResource(resource, canonical, route !== 'home')
+  }
+}
+if (webRelease) {
+  for (const locale of webLocales) {
+    const prefix = localePath(locale) + '/'
+    for (const file of sourcePages(output)) {
+      const path = file.replace(/(^|\/)index\.html$/, '$1')
+      const canonical = workshopHome + prefix + path
+      const html = readFileSync(join(output, prefix + file), 'utf8')
+      assert.match(html, new RegExp(`<html[^>]+lang="${locale}"`), canonical)
+      assert.ok(!html.includes('>undefined<'), canonical + ' contains unresolved copy')
+      if (sitemapEntries.has(canonical)) {
+        assert.ok(html.includes(`<link rel="canonical" href="${canonical}">`), canonical)
+        const alternates = [...html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">/g)]
+        assert.equal(alternates.length, siteLocales.length + webLocales.length + 1, canonical)
+        for (const [, code, href] of alternates) {
+          assert.ok(sitemapEntries.get(canonical).includes(`hreflang="${code}" href="${href}"`), canonical)
+          assert.ok(sitemapEntries.has(href), canonical + ' alternate missing from sitemap ' + href)
+        }
+      }
+      const links = new HTMLRewriter().on('a[href],form[action]', { element(el) {
+        const link = el.getAttribute(el.tagName === 'form' ? 'action' : 'href')
+        if (link && (link.startsWith('/' + prefix) || link.startsWith('/print/') || link.startsWith('/library/')))
+          checkLocalResource(link.replaceAll('&amp;', '&'), canonical, false)
+      } })
+      links.transform(html)
+    }
   }
 }
 // The design catalog for agents and apps (scripts/build_agent_api.mjs): parseable, licensed,

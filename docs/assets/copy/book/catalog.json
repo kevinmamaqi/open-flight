@@ -1,0 +1,321 @@
+{
+  "titleLines": {
+    "en": [
+      "The Shape",
+      "of Flight"
+    ],
+    "es": [
+      "La forma",
+      "del vuelo"
+    ],
+    "ru": [
+      "Форма",
+      "полёта"
+    ]
+  },
+  "book.collection": {
+    "en": "Collection 01",
+    "es": "Colección 01",
+    "ru": "Коллекция 01"
+  },
+  "book.subtitle": {
+    "en": "Paper models, experiments and the science of flight",
+    "es": "Modelos de papel, experimentos y la ciencia de volar",
+    "ru": "Бумажные модели, опыты и наука о полёте"
+  },
+  "book.promise": {
+    "en": "Fourteen flying things, each from one sheet of paper: eight airplanes, three butterflies and three flying objects. How to make them, how they fly and where their ideas come from. Free to read and print.",
+    "es": "Catorce cosas que vuelan, cada una de una sola hoja de papel: ocho aviones, tres mariposas y tres objetos voladores. Cómo hacerlas, cómo vuelan y de dónde vienen sus ideas. Gratis para leer e imprimir.",
+    "ru": "Четырнадцать летающих моделей, каждая из одного листа бумаги: восемь самолётов, три бабочки и три летающих предмета. Как их сделать, как они летают и откуда взялась их идея. Читать и печатать бесплатно."
+  },
+  "chapters.one-sheet.title": {
+    "en": "One sheet",
+    "es": "Una hoja",
+    "ru": "Один лист"
+  },
+  "chapters.one-sheet.standfirst": {
+    "en": "Why paper flight, and how to read this book together.",
+    "es": "Por qué volar con papel y cómo leer este libro juntos.",
+    "ru": "Зачем запускать бумагу и как читать эту книгу вместе."
+  },
+  "chapters.how-it-flies.title": {
+    "en": "How flight works",
+    "es": "Cómo funciona el vuelo",
+    "ru": "Как устроен полёт"
+  },
+  "chapters.how-it-flies.standfirst": {
+    "en": "Lift, weight, balance and drag, shown with paper.",
+    "es": "Sustentación, peso, equilibrio y resistencia, explicados con papel.",
+    "ru": "Подъёмная сила, вес, балансировка и сопротивление на примере бумаги."
+  },
+  "chapters.nature.title": {
+    "en": "Nature’s flyers",
+    "es": "Los voladores de la naturaleza",
+    "ru": "Летуны природы"
+  },
+  "chapters.nature.standfirst": {
+    "en": "Seeds, insects, pterosaurs, birds and bats: how flight evolved, and what paper can copy.",
+    "es": "Semillas, insectos, pterosaurios, aves y murciélagos: cómo evolucionó el vuelo y qué puede copiar el papel.",
+    "ru": "Семена, насекомые, птерозавры, птицы и летучие мыши: как появился полёт и что может повторить бумага."
+  },
+  "chapters.airplanes.title": {
+    "en": "Airplanes",
+    "es": "Aviones",
+    "ru": "Самолёты"
+  },
+  "chapters.airplanes.standfirst": {
+    "en": "One sheet each. Four folds named after real aircraft, and four Open Flight versions of record-setting paper planes.",
+    "es": "Una hoja cada uno. Cuatro modelos con el nombre de aviones reales y cuatro versiones Open Flight de aviones de papel de récord.",
+    "ru": "Один лист на каждый. Четыре модели с настоящими прототипами и четыре версии Open Flight рекордных бумажных самолётов."
+  },
+  "chapters.butterflies.title": {
+    "en": "Butterflies",
+    "es": "Mariposas",
+    "ru": "Бабочки"
+  },
+  "chapters.butterflies.standfirst": {
+    "en": "Three paper gliders. Cut, fold, clip and trim, then tell us how they flew.",
+    "es": "Tres planeadores de papel. Recorta, pliega, pon los clips y ajusta. Luego cuéntanos cómo volaron.",
+    "ru": "Три бумажных планёра. Вырежьте, сложите, наденьте скрепки и настройте, а потом расскажите, как они летали."
+  },
+  "chapters.flying-objects.title": {
+    "en": "Flying objects",
+    "es": "Objetos voladores",
+    "ru": "Летающие модели"
+  },
+  "chapters.flying-objects.standfirst": {
+    "en": "A ring, a maple seed and a two-winged glider from 1918.",
+    "es": "Un anillo, una semilla de arce y un planeador de dos alas de 1918.",
+    "ru": "Кольцо, крылатка клёна и двукрылый планёр 1918 года."
+  },
+  "chapters.history.title": {
+    "en": "A short history of flight",
+    "es": "Breve historia del vuelo",
+    "ru": "Краткая история полёта"
+  },
+  "chapters.history.standfirst": {
+    "en": "From kites and balloons to gliders, the first airplane and the paper plane contests.",
+    "es": "De las cometas y los globos a los planeadores, el primer avión y los concursos de aviones de papel.",
+    "ru": "От воздушных змеев и шаров к планёрам, первому самолёту и конкурсам бумажных самолётов."
+  },
+  "chapters.space.title": {
+    "en": "Beyond the sky",
+    "es": "Más allá del cielo",
+    "ru": "За пределами неба"
+  },
+  "chapters.space.standfirst": {
+    "en": "Why wings need air, how the Space Shuttle glided home, and what it takes to fly on Mars.",
+    "es": "Por qué las alas necesitan aire, cómo volvía planeando el transbordador y qué hace falta para volar en Marte.",
+    "ru": "Зачем крыльям воздух, как шаттл возвращался планированием и что нужно, чтобы летать на Марсе."
+  },
+  "chapters.contests.title": {
+    "en": "Contests and records",
+    "es": "Competiciones y récords",
+    "ru": "Соревнования и рекорды"
+  },
+  "chapters.contests.standfirst": {
+    "en": "How people measure a paper flight, and how to hold a contest at home.",
+    "es": "Cómo se mide un vuelo de papel y cómo organizar una competición en casa.",
+    "ru": "Как измеряют полёт бумажной модели и как устроить соревнование дома."
+  },
+  "chapters.experiments.title": {
+    "en": "The flight lab",
+    "es": "El laboratorio de vuelo",
+    "ru": "Лётная лаборатория"
+  },
+  "chapters.experiments.standfirst": {
+    "en": "Predict, launch, change one thing, compare.",
+    "es": "Predice, lanza, cambia una sola cosa y compara.",
+    "ru": "Предскажите, запустите, измените одно и сравните."
+  },
+  "appendix.print.title": {
+    "en": "Print & Play",
+    "es": "Imprime y vuela",
+    "ru": "Распечатать и запустить"
+  },
+  "appendix.references.title": {
+    "en": "Sources and credits",
+    "es": "Fuentes y créditos",
+    "ru": "Источники и авторы"
+  },
+  "appendix.motor-lab.title": {
+    "en": "Beyond paper",
+    "es": "Más allá del papel",
+    "ru": "За пределами бумаги"
+  },
+  "appendix.motor-lab.standfirst": {
+    "en": "A motor mount and a phone bench. Untested.",
+    "es": "Un soporte de motor y un banco con teléfono. Sin probar.",
+    "ru": "Крепление мотора и стенд с телефоном. Не испытано."
+  },
+  "evidence.fold": {
+    "en": "Open Flight fold",
+    "es": "Pliegue de Open Flight",
+    "ru": "Сгиб Open Flight"
+  },
+  "evidence.traditional": {
+    "en": "Traditional dart",
+    "es": "Dardo tradicional",
+    "ru": "Традиционный дротик"
+  },
+  "evidence.experimental": {
+    "en": "Paper glider",
+    "es": "Planeador de papel",
+    "ru": "Бумажный планёр"
+  },
+  "evidence.classic": {
+    "en": "Classic design",
+    "es": "Diseño clásico",
+    "ru": "Классическая модель"
+  },
+  "evidence.historic": {
+    "en": "From a 1918 book",
+    "es": "De un libro de 1918",
+    "ru": "Из книги 1918 года"
+  },
+  "evidence.record": {
+    "en": "Based on a record design",
+    "es": "Basado en un diseño récord",
+    "ru": "По мотивам рекордной модели"
+  },
+  "plates.A1.lineage": {
+    "en": "A broad paper glider after the Boeing 747",
+    "es": "Planeador de papel de alas anchas inspirado en el Boeing 747",
+    "ru": "Широкий бумажный планёр по мотивам Boeing 747"
+  },
+  "plates.A1.kind": {
+    "en": "Glider · gentle throw",
+    "es": "Planeador · lanzamiento suave",
+    "ru": "Планёр · мягкий бросок"
+  },
+  "plates.A2.lineage": {
+    "en": "A slow, broad-winged glider after the Douglas DC-3",
+    "es": "Planeador lento de alas anchas inspirado en el Douglas DC-3",
+    "ru": "Медленный ширококрылый планёр по мотивам Douglas DC-3"
+  },
+  "plates.A2.kind": {
+    "en": "Slow glider · gentle throw",
+    "es": "Planeador lento · lanzamiento suave",
+    "ru": "Медленный планёр · мягкий бросок"
+  },
+  "plates.A3.lineage": {
+    "en": "A swept, steady flyer after the Ilyushin Il-62",
+    "es": "Avión de alas en flecha y vuelo estable inspirado en el Ilyushin Il-62",
+    "ru": "Устойчивый самолёт со стреловидным крылом по мотивам Ил-62"
+  },
+  "plates.A3.kind": {
+    "en": "Straight flyer · steady throw",
+    "es": "Vuelo recto · lanzamiento firme",
+    "ru": "Прямой полёт · ровный бросок"
+  },
+  "plates.A4.lineage": {
+    "en": "The classic paper dart, after the Tupolev Tu-144",
+    "es": "El clásico dardo de papel, inspirado en el Tupolev Tu-144",
+    "ru": "Классический бумажный дротик по мотивам Ту-144"
+  },
+  "plates.A4.kind": {
+    "en": "Dart · gentle, level launch",
+    "es": "Dardo · lanzamiento suave y horizontal",
+    "ru": "Дротик · плавный горизонтальный запуск"
+  },
+  "plates.A5.lineage": {
+    "en": "A wrapped distance dart, after the Red Dart by Lazar Krstić",
+    "es": "Un dardo de distancia de núcleo envuelto, basado en el Red Dart de Lazar Krstić",
+    "ru": "Дротик на дальность с обёрнутой сердцевиной по мотивам Red Dart Лазара Крстича"
+  },
+  "plates.A5.kind": {
+    "en": "Distance dart · hard, level throw",
+    "es": "Dardo de distancia · lanzamiento fuerte y a nivel",
+    "ru": "Дротик на дальность · сильный ровный бросок"
+  },
+  "plates.A6.lineage": {
+    "en": "A square airtime glider, after the Shaheen Shin by Shin Moo Joon",
+    "es": "Un planeador cuadrado de tiempo, basado en el Shaheen Shin de Shin Moo Joon",
+    "ru": "Квадратный планёр на время по мотивам Shaheen Shin Шин Му Джуна"
+  },
+  "plates.A6.kind": {
+    "en": "Airtime glider · steep throw",
+    "es": "Planeador de tiempo · lanzamiento empinado",
+    "ru": "Планёр на время · крутой бросок"
+  },
+  "plates.A7.lineage": {
+    "en": "A returning plane, after the Crescent Boomerang flown by Seunghoon Lee",
+    "es": "Un avión que vuelve, basado en el Crescent Boomerang que lanzó Seunghoon Lee",
+    "ru": "Возвращающийся самолёт по мотивам Crescent Boomerang Сынхуна Ли"
+  },
+  "plates.A7.kind": {
+    "en": "Boomerang · sideways throw",
+    "es": "Bumerán · lanzamiento de lado",
+    "ru": "Бумеранг · бросок вбок"
+  },
+  "plates.A8.lineage": {
+    "en": "A blunt-nosed glider, after the Sky King by Takuo Toda",
+    "es": "Un planeador de punta roma, basado en el Sky King de Takuo Toda",
+    "ru": "Планёр с тупым носом по мотивам Sky King Такуо Тоды"
+  },
+  "plates.A8.kind": {
+    "en": "Glider · gentle or steep throw",
+    "es": "Planeador · lanzamiento suave o empinado",
+    "ru": "Планёр · мягкий или крутой бросок"
+  },
+  "plates.B1.lineage": {
+    "en": "A paper glider with a monarch’s wings",
+    "es": "Planeador de papel con alas de monarca",
+    "ru": "Бумажный планёр с крыльями монарха"
+  },
+  "plates.B1.kind": {
+    "en": "Glider · smooth push",
+    "es": "Planeador · empuje suave",
+    "ru": "Планёр · плавный толчок"
+  },
+  "plates.B2.lineage": {
+    "en": "A paper glider with a blue morpho’s wings",
+    "es": "Planeador de papel con alas de morfo azul",
+    "ru": "Бумажный планёр с крыльями голубой морфо"
+  },
+  "plates.B2.kind": {
+    "en": "Glider · smooth push",
+    "es": "Planeador · empuje suave",
+    "ru": "Планёр · плавный толчок"
+  },
+  "plates.B3.lineage": {
+    "en": "A paper glider with a swallowtail’s wings",
+    "es": "Planeador de papel con alas de macaón",
+    "ru": "Бумажный планёр с крыльями махаона"
+  },
+  "plates.B3.kind": {
+    "en": "Glider · smooth push",
+    "es": "Planeador · empuje suave",
+    "ru": "Планёр · плавный толчок"
+  },
+  "plates.F1.lineage": {
+    "en": "A ring wing rolled from one sheet",
+    "es": "Un ala en anillo hecha con una sola hoja",
+    "ru": "Кольцевое крыло из одного листа"
+  },
+  "plates.F1.kind": {
+    "en": "Ring wing · overarm release",
+    "es": "Ala en anillo · lanzamiento por encima del hombro",
+    "ru": "Кольцевое крыло · запуск из-за плеча"
+  },
+  "plates.F2.lineage": {
+    "en": "A paper maple seed that spins as it falls",
+    "es": "Una semilla de arce de papel que gira al caer",
+    "ru": "Бумажная крылатка клёна, которая вращается при падении"
+  },
+  "plates.F2.kind": {
+    "en": "Spinner · drop from high",
+    "es": "Semilla giratoria · suéltala desde lo alto",
+    "ru": "Крылатка · отпустить с высоты"
+  },
+  "plates.F3.lineage": {
+    "en": "A two-winged glider from a 1918 book",
+    "es": "Un planeador de dos alas de un libro de 1918",
+    "ru": "Двукрылый планёр из книги 1918 года"
+  },
+  "plates.F3.kind": {
+    "en": "Tandem glider · gentle push",
+    "es": "Planeador tándem · empuje suave",
+    "ru": "Тандемный планёр · мягкий толчок"
+  }
+}

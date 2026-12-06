@@ -271,7 +271,7 @@ function mountTurntable(root, model, lang, settings) {
 
 export function mountPlate(root) {
   const model = root.dataset.platePage, base = root.dataset.base, family = root.dataset.family
-  const lang = document.documentElement.lang
+  const lang = document.documentElement.dataset.webLocale ? 'en' : document.documentElement.lang
   const $ = selector => root.querySelector(selector)
   const object = objectIds.includes(model)
   const sheet = object ? model : sheetIdFor(model)

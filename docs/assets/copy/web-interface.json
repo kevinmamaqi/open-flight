@@ -1,0 +1,10 @@
+{
+  "language": {"en":"Language","es":"Idioma","ru":"Язык","pt-BR":"Idioma","zh-Hans":"语言","de":"Sprache","fr":"Langue","it":"Lingua","ja":"言語","tr":"Dil"},
+  "languageCount": {"en":"Read in 10 languages","es":"Lee en 10 idiomas","ru":"Читайте на 10 языках","pt-BR":"Leia em 10 idiomas","zh-Hans":"提供 10 种语言版本","de":"In 10 Sprachen lesen","fr":"À lire en 10 langues","it":"Leggi in 10 lingue","ja":"10言語で読めます","tr":"10 dilde okuyun"},
+  "notFound": {"pt-BR":"Página não encontrada","zh-Hans":"找不到页面","de":"Seite nicht gefunden","fr":"Page introuvable","it":"Pagina non trovata","ja":"ページが見つかりません","tr":"Sayfa bulunamadı"},
+  "pdfLanguage": {"en":"PDF downloads on this page are in English.","pt-BR":"Os PDFs desta página estão em inglês.","zh-Hans":"此页面提供下载的 PDF 为英文版。","de":"Die PDF-Downloads auf dieser Seite sind auf Englisch.","fr":"Les PDF à télécharger sur cette page sont en anglais.","it":"I PDF scaricabili da questa pagina sono in inglese.","ja":"このページでダウンロードできるPDFは英語版です。","tr":"Bu sayfadan indirilen PDF dosyaları İngilizcedir."},
+  "designOne": {"pt-BR":"modelo","zh-Hans":"个模型","de":"Modell","fr":"modèle","it":"modello","ja":"種類","tr":"model"},
+  "designMany": {"pt-BR":"modelos","zh-Hans":"个模型","de":"Modelle","fr":"modèles","it":"modelli","ja":"種類","tr":"model"},
+  "pageOne": {"pt-BR":"página","zh-Hans":"页","de":"Seite","fr":"page","it":"pagina","ja":"ページ","tr":"sayfa"},
+  "pageMany": {"pt-BR":"páginas","zh-Hans":"页","de":"Seiten","fr":"pages","it":"pagine","ja":"ページ","tr":"sayfa"}
+}

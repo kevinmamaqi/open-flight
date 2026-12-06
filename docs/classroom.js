@@ -1,8 +1,8 @@
-import { flightObjects } from './assets/objects/activities.js?v=099cc88ee9fc'
-import { currentLocale, localizedLinks } from './atlas-nav.js?v=099cc88ee9fc'
-import { bookFilename, localePaper } from './book-model.js?v=099cc88ee9fc'
-import { classroomPlan } from './classroom-plan.js?v=099cc88ee9fc'
-import { sheetName } from './family-sheets.js?v=099cc88ee9fc'
+import { flightObjects } from './assets/objects/activities.js?v=f622ac1bf4f9'
+import { currentLocale, localizedLinks } from './atlas-nav.js?v=f622ac1bf4f9'
+import { bookFilename, localePaper } from './book-model.js?v=f622ac1bf4f9'
+import { classroomPlan } from './classroom-plan.js?v=f622ac1bf4f9'
+import { sheetName } from './family-sheets.js?v=f622ac1bf4f9'
 
 const translations = {
   en: {
@@ -124,7 +124,7 @@ const translations = {
 const lang = currentLocale()
 const copy = translations[lang]
 const get = (id) => document.getElementById(id)
-document.documentElement.lang = lang
+if (!document.documentElement.dataset.webLocale) document.documentElement.lang = lang
 document.title = copy.title + ' · Open Flight'
 for (const node of document.querySelectorAll('[data-text]')) {
   if (copy[node.dataset.text]) node.textContent = copy[node.dataset.text]

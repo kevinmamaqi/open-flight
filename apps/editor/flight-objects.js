@@ -11,7 +11,7 @@ const copy = objectCopy[lang]
 const lab = flightObjects(lang)
 const url = new URL(location.href)
 const selected = lab.activities.find(item => item.id === url.searchParams.get('model')) ?? lab.activities[0]
-document.documentElement.lang = lang
+if (!document.documentElement.dataset.webLocale) document.documentElement.lang = lang
 document.title = selected.title + ' · ' + copy.title + ' · Open Flight'
 
 function element(tag, text) {

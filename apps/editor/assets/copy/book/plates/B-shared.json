@@ -1,0 +1,22 @@
+{
+  "butterflyReferences.0.note": {
+    "en": "Our current fold, its estimates and limits.",
+    "es": "Nuestro pliegue actual, sus estimaciones y límites.",
+    "ru": "Наш текущий вариант, его оценки и ограничения."
+  },
+  "butterflyReferences.1.note": {
+    "en": "Our model and its limits.",
+    "es": "Nuestro modelo y sus límites.",
+    "ru": "Наша модель и её ограничения."
+  },
+  "butterflyReferences.2.note": {
+    "en": "Lift, balance and stability. US government text: paraphrased, linked.",
+    "es": "Sustentación, equilibrio y estabilidad. Texto del gobierno de EE. UU.: parafraseado y enlazado.",
+    "ru": "Подъёмная сила, равновесие, устойчивость. Текст правительства США: пересказ со ссылкой."
+  },
+  "butterflyReferences.3.note": {
+    "en": "Moving the balance point turns a glide into a dive or a tumble. CC BY 4.0.",
+    "es": "Mover el equilibrio convierte un planeo en picado o en volteretas. CC BY 4.0.",
+    "ru": "Сдвиг центра тяжести превращает планирование в пике или кувырки. CC BY 4.0."
+  }
+}

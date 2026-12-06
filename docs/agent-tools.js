@@ -7,7 +7,7 @@
 //
 // Arguments are checked against the tool's schema here, because browsers do not validate them.
 // A problem comes back as { error } with the allowed values, never as a thrown exception.
-import { siteTools, toolSpecs } from './agent-tool-specs.js?v=099cc88ee9fc'
+import { siteTools, toolSpecs } from './agent-tool-specs.js?v=f622ac1bf4f9'
 
 const siteRoot = typeof document === 'undefined' ? null : new URL('./', import.meta.url)
 const registry = new Map()

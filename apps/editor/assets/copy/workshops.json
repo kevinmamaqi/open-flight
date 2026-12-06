@@ -1,0 +1,1132 @@
+{
+  "workshopWords.guide": {
+    "en": "Workshop guide",
+    "es": "Guía del taller",
+    "ru": "Сценарий занятия"
+  },
+  "workshopWords.print": {
+    "en": "Print this guide",
+    "es": "Imprimir esta guía",
+    "ru": "Распечатать сценарий"
+  },
+  "workshopWords.printHint": {
+    "en": "It prints as a host sheet, a team log on its own page (copy one per team) and a talk and follow-up page.",
+    "es": "Se imprime como hoja para quien dirige, registro del equipo en su propia página (una copia por equipo) y una página de conversación y repaso.",
+    "ru": "Печатается как лист ведущего, журнал команды на отдельной странице (по копии на команду) и страница для обсуждения и повторения."
+  },
+  "workshopWords.build": {
+    "en": "Build sheet",
+    "es": "Plantilla",
+    "ru": "Шаблон"
+  },
+  "workshopWords.steps": {
+    "en": "Illustrated steps",
+    "es": "Pasos ilustrados",
+    "ru": "Пошаговая инструкция"
+  },
+  "workshopWords.ages": {
+    "en": "Ages",
+    "es": "Edad",
+    "ru": "Возраст"
+  },
+  "workshopWords.time": {
+    "en": "Time",
+    "es": "Duración",
+    "ru": "Время"
+  },
+  "workshopWords.group": {
+    "en": "Group",
+    "es": "Grupo",
+    "ru": "Группа"
+  },
+  "workshopWords.room": {
+    "en": "Space",
+    "es": "Espacio",
+    "ru": "Место"
+  },
+  "workshopWords.printNeed": {
+    "en": "Printing",
+    "es": "Impresión",
+    "ru": "Печать"
+  },
+  "workshopWords.prep": {
+    "en": "First-time prep",
+    "es": "Preparación la primera vez",
+    "ru": "Подготовка в первый раз"
+  },
+  "workshopWords.plan": {
+    "en": "Planning figures, not yet timed in a class.",
+    "es": "Cifras de planificación, aún sin cronometrar en un aula.",
+    "ru": "Ориентировочные цифры: в классе ещё не проверялись."
+  },
+  "workshopWords.host": {
+    "en": "Host sheet",
+    "es": "Hoja para quien dirige",
+    "ru": "Лист ведущего"
+  },
+  "workshopWords.before": {
+    "en": "Before the day",
+    "es": "Antes del día",
+    "ru": "Заранее"
+  },
+  "workshopWords.need": {
+    "en": "You need",
+    "es": "Necesitas",
+    "ru": "Понадобится"
+  },
+  "workshopWords.run": {
+    "en": "The session, minute by minute",
+    "es": "La sesión, minuto a minuto",
+    "ru": "Занятие по минутам"
+  },
+  "workshopWords.minutes": {
+    "en": "Minutes",
+    "es": "Minutos",
+    "ru": "Минуты"
+  },
+  "workshopWords.happens": {
+    "en": "What happens",
+    "es": "Qué ocurre",
+    "ru": "Что происходит"
+  },
+  "workshopWords.moment": {
+    "en": "The moment everyone watches",
+    "es": "El momento que todos miran",
+    "ru": "Момент, за которым следят все"
+  },
+  "workshopWords.ask": {
+    "en": "Three questions to ask, again and again",
+    "es": "Tres preguntas para repetir una y otra vez",
+    "ru": "Три вопроса, которые стоит повторять"
+  },
+  "workshopWords.log": {
+    "en": "Team log",
+    "es": "Registro del equipo",
+    "ru": "Журнал команды"
+  },
+  "workshopWords.team": {
+    "en": "Team",
+    "es": "Equipo",
+    "ru": "Команда"
+  },
+  "workshopWords.ourQuestion": {
+    "en": "Our question",
+    "es": "Nuestra pregunta",
+    "ru": "Наш вопрос"
+  },
+  "workshopWords.predict": {
+    "en": "We predict (circle one)",
+    "es": "Predecimos (rodead una)",
+    "ru": "Наш прогноз (обведите)"
+  },
+  "workshopWords.keep": {
+    "en": "We keep the same (tick each one)",
+    "es": "Mantenemos igual (marcad cada una)",
+    "ru": "Оставляем одинаковым (отметьте)"
+  },
+  "workshopWords.unclear": {
+    "en": "Write ? for an unclear try. Keep every try, even the odd ones.",
+    "es": "Escribid ? si un intento no está claro. Guardad todos los intentos, también los raros.",
+    "ru": "Пишите ?, если попытка неясна. Записывайте все попытки, даже странные."
+  },
+  "workshopWords.claim": {
+    "en": "What we found",
+    "es": "Lo que descubrimos",
+    "ru": "Что мы выяснили"
+  },
+  "workshopWords.claimLines.0": {
+    "en": "We think …",
+    "es": "Creemos que …",
+    "ru": "Мы думаем, что …"
+  },
+  "workshopWords.claimLines.1": {
+    "en": "Because these tries show …",
+    "es": "Porque estos intentos muestran …",
+    "ru": "Потому что эти попытки показывают …"
+  },
+  "workshopWords.claimLines.2": {
+    "en": "One try that does not fit: …",
+    "es": "Un intento que no encaja: …",
+    "ru": "Попытка, которая не вписывается: …"
+  },
+  "workshopWords.draw": {
+    "en": "Draw what you saw: the path, the turns or where it landed.",
+    "es": "Dibujad lo que visteis: el recorrido, las vueltas o dónde cayó.",
+    "ru": "Нарисуйте, что вы видели: путь, обороты или место посадки."
+  },
+  "workshopWords.talk": {
+    "en": "Talk and follow-up",
+    "es": "Conversación y repaso",
+    "ru": "Обсуждение и повторение"
+  },
+  "workshopWords.sample": {
+    "en": "What a strong answer can sound like",
+    "es": "Cómo puede sonar una buena respuesta",
+    "ru": "Как может звучать сильный ответ"
+  },
+  "workshopWords.sampleNote": {
+    "en": "An invented example to show the shape of an answer. It is not an Open Flight result: your class may find something else.",
+    "es": "Ejemplo inventado para mostrar la forma de una respuesta. No es un resultado de Open Flight: tu clase puede encontrar otra cosa.",
+    "ru": "Придуманный пример, показывающий форму ответа. Это не результат Open Flight: у вашего класса может получиться иначе."
+  },
+  "workshopWords.exit": {
+    "en": "Exit ticket (cut into strips)",
+    "es": "Tarjeta de salida (recortad en tiras)",
+    "ru": "Карточка на выходе (разрежьте на полоски)"
+  },
+  "workshopWords.exitLines.0": {
+    "en": "One thing we kept the same:",
+    "es": "Una cosa que mantuvimos igual:",
+    "ru": "Что мы оставили одинаковым:"
+  },
+  "workshopWords.exitLines.1": {
+    "en": "One thing we watched or counted:",
+    "es": "Una cosa que observamos o contamos:",
+    "ru": "Что мы наблюдали или считали:"
+  },
+  "workshopWords.exitLines.2": {
+    "en": "Next time I would try:",
+    "es": "La próxima vez probaría:",
+    "ru": "В следующий раз я бы попробовал(а):"
+  },
+  "workshopWords.later": {
+    "en": "Three to seven days later (two minutes)",
+    "es": "De tres a siete días después (dos minutos)",
+    "ru": "Через три–семь дней (две минуты)"
+  },
+  "workshopWords.laterNote": {
+    "en": "Read it aloud without the sheet. Can the class repair the test? Recalling an idea after a gap helps it last.",
+    "es": "Leedlo en voz alta sin la ficha. ¿Sabe la clase arreglar la prueba? Recordar una idea pasado un tiempo ayuda a fijarla.",
+    "ru": "Прочитайте вслух без листа. Сможет ли класс исправить опыт? Вспомнить идею через несколько дней — значит лучше её запомнить."
+  },
+  "workshopWords.adapt": {
+    "en": "Adapt it",
+    "es": "Adáptalo",
+    "ru": "Как адаптировать"
+  },
+  "workshopWords.further": {
+    "en": "Go further",
+    "es": "Para ir más allá",
+    "ru": "Что дальше"
+  },
+  "workshopWords.credit": {
+    "en": "Credit when you share or adapt",
+    "es": "Créditos al compartir o adaptar",
+    "ru": "Указание авторства"
+  },
+  "workshopWords.creditText": {
+    "en": "Free to print and run at a school, club, library, museum or free event. Charging for the workshop? Write to us first.",
+    "es": "Puedes imprimirlo y usarlo gratis en una escuela, club, biblioteca, museo o actividad gratuita. ¿Vas a cobrar por el taller? Escríbenos antes.",
+    "ru": "Можно бесплатно печатать и проводить в школе, кружке, библиотеке, музее или на бесплатном мероприятии. Если занятие платное, сначала напишите нам."
+  },
+  "workshopWords.feedback": {
+    "en": "Ran it? Tell us the first step where someone needed help",
+    "es": "Lo habéis hecho? Cuéntanos el primer paso en el que alguien necesitó ayuda",
+    "ru": "Провели занятие? Напишите, на каком шаге впервые понадобилась помощь"
+  },
+  "workshopWords.back": {
+    "en": "All workshops",
+    "es": "Todos los talleres",
+    "ru": "Все занятия"
+  },
+  "hostQuestions.0": {
+    "en": "What did you notice?",
+    "es": "¿Qué habéis notado?",
+    "ru": "Что вы заметили?"
+  },
+  "hostQuestions.1": {
+    "en": "What will you keep the same?",
+    "es": "¿Qué vais a mantener igual?",
+    "ru": "Что вы оставите одинаковым?"
+  },
+  "hostQuestions.2": {
+    "en": "Which try makes you think that?",
+    "es": "¿Qué intento os hace pensarlo?",
+    "ru": "Какая попытка заставляет так думать?"
+  },
+  "common.adaptYoung": {
+    "en": "Ages 5–7: an adult does the cutting and fiddly folds; the child points to predict, calls what happened and places the markers.",
+    "es": "De 5 a 7 años: un adulto recorta y hace los pliegues difíciles; el niño señala su predicción, dice lo que ha pasado y coloca las marcas.",
+    "ru": "5–7 лет: взрослый вырезает и делает сложные сгибы; ребёнок показывает прогноз пальцем, говорит, что произошло, и раскладывает метки."
+  },
+  "common.adaptOlder": {
+    "en": "Ages 11–14: run ten tries per setting, draw a dot plot of every try and discuss the spread, not just the best.",
+    "es": "De 11 a 14 años: haced diez intentos por ajuste, dibujad un diagrama de puntos con todos y comentad la dispersión, no solo el mejor.",
+    "ru": "11–14 лет: по десять попыток на вариант, точечная диаграмма всех попыток и обсуждение разброса, а не только лучшего результата."
+  },
+  "common.adaptAccess": {
+    "en": "Every child can own a decision: choose the change, judge the try, or keep the record. Pre-cut parts and seated roles keep everyone in the experiment.",
+    "es": "Cada niño puede tener una decisión propia: elegir el cambio, juzgar el intento o llevar el registro. Las piezas ya recortadas y los puestos sentados mantienen a todos dentro del experimento.",
+    "ru": "У каждого ребёнка может быть своё решение: выбрать изменение, оценить попытку или вести запись. Заранее вырезанные детали и роли сидя позволяют участвовать всем."
+  },
+  "common.adaptLanguage": {
+    "en": "New to the language? Predict by pointing and record with tally marks or drawings. Use the language menu to switch this guide.",
+    "es": "¿Aún aprendéis el idioma? Señalad vuestra predicción y anotad con marcas o dibujos. Usad el menú de idiomas para cambiar el idioma de la guía.",
+    "ru": "Ещё осваиваете язык? Покажите прогноз жестом, а результаты запишите чёрточками или рисунками. Выбрать язык инструкции можно в меню."
+  },
+  "workshops.spin-detectives.name": {
+    "en": "Spin Detectives",
+    "es": "Detectives del giro",
+    "ru": "Детективы вращения"
+  },
+  "workshops.spin-detectives.model": {
+    "en": "Maple Spinner",
+    "es": "Semilla giratoria",
+    "ru": "Кленовая крылатка"
+  },
+  "workshops.spin-detectives.question": {
+    "en": "Does moving the clip change how many full turns a falling paper seed makes?",
+    "es": "¿Cambia el número de vueltas completas de una semilla de papel si mueves el clip?",
+    "ru": "Меняется ли число полных оборотов бумажной крылатки, если передвинуть скрепку?"
+  },
+  "workshops.spin-detectives.choose": {
+    "en": "45 min in a classroom",
+    "es": "45 min en el aula",
+    "ru": "45 минут в классе"
+  },
+  "workshops.spin-detectives.title": {
+    "en": "Maple seed spinner lesson plan: a 45-minute fair test for ages 8–12",
+    "es": "Semilla de arce de papel: plan de clase de 45 minutos con prueba justa, de 8 a 12 años",
+    "ru": "Кленовая крылатка: план урока на 45 минут с честным опытом, 8–12 лет"
+  },
+  "workshops.spin-detectives.description": {
+    "en": "A ready-to-run science workshop: cut a paper maple seed, move one clip and count full turns. Host sheet, timed plan, team log and follow-up card. Free A4 and US Letter.",
+    "es": "Un taller de ciencia listo para usar: recorta una semilla de arce de papel, mueve un clip y cuenta las vueltas. Hoja para el docente, plan cronometrado, registro y tarjeta de repaso. Gratis en A4 y Carta.",
+    "ru": "Готовое занятие: вырежьте бумажную крылатку, передвиньте скрепку и считайте полные обороты. Лист ведущего, план по минутам, журнал команды и карточка для повторения. Бесплатно, A4 и US Letter."
+  },
+  "workshops.spin-detectives.facts.ages": {
+    "en": "8–12 (5–7 with an adult cutting)",
+    "es": "8–12 (5–7 si un adulto recorta)",
+    "ru": "8–12 (5–7, если вырезает взрослый)"
+  },
+  "workshops.spin-detectives.facts.time": {
+    "en": "45 min",
+    "es": "45 min",
+    "ru": "45 мин"
+  },
+  "workshops.spin-detectives.facts.group": {
+    "en": "Up to 24, in trios",
+    "es": "Hasta 24, en tríos",
+    "ru": "До 24, тройками"
+  },
+  "workshops.spin-detectives.facts.room": {
+    "en": "Classroom with two clear drop spots",
+    "es": "Aula con dos puntos de caída despejados",
+    "ru": "Класс с двумя свободными местами для сброса"
+  },
+  "workshops.spin-detectives.facts.print": {
+    "en": "One two-page packet per trio",
+    "es": "Una ficha de dos páginas por trío",
+    "ru": "Один комплект из двух страниц на тройку"
+  },
+  "workshops.spin-detectives.facts.prep": {
+    "en": "About 15 min: print, measure, cut and drop one yourself",
+    "es": "Unos 15 min: imprimir, medir, recortar y probar una",
+    "ru": "Около 15 мин: распечатать, измерить, вырезать и сбросить одну самим"
+  },
+  "workshops.spin-detectives.need.0": {
+    "en": "Packets, printed single-sided at 100%",
+    "es": "Fichas impresas a una cara al 100 %",
+    "ru": "Комплекты, напечатанные с одной стороны в масштабе 100%"
+  },
+  "workshops.spin-detectives.need.1": {
+    "en": "One small metal paper clip per team, plus two spares",
+    "es": "Un clip metálico pequeño por equipo y dos de repuesto",
+    "ru": "По маленькой металлической скрепке на команду и две запасные"
+  },
+  "workshops.spin-detectives.need.2": {
+    "en": "Scissors and a pencil per team",
+    "es": "Tijeras y un lápiz por equipo",
+    "ru": "Ножницы и карандаш на команду"
+  },
+  "workshops.spin-detectives.need.3": {
+    "en": "Masking tape to mark the drop height on a wall or door frame",
+    "es": "Cinta de pintor para marcar la altura de caída en una pared o marco",
+    "ru": "Малярный скотч, чтобы отметить высоту сброса на стене или косяке"
+  },
+  "workshops.spin-detectives.need.4": {
+    "en": "A ready-made spinner for the opening",
+    "es": "Una semilla ya montada para empezar",
+    "ru": "Готовая крылатка для начала"
+  },
+  "workshops.spin-detectives.before.0": {
+    "en": "Print one packet and measure the 50 mm line. If it is off, fix the printer scale before copying.",
+    "es": "Imprime una ficha y mide la línea de 50 mm. Si no coincide, corrige la escala antes de copiar.",
+    "ru": "Распечатайте один комплект и измерьте линию 50 мм. Если не совпадает, исправьте масштаб до тиража."
+  },
+  "workshops.spin-detectives.before.1": {
+    "en": "Cut a wing, fit the clip at A and drop it from at least 1.5 m. Then try B. You will know what a full turn looks like.",
+    "es": "Recorta un ala, pon el clip en A y suéltala desde al menos 1,5 m. Luego prueba B. Así sabrás cómo es una vuelta completa.",
+    "ru": "Вырежьте крыло, наденьте скрепку на A и отпустите с высоты не меньше 1,5 м. Затем попробуйте B. Так вы увидите, что такое полный оборот."
+  },
+  "workshops.spin-detectives.before.2": {
+    "en": "Mark one drop height with tape at each drop spot. Only someone standing on the floor releases, never from a chair.",
+    "es": "Marca con cinta una altura de caída en cada punto. Suelta siempre alguien de pie en el suelo, nunca subido a una silla.",
+    "ru": "Отметьте высоту скотчем у каждого места сброса. Отпускает тот, кто стоит на полу, а не на стуле."
+  },
+  "workshops.spin-detectives.before.3": {
+    "en": "Pre-cut a few wings for anyone who needs them.",
+    "es": "Ten algunas alas ya recortadas para quien las necesite.",
+    "ru": "Вырежьте заранее несколько крыльев для тех, кому это нужно."
+  },
+  "workshops.spin-detectives.run.0.1": {
+    "en": "Drop the ready-made spinner without a word. Children trace its path in the air with a finger. Ask: what did you notice?",
+    "es": "Suelta la semilla ya montada sin decir nada. Los niños trazan su camino en el aire con el dedo. Pregunta: ¿qué habéis notado?",
+    "ru": "Молча отпустите готовую крылатку. Дети пальцем повторяют её путь в воздухе. Спросите: что вы заметили?"
+  },
+  "workshops.spin-detectives.run.1.1": {
+    "en": "Show clip positions A and B. Agree together what counts as one full turn, zero and unclear. Each team circles a prediction.",
+    "es": "Enseña las posiciones A y B del clip. Acordad qué cuenta como una vuelta completa, como cero y como dudoso. Cada equipo rodea su predicción.",
+    "ru": "Покажите положения скрепки A и B. Договоритесь, что считать полным оборотом, нулём и неясной попыткой. Каждая команда обводит прогноз."
+  },
+  "workshops.spin-detectives.run.2.1": {
+    "en": "Trios cut one wing, curl the dotted edge slightly and fit the clip at A. Pre-cut wings for anyone who needs one.",
+    "es": "Los tríos recortan un ala, curvan un poco el borde de puntos y ponen el clip en A. Hay alas ya recortadas para quien las necesite.",
+    "ru": "Тройки вырезают крыло, слегка изгибают край с точками и надевают скрепку на A. Для тех, кому нужно, есть готовые крылья."
+  },
+  "workshops.spin-detectives.run.3.1": {
+    "en": "Five drops at A, then five at B. Same wing, curl, height and releaser. One drops, one counts, one records, then swap.",
+    "es": "Cinco caídas en A y cinco en B. Misma ala, curvatura, altura y persona que suelta. Una suelta, otra cuenta, otra anota; luego rotan.",
+    "ru": "Пять сбросов с A, затем пять с B. То же крыло, изгиб, высота и тот же, кто отпускает. Один отпускает, другой считает, третий записывает, потом меняются."
+  },
+  "workshops.spin-detectives.run.4.1": {
+    "en": "Compare the two rows. Which setting usually gave more turns? Could the unclear tries change the answer?",
+    "es": "Comparad las dos filas. ¿Con qué ajuste hubo más vueltas casi siempre? ¿Podrían los intentos dudosos cambiar la respuesta?",
+    "ru": "Сравните две строки. При каком положении оборотов обычно больше? Могут ли неясные попытки изменить ответ?"
+  },
+  "workshops.spin-detectives.run.5.1": {
+    "en": "Two teams with different results share. Everyone else asks: which try makes you think that?",
+    "es": "Comparten dos equipos con resultados distintos. El resto pregunta: ¿qué intento os hace pensarlo?",
+    "ru": "Рассказывают две команды с разными результатами. Остальные спрашивают: какая попытка заставляет так думать?"
+  },
+  "workshops.spin-detectives.run.6.1": {
+    "en": "Exit ticket. Collect the clips.",
+    "es": "Tarjeta de salida. Recoge los clips.",
+    "ru": "Карточки на выходе. Соберите скрепки."
+  },
+  "workshops.spin-detectives.moment": {
+    "en": "The instant the falling wing completes its first full turn. Children can show a turn with a finger, predict it, spot it and argue about whether it happened.",
+    "es": "El instante en que el ala completa su primera vuelta. Los niños pueden mostrar una vuelta con el dedo, predecirla, verla y discutir si ha ocurrido.",
+    "ru": "Миг, когда падающее крыло делает первый полный оборот. Его можно показать пальцем, предсказать, заметить и спорить, был ли он."
+  },
+  "workshops.spin-detectives.capacity": {
+    "en": "Short of tall helpers? Run class drops: one adult drops one wing ten times while every team counts. Comparing eight teams’ counts of the same drops is a lesson in itself.",
+    "es": "¿Faltan adultos altos? Haced caídas de clase: un adulto suelta una sola ala diez veces y todos los equipos cuentan. Comparar lo que cuentan ocho equipos en las mismas caídas ya es una lección.",
+    "ru": "Не хватает высоких помощников? Проведите общие сбросы: один взрослый десять раз отпускает одно крыло, а все команды считают. Сравнить подсчёты восьми команд для одних и тех же сбросов — уже отдельный урок."
+  },
+  "workshops.spin-detectives.settings.0": {
+    "en": "A · clip at A",
+    "es": "A · clip en A",
+    "ru": "A · скрепка на A"
+  },
+  "workshops.spin-detectives.settings.1": {
+    "en": "B · clip at B",
+    "es": "B · clip en B",
+    "ru": "B · скрепка на B"
+  },
+  "workshops.spin-detectives.cell": {
+    "en": "full turns",
+    "es": "vueltas",
+    "ru": "обороты"
+  },
+  "workshops.spin-detectives.predictions.0": {
+    "en": "More turns at A",
+    "es": "Más vueltas en A",
+    "ru": "Больше на A"
+  },
+  "workshops.spin-detectives.predictions.1": {
+    "en": "More turns at B",
+    "es": "Más vueltas en B",
+    "ru": "Больше на B"
+  },
+  "workshops.spin-detectives.predictions.2": {
+    "en": "About the same",
+    "es": "Más o menos igual",
+    "ru": "Примерно одинаково"
+  },
+  "workshops.spin-detectives.keep.0": {
+    "en": "the same wing",
+    "es": "la misma ala",
+    "ru": "то же крыло"
+  },
+  "workshops.spin-detectives.keep.1": {
+    "en": "the same curl",
+    "es": "la misma curvatura",
+    "ru": "тот же изгиб"
+  },
+  "workshops.spin-detectives.keep.2": {
+    "en": "the same drop height",
+    "es": "la misma altura",
+    "ru": "та же высота"
+  },
+  "workshops.spin-detectives.keep.3": {
+    "en": "the same releaser",
+    "es": "la misma persona suelta",
+    "ru": "тот же, кто отпускает"
+  },
+  "workshops.spin-detectives.sample": {
+    "en": "“At B we usually counted more turns. Two drops at A matched B, and one hit the table, so we marked it ?. We think the clip position matters, and we would do five more drops to be sure.”",
+    "es": "«En B solemos contar más vueltas. Dos caídas en A igualaron a B y una chocó con la mesa, así que la marcamos con ?. Creemos que la posición del clip importa y haríamos cinco caídas más para estar seguros.»",
+    "ru": "«На B мы обычно насчитывали больше оборотов. Два сброса на A совпали с B, а один задел стол, поэтому мы поставили ?. Мы думаем, что положение скрепки важно, и сделали бы ещё пять сбросов, чтобы убедиться.»"
+  },
+  "workshops.spin-detectives.later": {
+    "en": "Leo moved the clip and also dropped the wing from higher up. It spun more. Can he say the clip did it? What should he try next?",
+    "es": "Leo movió el clip y además soltó el ala desde más alto. Giró más. ¿Puede decir que fue el clip? ¿Qué debería probar ahora?",
+    "ru": "Лёва передвинул скрепку и заодно отпустил крыло выше. Оно сделало больше оборотов. Можно ли сказать, что дело в скрепке? Что ему попробовать?"
+  },
+  "workshops.spin-detectives.adapt.0": {
+    "en": "One tall adult only? Use class drops (see above).",
+    "es": "¿Solo un adulto alto? Haced caídas de clase (ver arriba).",
+    "ru": "Только один высокий взрослый? Проведите общие сбросы (см. выше)."
+  },
+  "workshops.spin-detectives.further.0": {
+    "en": "Drop a real maple or sycamore seed next to the paper one. What is the same?",
+    "es": "Soltad una semilla de arce de verdad junto a la de papel. ¿Qué tienen en común?",
+    "ru": "Отпустите настоящую крылатку клёна рядом с бумажной. Что общего?"
+  },
+  "workshops.spin-detectives.further.1": {
+    "en": "Change the drop height instead, keeping the clip fixed.",
+    "es": "Cambiad la altura y dejad el clip fijo.",
+    "ru": "Измените высоту, а скрепку оставьте на месте."
+  },
+  "workshops.comet-lane.name": {
+    "en": "Comet Lane",
+    "es": "Pista del cometa",
+    "ru": "Дорожка кометы"
+  },
+  "workshops.comet-lane.model": {
+    "en": "Delta Comet",
+    "es": "Cometa delta",
+    "ru": "Дельта-комета"
+  },
+  "workshops.comet-lane.question": {
+    "en": "Does bending up the back edges by 2 mm move where a paper dart lands?",
+    "es": "¿Cambia dónde aterriza un avión de papel si levantas 2 mm los bordes traseros?",
+    "ru": "Изменится ли место посадки бумажного самолёта, если подогнуть задние кромки на 2 мм?"
+  },
+  "workshops.comet-lane.choose": {
+    "en": "45 min with a hall or corridor",
+    "es": "45 min con pasillo o gimnasio",
+    "ru": "45 минут с коридором или залом"
+  },
+  "workshops.comet-lane.title": {
+    "en": "Paper airplane fair test lesson plan: a 45-minute Delta Comet workshop",
+    "es": "Plan de clase con aviones de papel: prueba justa de 45 minutos con el Cometa delta",
+    "ru": "План урока с бумажным самолётом: честный опыт на 45 минут с «Дельта-кометой»"
+  },
+  "workshops.comet-lane.description": {
+    "en": "Fold a classic delta dart, change one small thing and mark where it lands. Timed plan, team log, sample answer and Kitty Hawk finale. Free A4 and US Letter.",
+    "es": "Pliega un avión delta clásico, cambia un detalle y marca dónde aterriza. Plan cronometrado, registro, respuesta de ejemplo y final Kitty Hawk. Gratis en A4 y Carta.",
+    "ru": "Сложите классический дельта-самолёт, измените одну мелочь и отметьте место посадки. План по минутам, журнал, пример ответа и финал «Китти-Хок». Бесплатно, A4 и US Letter."
+  },
+  "workshops.comet-lane.facts.ages": {
+    "en": "8–12",
+    "es": "8–12",
+    "ru": "8–12"
+  },
+  "workshops.comet-lane.facts.time": {
+    "en": "45 min",
+    "es": "45 min",
+    "ru": "45 мин"
+  },
+  "workshops.comet-lane.facts.group": {
+    "en": "Up to 24, in pairs, three lanes",
+    "es": "Hasta 24, por parejas, tres pistas",
+    "ru": "До 24, парами, три дорожки"
+  },
+  "workshops.comet-lane.facts.room": {
+    "en": "Hall, gym or corridor with a clear lane",
+    "es": "Gimnasio, sala o pasillo con una pista despejada",
+    "ru": "Зал, спортзал или коридор со свободной дорожкой"
+  },
+  "workshops.comet-lane.facts.print": {
+    "en": "One two-page packet per pair",
+    "es": "Una ficha de dos páginas por pareja",
+    "ru": "Один комплект из двух страниц на пару"
+  },
+  "workshops.comet-lane.facts.prep": {
+    "en": "About 20 min: print, measure, fold and fly one yourself",
+    "es": "Unos 20 min: imprimir, medir, plegar y lanzar uno",
+    "ru": "Около 20 мин: распечатать, измерить, сложить и запустить один самим"
+  },
+  "workshops.comet-lane.need.0": {
+    "en": "Packets, printed single-sided at 100%",
+    "es": "Fichas impresas a una cara al 100 %",
+    "ru": "Комплекты, напечатанные с одной стороны в масштабе 100%"
+  },
+  "workshops.comet-lane.need.1": {
+    "en": "Scissors and a pencil per pair",
+    "es": "Tijeras y un lápiz por pareja",
+    "ru": "Ножницы и карандаш на пару"
+  },
+  "workshops.comet-lane.need.2": {
+    "en": "Masking tape for three launch lines",
+    "es": "Cinta de pintor para tres líneas de lanzamiento",
+    "ru": "Малярный скотч для трёх линий запуска"
+  },
+  "workshops.comet-lane.need.3": {
+    "en": "Ten small paper slips per pair, numbered A1–A5 and B1–B5",
+    "es": "Diez papelitos por pareja, numerados A1–A5 y B1–B5",
+    "ru": "По десять бумажек на пару с номерами A1–A5 и B1–B5"
+  },
+  "workshops.comet-lane.need.4": {
+    "en": "A ready-made Delta Comet for the opening",
+    "es": "Un Cometa delta ya plegado para empezar",
+    "ru": "Готовая «Дельта-комета» для начала"
+  },
+  "workshops.comet-lane.before.0": {
+    "en": "Print one packet and measure the 50 mm line before copying.",
+    "es": "Imprime una ficha y mide la línea de 50 mm antes de copiar.",
+    "ru": "Распечатайте один комплект и измерьте линию 50 мм до тиража."
+  },
+  "workshops.comet-lane.before.1": {
+    "en": "Fold one dart and fly five gentle, level throws. Then bend up 15 mm of each back edge near the body by about 2 mm and fly five more.",
+    "es": "Pliega un avión y haz cinco lanzamientos suaves y horizontales. Luego levanta unos 2 mm un tramo de 15 mm de cada borde trasero junto al fuselaje y lanza cinco más.",
+    "ru": "Сложите самолёт и сделайте пять мягких горизонтальных запусков. Затем подогните вверх примерно на 2 мм участок 15 мм каждой задней кромки у корпуса и запустите ещё пять раз."
+  },
+  "workshops.comet-lane.before.2": {
+    "en": "Tape three launch lines. Keep the landing area clear of bags and chairs, and everyone behind the line.",
+    "es": "Pega tres líneas de lanzamiento. Despeja la zona de aterrizaje de mochilas y sillas, y que todos estén detrás de la línea.",
+    "ru": "Наклейте три линии запуска. Уберите из зоны посадки рюкзаки и стулья; все стоят за линией."
+  },
+  "workshops.comet-lane.run.0.1": {
+    "en": "Hold up the ready-made dart. Everyone points to where it will first touch the floor. Throw it. Who was close?",
+    "es": "Muestra el avión ya plegado. Todos señalan dónde tocará el suelo por primera vez. Lánzalo. ¿Quién se acercó?",
+    "ru": "Покажите готовый самолёт. Все показывают, где он впервые коснётся пола. Запустите. Кто угадал?"
+  },
+  "workshops.comet-lane.run.1.1": {
+    "en": "Pairs cut the border and fold one dart together, following the steps. Help at the step most pairs reach first.",
+    "es": "Las parejas recortan el borde y pliegan un avión juntos siguiendo los pasos. Ayuda en el paso al que llegan primero la mayoría.",
+    "ru": "Пары обрезают край и вместе складывают самолёт по шагам. Помогите на шаге, до которого большинство дойдёт первым."
+  },
+  "workshops.comet-lane.run.2.1": {
+    "en": "Agree the rules: same line, same launcher, a gentle, level push. A is flat edges, B is edges bent up. Each pair predicts.",
+    "es": "Acordad las reglas: misma línea, misma persona, impulso suave y horizontal. A son bordes planos, B bordes levantados. Cada pareja predice.",
+    "ru": "Договоритесь о правилах: та же линия, тот же запускающий, мягкий горизонтальный толчок. A — ровные кромки, B — подогнутые. Каждая пара делает прогноз."
+  },
+  "workshops.comet-lane.run.3.1": {
+    "en": "Alternate A and B until each has five flights. The partner drops a numbered slip where the dart first touched the floor. Slips and wall hits count too.",
+    "es": "Alternad A y B hasta hacer cinco vuelos de cada uno. La pareja deja un papelito numerado donde el avión tocó el suelo por primera vez. Los resbalones y choques también cuentan.",
+    "ru": "Чередуйте A и B, пока у каждого не будет пяти полётов. Напарник кладёт бумажку с номером туда, где самолёт впервые коснулся пола. Срывы и удары о стену тоже записываются."
+  },
+  "workshops.comet-lane.run.4.1": {
+    "en": "Stand behind the line and look at the slips. Do the B slips sit closer, farther, or among the A slips? Which slip is hardest to explain?",
+    "es": "Desde detrás de la línea, mirad los papelitos. ¿Los B quedan más cerca, más lejos o mezclados con los A? ¿Cuál es el más difícil de explicar?",
+    "ru": "Встаньте за линию и посмотрите на бумажки. Где B: ближе, дальше или вперемешку с A? Какую бумажку труднее всего объяснить?"
+  },
+  "workshops.comet-lane.run.5.1": {
+    "en": "Two pairs share. Exit ticket. Optional finale: the Kitty Hawk challenge.",
+    "es": "Comparten dos parejas. Tarjeta de salida. Final opcional: el reto Kitty Hawk.",
+    "ru": "Рассказывают две пары. Карточки на выходе. По желанию финал: задание «Китти-Хок»."
+  },
+  "workshops.comet-lane.moment": {
+    "en": "Turning round at the line to look at ten slips on the floor. The pattern, or the lack of one, is visible to everyone at once.",
+    "es": "Darse la vuelta en la línea y ver diez papelitos en el suelo. El patrón, o su ausencia, se ve de golpe.",
+    "ru": "Обернуться у линии и увидеть на полу десять бумажек. Закономерность или её отсутствие видны всем сразу."
+  },
+  "workshops.comet-lane.capacity": {
+    "en": "Each lane serves about four pairs taking turns. With one lane, pairs can fly in rounds while the others fold.",
+    "es": "Cada pista sirve para unas cuatro parejas por turnos. Con una sola pista, las parejas vuelan por rondas mientras las demás pliegan.",
+    "ru": "Одна дорожка — примерно на четыре пары по очереди. Если дорожка одна, пары летают по кругу, пока другие складывают."
+  },
+  "workshops.comet-lane.settings.0": {
+    "en": "A · flat edges",
+    "es": "A · bordes planos",
+    "ru": "A · ровные кромки"
+  },
+  "workshops.comet-lane.settings.1": {
+    "en": "B · edges bent up",
+    "es": "B · bordes levantados",
+    "ru": "B · подогнутые кромки"
+  },
+  "workshops.comet-lane.cell": {
+    "en": "steps or cm from the line",
+    "es": "pasos o cm desde la línea",
+    "ru": "шаги или см от линии"
+  },
+  "workshops.comet-lane.predictions.0": {
+    "en": "B lands farther",
+    "es": "B llega más lejos",
+    "ru": "B дальше"
+  },
+  "workshops.comet-lane.predictions.1": {
+    "en": "B lands closer",
+    "es": "B se queda más cerca",
+    "ru": "B ближе"
+  },
+  "workshops.comet-lane.predictions.2": {
+    "en": "No clear change",
+    "es": "Sin cambio claro",
+    "ru": "Без явной разницы"
+  },
+  "workshops.comet-lane.keep.0": {
+    "en": "the same dart",
+    "es": "el mismo avión",
+    "ru": "тот же самолёт"
+  },
+  "workshops.comet-lane.keep.1": {
+    "en": "the same launcher",
+    "es": "la misma persona lanza",
+    "ru": "тот же запускающий"
+  },
+  "workshops.comet-lane.keep.2": {
+    "en": "the same line",
+    "es": "la misma línea",
+    "ru": "та же линия"
+  },
+  "workshops.comet-lane.keep.3": {
+    "en": "a gentle, level push",
+    "es": "impulso suave y horizontal",
+    "ru": "мягкий горизонтальный толчок"
+  },
+  "workshops.comet-lane.sample": {
+    "en": "“Most B slips landed in a bunch behind most A slips. B3 slipped off the launch and went sideways, so we kept it but marked it. We think the bent edges changed the flight, but A2 and B4 landed side by side, so it is not every time.”",
+    "es": "«La mayoría de los papelitos B quedaron juntos por detrás de la mayoría de los A. B3 se escapó al lanzarlo y se fue de lado; lo guardamos, pero marcado. Creemos que los bordes levantados cambiaron el vuelo, aunque A2 y B4 cayeron juntos, así que no pasa siempre.»",
+    "ru": "«Большинство бумажек B легли кучкой позади большинства A. B3 сорвался при запуске и ушёл вбок — мы его оставили, но пометили. Мы думаем, что подогнутые кромки изменили полёт, но A2 и B4 упали рядом, так что не каждый раз.»"
+  },
+  "workshops.comet-lane.later": {
+    "en": "Maya bent the back edges and also threw harder. Her dart went farther. What should she change about her test?",
+    "es": "Maya levantó los bordes y además lanzó más fuerte. Su avión llegó más lejos. ¿Qué debería cambiar en su prueba?",
+    "ru": "Маша подогнула кромки и заодно бросила сильнее. Самолёт улетел дальше. Что ей нужно изменить в опыте?"
+  },
+  "workshops.comet-lane.adapt.0": {
+    "en": "Short of floor space? Mark landings left, ahead or right instead of distance.",
+    "es": "¿Poco espacio? Marcad si cae a la izquierda, delante o a la derecha en vez de la distancia.",
+    "ru": "Мало места? Отмечайте «влево, прямо, вправо» вместо расстояния."
+  },
+  "workshops.comet-lane.further.0": {
+    "en": "Kitty Hawk challenge: add up every pair’s best throw. How many paper pilots cover Orville Wright’s 37 m first flight of 17 December 1903?",
+    "es": "Reto Kitty Hawk: sumad el mejor lanzamiento de cada pareja. ¿Cuántos pilotos de papel cubren los 37 m del primer vuelo de Orville Wright, el 17 de diciembre de 1903?",
+    "ru": "Задание «Китти-Хок»: сложите лучшие броски всех пар. Сколько бумажных пилотов покроют 37 м первого полёта Орвилла Райта 17 декабря 1903 года?"
+  },
+  "workshops.comet-lane.further.1": {
+    "en": "Try the same test with a whole-sheet dart that needs no scissors.",
+    "es": "Repetid la prueba con un avión de hoja entera, sin tijeras.",
+    "ru": "Повторите опыт с самолётом из целого листа, без ножниц."
+  },
+  "workshops.ring-lane.name": {
+    "en": "Can a Ring Fly?",
+    "es": "¿Puede volar un anillo?",
+    "ru": "Может ли кольцо летать?"
+  },
+  "workshops.ring-lane.model": {
+    "en": "Ring glider",
+    "es": "Planeador de anillo",
+    "ru": "Кольцеплан"
+  },
+  "workshops.ring-lane.question": {
+    "en": "Does a smaller paper ring glide farther?",
+    "es": "¿Llega más lejos un anillo de papel más pequeño?",
+    "ru": "Полетит ли бумажное кольцо дальше, если сделать его меньше?"
+  },
+  "workshops.ring-lane.choose": {
+    "en": "30 min, no printer, drop-in",
+    "es": "30 min, sin impresora, de paso",
+    "ru": "30 минут, без принтера, можно подходить"
+  },
+  "workshops.ring-lane.title": {
+    "en": "Paper ring glider activity: a 30-minute workshop with no printer",
+    "es": "Planeador de anillo de papel: taller de 30 minutos sin impresora",
+    "ru": "Кольцеплан из бумаги: занятие на 30 минут без принтера"
+  },
+  "workshops.ring-lane.description": {
+    "en": "Turn one plain sheet into a ring that glides, then test whether a smaller ring flies farther. Drop-in friendly for libraries, clubs and families. Timed plan and team log.",
+    "es": "Convierte una hoja normal en un anillo que planea y comprueba si uno más pequeño llega más lejos. Ideal para bibliotecas, clubes y familias. Plan cronometrado y registro.",
+    "ru": "Превратите обычный лист в кольцо, которое планирует, и проверьте, летит ли меньшее кольцо дальше. Подходит для библиотек, кружков и семей. План по минутам и журнал."
+  },
+  "workshops.ring-lane.facts.ages": {
+    "en": "7–12, families together",
+    "es": "7–12, en familia",
+    "ru": "7–12, вместе с семьёй"
+  },
+  "workshops.ring-lane.facts.time": {
+    "en": "30 min",
+    "es": "30 min",
+    "ru": "30 мин"
+  },
+  "workshops.ring-lane.facts.group": {
+    "en": "8 per lane, in pairs",
+    "es": "8 por pista, por parejas",
+    "ru": "8 человек на дорожку, парами"
+  },
+  "workshops.ring-lane.facts.room": {
+    "en": "A clear lane; families can join at any time",
+    "es": "Una pista despejada; las familias pueden sumarse en cualquier momento",
+    "ru": "Свободная дорожка; семьи могут присоединиться в любой момент"
+  },
+  "workshops.ring-lane.facts.print": {
+    "en": "None: plain paper",
+    "es": "Ninguna: papel normal",
+    "ru": "Не нужна: обычная бумага"
+  },
+  "workshops.ring-lane.facts.prep": {
+    "en": "About 10 min: fold and fly two rings yourself",
+    "es": "Unos 10 min: plegar y lanzar dos anillos",
+    "ru": "Около 10 мин: сложить и запустить два кольца самим"
+  },
+  "workshops.ring-lane.need.0": {
+    "en": "Two plain A4 or US Letter sheets per pair",
+    "es": "Dos hojas normales A4 o Carta por pareja",
+    "ru": "Два чистых листа A4 или US Letter на пару"
+  },
+  "workshops.ring-lane.need.1": {
+    "en": "A ruler and a pencil per pair",
+    "es": "Una regla y un lápiz por pareja",
+    "ru": "Линейка и карандаш на пару"
+  },
+  "workshops.ring-lane.need.2": {
+    "en": "Scrap paper squares to mark landings; tape is optional",
+    "es": "Cuadraditos de papel para marcar los aterrizajes; cinta opcional",
+    "ru": "Квадратики бумаги для отметок посадки; скотч по желанию"
+  },
+  "workshops.ring-lane.need.3": {
+    "en": "Three ready-made rings on the table for anyone arriving late",
+    "es": "Tres anillos ya hechos en la mesa para quien llegue tarde",
+    "ru": "Три готовых кольца на столе для опоздавших"
+  },
+  "workshops.ring-lane.before.0": {
+    "en": "Fold two rings, one tucked in farther than the other. Measure each opening across in mm.",
+    "es": "Pliega dos anillos, uno con los extremos más metidos que el otro. Mide cada abertura en mm.",
+    "ru": "Сложите два кольца, одно с концом, вставленным глубже. Измерьте поперёк каждое отверстие в мм."
+  },
+  "workshops.ring-lane.before.1": {
+    "en": "Find your launch spot and practise the swing: arm back, up, and let go gently beside your ear.",
+    "es": "Busca el punto de lanzamiento y practica el gesto: brazo atrás, arriba y soltar suave junto a la oreja.",
+    "ru": "Выберите место запуска и отработайте движение: рука назад, вверх и мягко отпустить у уха."
+  },
+  "workshops.ring-lane.before.2": {
+    "en": "Leave the ready-made rings on the table so a family arriving halfway can fly first and fold second.",
+    "es": "Deja los anillos hechos en la mesa: una familia que llegue a mitad puede volar primero y plegar después.",
+    "ru": "Оставьте готовые кольца на столе: пришедшая позже семья сначала запустит, а потом сложит своё."
+  },
+  "workshops.ring-lane.run.0.1": {
+    "en": "Hold up a ring. “Will a loop of paper fly?” Everyone points where it will land. Toss it.",
+    "es": "Muestra un anillo. «¿Volará un aro de papel?» Todos señalan dónde caerá. Lánzalo.",
+    "ru": "Покажите кольцо: «Полетит ли бумажная петля?» Все показывают, где оно упадёт. Запустите."
+  },
+  "workshops.ring-lane.run.1.1": {
+    "en": "Pairs fold: diagonal, two narrow folds along the long edge, then bend it into a ring. Measure across the opening.",
+    "es": "Las parejas pliegan: diagonal, dos pliegues estrechos en el borde largo y luego lo curvan en anillo. Miden la abertura.",
+    "ru": "Пары складывают: по диагонали, два узких сгиба по длинному краю, затем сворачивают кольцо. Измеряют отверстие."
+  },
+  "workshops.ring-lane.run.2.1": {
+    "en": "Five level tosses from the same spot. Mark each first landing with a paper square.",
+    "es": "Cinco lanzamientos horizontales desde el mismo sitio. Marcad cada primer aterrizaje con un cuadradito.",
+    "ru": "Пять горизонтальных бросков с одного места. Отмечайте место первого касания квадратиком."
+  },
+  "workshops.ring-lane.run.3.1": {
+    "en": "Tuck the ends in farther, measure again and repeat five tosses with new markers.",
+    "es": "Meted más los extremos, medid otra vez y repetid cinco lanzamientos con nuevas marcas.",
+    "ru": "Вставьте конец глубже, снова измерьте и повторите пять бросков с новыми отметками."
+  },
+  "workshops.ring-lane.run.4.1": {
+    "en": "Compare the two sets of markers. Which ring usually went farther in this room?",
+    "es": "Comparad los dos grupos de marcas. ¿Qué anillo llegó más lejos casi siempre en esta sala?",
+    "ru": "Сравните две группы отметок. Какое кольцо обычно летело дальше в этой комнате?"
+  },
+  "workshops.ring-lane.run.5.1": {
+    "en": "Share. Take one ring home: try a third size there.",
+    "es": "Compartid. Llevaos un anillo a casa y probad allí un tercer tamaño.",
+    "ru": "Расскажите о результатах. Возьмите кольцо домой и попробуйте третий размер."
+  },
+  "workshops.ring-lane.moment": {
+    "en": "The first toss: a ring that glides surprises nearly everyone who expects a paper plane.",
+    "es": "El primer lanzamiento: un anillo que planea sorprende a casi todos los que esperan un avión de papel.",
+    "ru": "Первый запуск: планирующее кольцо удивляет почти всех, кто ждал бумажный самолёт."
+  },
+  "workshops.ring-lane.capacity": {
+    "en": "Drop-in: there is no shared start. Each pair runs its own two sets, so a new pair can begin whenever a launch spot is free.",
+    "es": "Formato abierto: no hay un inicio común. Cada pareja hace sus dos tandas, así que otra puede empezar en cuanto quede libre un punto de lanzamiento.",
+    "ru": "Свободный формат: общего начала нет. Каждая пара проводит свои две серии, поэтому новая пара начинает, как только освободится место запуска."
+  },
+  "workshops.ring-lane.settings.0": {
+    "en": "Ring 1 · opening ___ mm",
+    "es": "Anillo 1 · abertura ___ mm",
+    "ru": "Кольцо 1 · отверстие ___ мм"
+  },
+  "workshops.ring-lane.settings.1": {
+    "en": "Ring 2 · opening ___ mm",
+    "es": "Anillo 2 · abertura ___ mm",
+    "ru": "Кольцо 2 · отверстие ___ мм"
+  },
+  "workshops.ring-lane.cell": {
+    "en": "steps from the spot",
+    "es": "pasos desde el punto",
+    "ru": "шаги от места"
+  },
+  "workshops.ring-lane.predictions.0": {
+    "en": "Smaller ring farther",
+    "es": "El pequeño, más lejos",
+    "ru": "Маленькое дальше"
+  },
+  "workshops.ring-lane.predictions.1": {
+    "en": "Bigger ring farther",
+    "es": "El grande, más lejos",
+    "ru": "Большое дальше"
+  },
+  "workshops.ring-lane.predictions.2": {
+    "en": "About the same",
+    "es": "Más o menos igual",
+    "ru": "Примерно одинаково"
+  },
+  "workshops.ring-lane.keep.0": {
+    "en": "the same sheet",
+    "es": "la misma hoja",
+    "ru": "тот же лист"
+  },
+  "workshops.ring-lane.keep.1": {
+    "en": "the same spot",
+    "es": "el mismo sitio",
+    "ru": "то же место"
+  },
+  "workshops.ring-lane.keep.2": {
+    "en": "the same thrower",
+    "es": "la misma persona lanza",
+    "ru": "тот же бросающий"
+  },
+  "workshops.ring-lane.keep.3": {
+    "en": "a level toss",
+    "es": "lanzamiento horizontal",
+    "ru": "горизонтальный бросок"
+  },
+  "workshops.ring-lane.sample": {
+    "en": "“Our smaller ring was 85 mm across. Its markers were mostly beyond the bigger ring’s, but one dived early. Tucking the ends in also made the seam stiffer, so we are not sure which change did it.”",
+    "es": "«Nuestro anillo pequeño medía 85 mm. Sus marcas quedaron casi todas más allá de las del grande, pero una cayó en picado pronto. Al meter los extremos la unión también quedó más rígida, así que no sabemos qué cambio lo causó.»",
+    "ru": "«Наше маленькое кольцо было 85 мм. Его отметки почти все легли дальше, чем у большого, но одно рано спикировало. Когда мы вставили конец глубже, стык стал жёстче, так что мы не уверены, какое изменение сработало.»"
+  },
+  "workshops.ring-lane.later": {
+    "en": "Alex made a smaller ring from a new sheet of thicker paper. It flew farther. Which change made the difference? How could Alex find out?",
+    "es": "Álex hizo un anillo más pequeño con una hoja nueva de papel más grueso. Llegó más lejos. ¿Qué cambio fue? ¿Cómo podría averiguarlo?",
+    "ru": "Саша сделал кольцо поменьше из нового, более плотного листа. Оно улетело дальше. Какое изменение сработало? Как это выяснить?"
+  },
+  "workshops.ring-lane.adapt.0": {
+    "en": "Families: the adult measures, the child throws and places the markers, then swap.",
+    "es": "En familia: el adulto mide, el niño lanza y coloca las marcas; luego se cambian.",
+    "ru": "Семьи: взрослый измеряет, ребёнок бросает и кладёт отметки, потом меняются."
+  },
+  "workshops.ring-lane.further.0": {
+    "en": "Make a third ring, even smaller. Is there a size that stops flying?",
+    "es": "Haced un tercer anillo aún más pequeño. ¿Hay un tamaño que ya no vuela?",
+    "ru": "Сделайте третье кольцо, ещё меньше. Есть ли размер, при котором оно перестаёт летать?"
+  },
+  "workshops.ring-lane.further.1": {
+    "en": "Read how NASA/JPL’s paper glider inspired this one.",
+    "es": "Leed cómo el planeador de NASA/JPL inspiró este.",
+    "ru": "Прочитайте, как этот планёр связан с бумажным планёром NASA/JPL."
+  },
+  "workshops.butterfly-turn.name": {
+    "en": "Can a Butterfly Turn?",
+    "es": "¿Puede girar una mariposa?",
+    "ru": "Может ли бабочка повернуть?"
+  },
+  "workshops.butterfly-turn.model": {
+    "en": "Monarch",
+    "es": "Monarca",
+    "ru": "Монарх"
+  },
+  "workshops.butterfly-turn.question": {
+    "en": "Can raising one small back tab make a paper butterfly turn?",
+    "es": "¿Puede girar una mariposa de papel si levantas una pequeña pestaña trasera?",
+    "ru": "Повернёт ли бумажная бабочка, если поднять одну маленькую заднюю пластинку?"
+  },
+  "workshops.butterfly-turn.choose": {
+    "en": "60 min, art and science",
+    "es": "60 min, arte y ciencia",
+    "ru": "60 минут, искусство и наука"
+  },
+  "workshops.butterfly-turn.title": {
+    "en": "Paper butterfly glider workshop: a 60-minute art and science lesson",
+    "es": "Taller de mariposas de papel que planean: 60 minutos de arte y ciencia",
+    "ru": "Бумажная бабочка-планер: занятие на 60 минут об искусстве и науке"
+  },
+  "workshops.butterfly-turn.description": {
+    "en": "Cut, fold and colour a monarch butterfly glider, then test whether raising one tab makes it turn. Host sheet, timed plan, landing map and follow-up. Free A4 and US Letter.",
+    "es": "Recorta, pliega y colorea una mariposa monarca planeadora y comprueba si gira al levantar una pestaña. Hoja para el docente, plan cronometrado, mapa de aterrizajes y repaso. Gratis en A4 y Carta.",
+    "ru": "Вырежьте, сложите и раскрасьте бабочку-монарха и проверьте, повернёт ли она, если поднять одну пластинку. Лист ведущего, план по минутам, карта посадок и повторение. Бесплатно, A4 и US Letter."
+  },
+  "workshops.butterfly-turn.facts.ages": {
+    "en": "9–12 (younger with an adult)",
+    "es": "9–12 (más pequeños con un adulto)",
+    "ru": "9–12 (младше со взрослым)"
+  },
+  "workshops.butterfly-turn.facts.time": {
+    "en": "60 min",
+    "es": "60 min",
+    "ru": "60 мин"
+  },
+  "workshops.butterfly-turn.facts.group": {
+    "en": "12, in pairs, two lanes",
+    "es": "12, por parejas, dos pistas",
+    "ru": "12, парами, две дорожки"
+  },
+  "workshops.butterfly-turn.facts.room": {
+    "en": "Tables for building and two clear lanes",
+    "es": "Mesas para montar y dos pistas despejadas",
+    "ru": "Столы для сборки и две свободные дорожки"
+  },
+  "workshops.butterfly-turn.facts.print": {
+    "en": "One packet per pair, on 120 g/m² paper",
+    "es": "Una ficha por pareja, en papel de 120 g/m²",
+    "ru": "Один комплект на пару, на бумаге 120 г/м²"
+  },
+  "workshops.butterfly-turn.facts.prep": {
+    "en": "About 30 min: print on card-weight paper, build and glide one yourself",
+    "es": "Unos 30 min: imprimir en papel grueso, montar y hacer planear una",
+    "ru": "Около 30 мин: напечатать на плотной бумаге, собрать и запустить одну самим"
+  },
+  "workshops.butterfly-turn.need.0": {
+    "en": "Packets printed at 100% on 120 g/m² paper",
+    "es": "Fichas impresas al 100 % en papel de 120 g/m²",
+    "ru": "Комплекты, напечатанные в масштабе 100% на бумаге 120 г/м²"
+  },
+  "workshops.butterfly-turn.need.1": {
+    "en": "One 33 mm metal clip per pair, plus spares",
+    "es": "Un clip metálico de 33 mm por pareja y de repuesto",
+    "ru": "По металлической скрепке 33 мм на пару и запасные"
+  },
+  "workshops.butterfly-turn.need.2": {
+    "en": "Scissors, a ruler, an empty ballpoint for scoring and a glue stick per pair",
+    "es": "Tijeras, regla, un bolígrafo sin tinta para marcar los pliegues y pegamento de barra por pareja",
+    "ru": "Ножницы, линейка, пустая шариковая ручка для продавливания сгибов и клей-карандаш на пару"
+  },
+  "workshops.butterfly-turn.need.3": {
+    "en": "Ten small slips per pair, numbered 1–5 twice",
+    "es": "Diez papelitos por pareja, numerados dos veces del 1 al 5",
+    "ru": "По десять бумажек на пару, дважды с номерами 1–5"
+  },
+  "workshops.butterfly-turn.need.4": {
+    "en": "A finished butterfly for the opening",
+    "es": "Una mariposa terminada para empezar",
+    "ru": "Готовая бабочка для начала"
+  },
+  "workshops.butterfly-turn.before.0": {
+    "en": "Print one packet on 120 g/m² paper and measure the 50 mm line.",
+    "es": "Imprime una ficha en papel de 120 g/m² y mide la línea de 50 mm.",
+    "ru": "Распечатайте один комплект на бумаге 120 г/м² и измерьте линию 50 мм."
+  },
+  "workshops.butterfly-turn.before.1": {
+    "en": "Build one butterfly and glide it ten times: five with both back tabs flat, five with the left tab raised a little.",
+    "es": "Monta una mariposa y hazla planear diez veces: cinco con las dos pestañas planas y cinco con la izquierda un poco levantada.",
+    "ru": "Соберите бабочку и запустите десять раз: пять с ровными задними пластинками и пять с чуть поднятой левой."
+  },
+  "workshops.butterfly-turn.before.2": {
+    "en": "Decide who makes the small tab cuts. An adult can do them for younger builders.",
+    "es": "Decide quién hace los cortes pequeños de las pestañas. Un adulto puede hacerlos para los más pequeños.",
+    "ru": "Решите, кто делает маленькие надрезы пластинок. Для младших их может сделать взрослый."
+  },
+  "workshops.butterfly-turn.run.0.1": {
+    "en": "Glide the finished butterfly. Everyone points where it will land.",
+    "es": "Haz planear la mariposa terminada. Todos señalan dónde aterrizará.",
+    "ru": "Запустите готовую бабочку. Все показывают, где она приземлится."
+  },
+  "workshops.butterfly-turn.run.1.1": {
+    "en": "Pairs cut, score, fold and glue, then fit the clip at the marked nose. Colour while the glue sets.",
+    "es": "Las parejas recortan, marcan, pliegan y pegan, y ponen el clip en la marca del morro. Colorean mientras seca el pegamento.",
+    "ru": "Пары вырезают, продавливают сгибы, складывают и клеят, затем надевают скрепку на отметку у носа. Пока сохнет клей, раскрашивают."
+  },
+  "workshops.butterfly-turn.run.2.1": {
+    "en": "Rules: same launch line, same direction, a gentle, level release. Both tabs flat first. Predict where the landings will go.",
+    "es": "Reglas: misma línea, misma dirección, lanzamiento suave y horizontal. Primero las dos pestañas planas. Predecid dónde caerán.",
+    "ru": "Правила: та же линия, то же направление, мягкий горизонтальный запуск. Сначала обе пластинки ровные. Сделайте прогноз, куда будут посадки."
+  },
+  "workshops.butterfly-turn.run.3.1": {
+    "en": "Five flights with both tabs flat, then raise only the left back tab a little and fly five more. Mark each first landing with a numbered slip.",
+    "es": "Cinco vuelos con las dos pestañas planas; luego levantad solo la pestaña trasera izquierda un poco y haced cinco más. Marcad cada aterrizaje con un papelito numerado.",
+    "ru": "Пять полётов с ровными пластинками, затем чуть поднимите только левую заднюю и сделайте ещё пять. Каждую посадку отметьте бумажкой с номером."
+  },
+  "workshops.butterfly-turn.run.4.1": {
+    "en": "From the line, look at the slips. Did the raised-tab landings shift to one side? Which landing is hardest to explain?",
+    "es": "Desde la línea, mirad los papelitos. ¿Se desplazaron a un lado los aterrizajes con la pestaña levantada? ¿Cuál cuesta más explicar?",
+    "ru": "Посмотрите на бумажки от линии. Сместились ли посадки с поднятой пластинкой в сторону? Какую труднее всего объяснить?"
+  },
+  "workshops.butterfly-turn.run.5.1": {
+    "en": "Share, exit ticket, and the butterflies go home.",
+    "es": "Compartid, tarjeta de salida y las mariposas se van a casa.",
+    "ru": "Обсуждение, карточки на выходе, бабочки отправляются домой."
+  },
+  "workshops.butterfly-turn.moment": {
+    "en": "The first flight with the tab raised: does it curve? Everyone predicted, so everyone watches.",
+    "es": "El primer vuelo con la pestaña levantada: ¿se curva? Todos han predicho, así que todos miran.",
+    "ru": "Первый полёт с поднятой пластинкой: свернёт ли? Все сделали прогноз, поэтому все смотрят."
+  },
+  "workshops.butterfly-turn.capacity": {
+    "en": "Two lanes let three pairs share each. The build takes the most time: start the flights on time even if a few pairs fly a classmate’s butterfly.",
+    "es": "Con dos pistas, tres parejas comparten cada una. El montaje es lo que más tiempo lleva: empezad los vuelos a su hora aunque alguna pareja use la mariposa de otra.",
+    "ru": "На каждой из двух дорожек — по три пары. Дольше всего сборка: начинайте полёты вовремя, даже если кто-то запустит бабочку одноклассников."
+  },
+  "workshops.butterfly-turn.settings.0": {
+    "en": "Both tabs flat",
+    "es": "Pestañas planas",
+    "ru": "Пластинки ровные"
+  },
+  "workshops.butterfly-turn.settings.1": {
+    "en": "Left tab raised",
+    "es": "Izquierda levantada",
+    "ru": "Левая поднята"
+  },
+  "workshops.butterfly-turn.cell": {
+    "en": "L, ahead or R",
+    "es": "izq., delante o der.",
+    "ru": "Л, прямо или П"
+  },
+  "workshops.butterfly-turn.predictions.0": {
+    "en": "Turns left",
+    "es": "Gira a la izquierda",
+    "ru": "Влево"
+  },
+  "workshops.butterfly-turn.predictions.1": {
+    "en": "Turns right",
+    "es": "Gira a la derecha",
+    "ru": "Вправо"
+  },
+  "workshops.butterfly-turn.predictions.2": {
+    "en": "No clear change",
+    "es": "Sin cambio claro",
+    "ru": "Без явной разницы"
+  },
+  "workshops.butterfly-turn.keep.0": {
+    "en": "the same butterfly",
+    "es": "la misma mariposa",
+    "ru": "та же бабочка"
+  },
+  "workshops.butterfly-turn.keep.1": {
+    "en": "the same clip",
+    "es": "el mismo clip",
+    "ru": "та же скрепка"
+  },
+  "workshops.butterfly-turn.keep.2": {
+    "en": "the same line and direction",
+    "es": "la misma línea y dirección",
+    "ru": "та же линия и направление"
+  },
+  "workshops.butterfly-turn.keep.3": {
+    "en": "a gentle, level release",
+    "es": "lanzamiento suave y horizontal",
+    "ru": "мягкий горизонтальный запуск"
+  },
+  "workshops.butterfly-turn.sample": {
+    "en": "“With both tabs flat our slips were spread across the middle. With the left tab up, four of five landed to one side. Flight 3 hit a chair, so we did not count where it stopped. We think the tab makes it turn, and we want to try the right tab next.”",
+    "es": "«Con las dos pestañas planas, los papelitos quedaron repartidos por el centro. Con la izquierda levantada, cuatro de cinco cayeron hacia un lado. El vuelo 3 chocó con una silla y no contamos dónde paró. Creemos que la pestaña la hace girar y queremos probar la derecha.»",
+    "ru": "«С ровными пластинками бумажки легли по центру. С поднятой левой четыре из пяти упали в одну сторону. Полёт 3 задел стул, и место остановки мы не считали. Мы думаем, что пластинка поворачивает бабочку, и хотим попробовать правую.»"
+  },
+  "workshops.butterfly-turn.later": {
+    "en": "Ana raised the left tab and also launched from a different spot. Her butterfly landed to the left. What would you ask her to keep the same?",
+    "es": "Ana levantó la pestaña izquierda y además lanzó desde otro sitio. Su mariposa cayó a la izquierda. ¿Qué le pedirías que mantuviera igual?",
+    "ru": "Аня подняла левую пластинку и заодно запускала с другого места. Бабочка упала влево. Что ты попросишь её оставить одинаковым?"
+  },
+  "workshops.butterfly-turn.adapt.0": {
+    "en": "Short on time? Build in an art lesson, test in the next.",
+    "es": "¿Poco tiempo? Montad en clase de plástica y probad en la siguiente.",
+    "ru": "Мало времени? Соберите на уроке рисования, а проверьте на следующем."
+  },
+  "workshops.butterfly-turn.further.0": {
+    "en": "Raise the right tab instead. Does the turn mirror?",
+    "es": "Levantad la pestaña derecha. ¿El giro es el contrario?",
+    "ru": "Поднимите правую пластинку. Поворот станет зеркальным?"
+  },
+  "workshops.butterfly-turn.further.1": {
+    "en": "Compare the paper monarch with photographs of the real one in the butterfly chapter.",
+    "es": "Comparad la monarca de papel con las fotos de la real en el capítulo de mariposas.",
+    "ru": "Сравните бумажного монарха с фотографиями настоящего в главе о бабочках."
+  }
+}

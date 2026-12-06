@@ -1,0 +1,267 @@
+{
+  "plateWords.plate": {
+    "en": "Plate",
+    "es": "Lámina",
+    "ru": "Таблица"
+  },
+  "plateWords.chapter": {
+    "en": "Chapter",
+    "es": "Capítulo",
+    "ru": "Глава"
+  },
+  "plateWords.glance": {
+    "en": "At a glance",
+    "es": "De un vistazo",
+    "ru": "Коротко"
+  },
+  "plateWords.turn": {
+    "en": "Drag to turn",
+    "es": "Arrastra para girar",
+    "ru": "Потяните, чтобы повернуть"
+  },
+  "plateWords.orbit": {
+    "en": "Turn the view",
+    "es": "Girar la vista",
+    "ru": "Повернуть вид"
+  },
+  "plateWords.front": {
+    "en": "Front",
+    "es": "Frente",
+    "ru": "Спереди"
+  },
+  "plateWords.top": {
+    "en": "Top",
+    "es": "Arriba",
+    "ru": "Сверху"
+  },
+  "plateWords.side": {
+    "en": "Side",
+    "es": "Lado",
+    "ru": "Сбоку"
+  },
+  "plateWords.home": {
+    "en": "Starting view",
+    "es": "Vista inicial",
+    "ru": "Исходный вид"
+  },
+  "plateWords.turnLabel": {
+    "en": "3D model. Drag or use the arrow keys to turn it.",
+    "es": "Modelo 3D. Arrastra o usa las flechas para girarlo.",
+    "ru": "3D-модель. Потяните или используйте стрелки, чтобы повернуть."
+  },
+  "plateWords.colors": {
+    "en": "Colors",
+    "es": "Colores",
+    "ru": "Окраска"
+  },
+  "plateWords.paper": {
+    "en": "Paper",
+    "es": "Papel",
+    "ru": "Бумага"
+  },
+  "plateWords.print": {
+    "en": "Print this design",
+    "es": "Imprimir este modelo",
+    "ru": "Распечатать эту модель"
+  },
+  "plateWords.add": {
+    "en": "Add to Print & Play",
+    "es": "Añadir a Imprime y vuela",
+    "ru": "Добавить к печати"
+  },
+  "plateWords.preparing": {
+    "en": "Preparing PDF…",
+    "es": "Preparando el PDF…",
+    "ru": "Готовим PDF…"
+  },
+  "plateWords.failed": {
+    "en": "Download failed. Try again.",
+    "es": "No se ha podido descargar. Inténtalo de nuevo.",
+    "ru": "Не удалось скачать. Попробуйте ещё раз."
+  },
+  "plateWords.flies": {
+    "en": "How it flies",
+    "es": "Cómo vuela",
+    "ru": "Как летает"
+  },
+  "plateWords.spins": {
+    "en": "How it spins",
+    "es": "Cómo gira",
+    "ru": "Как вращается"
+  },
+  "plateWords.make": {
+    "en": "Make it",
+    "es": "Hazlo",
+    "ru": "Как сделать"
+  },
+  "plateWords.need": {
+    "en": "What you need",
+    "es": "Qué necesitas",
+    "ru": "Что понадобится"
+  },
+  "plateWords.step": {
+    "en": "Step",
+    "es": "Paso",
+    "ru": "Шаг"
+  },
+  "plateWords.why": {
+    "en": "Why it exists",
+    "es": "Por qué existe",
+    "ru": "Откуда эта модель"
+  },
+  "plateWords.wild": {
+    "en": "Field notes",
+    "es": "Notas de campo",
+    "ru": "Полевые заметки"
+  },
+  "plateWords.source": {
+    "en": "Source",
+    "es": "Fuente",
+    "ru": "Источник"
+  },
+  "plateWords.try": {
+    "en": "Try this",
+    "es": "Prueba esto",
+    "ru": "Попробуйте"
+  },
+  "plateWords.predict": {
+    "en": "Your prediction:",
+    "es": "Tu predicción:",
+    "ru": "Ваш прогноз:"
+  },
+  "plateWords.printFlightLab": {
+    "en": "Open Flight Lab PDF",
+    "es": "Abrir PDF del laboratorio de vuelo",
+    "ru": "Открыть PDF лаборатории полёта"
+  },
+  "plateWords.look": {
+    "en": "What to look for",
+    "es": "En qué fijarte",
+    "ru": "На что смотреть"
+  },
+  "plateWords.compare": {
+    "en": "Compare two designs",
+    "es": "Comparar dos modelos",
+    "ru": "Сравнить две модели"
+  },
+  "plateWords.grownUps": {
+    "en": "Go deeper",
+    "es": "Más a fondo",
+    "ru": "Копнём глубже"
+  },
+  "plateWords.references": {
+    "en": "Sources",
+    "es": "Fuentes",
+    "ru": "Источники"
+  },
+  "plateWords.lab": {
+    "en": "Make a variant in the lab",
+    "es": "Haz una variante en el laboratorio",
+    "ru": "Сделать вариант в лаборатории"
+  },
+  "plateWords.previous": {
+    "en": "Previous plate",
+    "es": "Lámina anterior",
+    "ru": "Предыдущая таблица"
+  },
+  "plateWords.next": {
+    "en": "Next plate",
+    "es": "Lámina siguiente",
+    "ru": "Следующая таблица"
+  },
+  "plateWords.plates": {
+    "en": "Plates",
+    "es": "Láminas",
+    "ru": "Таблицы"
+  },
+  "plateWords.earlier": {
+    "en": "Earlier folds",
+    "es": "Pliegues anteriores",
+    "ru": "Ранние варианты"
+  },
+  "plateWords.earlierText": {
+    "en": "K3, on this page, is our fourth butterfly. The earlier folds were rear wing tabs (W1), a pinched spine (K1) and a folded front edge with the clips on a long head (K2). They did not fly well in the founder’s informal tries, so we no longer offer them; books and links that already use them still open. Those were observations, not recorded trials, and K3 has no recorded flight yet either.",
+    "es": "K3, en esta página, es nuestra cuarta mariposa. Los pliegues anteriores fueron aletas traseras (W1), lomo pinzado (K1) y un borde delantero doblado con los clips en una cabeza larga (K2). No volaron bien en las pruebas informales del fundador, así que ya no los ofrecemos; los libros y enlaces que ya los usan se siguen abriendo. Fueron observaciones, no pruebas registradas, y K3 tampoco tiene aún vuelos registrados.",
+    "ru": "K3 на этой странице — наша четвёртая бабочка. Ранние варианты: задние язычки (W1), сжатый корпус (K1) и подогнутая передняя кромка со скрепками на длинной голове (K2). В неформальных пробах основателя они летали плохо, поэтому мы их больше не предлагаем; книги и ссылки, где они уже есть, по-прежнему открываются. Это были наблюдения, а не записанные испытания; записанных полётов K3 тоже пока нет."
+  },
+  "plateWords.w1": {
+    "en": "Rear tabs (W1)",
+    "es": "Aletas traseras (W1)",
+    "ru": "Задние язычки (W1)"
+  },
+  "plateWords.k1": {
+    "en": "Pinched spine (K1)",
+    "es": "Lomo pinzado (K1)",
+    "ru": "Сжатый корпус (K1)"
+  },
+  "plateWords.trial": {
+    "en": "K1 and K2 side by side: trial PDF",
+    "es": "K1 y K2 lado a lado: PDF de prueba",
+    "ru": "K1 и K2 рядом: PDF для сравнения"
+  },
+  "plateWords.steps": {
+    "en": "steps",
+    "es": "pasos",
+    "ru": "шагов"
+  },
+  "plateWords.tools": {
+    "en": "Tools",
+    "es": "Material",
+    "ru": "Материалы"
+  },
+  "plateWords.span": {
+    "en": "Wingspan",
+    "es": "Envergadura",
+    "ru": "Размах крыльев"
+  },
+  "plateWords.letter": {
+    "en": "US Letter",
+    "es": "Carta",
+    "ru": "US Letter"
+  },
+  "plateWords.use": {
+    "en": "Use this design",
+    "es": "Usa este diseño",
+    "ru": "Используйте эту модель"
+  },
+  "plateWords.credit": {
+    "en": "Credit line",
+    "es": "Texto de atribución",
+    "ru": "Указание авторства"
+  },
+  "plateWords.copyCredit": {
+    "en": "Copy the credit line",
+    "es": "Copiar la atribución",
+    "ru": "Скопировать указание авторства"
+  },
+  "plateWords.copied": {
+    "en": "Copied. Paste it under the design wherever you share it.",
+    "es": "Copiada. Pégala junto al diseño allí donde lo compartas.",
+    "ru": "Скопировано. Вставьте строку рядом с моделью там, где вы ею делитесь."
+  },
+  "plateWords.copyManually": {
+    "en": "The text is selected: copy it with your keyboard or menu.",
+    "es": "El texto está seleccionado: cópialo con el teclado o el menú.",
+    "ru": "Текст выделен: скопируйте его клавишами или через меню."
+  },
+  "plateWords.howToCredit": {
+    "en": "How to credit and what the licence covers",
+    "es": "Cómo citar y qué cubre la licencia",
+    "ru": "Как указать авторство и что покрывает лицензия"
+  },
+  "plateWords.data": {
+    "en": "Design data for apps and agents (JSON)",
+    "es": "Datos del diseño para apps y agentes (JSON)",
+    "ru": "Данные модели для приложений и агентов (JSON)"
+  },
+  "plateWords.commercial": {
+    "en": "Ask about commercial use",
+    "es": "Consulta sobre el uso comercial",
+    "ru": "Спросить о коммерческом использовании"
+  },
+  "plateWords.changed": {
+    "en": "If you change the design, say so: “Adapted from …” and what you changed.",
+    "es": "Si cambias el diseño, indícalo: «Adaptado de…» y qué has cambiado.",
+    "ru": "Если вы изменили модель, укажите это: «Адаптация модели…» — и что именно изменено."
+  }
+}

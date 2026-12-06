@@ -1,24 +1,22 @@
-import { appendix, chapterLabel, chapters } from './book/catalog.js?v=099cc88ee9fc'
+import localizedCopy from "./assets/copy/site-navigation.json?v=f622ac1bf4f9" with { type: "json" }
+import { appendix, chapterLabel, chapters } from './book/catalog.js?v=f622ac1bf4f9'
 
 export const siteLocales = ['en', 'es', 'ru']
-const words = (en, es, ru) => ({ en, es, ru })
 const chapter = id => chapters.find(item => item.id === id)
 
 export const siteLabels = {
   // The site is the book's free web edition. The root is the brand, not "Workshop".
-  home: words('Open Flight', 'Open Flight', 'Open Flight'),
-  contents: words('Contents', 'Índice', 'Содержание'),
+  home: localizedCopy["siteLabels.home"],
+  contents: localizedCopy["siteLabels.contents"],
   print: appendix.find(item => item.id === 'print').title,
-  printShort: words('Print & Play', 'Imprime y vuela', 'Печать'),
-  'flight-book': words('The book', 'El libro', 'Книга'),
-  teachers: words('For teachers', 'Para docentes', 'Для учителей'),
-  contact: words('Contact', 'Contacto', 'Контакты'),
+  printShort: localizedCopy["siteLabels.printShort"],
+  'flight-book': localizedCopy["siteLabels.flight-book"],
+  teachers: localizedCopy["siteLabels.teachers"],
+  contact: localizedCopy["siteLabels.contact"],
   // Reserving the printed book: no payment and no stored list, one email when it can be ordered.
-  reserve: words('Reserve the printed book', 'Reserva el libro impreso', 'Забронировать печатную книгу'),
-  reserveNote: words('Free and no payment. We write once, when it can be ordered.',
-    'Gratis y sin pago. Te escribimos una vez, cuando se pueda pedir.',
-    'Бесплатно и без оплаты. Напишем один раз, когда книгу можно будет заказать.'),
-  use: words('Use our designs', 'Usa nuestros diseños', 'Используйте наши модели'),
+  reserve: localizedCopy["siteLabels.reserve"],
+  reserveNote: localizedCopy["siteLabels.reserveNote"],
+  use: localizedCopy["siteLabels.use"],
   'how-it-flies': chapter('how-it-flies').title,
   airplanes: chapter('airplanes').title,
   butterflies: chapter('butterflies').title,
@@ -26,31 +24,31 @@ export const siteLabels = {
   contests: chapter('contests').title,
   experiments: chapter('experiments').title,
   'motor-lab': appendix.find(item => item.id === 'motor-lab').title,
-  references: words('Sources and credits', 'Fuentes y créditos', 'Источники и авторы'),
+  references: localizedCopy["siteLabels.references"],
   // Labs and tools, linked from the plates and chapters rather than the header.
-  designs: words('Contents', 'Índice', 'Содержание'),
-  studio: words('Earlier fold: rear tabs', 'Pliegue anterior: aletas traseras', 'Ранний вариант: задние язычки'),
-  keel: words('Earlier fold: pinched spine', 'Pliegue anterior: lomo pinzado', 'Ранний вариант: сжатый корпус'),
-  costa: words('Butterfly lab', 'Laboratorio de mariposas', 'Лаборатория бабочек'),
-  planes: words('Airplane lab', 'Laboratorio de aviones', 'Лаборатория самолётов'),
-  book: words('Make a booklet', 'Crea un cuadernillo', 'Собрать буклет'),
-  classroom: words('Classroom planner', 'Planificador de aula', 'Планировщик урока'),
-  'flight-objects': words('Flying objects studio', 'Estudio de objetos voladores', 'Студия летающих моделей'),
-  motor: words('Motor workbench', 'Banco de motores', 'Стенд для мотора'),
-  compare: words('Compare two designs', 'Comparar dos modelos', 'Сравнить две модели'),
-  circuit: words('Flight circuit on screen', 'Circuito de vuelo en pantalla', 'Лётная трасса на экране'),
-  next: words('Next steps', 'Próximos pasos', 'Следующие шаги'),
-  library: words('Print & Play', 'Imprime y vuela', 'Распечатать и запустить'),
-  menu: words('Contents', 'Índice', 'Содержание'),
-  chapters: words('Chapters', 'Capítulos', 'Главы'),
-  more: words('Print, read and teach', 'Imprimir, leer y enseñar', 'Печать, чтение и уроки'),
-  primary: words('Main navigation', 'Navegación principal', 'Главная навигация'),
-  language: words('Language', 'Idioma', 'Язык'),
-  breadcrumb: words('Breadcrumb', 'Ruta de navegación', 'Путь к странице'),
-  skip: words('Skip to content', 'Ir al contenido', 'Перейти к содержанию'),
-  footer: words('Free to read and print at home and in class. No account.', 'Gratis para leer e imprimir en casa y en el aula. Sin cuenta.', 'Бесплатно читать и печатать дома и в классе. Без регистрации.'),
-  source: words('Source code', 'Código fuente', 'Исходный код'),
-  feedback: words('Public flight report on GitHub', 'Informe público de vuelo en GitHub', 'Публичный отчёт о полёте на GitHub'),
+  designs: localizedCopy["siteLabels.designs"],
+  studio: localizedCopy["siteLabels.studio"],
+  keel: localizedCopy["siteLabels.keel"],
+  costa: localizedCopy["siteLabels.costa"],
+  planes: localizedCopy["siteLabels.planes"],
+  book: localizedCopy["siteLabels.book"],
+  classroom: localizedCopy["siteLabels.classroom"],
+  'flight-objects': localizedCopy["siteLabels.flight-objects"],
+  motor: localizedCopy["siteLabels.motor"],
+  compare: localizedCopy["siteLabels.compare"],
+  circuit: localizedCopy["siteLabels.circuit"],
+  next: localizedCopy["siteLabels.next"],
+  library: localizedCopy["siteLabels.library"],
+  menu: localizedCopy["siteLabels.menu"],
+  chapters: localizedCopy["siteLabels.chapters"],
+  more: localizedCopy["siteLabels.more"],
+  primary: localizedCopy["siteLabels.primary"],
+  language: localizedCopy["siteLabels.language"],
+  breadcrumb: localizedCopy["siteLabels.breadcrumb"],
+  skip: localizedCopy["siteLabels.skip"],
+  footer: localizedCopy["siteLabels.footer"],
+  source: localizedCopy["siteLabels.source"],
+  feedback: localizedCopy["siteLabels.feedback"],
 }
 
 // Every tool and lab belongs to a chapter or an appendix page.
@@ -61,7 +59,7 @@ const toolParents = {
   book: 'print', classroom: 'teachers', motor: 'motor-lab', next: 'motor-lab',
 }
 const chapterRoutes = ['how-it-flies', 'nature', 'airplanes', 'butterflies', 'flying-objects', 'history', 'space', 'contests', 'experiments']
-const languages = { en: 'English', es: 'Español', ru: 'Русский' }
+const languages = localizedCopy["languages"]
 const primary = ['print', 'teachers', 'flight-book']
 const menuMore = ['print', 'flight-book', 'teachers', 'use', 'references', 'motor-lab', 'contact']
 

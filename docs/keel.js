@@ -1,7 +1,7 @@
-import { foldArtwork, showFoldStep } from './fold-lesson.js?v=099cc88ee9fc';
-import { currentLocale, localizedLinks } from "./atlas-nav.js?v=099cc88ee9fc";
-import { keelSteps } from "./keel-guide.js?v=099cc88ee9fc";
-import * as api from "./browser-workshop.js?v=099cc88ee9fc";
+import { foldArtwork, showFoldStep } from './fold-lesson.js?v=f622ac1bf4f9';
+import { currentLocale, localizedLinks } from "./atlas-nav.js?v=f622ac1bf4f9";
+import { keelSteps } from "./keel-guide.js?v=f622ac1bf4f9";
+import * as api from "./browser-workshop.js?v=f622ac1bf4f9";
 
 const copy = {
   skip: [
@@ -177,7 +177,7 @@ if (location.hash === '#comparison') get('comparison').open=true;
 let state = readState(new URLSearchParams(location.search));
 let plan;
 
-document.documentElement.lang = lang;
+if (!document.documentElement.dataset.webLocale) document.documentElement.lang = lang;
 document.title = t("title") + " · Open Flight";
 for (const el of document.querySelectorAll("[data-word]"))
   el.textContent = t(el.dataset.word);

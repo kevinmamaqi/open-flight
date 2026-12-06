@@ -1,0 +1,123 @@
+{
+  "plate.glance.0.label": {
+    "en": "Wing",
+    "es": "Ala",
+    "ru": "Крыло"
+  },
+  "plate.glance.1.label": {
+    "en": "Clip",
+    "es": "Clip",
+    "ru": "Скрепка"
+  },
+  "plate.glance.1.value": {
+    "en": "One small metal clip, at A or B",
+    "es": "Un clip metálico pequeño, en A o en B",
+    "ru": "Одна маленькая металлическая скрепка, на A или B"
+  },
+  "plate.glance.2.label": {
+    "en": "Drop height",
+    "es": "Altura de caída",
+    "ru": "Высота"
+  },
+  "plate.glance.2.value": {
+    "en": "At least 1.5 m; a tall helper with an arm raised, about 2 m",
+    "es": "Al menos 1,5 m; una persona alta con el brazo en alto, unos 2 m",
+    "ru": "Не меньше 1,5 м; помощник повыше с поднятой рукой, около 2 м"
+  },
+  "plate.glance.3.label": {
+    "en": "Spins around",
+    "es": "Gira alrededor de",
+    "ru": "Вращается вокруг"
+  },
+  "plate.glance.4.label": {
+    "en": "Turns per drop",
+    "es": "Vueltas por caída",
+    "ru": "Оборотов за падение"
+  },
+  "plate.glance.4.value": {
+    "en": "Count them: no record yet",
+    "es": "Cuéntalas: aún sin registro",
+    "ru": "Посчитайте: записей пока нет"
+  },
+  "plate.why": {
+    "en": {
+      "title": "A seed that travels",
+      "body": [
+        "Maples, sycamores and ash trees make winged seeds called samaras. A maple seed spins as it falls, so it falls slowly and the wind can carry it away from its parent tree.",
+        "Scientists found a small whirl of air along the front edge of the spinning wing. It raises the lift, as similar whirls do for hovering insects. Real samaras keep spinning even after losing up to about 40% of their wing area."
+      ],
+      "borrows": "Our spinner borrows the heavy root and the single curved wing of a maple key."
+    },
+    "es": {
+      "title": "Una semilla que viaja",
+      "body": [
+        "Los arces, los sicomoros y los fresnos tienen semillas con alas llamadas sámaras. La semilla de arce gira al caer, así que cae despacio y el viento puede alejarla del árbol.",
+        "Los científicos encontraron un pequeño remolino de aire a lo largo del borde delantero del ala que gira. Aumenta la sustentación, como hacen remolinos parecidos en los insectos que vuelan quietos en el aire. Las sámaras reales siguen girando aunque pierdan hasta un 40 % de su ala."
+      ],
+      "borrows": "Nuestra semilla giratoria toma prestadas la base pesada y el ala curvada de la sámara del arce."
+    },
+    "ru": {
+      "title": "Семя-путешественник",
+      "body": [
+        "У клёнов, платанов и ясеней есть крылатые семена — крылатки. Крылатка клёна вращается при падении, поэтому падает медленно, и ветер может унести её далеко от дерева.",
+        "Учёные нашли маленький воздушный вихрь вдоль передней кромки вращающегося крыла. Он увеличивает подъёмную силу, как похожие вихри у насекомых, зависающих в воздухе. Настоящие крылатки продолжают вращаться, даже потеряв до 40 % площади крыла."
+      ],
+      "borrows": "Наша вертушка позаимствовала у кленовой крылатки тяжёлое основание и одно изогнутое крыло."
+    }
+  },
+  "plate.tryThis": {
+    "en": {
+      "question": "Where should the clip go?",
+      "prediction": "Which clip position spins more often: A, nearer the front edge, or B, nearer the curled back edge? A wing balanced toward its front edge is usually steadier, so our guess is A.",
+      "steps": [
+        "Curl the dotted edge the same way for every drop.",
+        "Clip at A. A tall helper drops it five times from the same height, at least 1.5 m.",
+        "Move the same clip to B and drop five more times.",
+        "Count full turns each time, including zero."
+      ],
+      "lookFor": "Which position gives more turns and a slower fall, and whether one of them tumbles."
+    },
+    "es": {
+      "question": "¿Dónde va mejor el clip?",
+      "prediction": "¿En qué posición gira más: A, más cerca del borde delantero, o B, más cerca del borde trasero curvado? Un ala equilibrada hacia su borde delantero suele ser más estable, así que apostamos por A.",
+      "steps": [
+        "Curva el borde punteado igual en cada caída.",
+        "Clip en A. Una persona alta la suelta cinco veces desde la misma altura, 1,5 m como mínimo.",
+        "Pasa el mismo clip a B y suéltala cinco veces más.",
+        "Cuenta las vueltas completas cada vez, también si son cero."
+      ],
+      "lookFor": "Qué posición da más vueltas y una caída más lenta, y si alguna da tumbos."
+    },
+    "ru": {
+      "question": "Куда лучше надеть скрепку?",
+      "prediction": "Где крылатка сделает больше оборотов: со скрепкой на A, ближе к передней кромке, или на B, ближе к изогнутой задней? Крыло, уравновешенное ближе к передней кромке, обычно устойчивее, поэтому мы ставим на A.",
+      "steps": [
+        "Изгибайте край по пунктиру одинаково перед каждым падением.",
+        "Скрепка на A. Помощник повыше пять раз отпускает крылатку с одной высоты, не меньше 1,5 м.",
+        "Переставьте ту же скрепку на B и отпустите ещё пять раз.",
+        "Каждый раз считайте полные обороты, даже если их ноль."
+      ],
+      "lookFor": "Где больше оборотов и медленнее падение и не кувыркается ли крылатка в одном из положений."
+    }
+  },
+  "plate.references.0.note": {
+    "en": "The original activity, the 5 ft (1.5 m) drop and the cone. Open Flight drew a new outline. Linked.",
+    "es": "La actividad original, la caída de 5 pies (1,5 m) y el cono. Open Flight dibujó un contorno nuevo. Enlazado.",
+    "ru": "Исходное задание, высота 5 футов (1,5 м) и конус. Open Flight нарисовал новый контур. Ссылка."
+  },
+  "plate.references.1.note": {
+    "en": "The leading-edge vortex on maple seeds. Cited only; no figures reused.",
+    "es": "El vórtice del borde delantero en semillas de arce. Solo citado; sin reutilizar figuras.",
+    "ru": "Вихрь у передней кромки крылаток. Только цитата, без рисунков."
+  },
+  "plate.references.2.note": {
+    "en": "Robustness and the drag model; Fig. 2 may be reused with credit. CC BY 4.0.",
+    "es": "Robustez y modelo de resistencia; la fig. 2 se puede reutilizar con crédito. CC BY 4.0.",
+    "ru": "Устойчивость и модель сопротивления; рис. 2 можно использовать с указанием авторов. CC BY 4.0."
+  },
+  "plate.references.3.note": {
+    "en": "The seed photo on this page. CC BY 3.0; resized.",
+    "es": "La foto de semillas de esta página. CC BY 3.0; reducida.",
+    "ru": "Фото семян на этой странице. CC BY 3.0, уменьшено."
+  }
+}

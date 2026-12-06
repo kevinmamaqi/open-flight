@@ -1,5 +1,5 @@
-import { motorRoadmap } from './atlas-roadmap.js?v=099cc88ee9fc'
-import { currentLocale, homeURL, localizedLinks } from './atlas-nav.js?v=099cc88ee9fc'
+import { motorRoadmap } from './atlas-roadmap.js?v=f622ac1bf4f9'
+import { currentLocale, homeURL, localizedLinks } from './atlas-nav.js?v=f622ac1bf4f9'
 const lang = currentLocale(),
   i = { en: 0, es: 1, ru: 2 }[lang],
   t = (...v) => v[i],
@@ -43,7 +43,7 @@ const text = {
   ),
 }
 for (const [id, value] of Object.entries(text)) $(id).textContent = value
-document.documentElement.lang = lang
+if (!document.documentElement.dataset.webLocale) document.documentElement.lang = lang
 document.title = text.title + ' · Open Flight'
 $('foot-home').href = homeURL(lang)
 localizedLinks(lang)

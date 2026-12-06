@@ -1,0 +1,322 @@
+{
+  "copy.start": {
+    "en": "Print your first three flyers",
+    "es": "Imprime tus tres primeros modelos",
+    "ru": "Распечатайте первые три модели"
+  },
+  "copy.facts.0": {
+    "en": "14 flyers, one sheet each",
+    "es": "14 modelos, una hoja cada uno",
+    "ru": "14 моделей, каждая из одного листа"
+  },
+  "copy.facts.1": {
+    "en": "Free to print on A4 or US Letter",
+    "es": "Gratis para imprimir en A4 o Carta",
+    "ru": "Бесплатная печать на A4 или US Letter"
+  },
+  "copy.facts.2": {
+    "en": "Ages 5 to 95, no account",
+    "es": "De 5 a 95 años, sin cuenta",
+    "ru": "От 5 до 95 лет, без регистрации"
+  },
+  "copy.facts.3": {
+    "en": "English · Español · Русский",
+    "es": "English · Español · Русский",
+    "ru": "English · Español · Русский"
+  },
+  "copy.printHelp": {
+    "en": "A butterfly, an airplane and a ring in one free PDF. You need scissors and two paper clips.",
+    "es": "Una mariposa, un avión y un anillo en un solo PDF gratuito. Necesitas tijeras y dos clips.",
+    "ru": "Бабочка, самолёт и кольцо в одном бесплатном PDF. Понадобятся ножницы и две скрепки."
+  },
+  "copy.project": {
+    "en": "Project",
+    "es": "Proyecto",
+    "ru": "Проект"
+  },
+  "copy.plate": {
+    "en": "Plate",
+    "es": "Lámina",
+    "ru": "Таблица"
+  },
+  "copy.sheet": {
+    "en": "Sheet",
+    "es": "Hoja",
+    "ru": "Лист"
+  },
+  "copy.edition": {
+    "en": "Edition",
+    "es": "Edición",
+    "ru": "Издание"
+  },
+  "copy.webEdition": {
+    "en": "Free web edition",
+    "es": "Edición web gratuita",
+    "ru": "Бесплатное веб-издание"
+  },
+  "copy.previous": {
+    "en": "Previous plate",
+    "es": "Lámina anterior",
+    "ru": "Предыдущая таблица"
+  },
+  "copy.next": {
+    "en": "Next plate",
+    "es": "Lámina siguiente",
+    "ru": "Следующая таблица"
+  },
+  "copy.howTitle": {
+    "en": "From one sheet to a flight",
+    "es": "De una hoja a un vuelo",
+    "ru": "От листа до полёта"
+  },
+  "copy.how.0.0": {
+    "en": "Print",
+    "es": "Imprime",
+    "ru": "Распечатайте"
+  },
+  "copy.how.0.1": {
+    "en": "Print a sheet at 100% on A4 or US Letter. A 50 mm line on the page checks the scale.",
+    "es": "Imprime una hoja al 100 % en A4 o Carta. Una línea de 50 mm en la página sirve para comprobar la escala.",
+    "ru": "Распечатайте лист в масштабе 100% на A4 или US Letter. Линия длиной 50 мм на странице поможет проверить масштаб."
+  },
+  "copy.how.1.0": {
+    "en": "Fold",
+    "es": "Pliega",
+    "ru": "Сложите"
+  },
+  "copy.how.1.1": {
+    "en": "Follow the numbered steps. Fold on the dashed lines and cut only on the solid ones.",
+    "es": "Sigue los pasos numerados. Pliega por las líneas discontinuas y recorta solo por las continuas.",
+    "ru": "Следуйте пронумерованным шагам. Сгибайте по пунктирным линиям, режьте только по сплошным."
+  },
+  "copy.how.2.0": {
+    "en": "Fly",
+    "es": "Lanza",
+    "ru": "Запустите"
+  },
+  "copy.how.2.1": {
+    "en": "With a dart, mark the first touch of the floor. With the maple seed, count full turns as it falls.",
+    "es": "Con un dardo, marca el primer contacto con el suelo. Con la semilla de arce, cuenta las vueltas completas durante la caída.",
+    "ru": "Для дротика отмечайте первое касание пола. У крылатки клёна считайте полные обороты при падении."
+  },
+  "copy.how.3.0": {
+    "en": "Change one thing",
+    "es": "Cambia una cosa",
+    "ru": "Измените что-то одно"
+  },
+  "copy.how.3.1": {
+    "en": "Bend the dart’s back edges or move the maple seed’s clip. Try five times with each setting. What changed?",
+    "es": "Dobla los bordes traseros del dardo o cambia de sitio el clip de la semilla. Haz cinco intentos con cada ajuste. ¿Qué ha cambiado?",
+    "ru": "Подогните задние кромки дротика или переставьте скрепку на крылатке. Сделайте по пять попыток с каждой настройкой. Что изменилось?"
+  },
+  "copy.startTitle": {
+    "en": "Where to start",
+    "es": "Por dónde empezar",
+    "ru": "С чего начать"
+  },
+  "copy.families": {
+    "en": "Families",
+    "es": "Familias",
+    "ru": "Семьи"
+  },
+  "copy.familiesTitle": {
+    "en": "Make one this afternoon",
+    "es": "Haz uno esta tarde",
+    "ru": "Сделайте модель сегодня же"
+  },
+  "copy.familiesText": {
+    "en": "Print the First flight set: a butterfly, an airplane and a ring. You need scissors and two paper clips.",
+    "es": "Imprime el juego Primer vuelo: una mariposa, un avión y un anillo. Necesitas tijeras y dos clips.",
+    "ru": "Распечатайте набор «Первый полёт»: бабочку, самолёт и кольцо. Понадобятся ножницы и две скрепки."
+  },
+  "copy.familiesAction": {
+    "en": "Print the First flight set",
+    "es": "Imprime el juego Primer vuelo",
+    "ru": "Распечатать набор «Первый полёт»"
+  },
+  "copy.teachersTitle": {
+    "en": "A fair test for the whole class",
+    "es": "Una prueba justa para toda la clase",
+    "ru": "Честный опыт для всего класса"
+  },
+  "copy.teachers": {
+    "en": "Have a clear lane? Compare where a dart lands. Have a table and a safe drop zone? Count a maple seed’s turns. Get the pattern and guide for either experiment.",
+    "es": "¿Tienes una zona de lanzamiento? Compara dónde aterriza un dardo. ¿Una mesa y espacio para dejar caer una semilla de arce? Cuenta sus vueltas. Descarga la plantilla y la guía de cada experimento.",
+    "ru": "Есть свободная полоса? Сравните места посадки дротика. Есть стол и место для падения? Посчитайте обороты крылатки. Для каждого опыта есть шаблон и инструкция."
+  },
+  "copy.teachersAction": {
+    "en": "Choose a classroom activity",
+    "es": "Elige una actividad para clase",
+    "ru": "Выбрать опыт для класса"
+  },
+  "copy.publishers": {
+    "en": "Publishers and press",
+    "es": "Editoriales y prensa",
+    "ru": "Издательства и пресса"
+  },
+  "copy.publishersTitle": {
+    "en": "A book looking for its publisher",
+    "es": "Un libro que busca editorial",
+    "ru": "Книга ищет издателя"
+  },
+  "copy.publishersText": {
+    "en": "{title} is being prepared as a printed book for readers aged 8 to 12, in English, Spanish and Russian. Rights in the printed edition and its translations are available.",
+    "es": "{title} se está preparando como libro impreso para lectores de 8 a 12 años, en inglés, español y ruso. Los derechos de la edición impresa y de sus traducciones están disponibles.",
+    "ru": "{title} готовится к печати: это книга для читателей 8–12 лет на английском, испанском и русском. Права на печатное издание и переводы свободны."
+  },
+  "copy.curious": {
+    "en": "Curious minds",
+    "es": "Mentes curiosas",
+    "ru": "Любознательным"
+  },
+  "copy.curiousTitle": {
+    "en": "Why does paper fly?",
+    "es": "¿Por qué vuela el papel?",
+    "ru": "Почему бумага летает?"
+  },
+  "copy.curiousText": {
+    "en": "Start with lift, weight, balance and drag, then follow flight through nature, history and space.",
+    "es": "Empieza por la sustentación, el peso, el equilibrio y la resistencia, y sigue el vuelo por la naturaleza, la historia y el espacio.",
+    "ru": "Начните с подъёмной силы, веса, балансировки и сопротивления, а затем проследите полёт в природе, истории и космосе."
+  },
+  "copy.fleetTitle": {
+    "en": "Fourteen flyers, one sheet each",
+    "es": "Catorce modelos, una hoja cada uno",
+    "ru": "Четырнадцать моделей, каждая из одного листа"
+  },
+  "copy.fleetText": {
+    "en": "Explore 14 flying models, each with a printable pattern and illustrated steps, plus a separate paper balloon lesson.",
+    "es": "Explora 14 modelos voladores con plantillas para imprimir y pasos ilustrados, más una lección aparte para plegar un globo de papel.",
+    "ru": "Здесь 14 летающих моделей с шаблонами и пошаговыми рисунками, а также отдельный урок о бумажном шаре."
+  },
+  "copy.show": {
+    "en": "Show",
+    "es": "Mostrar",
+    "ru": "Показать"
+  },
+  "copy.all": {
+    "en": "All",
+    "es": "Todos",
+    "ru": "Все"
+  },
+  "copy.contentsLede": {
+    "en": "Ten chapters, free to read: from how flight works to flying on Mars.",
+    "es": "Diez capítulos gratuitos: desde cómo funciona el vuelo hasta volar en Marte.",
+    "ru": "Десять бесплатных глав: от того, как устроен полёт, до полётов на Марсе."
+  },
+  "copy.soon": {
+    "en": "In preparation",
+    "es": "En preparación",
+    "ru": "Готовится"
+  },
+  "copy.appendix": {
+    "en": "Appendix",
+    "es": "Apéndice",
+    "ru": "Приложение"
+  },
+  "copy.photos": {
+    "en": "Chapter photographs",
+    "es": "Fotografías de los capítulos",
+    "ru": "Фотографии глав"
+  },
+  "copy.oneSheet.0": {
+    "en": "Every flyer in this book starts as one sheet of paper. Fold it, launch it, then change one thing and launch it again. That is the whole method, and it works at the kitchen table and in a classroom.",
+    "es": "Cada modelo de este libro empieza siendo una hoja de papel. Plégala, lánzala, cambia una sola cosa y vuelve a lanzarla. Ese es todo el método, y funciona en la mesa de la cocina y en el aula.",
+    "ru": "Каждая модель в этой книге начинается с одного листа бумаги. Сложите его, запустите, измените что-то одно и запустите снова. В этом весь метод, и он работает и на кухонном столе, и в классе."
+  },
+  "copy.oneSheet.1": {
+    "en": "We say what we know and what we don’t. Numbers marked “estimate” come from the geometry. Tell us how yours fly.",
+    "es": "Te contamos lo que sabemos y lo que no. Los números marcados como «estimación» salen de la geometría. Cuéntanos cómo vuelan los tuyos.",
+    "ru": "Мы говорим, что знаем и чего не знаем. Числа с пометкой «оценка» получены из геометрии. Расскажите, как летают ваши."
+  },
+  "copy.report": {
+    "en": "Tell us how yours flew",
+    "es": "Cuéntanos cómo voló el tuyo",
+    "ru": "Расскажите, как летала ваша модель"
+  },
+  "copy.together.0.0": {
+    "en": "Ages 5–7 · make it together",
+    "es": "De 5 a 7 años · en compañía",
+    "ru": "5–7 лет · делаем вместе"
+  },
+  "copy.together.0.1": {
+    "en": "Choose a design and its colors. Two pairs of hands make the tricky folds and cuts easier. Point to where you think it will land.",
+    "es": "Elige un modelo y sus colores. Con dos pares de manos, los pliegues y cortes difíciles salen mejor. Señala dónde crees que aterrizará.",
+    "ru": "Выберите модель и её окраску. Вдвоём сложные сгибы и надрезы получаются легче. Покажите, где, по-вашему, она приземлится."
+  },
+  "copy.together.1.0": {
+    "en": "Ages 8–12 · run a flight test",
+    "es": "De 8 a 12 años · una prueba de vuelo",
+    "ru": "8–12 лет · лётное испытание"
+  },
+  "copy.together.1.1": {
+    "en": "Mark where five flights land. Change one fold and fly five more from the same spot. What changed?",
+    "es": "Marca dónde aterriza en cinco vuelos. Cambia un pliegue y haz otros cinco desde el mismo sitio. ¿Qué ha cambiado?",
+    "ru": "Отметьте, куда модель приземлится в пяти полётах. Измените один сгиб и сделайте ещё пять запусков с того же места. Что изменилось?"
+  },
+  "copy.together.2.0": {
+    "en": "Any age · go deeper",
+    "es": "Cualquier edad · más a fondo",
+    "ru": "Любой возраст · копнём глубже"
+  },
+  "copy.together.2.1": {
+    "en": "Open “Go deeper” on each plate: the real physics, the numbers and where they come from. Then ask what the next flight could tell you, and let the builder choose the next change.",
+    "es": "Abre «Más a fondo» en cada lámina: la física de verdad, los números y de dónde salen. Después pregunta qué podría enseñaros el próximo vuelo y deja que quien construye elija el siguiente cambio.",
+    "ru": "Откройте раздел «Копнём глубже» на каждой таблице: настоящая физика, цифры и откуда они взялись. Потом спросите, что может показать следующий полёт, и дайте конструктору выбрать следующее изменение."
+  },
+  "copy.bookEyebrow": {
+    "en": "The printed edition · in preparation",
+    "es": "La edición impresa · en preparación",
+    "ru": "Печатное издание · готовится"
+  },
+  "copy.bookTitle": {
+    "en": "On its way to print",
+    "es": "Camino de la imprenta",
+    "ru": "На пути к печати"
+  },
+  "copy.bookText": {
+    "en": "The Shape of Flight is becoming a printed book for readers aged 8 to 12: every model, every experiment and the science behind them in one place to keep. The current proof has 136 pages with seven chapters, an annex with every model and a section on paper balloons. Reserve a copy and we will write to you once, when it can be ordered.",
+    "es": "La forma del vuelo será un libro impreso para lectores de 8 a 12 años: todos los modelos, todos los experimentos y la ciencia que los explica, juntos en un libro para conservar. La maqueta actual tiene 136 páginas con siete capítulos, un anexo con todos los modelos y una sección sobre globos de papel. Reserva un ejemplar y te escribiremos una vez, cuando se pueda pedir.",
+    "ru": "«Форма полёта» станет печатной книгой для читателей 8–12 лет: все модели, все опыты и наука о них в одной книге, которую можно хранить. В текущей вёрстке 136 страниц, семь глав, приложение со всеми моделями и раздел о бумажных шарах. Забронируйте экземпляр, и мы напишем вам один раз, когда книгу можно будет заказать."
+  },
+  "copy.bookFacts.0.0": {
+    "en": "Pages in the proof",
+    "es": "Páginas en la maqueta",
+    "ru": "Страниц в вёрстке"
+  },
+  "copy.bookFacts.1.0": {
+    "en": "Reader ages",
+    "es": "Edad lectora",
+    "ru": "Возраст читателей"
+  },
+  "copy.bookFacts.2.0": {
+    "en": "Models",
+    "es": "Modelos",
+    "ru": "Моделей"
+  },
+  "copy.bookFacts.3.0": {
+    "en": "Languages",
+    "es": "Idiomas",
+    "ru": "Языки"
+  },
+  "copy.bookAction": {
+    "en": "About the book",
+    "es": "Sobre el libro",
+    "ru": "О книге"
+  },
+  "copy.bookWrite": {
+    "en": "Write to us about the book",
+    "es": "Escríbenos sobre el libro",
+    "ru": "Написать нам о книге"
+  },
+  "copy.spreads": {
+    "en": "Pages from an earlier English preview.",
+    "es": "Páginas de una vista previa anterior en inglés.",
+    "ru": "Страницы раннего пробного выпуска на английском."
+  },
+  "ogLocale": {
+    "en": "en_US",
+    "es": "es_ES",
+    "ru": "ru_RU"
+  }
+}

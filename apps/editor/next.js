@@ -43,7 +43,7 @@ const text = {
   ),
 }
 for (const [id, value] of Object.entries(text)) $(id).textContent = value
-document.documentElement.lang = lang
+if (!document.documentElement.dataset.webLocale) document.documentElement.lang = lang
 document.title = text.title + ' · Open Flight'
 $('foot-home').href = homeURL(lang)
 localizedLinks(lang)

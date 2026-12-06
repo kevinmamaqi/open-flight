@@ -64,7 +64,7 @@ function t(key, substitutions = {}) {
   return (words[locale][key] ?? key).replace(/\{(\w+)\}/g, (match, k) => substitutions[k] ?? match)
 }
 function translateChrome() {
-  document.documentElement.lang = locale
+  if (!document.documentElement.dataset.webLocale) document.documentElement.lang = locale
   document.title = t('studioTitle') + ' · Open Flight'
   localizedLinks(locale)
   document.querySelectorAll('[data-i18n]').forEach((node) => {

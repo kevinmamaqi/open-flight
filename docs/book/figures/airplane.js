@@ -2,9 +2,9 @@
 // It is drawn from numbers computed from each design's folds (airplane-balance.js), so it differs
 // from design to design. Pure and deterministic: the same input always gives the same bytes.
 // Spanish and Russian labels need a native read before release (Russian uses вы).
-import { color, print } from '../../assets/brand/tokens.js?v=099cc88ee9fc'
-import { planeCatalog } from '../../assets/planes/catalog.js?v=099cc88ee9fc'
-import { airplaneBalance } from './airplane-balance.js?v=099cc88ee9fc'
+import { color, print } from '../../assets/brand/tokens.js?v=f622ac1bf4f9'
+import { planeCatalog } from '../../assets/planes/catalog.js?v=f622ac1bf4f9'
+import { airplaneBalance } from './airplane-balance.js?v=f622ac1bf4f9'
 
 const languages = ['en', 'es', 'ru']
 const paths = ['dives', 'glides', 'swoops']

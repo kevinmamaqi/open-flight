@@ -47,7 +47,8 @@ const moved = { library: 'print/', designs: '#fleet', 'flying-objects': 'flying-
 const target = moved[location.hash.slice(1)]
 if (target) {
   const lang = document.documentElement.lang
-  const prefix = lang === 'en' ? './' : './' + lang + '/'
+  const prefix = document.documentElement.dataset.webLocale ? '/' + lang.toLowerCase() + '/'
+    : lang === 'en' ? './' : './' + lang + '/'
   if (target.startsWith('#')) location.replace(target)
   else location.replace(prefix + target)
 }

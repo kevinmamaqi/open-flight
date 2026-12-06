@@ -259,7 +259,7 @@ function syncAddress() {
   }
 }
 function translate() {
-  document.documentElement.lang = locale
+  if (!document.documentElement.dataset.webLocale) document.documentElement.lang = locale
   document.querySelectorAll('[data-copy]').forEach((el) => {
     el.textContent = tr(el.dataset.copy)
   })

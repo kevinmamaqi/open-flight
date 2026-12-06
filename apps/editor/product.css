@@ -1,5 +1,6 @@
 .product-page {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-7);
   padding-block: var(--space-4) var(--space-6);
 }
@@ -819,6 +820,10 @@
   .workshop-hero-art img { max-width: 10rem; }
   .workshop-sheet, .teacher-orgs { padding: var(--space-4); }
   .workshop-rows > div { grid-template-columns: 1fr; gap: 0; }
+  .workshop-tally { table-layout: fixed; }
+  .workshop-tally th:first-child { width: 35%; }
+  .workshop-tally :is(th, td) { padding-inline: var(--space-1); }
+  .workshop-run td { overflow-wrap: anywhere; }
 }
 @media print {
   .workshop-links, .workshop-print-hint, .workshop-hero-art { display: none; }

@@ -138,7 +138,7 @@ function render() {
 }
 
 for (const node of document.querySelectorAll('[data-word]')) node.textContent = tr(node.dataset.word)
-document.documentElement.lang = locale
+if (!document.documentElement.dataset.webLocale) document.documentElement.lang = locale
 localizedLinks(locale)
 
 $('controls').addEventListener('input', (event) => {

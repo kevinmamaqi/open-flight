@@ -1,5 +1,5 @@
-import { compareModels, designIds, fieldModel } from './atlas-guide.js?v=099cc88ee9fc'
-import { currentLocale, homeURL, localizedLinks } from './atlas-nav.js?v=099cc88ee9fc'
+import { compareModels, designIds, fieldModel } from './atlas-guide.js?v=f622ac1bf4f9'
+import { currentLocale, homeURL, localizedLinks } from './atlas-nav.js?v=f622ac1bf4f9'
 const lang = currentLocale(),
   i = { en: 0, es: 1, ru: 2 }[lang]
 const t = (en, es, ru) => [en, es, ru][i],
@@ -38,7 +38,7 @@ const texts = {
 }
 for (const [id, txt] of Object.entries(texts)) $(id).textContent = txt
 document.title = texts.title + ' · Open Flight'
-document.documentElement.lang = lang
+if (!document.documentElement.dataset.webLocale) document.documentElement.lang = lang
 $('foot-home').href = homeURL(lang)
 $('print').onclick = () => window.print()
 const url = new URL(location.href)

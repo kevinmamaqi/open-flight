@@ -158,7 +158,7 @@ export function workbenchMarkup(id, lang, base, details = {}) {
 
 export function mountWorkbench(root) {
   const id = root.dataset.modelWorkbench,
-    lang = document.documentElement.lang,
+    lang = document.documentElement.dataset.webLocale ? 'en' : document.documentElement.lang,
     base = root.dataset.base
   const t = labels[lang],
     $ = (selector) => root.querySelector(selector),

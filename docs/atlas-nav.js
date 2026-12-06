@@ -1,6 +1,6 @@
-import { breadcrumbs, navHref, navigationLinks, siteHeader, siteLabels, siteLocales, toolTrail } from './site-navigation.js?v=099cc88ee9fc'
-import { movedPage, previousHome, workshopHome } from './assets/workshop-address.js?v=099cc88ee9fc'
-import { exposeSiteTools } from './agent-tools.js?v=099cc88ee9fc'
+import { breadcrumbs, navHref, navigationLinks, siteHeader, siteLabels, siteLocales, toolTrail } from './site-navigation.js?v=f622ac1bf4f9'
+import { movedPage, previousHome, workshopHome } from './assets/workshop-address.js?v=f622ac1bf4f9'
+import { exposeSiteTools } from './agent-tools.js?v=f622ac1bf4f9'
 
 // Agents can list, read and credit every design from any page (llms.txt explains how).
 exposeSiteTools()
@@ -25,6 +25,7 @@ if (location.href.startsWith(previousHome)) {
 const locales = siteLocales
 export const languageInPath = path => path.match(/\/(es|ru)(?:\.html)?$/)?.[1]
 export function currentLocale() {
+  if (document.documentElement.dataset.webLocale) return 'en'
   const forced = new URLSearchParams(location.search).get('lang')
   const pathLang = languageInPath(location.pathname)
   let saved
@@ -42,6 +43,7 @@ export const homeURL = (lang) => navHref('home', lang, './')
 // Pages that keep unsaved work in memory (the studios) switch language in place:
 // the links stay real links, and a plain click calls onSelect instead of reloading.
 export function languageSwitch(onSelect) {
+  if (document.documentElement.dataset.webLocale) return
   for (const l of locales) {
     document.getElementById(l)?.addEventListener('click', (e) => {
       if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button) return
@@ -51,7 +53,13 @@ export function languageSwitch(onSelect) {
   }
 }
 export function localizedLinks(lang) {
+  if (document.documentElement.dataset.webLocale) return
   refreshNavigation(lang)
+  const picker = mast?.querySelector('.locale-picker summary')
+  if (picker) {
+    picker.textContent = lang.toUpperCase()
+    picker.setAttribute('aria-label', lang.toUpperCase() + ' · ' + siteLabels.language[lang])
+  }
   for (const l of locales) {
     const a = document.getElementById(l)
     if (!a) continue
@@ -68,7 +76,7 @@ const mast = document.querySelector('[data-site-page]')
 if (mast && !mast.firstElementChild) mast.innerHTML = siteHeader(mast.dataset.sitePage, currentLocale())
 
 function refreshNavigation(lang) {
-  if (!mast) return
+  if (!mast || document.documentElement.dataset.webLocale) return
   const page = mast.dataset.sitePage
   const menu = mast.querySelector('.workshop-menu')
   const current = new URL(location.href)

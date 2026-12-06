@@ -1,0 +1,78 @@
+{
+  "plate.why": {
+    "en": {
+      "title": "A long-distance glider",
+      "body": [
+        "Monarchs are long-distance fliers. Each autumn, many monarchs from eastern North America travel thousands of kilometres to fir forests in central Mexico. Their caterpillars eat milkweed.",
+        "On the way they often stop flapping and glide or soar on rising warm air, which saves energy. Researchers in Ontario found that soaring was their main way of flying in good weather."
+      ],
+      "borrows": "Our paper monarch borrows the long forewings of a migrant."
+    },
+    "es": {
+      "title": "Una planeadora de largas distancias",
+      "body": [
+        "Las monarcas vuelan muy lejos. Cada otoño, muchas monarcas del este de Norteamérica recorren miles de kilómetros hasta los bosques de oyamel del centro de México. Sus orugas comen algodoncillo.",
+        "Por el camino, a menudo dejan de aletear y planean o se elevan en corrientes de aire caliente, y así ahorran energía. Unos investigadores de Ontario vieron que, con buen tiempo, ese vuelo planeado era su forma principal de volar."
+      ],
+      "borrows": "Nuestra monarca de papel toma prestadas las alas delanteras largas de una viajera."
+    },
+    "ru": {
+      "title": "Планёр дальних перелётов",
+      "body": [
+        "Монархи летают на огромные расстояния. Каждую осень многие монархи с востока Северной Америки пролетают тысячи километров до пихтовых лесов центральной Мексики. Их гусеницы едят ваточник.",
+        "По пути бабочки часто перестают махать крыльями и планируют или парят в тёплых восходящих потоках, экономя силы. Исследователи в Онтарио заметили, что в хорошую погоду парение у них — главный способ полёта."
+      ],
+      "borrows": "Наш бумажный монарх позаимствовал длинные передние крылья у путешественницы."
+    }
+  },
+  "plate.tryThis": {
+    "en": {
+      "question": "Does a bigger butterfly glide farther?",
+      "prediction": "Which one lands farther: the 150 mm or the 180 mm monarch? Our model says the big one bends about twice as much at the tip.",
+      "steps": [
+        "Print two monarchs on the same paper: one at 150 mm and one at 180 mm.",
+        "Balance both on their dots.",
+        "Launch each five times from the same spot, with the same smooth push.",
+        "Mark every first touchdown, even the bad ones."
+      ],
+      "lookFor": "Which marks cluster farther away, and whether the big wings flap or droop."
+    },
+    "es": {
+      "question": "¿Una mariposa más grande planea más lejos?",
+      "prediction": "¿Cuál llega más lejos: la monarca de 150 mm o la de 180 mm? Nuestro modelo dice que la grande se dobla en la punta unas dos veces más.",
+      "steps": [
+        "Imprime dos monarcas en el mismo papel: una de 150 mm y otra de 180 mm.",
+        "Equilibra las dos sobre sus puntos.",
+        "Lanza cada una cinco veces desde el mismo sitio, con el mismo empujón suave.",
+        "Marca cada primer contacto con el suelo, también los malos."
+      ],
+      "lookFor": "Qué marcas quedan más lejos y si las alas grandes aletean o se caen."
+    },
+    "ru": {
+      "question": "Большая бабочка планирует дальше?",
+      "prediction": "Какая улетит дальше: монарх размахом 150 мм или 180 мм? По нашей модели кончики большой гнутся примерно вдвое сильнее.",
+      "steps": [
+        "Распечатайте двух монархов на одной бумаге: размахом 150 мм и 180 мм.",
+        "Уравновесьте обоих на точках.",
+        "Запустите каждого пять раз с одного места одинаковым плавным толчком.",
+        "Отмечайте каждое первое касание пола, даже неудачное."
+      ],
+      "lookFor": "Чьи отметки ложатся дальше и не хлопают ли и не провисают ли большие крылья."
+    }
+  },
+  "plate.references.0.note": {
+    "en": "Migration and life cycle. US government text: paraphrased, linked.",
+    "es": "Migración y ciclo de vida. Texto del gobierno de EE. UU.: parafraseado y enlazado.",
+    "ru": "Миграция и жизненный цикл. Текст правительства США: пересказ со ссылкой."
+  },
+  "plate.references.1.note": {
+    "en": "The route to the wintering forests. Linked and paraphrased.",
+    "es": "La ruta hasta los bosques de invernada. Enlazado y parafraseado.",
+    "ru": "Путь к местам зимовки. Ссылка и пересказ."
+  },
+  "plate.references.2.note": {
+    "en": "Soaring as the main flight mode in good weather. Cited only; no figures reused.",
+    "es": "El vuelo planeado como forma principal con buen tiempo. Solo citado; no se reutilizan figuras.",
+    "ru": "Парение как основной способ полёта в хорошую погоду. Только цитата, без рисунков."
+  }
+}

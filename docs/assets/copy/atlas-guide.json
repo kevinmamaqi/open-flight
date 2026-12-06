@@ -1,0 +1,92 @@
+{
+  "shapes.monarch": {
+    "en": "Follow the orange forewing to its long tip. The black veins help you see its sweep.",
+    "es": "Sigue el ala naranja hasta la punta alargada. Las venas negras te ayudan a ver su forma.",
+    "ru": "Проследи за чёрными жилками до вытянутого кончика оранжевого крыла."
+  },
+  "shapes.morpho": {
+    "en": "Trace the broad blue forewing and rounded hindwing. Both sides fold up from the narrow body.",
+    "es": "Recorre el ala delantera ancha y la trasera redondeada. Ambas se levantan desde el cuerpo estrecho.",
+    "ru": "Обведи широкое синее переднее крыло и округлое заднее. Крылья поднимаются от узкого корпуса."
+  },
+  "shapes.swallowtail": {
+    "en": "Find the short tail on each hindwing. The adjustable tabs sit closer to the body.",
+    "es": "Busca la cola corta de cada ala trasera. Las aletas ajustables están más cerca del cuerpo.",
+    "ru": "Найдите короткий хвостик на каждом заднем крыле. Регулируемые язычки расположены ближе к корпусу."
+  },
+  "copy.butterfly": {
+    "en": "Cut and fold",
+    "es": "Recortar y plegar",
+    "ru": "Вырезать и сложить"
+  },
+  "copy.plane": {
+    "en": "Fold a whole sheet",
+    "es": "Plegar una hoja entera",
+    "ru": "Сложить целый лист"
+  },
+  "copy.butterflyTools": {
+    "en": "120 g/m² paper, scissors, ruler, one 33 mm clip and a spare, and a glue stick",
+    "es": "Papel de 120 g/m², tijeras, regla, un clip de 33 mm y otro de repuesto, y pegamento de barra",
+    "ru": "Бумага 120 г/м², ножницы, линейка, скрепка 33 мм и запасная, клей-карандаш"
+  },
+  "copy.planeTools": {
+    "en": "One rectangular sheet and a ruler. You can start with plain paper.",
+    "es": "Una hoja rectangular y una regla. Puedes usar papel sin imprimir.",
+    "ru": "Прямоугольный лист и линейка. Подойдёт обычная бумага без рисунка."
+  },
+  "copy.span": {
+    "en": "Wingspan",
+    "es": "Envergadura",
+    "ru": "Размах крыльев"
+  },
+  "copy.rootAngle": {
+    "en": "Wing angle (V)",
+    "es": "Ángulo de las alas (V)",
+    "ru": "Угол крыльев (V)"
+  },
+  "copy.tab": {
+    "en": "Rear tab depth",
+    "es": "Profundidad de la aleta de cola",
+    "ru": "Глубина заднего язычка"
+  },
+  "copy.tip": {
+    "en": "Wingtip height",
+    "es": "Altura de las puntas",
+    "ru": "Высота кончиков"
+  },
+  "copy.clip": {
+    "en": "Nose to rear of clip",
+    "es": "Del morro al extremo trasero del clip",
+    "ru": "От носа до заднего конца скрепки"
+  },
+  "copy.keel": {
+    "en": "Body fold depth",
+    "es": "Profundidad del pliegue del fuselaje",
+    "ru": "Глубина сгиба корпуса"
+  },
+  "copy.winglet": {
+    "en": "Wingtip fold",
+    "es": "Pliegue de la punta",
+    "ru": "Загиб законцовки"
+  },
+  "copy.wingTrial": {
+    "en": "Start with both tabs level. Raise one tab a little on a second run. Which side receives more first landings?",
+    "es": "Empieza con las dos aletas de cola a ras. En la segunda serie sube un poco una sola. ¿En qué lado se concentran las primeras tomas de contacto?",
+    "ru": "Сначала выровняй оба язычка. Для второй серии немного подними один. С какой стороны окажется больше первых касаний?"
+  },
+  "questions.butterfly": {
+    "en": "Do the two wing shapes leave different clusters of landing marks?",
+    "es": "¿Las dos formas de ala dejan grupos de marcas distintos?",
+    "ru": "Различаются ли группы отметок у двух форм крыла?"
+  },
+  "questions.airplane": {
+    "en": "How often does each whole-sheet fold land inside the same broad gate?",
+    "es": "¿Cuántas veces cae cada avión dentro de la misma puerta ancha?",
+    "ru": "Сколько раз каждый самолёт приземлится в одних и тех же широких воротах?"
+  },
+  "questions.mixed": {
+    "en": "How do a clipped butterfly and a folded airplane settle after the same gentle release?",
+    "es": "¿Cómo planean una mariposa con clip y un avión plegado cuando los sueltas igual de suave?",
+    "ru": "Как планируют бабочка со скрепкой и бумажный самолёт при одинаковом мягком запуске?"
+  }
+}
