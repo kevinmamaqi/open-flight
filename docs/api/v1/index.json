@@ -7,23 +7,51 @@
     "title": {
       "en": "The Shape of Flight",
       "es": "La forma del vuelo",
-      "ru": "Форма полёта"
+      "ru": "Форма полёта",
+      "pt-BR": "A Forma do Voo",
+      "zh-Hans": "《飞行的形状》",
+      "de": "Die Form des Fliegens",
+      "fr": "La Forme du vol",
+      "it": "La forma del volo",
+      "ja": "飛行のかたち",
+      "tr": "Uçuşun Şekli"
     },
     "collection": {
       "en": "Collection 01",
       "es": "Colección 01",
-      "ru": "Коллекция 01"
+      "ru": "Коллекция 01",
+      "pt-BR": "Coleção 01",
+      "zh-Hans": "第 01 辑",
+      "de": "Sammlung 01",
+      "fr": "Collection 01",
+      "it": "Collezione 01",
+      "ja": "コレクション 01",
+      "tr": "Koleksiyon 01"
     },
     "subtitle": {
       "en": "Paper models, experiments and the science of flight",
       "es": "Modelos de papel, experimentos y la ciencia de volar",
-      "ru": "Бумажные модели, опыты и наука о полёте"
+      "ru": "Бумажные модели, опыты и наука о полёте",
+      "pt-BR": "Modelos de papel, experimentos e a ciência do voo",
+      "zh-Hans": "纸质模型、科学实验与飞行原理",
+      "de": "Papiermodelle, Experimente und die Wissenschaft des Fliegens",
+      "fr": "Modèles en papier, expériences et science du vol",
+      "it": "Modelli di carta, esperimenti e la scienza del volo",
+      "ja": "紙のモデル、実験、そして飛行の科学",
+      "tr": "Kâğıt modeller, deneyler ve uçuş bilimi"
     }
   },
   "languages": [
     "en",
     "es",
-    "ru"
+    "ru",
+    "pt-BR",
+    "zh-Hans",
+    "de",
+    "fr",
+    "it",
+    "ja",
+    "tr"
   ],
   "models": "https://openflight.design/api/v1/models.json",
   "model": "https://openflight.design/api/v1/models/{slug}.json",
@@ -44,22 +72,50 @@
     "covers": {
       "en": "The printable sheets and guides for models A1–A8, B1–B3 and F1–F3, their fold, cut and build drawings and steps, the model drawings and colour schemes, and the settings files the labs export.",
       "es": "Las hojas y guías imprimibles de los modelos A1–A8, B1–B3 y F1–F3, sus dibujos y pasos de plegado, corte y montaje, los dibujos de los modelos y sus combinaciones de colores, y los archivos de ajustes que exportan los laboratorios.",
-      "ru": "Листы и инструкции для печати моделей A1–A8, B1–B3 и F1–F3, их схемы и шаги сгибания, вырезания и сборки, рисунки моделей и их раскраски, а также файлы настроек, которые сохраняют лаборатории."
+      "ru": "Листы и инструкции для печати моделей A1–A8, B1–B3 и F1–F3, их схемы и шаги сгибания, вырезания и сборки, рисунки моделей и их раскраски, а также файлы настроек, которые сохраняют лаборатории.",
+      "pt-BR": "As folhas e guias para impressão dos modelos A1–A8, B1–B3 e F1–F3, seus desenhos e passos de dobra, corte e montagem, os desenhos dos modelos e esquemas de cores, e os arquivos de configuração exportados pelos laboratórios.",
+      "zh-Hans": "模型 A1–A8、B1–B3 和 F1–F3 的可打印图纸与指南，其折叠、裁剪和制作图纸与步骤，模型绘图与配色方案，以及实验室导出的设置文件。",
+      "de": "Die druckbaren Blätter und Anleitungen für die Modelle A1–A8, B1–B3 und F1–F3, ihre Falt-, Schnitt- und Bauzeichnungen sowie Schritte, die Modellzeichnungen und Farbschemata sowie die von den Laboren exportierten Einstellungsdateien.",
+      "fr": "Les feuilles et guides imprimables pour les modèles A1–A8, B1–B3 et F1–F3, leurs dessins et étapes de pliage, découpe et construction, les dessins et palettes de couleurs des modèles, et les fichiers de réglages exportés par les laboratoires.",
+      "it": "I fogli stampabili e le guide per i modelli A1–A8, B1–B3 e F1–F3, i loro disegni e passaggi di piegatura, taglio e costruzione, i disegni dei modelli e gli schemi di colori, e i file di impostazioni esportati dai laboratori.",
+      "ja": "モデルA1–A8、B1–B3、F1–F3の印刷用シートとガイド、折り・切り・組み立ての図面と手順、モデル図と配色、およびラボからエクスポートされる設定ファイル。",
+      "tr": "A1–A8, B1–B3 ve F1–F3 modelleri için yazdırılabilir sayfalar ve rehberler; katlama, kesme ve yapım çizimleri ile adımları; model çizimleri ve renk şemaları ile laboratuvarların dışa aktardığı ayar dosyaları."
     },
     "excludes": {
       "en": "The book’s chapters and other text stay © Open Flight, free to read and print at home and in class. Photographs and other third-party images keep their own licences and credits. The licence gives no rights to the Open Flight name or logo. The software is Apache-2.0 and the editable geometry source is CERN-OHL-W-2.0.",
       "es": "Los capítulos del libro y el resto de los textos siguen siendo © Open Flight y se pueden leer e imprimir gratis en casa y en el aula. Las fotografías y demás imágenes de terceros conservan sus propias licencias y créditos. La licencia no da derechos sobre el nombre ni el logotipo de Open Flight. El software es Apache-2.0 y el código editable de la geometría, CERN-OHL-W-2.0.",
-      "ru": "Главы книги и остальные тексты остаются © Open Flight: их можно бесплатно читать и печатать дома и в классе. Фотографии и другие чужие изображения сохраняют свои лицензии и подписи. Лицензия не даёт прав на название и логотип Open Flight. Программы распространяются по Apache-2.0, а редактируемый исходный код геометрии — по CERN-OHL-W-2.0."
+      "ru": "Главы книги и остальные тексты остаются © Open Flight: их можно бесплатно читать и печатать дома и в классе. Фотографии и другие чужие изображения сохраняют свои лицензии и подписи. Лицензия не даёт прав на название и логотип Open Flight. Программы распространяются по Apache-2.0, а редактируемый исходный код геометрии — по CERN-OHL-W-2.0.",
+      "pt-BR": "Os capítulos do livro e outros textos permanecem © Open Flight, gratuitos para ler e imprimir em casa e na escola. Fotografias e outras imagens de terceiros mantêm suas próprias licenças e créditos. A licença não concede direitos sobre o nome ou logotipo Open Flight. O software é Apache-2.0 e a fonte de geometria editável é CERN-OHL-W-2.0.",
+      "zh-Hans": "本书的章节及其他文本版权仍归 Open Flight 所有，家庭和课堂可免费阅读和打印。照片及其他第三方图片保留其各自的许可协议和署名。本许可协议不授予使用 Open Flight 名称或徽标的权利。软件采用 Apache-2.0 协议，可编辑几何源文件采用 CERN-OHL-W-2.0 协议。",
+      "de": "Die Buchkapitel und andere Texte bleiben © Open Flight, kostenlos zum Lesen und Drucken zu Hause und im Unterricht. Fotos und andere Bilder Dritter behalten ihre eigenen Lizenzen und Quellenangaben. Die Lizenz gewährt keine Rechte am Namen oder Logo von Open Flight. Die Software steht unter Apache-2.0 und die bearbeitbare Geometrie-Quelle unter CERN-OHL-W-2.0.",
+      "fr": "Les chapitres du livre et les autres textes restent © Open Flight, gratuits à lire et à imprimer à la maison et en classe. Les photographies et autres images tierces conservent leurs propres licences et crédits. La licence ne donne aucun droit sur le nom ou le logo Open Flight. Le logiciel est sous licence Apache-2.0 et la source géométrique modifiable est sous licence CERN-OHL-W-2.0.",
+      "it": "I capitoli del libro e gli altri testi restano © Open Flight, liberi da leggere e stampare a casa e in classe. Le fotografie e altre immagini di terze parti mantengono le proprie licenze e crediti. La licenza non concede diritti sul nome o sul logo Open Flight. Il software è Apache-2.0 e il sorgente geometrico modificabile è CERN-OHL-W-2.0.",
+      "ja": "本の章やその他のテキストの著作権は© Open Flightにあり、家庭や教室で自由に閲覧・印刷できます。写真やその他の第三者の画像はそれぞれのライセンスとクレジットを保持します。このライセンスはOpen Flightの名称やロゴに対する権利を与えるものではありません。ソフトウェアはApache-2.0、編集可能なジオメトリソースはCERN-OHL-W-2.0です。",
+      "tr": "Kitabın bölümleri ve diğer metinler © Open Flight olarak kalır; evde ve sınıfta okumak ve yazdırmak ücretsizdir. Fotoğraflar ve diğer üçüncü taraf görseller kendi lisanslarını ve atıflarını korur. Lisans, Open Flight adı veya logosu üzerinde hak vermez. Yazılım Apache-2.0 ve düzenlenebilir geometri kaynağı CERN-OHL-W-2.0 lisanslıdır."
     },
     "summary": {
       "en": "Print it, share it, adapt it or translate it for any non-commercial purpose, as long as you credit Open Flight. Selling it or using it commercially needs our permission.",
       "es": "Puedes imprimirlo, compartirlo, adaptarlo o traducirlo con cualquier fin no comercial, siempre que cites a Open Flight. Para venderlo o usarlo con fines comerciales, necesitas nuestro permiso.",
-      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение."
+      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение.",
+      "pt-BR": "Imprima, compartilhe, adapte ou traduza para qualquer finalidade não comercial, desde que dê crédito a Open Flight. Vender ou usar comercialmente requer nossa permissão.",
+      "zh-Hans": "你可以出于任何非商业目的打印、分享、改编或翻译它，只要注明 Open Flight 即可。销售或用于商业用途需经我们许可。",
+      "de": "Drucke, teile, passe an oder übersetze es für jeden nicht-kommerziellen Zweck, solange du Open Flight nennst. Für den Verkauf oder die kommerzielle Nutzung ist unsere Erlaubnis nötig.",
+      "fr": "Imprimez-le, partagez-le, adaptez-le ou traduisez-le pour tout usage non commercial, tant que vous créditez Open Flight. Le vendre ou l'utiliser à des fins commerciales nécessite notre autorisation.",
+      "it": "Stampalo, condividilo, adattalo o traducilo per qualsiasi scopo non commerciale, purché citi Open Flight. Venderlo o usarlo commercialmente richiede il nostro permesso.",
+      "ja": "Open Flightへのクレジットを表記すれば、あらゆる非営利目的で印刷、共有、改変、翻訳できます。販売や商業利用には許可が必要です。",
+      "tr": "Open Flight'a atıf yaptığın sürece ticari olmayan herhangi bir amaç için yazdır, paylaş, uyarla veya çevir. Satmak veya ticari olarak kullanmak için iznimiz gerekir."
     },
     "howToCredit": {
       "en": "https://openflight.design/use/",
       "es": "https://openflight.design/es/use/",
-      "ru": "https://openflight.design/ru/use/"
+      "ru": "https://openflight.design/ru/use/",
+      "pt-BR": "https://openflight.design/pt-br/use/",
+      "zh-Hans": "https://openflight.design/zh-hans/use/",
+      "de": "https://openflight.design/de/use/",
+      "fr": "https://openflight.design/fr/use/",
+      "it": "https://openflight.design/it/use/",
+      "ja": "https://openflight.design/ja/use/",
+      "tr": "https://openflight.design/tr/use/"
     }
   },
   "labs": [
@@ -87,7 +143,14 @@
       "url": {
         "en": "https://openflight.design/print/",
         "es": "https://openflight.design/es/print/",
-        "ru": "https://openflight.design/ru/print/"
+        "ru": "https://openflight.design/ru/print/",
+        "pt-BR": "https://openflight.design/pt-br/print/",
+        "zh-Hans": "https://openflight.design/zh-hans/print/",
+        "de": "https://openflight.design/de/print/",
+        "fr": "https://openflight.design/fr/print/",
+        "it": "https://openflight.design/it/print/",
+        "ja": "https://openflight.design/ja/print/",
+        "tr": "https://openflight.design/tr/print/"
       },
       "note": "Combine up to three designs in one PDF. #add=A1 adds a plate; #m=…&paper=a4 opens a selection."
     }
@@ -471,6 +534,13 @@
   "evidence": {
     "en": "No Open Flight design has a recorded test flight yet. Performance figures are model estimates. Build it, launch it and record what happens before you describe how it flies.",
     "es": "Ningún diseño de Open Flight tiene todavía un vuelo de prueba registrado. Las cifras de rendimiento son estimaciones del modelo. Constrúyelo, lánzalo y anota lo que pasa antes de describir cómo vuela.",
-    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает."
+    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает.",
+    "pt-BR": "Nenhum modelo Open Flight tem um voo de teste registrado ainda. Os números de desempenho são estimativas do modelo. Construa-o, lance-o e registre o que acontece antes de descrever como ele voa.",
+    "zh-Hans": "目前还没有 Open Flight 设计的试飞记录。性能数据为模型估算值。在描述它的飞行表现前，请先制作、投掷并记录实际飞行情况。",
+    "de": "Für noch kein Open Flight-Design gibt es einen aufgezeichneten Testflug. Die Leistungsdaten sind Modellschätzungen. Baue es, starte es und halte fest, was passiert, bevor du beschreibst, wie es fliegt.",
+    "fr": "Aucun modèle Open Flight n’a encore de vol d’essai enregistré. Les chiffres de performance sont des estimations. Construis-le, lance-le et note ce qui se passe avant de décrire comment il vole.",
+    "it": "Nessun progetto Open Flight ha ancora un volo di prova registrato. I dati sulle prestazioni sono stime del modello. Costruiscilo, lancialo e annota cosa succede prima di descrivere come vola.",
+    "ja": "Open Flightの機体には、まだ記録されたテスト飛行がありません。性能の数値はモデルの推定値です。飛び方を説明する前に、まず作って飛ばし、どう飛んだかを記録しましょう。",
+    "tr": "Henüz hiçbir Open Flight tasarımının kayıtlı bir deneme uçuşu yok. Performans değerleri model tahminleridir. Nasıl uçtuğunu tanımlamadan önce onu yapın, fırlatın ve ne olduğunu kaydedin."
   }
 }

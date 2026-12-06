@@ -1,6 +1,6 @@
-import { breadcrumbs, navHref, navigationLinks, siteHeader, siteLabels, siteLocales, toolTrail } from './site-navigation.js?v=f622ac1bf4f9'
-import { movedPage, previousHome, workshopHome } from './assets/workshop-address.js?v=f622ac1bf4f9'
-import { exposeSiteTools } from './agent-tools.js?v=f622ac1bf4f9'
+import { breadcrumbs, navHref, navigationLinks, siteHeader, siteLabels, siteLocales, toolTrail } from './site-navigation.js?v=ce7d156b2efd'
+import { movedPage, previousHome, workshopHome } from './assets/workshop-address.js?v=ce7d156b2efd'
+import { exposeSiteTools } from './agent-tools.js?v=ce7d156b2efd'
 
 // Agents can list, read and credit every design from any page (llms.txt explains how).
 exposeSiteTools()

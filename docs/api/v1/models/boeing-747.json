@@ -6,28 +6,63 @@
   "name": {
     "en": "Upper Deck",
     "es": "Dos pisos",
-    "ru": "Две палубы"
+    "ru": "Две палубы",
+    "pt-BR": "Upper Deck",
+    "zh-Hans": "上层甲板",
+    "de": "Upper Deck",
+    "fr": "Upper Deck",
+    "it": "Ponte Superiore",
+    "ja": "アッパーデッキ",
+    "tr": "Upper Deck"
   },
   "summary": {
     "en": "A broad paper glider after the Boeing 747",
     "es": "Planeador de papel de alas anchas inspirado en el Boeing 747",
-    "ru": "Широкий бумажный планёр по мотивам Boeing 747"
+    "ru": "Широкий бумажный планёр по мотивам Boeing 747",
+    "pt-BR": "Um planador de papel largo inspirado no Boeing 747",
+    "zh-Hans": "一款宽翼纸滑翔机，灵感源自波音 747",
+    "de": "Ein breiter Papiergleiter nach der Boeing 747",
+    "fr": "Un large planeur en papier inspiré du Boeing 747",
+    "it": "Un ampio aliante di carta ispirato al Boeing 747",
+    "ja": "ボーイング747をモデルにした幅広の紙グライダー",
+    "tr": "Boeing 747 modelinden esinlenen geniş bir kâğıt planör"
   },
   "flight": {
     "en": "Glider · gentle throw",
     "es": "Planeador · lanzamiento suave",
-    "ru": "Планёр · мягкий бросок"
+    "ru": "Планёр · мягкий бросок",
+    "pt-BR": "Planador · lançamento suave",
+    "zh-Hans": "滑翔机 · 轻柔投掷",
+    "de": "Gleiter · sanfter Wurf",
+    "fr": "Planeur · lancer doux",
+    "it": "Aliante · lancio leggero",
+    "ja": "グライダー · そっと投げる",
+    "tr": "Planör · hafif atış"
   },
   "provenance": {
     "en": "Open Flight fold",
     "es": "Pliegue de Open Flight",
-    "ru": "Сгиб Open Flight"
+    "ru": "Сгиб Open Flight",
+    "pt-BR": "Dobra Open Flight",
+    "zh-Hans": "Open Flight 折法",
+    "de": "Open Flight-Faltung",
+    "fr": "Pliage Open Flight",
+    "it": "Piega Open Flight",
+    "ja": "Open Flight折り",
+    "tr": "Open Flight katlama"
   },
   "basedOn": null,
   "page": {
     "en": "https://openflight.design/airplanes/boeing-747/",
     "es": "https://openflight.design/es/airplanes/boeing-747/",
-    "ru": "https://openflight.design/ru/airplanes/boeing-747/"
+    "ru": "https://openflight.design/ru/airplanes/boeing-747/",
+    "pt-BR": "https://openflight.design/pt-br/airplanes/boeing-747/",
+    "zh-Hans": "https://openflight.design/zh-hans/airplanes/boeing-747/",
+    "de": "https://openflight.design/de/airplanes/boeing-747/",
+    "fr": "https://openflight.design/fr/airplanes/boeing-747/",
+    "it": "https://openflight.design/it/airplanes/boeing-747/",
+    "ja": "https://openflight.design/ja/airplanes/boeing-747/",
+    "tr": "https://openflight.design/tr/airplanes/boeing-747/"
   },
   "detail": "https://openflight.design/api/v1/models/boeing-747.json",
   "image": "https://openflight.design/assets/viewer/boeing-747-heritage.webp",
@@ -35,29 +70,64 @@
     "A4": {
       "en": "https://openflight.design/library/boeing-747-A4-en.pdf",
       "es": "https://openflight.design/library/boeing-747-A4-es.pdf",
-      "ru": "https://openflight.design/library/boeing-747-A4-ru.pdf"
+      "ru": "https://openflight.design/library/boeing-747-A4-ru.pdf",
+      "pt-BR": "https://openflight.design/downloads/pt-br/library/boeing-747-A4-pt-BR.pdf",
+      "zh-Hans": "https://openflight.design/downloads/zh-hans/library/boeing-747-A4-zh-Hans.pdf",
+      "de": "https://openflight.design/downloads/de/library/boeing-747-A4-de.pdf",
+      "fr": "https://openflight.design/downloads/fr/library/boeing-747-A4-fr.pdf",
+      "it": "https://openflight.design/downloads/it/library/boeing-747-A4-it.pdf",
+      "ja": "https://openflight.design/downloads/ja/library/boeing-747-A4-ja.pdf",
+      "tr": "https://openflight.design/downloads/tr/library/boeing-747-A4-tr.pdf"
     },
     "US_LETTER": {
       "en": "https://openflight.design/library/boeing-747-US_LETTER-en.pdf",
       "es": "https://openflight.design/library/boeing-747-US_LETTER-es.pdf",
-      "ru": "https://openflight.design/library/boeing-747-US_LETTER-ru.pdf"
+      "ru": "https://openflight.design/library/boeing-747-US_LETTER-ru.pdf",
+      "pt-BR": "https://openflight.design/downloads/pt-br/library/boeing-747-US_LETTER-pt-BR.pdf",
+      "zh-Hans": "https://openflight.design/downloads/zh-hans/library/boeing-747-US_LETTER-zh-Hans.pdf",
+      "de": "https://openflight.design/downloads/de/library/boeing-747-US_LETTER-de.pdf",
+      "fr": "https://openflight.design/downloads/fr/library/boeing-747-US_LETTER-fr.pdf",
+      "it": "https://openflight.design/downloads/it/library/boeing-747-US_LETTER-it.pdf",
+      "ja": "https://openflight.design/downloads/ja/library/boeing-747-US_LETTER-ja.pdf",
+      "tr": "https://openflight.design/downloads/tr/library/boeing-747-US_LETTER-tr.pdf"
     }
   },
   "lab": {
     "en": "https://openflight.design/planes.html?lang=en&model=boeing-747",
     "es": "https://openflight.design/planes.html?lang=es&model=boeing-747",
-    "ru": "https://openflight.design/planes.html?lang=ru&model=boeing-747"
+    "ru": "https://openflight.design/planes.html?lang=ru&model=boeing-747",
+    "pt-BR": "https://openflight.design/pt-br/planes.html?model=boeing-747",
+    "zh-Hans": "https://openflight.design/zh-hans/planes.html?model=boeing-747",
+    "de": "https://openflight.design/de/planes.html?model=boeing-747",
+    "fr": "https://openflight.design/fr/planes.html?model=boeing-747",
+    "it": "https://openflight.design/it/planes.html?model=boeing-747",
+    "ja": "https://openflight.design/ja/planes.html?model=boeing-747",
+    "tr": "https://openflight.design/tr/planes.html?model=boeing-747"
   },
   "license": "CC-BY-NC-4.0",
   "credit": {
     "en": "Upper Deck (A1) by Open Flight. openflight.design/airplanes/boeing-747/ · CC BY-NC 4.0",
     "es": "«Dos pisos» (A1), de Open Flight. openflight.design/es/airplanes/boeing-747/ · CC BY-NC 4.0",
-    "ru": "«Две палубы» (A1), Open Flight. openflight.design/ru/airplanes/boeing-747/ · CC BY-NC 4.0"
+    "ru": "«Две палубы» (A1), Open Flight. openflight.design/ru/airplanes/boeing-747/ · CC BY-NC 4.0",
+    "pt-BR": "Upper Deck (A1) por Open Flight. openflight.design/airplanes/boeing-747/ · CC BY-NC 4.0",
+    "zh-Hans": "Upper Deck (A1) 由 Open Flight 设计。openflight.design/airplanes/boeing-747/ · CC BY-NC 4.0",
+    "de": "Upper Deck (A1) von Open Flight. openflight.design/airplanes/boeing-747/ · CC BY-NC 4.0",
+    "fr": "Upper Deck (A1) par Open Flight. openflight.design/airplanes/boeing-747/ · CC BY-NC 4.0",
+    "it": "Upper Deck (A1) di Open Flight. openflight.design/airplanes/boeing-747/ · CC BY-NC 4.0",
+    "ja": "Upper Deck (A1) by Open Flight. openflight.design/airplanes/boeing-747/ · CC BY-NC 4.0",
+    "tr": "Upper Deck (A1), Open Flight tarafından. openflight.design/airplanes/boeing-747/ · CC BY-NC 4.0"
   },
   "materials": {
     "en": "One rectangular sheet and a ruler. You can start with plain paper.",
     "es": "Una hoja rectangular y una regla. Puedes usar papel sin imprimir.",
-    "ru": "Прямоугольный лист и линейка. Подойдёт обычная бумага без рисунка."
+    "ru": "Прямоугольный лист и линейка. Подойдёт обычная бумага без рисунка.",
+    "pt-BR": "Uma folha retangular e uma régua. Você pode começar com papel comum.",
+    "zh-Hans": "一张长方形纸和一把尺子。你可以先用普通白纸练习。",
+    "de": "Ein rechteckiges Blatt und ein Lineal. Du kannst mit normalem Papier anfangen.",
+    "fr": "Une feuille rectangulaire et une règle. Vous pouvez commencer avec du papier ordinaire.",
+    "it": "Un foglio rettangolare e un righello. Puoi iniziare con carta comune.",
+    "ja": "長方形の紙1枚と定規。最初は普通の紙から始められます。",
+    "tr": "Bir dikdörtgen kağıt ve bir cetvel. Düz kağıtla başlayabilirsiniz."
   },
   "steps": {
     "en": [
@@ -170,12 +240,278 @@
         "title": "Поднимите законцовки",
         "action": "Поднимите каждый конец крыла примерно на 10 мм над сгибом корпуса. Отогните вверх по 6 мм вдоль внешнего края каждого крыла. Посмотрите с хвоста и выровняйте законцовки."
       }
+    ],
+    "pt-BR": [
+      {
+        "step": 1,
+        "title": "Encontre o centro",
+        "action": "Recorte a folha ao longo da borda grossa. Lado impresso para cima. Coloque a borda curta no topo. Junte as duas bordas longas, aperte o vinco do meio e abra a folha novamente."
+      },
+      {
+        "step": 2,
+        "title": "Leve os cantos ao centro",
+        "action": "Dobre cada canto superior para dentro. Apoie as duas bordas curtas superiores ao longo do vinco central. Aperte as duas diagonais."
+      },
+      {
+        "step": 3,
+        "title": "Vire o nariz para baixo",
+        "action": "Dobre o nariz pontudo em direção à cauda na linha 3. A ponta fica a 68 mm da borda superior original. Aperte todas as camadas."
+      },
+      {
+        "step": 4,
+        "title": "Faça a prega do andar superior",
+        "action": "Levante apenas a ponta triangular solta. Dobre-a de volta em direção ao nariz na linha 4 até que sua ponta toque a nova borda frontal. As camadas de baixo ficam planas."
+      },
+      {
+        "step": 5,
+        "title": "Feche o corpo",
+        "action": "Mantenha os detalhes dobrados virados para cima. Dobre a metade direita para longe de você, atrás da esquerda, ao longo da linha central. Os detalhes dobrados ficarão do lado de fora."
+      },
+      {
+        "step": 6,
+        "title": "Dobre uma asa e depois iguale a outra",
+        "action": "Segure o corpo fechado com a borda central à sua direita. Dobre apenas a asa superior para fora na linha a 20 mm dessa borda. Vire o modelo e dobre a outra asa para igualar. Visto de trás, as asas formam um T com o corpo pendurado abaixo."
+      },
+      {
+        "step": 7,
+        "title": "Levante as pontas das asas",
+        "action": "Levante cada ponta da asa cerca de 10 mm acima da dobra do corpo. Vire para cima os 6 mm externos de cada lado longo até que ambas as pontas fiquem em pé. Olhe pela cauda e iguale as alturas."
+      }
+    ],
+    "zh-Hans": [
+      {
+        "step": 1,
+        "title": "找到中心线",
+        "action": "沿粗边框剪下纸张。印刷面朝上，短边放在上方。将两条长边对齐，压出中间折痕，然后再将纸展开。"
+      },
+      {
+        "step": 2,
+        "title": "将顶角折向中心",
+        "action": "将顶部两个角向内折，使两条短顶边贴紧中心折痕，压实两条斜折痕。"
+      },
+      {
+        "step": 3,
+        "title": "将机鼻向下折",
+        "action": "沿线 3 将尖尖的机鼻向机尾方向折下。鼻尖停在距离原顶边 68 毫米处。压实所有纸层。"
+      },
+      {
+        "step": 4,
+        "title": "折出上层甲板褶皱",
+        "action": "只提起松动的三角形尖端。沿线 4 将其折回机鼻方向，直到尖端触及新的前缘。底层纸张保持平整。"
+      },
+      {
+        "step": 5,
+        "title": "合拢机身",
+        "action": "保持折叠细节朝上。沿中心线将右半部分向后折到左半部分后面。折叠细节将留在外侧。"
+      },
+      {
+        "step": 6,
+        "title": "先折一侧机翼，再对称折另一侧",
+        "action": "握住合拢的机身，使中心折边朝右。在距离该边缘 20 毫米的线条处，仅将上层机翼向外折。将模型翻面，以同样方式折出另一侧机翼。从尾部看，机翼与下方垂挂的机身呈 T 字形。"
+      },
+      {
+        "step": 7,
+        "title": "折起翼尖",
+        "action": "将两侧翼尖抬高至距机身折痕约 10 毫米处。将每侧长边外侧 6 毫米向上折起，使两侧翼尖垂直立起。从尾部平视，确保两侧高度一致。"
+      }
+    ],
+    "de": [
+      {
+        "step": 1,
+        "title": "Die Mitte finden",
+        "action": "Schneide das Blatt entlang des dicken Rahmens aus. Druckseite nach oben. Lege die kurze Kante nach oben. Lege die beiden langen Kanten aufeinander, drücke die Mittelfalte fest und öffne das Blatt wieder."
+      },
+      {
+        "step": 2,
+        "title": "Die Ecken zur Mitte bringen",
+        "action": "Falte beide oberen Ecken nach innen. Lege die beiden kurzen Oberkanten an die Mittelfalte. Drücke die beiden Diagonalen fest."
+      },
+      {
+        "step": 3,
+        "title": "Die Nase nach unten klappen",
+        "action": "Falte die spitze Nase auf Linie 3 Richtung Heck. Die Spitze liegt 68 mm von der ursprünglichen Oberkante entfernt. Drücke über alle Lagen."
+      },
+      {
+        "step": 4,
+        "title": "Die Oberdeck-Falte legen",
+        "action": "Hebe nur die lose dreieckige Spitze an. Falte sie auf Linie 4 zurück zur Nase, bis ihre Spitze die neue Vorderkante berührt. Die unteren Lagen bleiben flach."
+      },
+      {
+        "step": 5,
+        "title": "Den Rumpf schließen",
+        "action": "Halte die gefalteten Details nach oben. Falte die rechte Hälfte von dir weg, hinter die linke, entlang der Mittellinie. Die gefalteten Details liegen dann außen."
+      },
+      {
+        "step": 6,
+        "title": "Einen Flügel falten, dann den zweiten angleichen",
+        "action": "Halte den geschlossenen Rumpf mit der Mittelkante rechts. Falte nur den oberen Flügel auf der Linie 20 mm von dieser Kante nach außen. Drehe das Modell um und falte den anderen Flügel genauso. Von hinten bilden die Flügel ein T, und der Rumpf hängt darunter."
+      },
+      {
+        "step": 7,
+        "title": "Die Flügelspitzen hochstellen",
+        "action": "Hebe jede Flügelspitze etwa 10 mm über die Rumpffalte. Klappe die äußeren 6 mm jeder langen Seite hoch, bis beide Spitzen senkrecht stehen. Peile von hinten und gleiche die Höhen an."
+      }
+    ],
+    "fr": [
+      {
+        "step": 1,
+        "title": "Trouver le centre",
+        "action": "Découpez la feuille le long de la bordure épaisse. Face imprimée vers le haut. Placez le petit côté en haut. Rapprochez les deux grands côtés, marquez le pli central, puis rouvrez la feuille."
+      },
+      {
+        "step": 2,
+        "title": "Amener les coins au centre",
+        "action": "Pliez chaque coin supérieur vers l'intérieur. Alignez les deux petits bords supérieurs le long du pli central. Marquez les deux diagonales."
+      },
+      {
+        "step": 3,
+        "title": "Rabattre le nez vers le bas",
+        "action": "Pliez le nez pointu vers la queue sur la ligne 3. La pointe repose à 68 mm du bord supérieur d'origine. Appuyez sur toutes les couches."
+      },
+      {
+        "step": 4,
+        "title": "Faire le pli du pont supérieur",
+        "action": "Soulevez uniquement la pointe triangulaire libre. Repliez-la vers le nez sur la ligne 4 jusqu'à ce que sa pointe touche le nouveau bord avant. Les couches inférieures restent à plat."
+      },
+      {
+        "step": 5,
+        "title": "Fermer le fuselage",
+        "action": "Gardez les détails pliés face vers le haut. Pliez la moitié droite loin de vous, derrière la gauche, le long de la ligne centrale. Les détails pliés seront à l'extérieur."
+      },
+      {
+        "step": 6,
+        "title": "Plier une aile, puis sa jumelle",
+        "action": "Tenez le fuselage fermé avec le bord central à votre droite. Pliez uniquement l'aile supérieure vers l'extérieur sur la ligne à 20 mm de ce bord. Retournez le modèle et pliez l'autre aile à l'identique. Vu de derrière, les ailes forment un T avec le fuselage en dessous."
+      },
+      {
+        "step": 7,
+        "title": "Relever les bouts d'ailes",
+        "action": "Soulevez chaque bout d'aile d'environ 10 mm au-dessus du pli du fuselage. Relevez les 6 mm extérieurs de chaque grand côté jusqu'à ce que les deux bouts soient droits. Visez depuis l'arrière et égalisez les hauteurs."
+      }
+    ],
+    "it": [
+      {
+        "step": 1,
+        "title": "Trova il centro",
+        "action": "Ritaglia il foglio lungo il bordo spesso. Lato stampato verso l'alto. Metti il lato corto in alto. Avvicina i due lati lunghi, premi la piega centrale, poi riapri il foglio."
+      },
+      {
+        "step": 2,
+        "title": "Porta gli angoli al centro",
+        "action": "Piega ciascun angolo superiore verso l'interno. Appoggia i due bordi corti superiori lungo la piega centrale. Premi le due diagonali."
+      },
+      {
+        "step": 3,
+        "title": "Piega il muso verso il basso",
+        "action": "Piega il muso a punta verso la coda sulla linea 3. La punta si appoggia a 68 mm dal bordo superiore originale. Premi su tutti gli strati."
+      },
+      {
+        "step": 4,
+        "title": "Fai la piega del ponte superiore",
+        "action": "Solleva solo la punta triangolare libera. Piegala indietro verso il muso sulla linea 4 finché la sua punta tocca il nuovo bordo anteriore. Gli strati inferiori restano piatti."
+      },
+      {
+        "step": 5,
+        "title": "Chiudi il corpo",
+        "action": "Tieni i dettagli piegati rivolti verso l'alto. Piega la metà destra lontano da te, dietro la sinistra, lungo la linea centrale. I dettagli piegati resteranno all'esterno."
+      },
+      {
+        "step": 6,
+        "title": "Piega un'ala, poi abbina la gemella",
+        "action": "Tieni il corpo chiuso con il bordo centrale alla tua destra. Piega solo l'ala superiore verso l'esterno sulla linea a 20 mm da quel bordo. Gira il modello e piega l'altra ala allo stesso modo. Da dietro, le ali formano una T con il corpo che pende sotto."
+      },
+      {
+        "step": 7,
+        "title": "Alza le punte delle ali",
+        "action": "Solleva ciascuna punta alare di circa 10 mm sopra la piega del corpo. Piega verso l'alto gli ultimi 6 mm di ciascun lato lungo finché entrambe le punte stanno dritte. Guarda dalla coda e pareggia le altezze."
+      }
+    ],
+    "ja": [
+      {
+        "step": 1,
+        "title": "中心を見つける",
+        "action": "太い枠線に沿って紙を切り抜きます。印刷面を上にします。短い辺を上に向けます。2つの長い辺を合わせ、中央の折り目を押さえてから、紙を再び開きます。"
+      },
+      {
+        "step": 2,
+        "title": "角を中心に向ける",
+        "action": "上の左右の角を内側に折ります。上の2つの短い辺を中央の折り目に合わせます。2つの斜めの線を押さえます。"
+      },
+      {
+        "step": 3,
+        "title": "機首を下に向ける",
+        "action": "尖った機首を線3で尾翼の方へ折ります。先端は元の紙の上端から68 mmの位置にきます。すべての重なった層をしっかりと押さえます。"
+      },
+      {
+        "step": 4,
+        "title": "アッパーデッキの段を作る",
+        "action": "緩んでいる三角形の先端だけを持ち上げます。線4で機首の方へ折り返し、先端が新しい前端に触れるようにします。下の層は平らなままにします。"
+      },
+      {
+        "step": 5,
+        "title": "胴体を閉じる",
+        "action": "折った細部を上にしたままにします。右半分を中央線に沿って左半分の後ろ側へ折ります。折った細部が外側になります。"
+      },
+      {
+        "step": 6,
+        "title": "片方の翼を折り、もう片方を合わせる",
+        "action": "閉じた胴体の中央の縁を右側にして持ちます。上の翼だけを外側へ、その縁から20 mmの線で折ります。モデルを裏返し、もう片方の翼も同じように折ります。後ろから見ると、翼はTの字になり、その下に胴体がぶら下がります。"
+      },
+      {
+        "step": 7,
+        "title": "翼端を立てる",
+        "action": "各翼端を胴体の折り目から約10 mm持ち上げます。両方の長い辺の外側6 mmを、両方の翼端がまっすぐ立つまで上に折ります。後ろから見て高さを揃えます。"
+      }
+    ],
+    "tr": [
+      {
+        "step": 1,
+        "title": "Ortayı bulun",
+        "action": "Kağıdı kalın kenar çizgisi boyunca kesin. Baskılı yüzü yukarı baksın. Kısa kenarı üste koyun. İki uzun kenarı bir araya getirin, orta kat izini bastırın, ardından kağıdı tekrar açın."
+      },
+      {
+        "step": 2,
+        "title": "Köşeleri ortaya getirin",
+        "action": "Her iki üst köşeyi içe doğru katlayın. İki kısa üst kenarı orta kat izi boyunca yatırın. İki çapraz katı bastırın."
+      },
+      {
+        "step": 3,
+        "title": "Burnu aşağı çevirin",
+        "action": "Sivri burnu 3 çizgisi boyunca kuyruğa doğru katlayın. Uç, orijinal üst kenardan 68 mm uzakta durur. Tüm katmanların üzerinden bastırın."
+      },
+      {
+        "step": 4,
+        "title": "Üst güverte pilisini yapın",
+        "action": "Yalnızca gevşek üçgen ucu kaldırın. Ucu yeni ön kenara değene kadar 4 çizgisi boyunca burna doğru geri katlayın. Alt katmanlar düz kalır."
+      },
+      {
+        "step": 5,
+        "title": "Gövdeyi kapatın",
+        "action": "Katlanmış ayrıntıları yüzü yukarı bakacak şekilde tutun. Sağ yarıyı orta çizgi boyunca kendinizden uzağa, sol yarının arkasına katlayın. Katlanmış ayrıntılar dışta kalacaktır."
+      },
+      {
+        "step": 6,
+        "title": "Bir kanadı katlayın, sonra eşini yapın",
+        "action": "Kapalı gövdeyi orta kenar sağınızda olacak şekilde tutun. Yalnızca üst kanadı o kenardan 20 mm uzaklıktaki çizgiden dışa doğru katlayın. Modeli çevirin ve diğer kanadı eşleşecek şekilde katlayın. Arkadan bakıldığında kanatlar, gövdenin aşağı sarktığı bir T oluşturur."
+      },
+      {
+        "step": 7,
+        "title": "Kanat uçlarını kaldırın",
+        "action": "Her kanat ucunu gövde katının yaklaşık 10 mm üzerine kaldırın. Her iki uzun kenarın dış 6 mm’lik kısmını her iki uç dik durana kadar yukarı kıvırın. Kuyruktan hizalayıp yükseklikleri eşitleyin."
+      }
     ]
   },
   "launch": {
     "en": "Pinch the body under the wings, near the balance point. Hold it at shoulder height, nose level, and push it forward smoothly at walking speed. Do not throw hard: broad wings climb, slow down and drop when they go too fast.",
     "es": "Sujeta el cuerpo por debajo de las alas, cerca del punto de equilibrio. Sostenlo a la altura del hombro, con el morro recto, y empújalo hacia delante con suavidad, a paso de caminar. No lo lances fuerte: las alas anchas suben, se frenan y caen cuando van demasiado rápido.",
-    "ru": "Возьмите корпус снизу, под крыльями, ближе к точке равновесия. Держите его на уровне плеча, нос горизонтально, и плавно толкните вперёд со скоростью шага. Не бросайте сильно: на большой скорости широкие крылья задирают нос, теряют скорость и падают."
+    "ru": "Возьмите корпус снизу, под крыльями, ближе к точке равновесия. Держите его на уровне плеча, нос горизонтально, и плавно толкните вперёд со скоростью шага. Не бросайте сильно: на большой скорости широкие крылья задирают нос, теряют скорость и падают.",
+    "pt-BR": "Segure o corpo sob as asas, perto do ponto de equilíbrio. Mantenha-o na altura do ombro, nariz nivelado, e empurre-o suavemente para frente na velocidade de caminhada. Não jogue com força: asas largas sobem, desaceleram e caem quando vão rápido demais.",
+    "zh-Hans": "在机翼下方靠近重心的位置捏住机身。举至齐肩高度，机鼻保持水平，以步行的速度平稳向前推出。切勿用力猛掷：宽机翼在速度过快时会急剧爬升、减速并坠落。",
+    "de": "Greife den Rumpf unter den Flügeln, nahe am Schwerpunkt. Halte ihn in Schulterhöhe, Nase waagerecht, und schiebe ihn ruhig im Schritttempo nach vorn. Nicht hart werfen: Breite Flügel steigen, werden langsam und fallen, wenn sie zu schnell sind.",
+    "fr": "Pincez le fuselage sous les ailes, près du point d'équilibre. Tenez-le à hauteur d'épaule, nez à l'horizontale, et poussez-le doucement vers l'avant à la vitesse de la marche. Ne lancez pas fort : les ailes larges montent, ralentissent et tombent quand elles vont trop vite.",
+    "it": "Pizzica il corpo sotto le ali, vicino al punto di equilibrio. Tienilo all'altezza delle spalle, muso livellato, e spingilo in avanti con dolcezza alla velocità di una camminata. Non lanciare forte: le ali larghe salgono, rallentano e cadono quando vanno troppo veloci.",
+    "ja": "翼の下、バランスポイントの近くで胴体をつまみます。肩の高さで機首を水平に保ち、歩くくらいの速さでスムーズに前へ押し出します。強く投げないでください。幅広の翼は速すぎると急上昇し、失速して落ちてしまいます。",
+    "tr": "Gövdeyi kanatların altından, denge noktasına yakın bir yerden tutun. Omuz hizasında, burnu düz tutarak yürüyüş hızında yumuşakça ileri itin. Sert atmayın: geniş kanatlar çok hızlı gittiğinde yükselir, yavaşlar ve düşer."
   },
   "trim": {
     "en": {
@@ -264,6 +600,209 @@
         }
       ],
       "note": "Что попробовать. Эти советы основаны на поведении бумажных планёров. На этой модели их ещё не проверяли."
+    },
+    "pt-BR": {
+      "rows": [
+        {
+          "see": "Sobe de repente e cai",
+          "fix": "Deslize um clipe de papel no nariz antes de mexer nas bordas traseiras. Com um clipe ele deve se equilibrar cerca de 103 mm atrás do nariz (estimativa)."
+        },
+        {
+          "see": "Mergulha direto no chão",
+          "fix": "Dobre para cima os 15 mm traseiros de cada asa, perto do corpo, até que o canto traseiro fique 1 mm acima da asa. Ainda mergulhando: dobre mais 1 mm."
+        },
+        {
+          "see": "Gira e cai em espiral",
+          "fix": "Levante cada ponta até cerca de 10 mm acima da dobra do corpo, ambas na mesma altura."
+        },
+        {
+          "see": "Vira para a esquerda",
+          "fix": "Olhe por trás e deixe ambas as asas, ambas as pontas e o V iguais. Depois dobre a borda traseira da asa direita para cima em 1 mm."
+        },
+        {
+          "see": "Vira para a direita",
+          "fix": "Deixe ambos os lados iguais. Depois dobre a borda traseira da asa esquerda para cima em 1 mm."
+        },
+        {
+          "see": "Balança de um lado para o outro",
+          "fix": "Achate um pouco o V e confira se as pontas estão em pé."
+        }
+      ],
+      "note": "O que tentar. Esses ajustes seguem como planadores de papel se comportam. Eles ainda não foram testados neste modelo."
+    },
+    "zh-Hans": {
+      "rows": [
+        {
+          "see": "急剧爬升后坠落",
+          "fix": "在调整后缘之前，先在机鼻滑上一枚回形针。加一枚回形针后，重心应在机鼻后方约 103 毫米处（估算值）。"
+        },
+        {
+          "see": "一头扎向地面",
+          "fix": "将靠近机身处每侧机翼的后部 15 毫米向上弯折，直到后角高于机翼 1 毫米。如果仍然俯冲：再向上弯折 1 毫米。"
+        },
+        {
+          "see": "翻转并螺旋下坠",
+          "fix": "将两侧翼尖抬高至距机身折痕约 10 毫米处，并保持两侧高度一致。"
+        },
+        {
+          "see": "向左转弯",
+          "fix": "从尾部观察，确保两侧机翼、翼尖和 V 字形角度对称。然后将右侧机翼的后缘向上弯折 1 毫米。"
+        },
+        {
+          "see": "向右转弯",
+          "fix": "确保两侧对称。然后将左侧机翼的后缘向上弯折 1 毫米。"
+        },
+        {
+          "see": "左右摇晃",
+          "fix": "稍微放平 V 字形角度，并检查两侧翼尖是否垂直立起。"
+        }
+      ],
+      "note": "可尝试的调整。这些修正方法基于纸滑翔机的飞行规律，尚未在本款设计上经过实测。"
+    },
+    "de": {
+      "rows": [
+        {
+          "see": "Sich aufbäumt und absackt",
+          "fix": "Schiebe eine Büroklammer auf die Nase, bevor du die Hinterkanten anfasst. Mit einer Klammer sollte der Schwerpunkt etwa 103 mm hinter der Nase liegen (Schätzung)."
+        },
+        {
+          "see": "In den Boden stürzt",
+          "fix": "Biege die hinteren 15 mm jedes Flügels neben dem Rumpf hoch, bis die hintere Ecke 1 mm über dem Flügel steht. Stürzt er weiter: noch 1 mm mehr."
+        },
+        {
+          "see": "Wegkippt und spiralförmig fällt",
+          "fix": "Hebe jede Spitze auf etwa 10 mm über die Rumpffalte, beide gleich hoch."
+        },
+        {
+          "see": "Nach links dreht",
+          "fix": "Schaue von hinten und gleiche beide Flügel, beide Spitzen und das V an. Biege dann die Hinterkante des rechten Flügels um 1 mm hoch."
+        },
+        {
+          "see": "Nach rechts dreht",
+          "fix": "Gleiche beide Seiten an. Biege dann die Hinterkante des linken Flügels um 1 mm hoch."
+        },
+        {
+          "see": "Von Seite zu Seite schaukelt",
+          "fix": "Mache das V etwas flacher und prüfe, dass die Spitzen senkrecht stehen."
+        }
+      ],
+      "note": "Was man ausprobieren kann. Diese Korrekturen folgen dem Verhalten von Papiergleitern. An diesem Modell wurden sie noch nicht getestet."
+    },
+    "fr": {
+      "rows": [
+        {
+          "see": "Monte en flèche et retombe",
+          "fix": "Glissez un trombone sur le nez avant de toucher aux bords arrière. Avec un trombone, il devrait s'équilibrer à environ 103 mm derrière le nez (estimation)."
+        },
+        {
+          "see": "Pique vers le sol",
+          "fix": "Relevez les 15 mm arrière de chaque aile, près du fuselage, jusqu'à ce que le coin arrière soit 1 mm au-dessus de l'aile. S'il pique encore : relevez de 1 mm de plus."
+        },
+        {
+          "see": "Bascule et part en vrille",
+          "fix": "Soulevez chaque bout à environ 10 mm au-dessus du pli du fuselage, tous deux à la même hauteur."
+        },
+        {
+          "see": "Tourne à gauche",
+          "fix": "Regardez depuis l'arrière et égalisez les deux ailes, les deux bouts et le V. Puis relevez le bord arrière de l'aile droite de 1 mm."
+        },
+        {
+          "see": "Tourne à droite",
+          "fix": "Égalisez les deux côtés. Puis relevez le bord arrière de l'aile gauche de 1 mm."
+        },
+        {
+          "see": "Tangue d'un côté à l'autre",
+          "fix": "Aplatissez un peu le V et vérifiez que les bouts sont bien droits."
+        }
+      ],
+      "note": "Que tenter. Ces réglages suivent le comportement habituel des planeurs en papier. Ils n'ont pas encore été testés sur ce modèle."
+    },
+    "it": {
+      "rows": [
+        {
+          "see": "Si impenna e cade",
+          "fix": "Infila una graffetta sul muso prima di toccare i bordi posteriori. Con una graffetta dovrebbe bilanciarsi a circa 103 mm dietro il muso (stima)."
+        },
+        {
+          "see": "Picchia verso il pavimento",
+          "fix": "Piega verso l'alto gli ultimi 15 mm di ciascuna ala, vicino al corpo, finché l'angolo posteriore sta a 1 mm sopra l'ala. Picchia ancora: piega di altri 1 mm."
+        },
+        {
+          "see": "Si ribalta e scende a spirale",
+          "fix": "Solleva ciascuna punta a circa 10 mm sopra la piega del corpo, entrambe alla stessa altezza."
+        },
+        {
+          "see": "Vira a sinistra",
+          "fix": "Guarda da dietro e fai in modo che entrambe le ali, entrambe le punte e la V siano uguali. Poi piega verso l'alto il bordo posteriore dell'ala destra di 1 mm."
+        },
+        {
+          "see": "Vira a destra",
+          "fix": "Fai in modo che entrambi i lati siano uguali. Poi piega verso l'alto il bordo posteriore dell'ala sinistra di 1 mm."
+        },
+        {
+          "see": "Oscilla da un lato all'altro",
+          "fix": "Appiattisci un po' la V e controlla che le punte stiano dritte."
+        }
+      ],
+      "note": "Che cosa provare. Questi aggiustamenti seguono il comportamento degli alianti di carta. Non sono ancora stati testati su questo modello."
+    },
+    "ja": {
+      "rows": [
+        {
+          "see": "急上昇して落ちる",
+          "fix": "後ろの縁を触る前に、ゼムクリップを1個、機首に差し込みます。クリップ1個で機首から後ろへ約103 mmでバランスが取れるはずです（推定）。"
+        },
+        {
+          "see": "床に向かって急降下する",
+          "fix": "胴体の横にある各翼の後ろ15 mmを、後ろの角が翼より1 mm高くなるまで上に曲げます。まだ急降下する場合は、さらに1 mm曲げます。"
+        },
+        {
+          "see": "裏返ってらせん状に落ちる",
+          "fix": "各翼端を胴体の折り目から約10 mm上まで持ち上げ、左右の高さを揃えます。"
+        },
+        {
+          "see": "左に曲がる",
+          "fix": "後ろから見て、両翼、両翼端、V字の形が左右対称になるようにします。次に、右翼の後ろの縁を1 mm上に曲げます。"
+        },
+        {
+          "see": "右に曲がる",
+          "fix": "左右を揃えます。次に、左翼の後ろの縁を1 mm上に曲げます。"
+        },
+        {
+          "see": "左右に揺れる",
+          "fix": "V字を少し平らにし、翼端がまっすぐ立っているか確認します。"
+        }
+      ],
+      "note": "試すべきこと。これらの修正方法は紙のグライダーの一般的な性質に基づいています。このデザインではまだテストされていません。"
+    },
+    "tr": {
+      "rows": [
+        {
+          "see": "Yukarı fırlayıp düşüyorsa",
+          "fix": "Arka kenarlara dokunmadan önce burna bir ataş takın. Bir ataşla burundan yaklaşık 103 mm geride dengelenmelidir (tahmini)."
+        },
+        {
+          "see": "Yere doğru dalıyorsa",
+          "fix": "Gövdenin hemen yanındaki her kanadın arka 15 mm’lik kısmını, arka köşe kanadın 1 mm üzerinde durana kadar yukarı bükün. Hâlâ dalıyorsa: 1 mm daha bükün."
+        },
+        {
+          "see": "Yana yatıp spiral çizerek düşüyorsa",
+          "fix": "Her iki ucu da aynı yükseklikte olacak şekilde gövde katının yaklaşık 10 mm üzerine kaldırın."
+        },
+        {
+          "see": "Sola dönüyorsa",
+          "fix": "Arkadan bakın ve her iki kanadı, her iki ucu ve V açısını eşitleyin. Ardından sağ kanadın arka kenarını 1 mm yukarı bükün."
+        },
+        {
+          "see": "Sağa dönüyorsa",
+          "fix": "Her iki tarafı eşitleyin. Ardından sol kanadın arka kenarını 1 mm yukarı bükün."
+        },
+        {
+          "see": "Bir yandan diğer yana sallanıyorsa",
+          "fix": "V açısını biraz düzleştirin ve uçların dik durduğunu kontrol edin."
+        }
+      ],
+      "note": "Ne denenmeli. Bu düzeltmeler kağıt planörlerin nasıl davrandığına dayanır. Bu tasarım üzerinde henüz test edilmemiştir."
     }
   },
   "howItFlies": {
@@ -301,6 +840,90 @@
       "grownUps": [
         "«Две палубы» — короткое широкое летающее крыло: размах 144 мм при длине 249 мм. Его удлинение — мера того, насколько крыло узкое, — всего 0,64. Простая модель плоского крыла ставит нейтральную точку — где действует добавочная подъёмная сила, когда нос поднимается, — в 52 мм от носа. Вихри у боковых кромок добавляют подъёмную силу дальше назад, к середине крыла в 135 мм (Полхамус; Торрес и Мюллер). Точка равновесия — в 114 мм, на 41 % средней ширины крыла, так что самолёт может быть едва устойчив. Ждите медленного планирования с поднятым носом и покачиванием. Прежде чем отгибать задние кромки, наденьте на нос скрепку: она сдвинет равновесие примерно на 10 мм вперёд. Это оценки по геометрии сгибов.",
         "Каждый квадратный метр крыла несёт около 137 г (1,3 Н/м²), поэтому модель даёт скорость планирования примерно 2–3 м/с — как при лёгком беге. Его число Рейнольдса, которое сравнивает скорость и размер с «липкостью» воздуха, — 30 000–40 000: более чем в тысячу раз меньше, чем у крыла Boeing 747 в крейсерском полёте. Соревновательная дисциплина: время полёта или игры на точность с мягким броском, но не дальность. На соревнованиях нужен неразрезанный лист, поэтому тренируйтесь с версией из целого листа."
+      ]
+    },
+    "pt-BR": {
+      "lead": "O seu lançamento é o único empurrão. Depois o Upper Deck desliza pelo ar, como um trenó em uma ladeira suave.",
+      "body": [
+        "O peso puxa o avião para baixo. As asas transformam essa queda em um deslize longo e lento. O arrasto, o atrito do ar, o desacelera.",
+        "O que mais importa é o equilíbrio. O Upper Deck tem asas curtas e largas, e o ar as sustenta perto da frente. Então o peso também precisa ficar bem à frente. O degrau do nariz dobra seis camadas de papel nos primeiros 17 mm.",
+        "Dobrado em A4, ele deve se equilibrar cerca de 114 mm atrás do nariz. Nossa estimativa diz que isso pode ser um pouco atrás demais, então mantenha um clipe de papel por perto. Se ele subir e perder sustentação, deslize o clipe no nariz antes de dobrar as bordas traseiras. Este modelo não foi testado. Conte-nos como ele voou."
+      ],
+      "grownUps": [
+        "O Upper Deck é uma asa voadora curta e larga: 144 mm de ponta a ponta em um corpo de 249 mm. Sua razão de aspecto, uma medida de quão estreita é uma asa, é de apenas 0.64. Um modelo simples de asa plana coloca o ponto neutro, onde a sustentação extra atua quando o nariz sobe, 52 mm atrás do nariz. Redemoinhos de ar ao longo das bordas laterais adicionam sustentação mais para trás, em direção ao meio da asa a 135 mm (Polhamus; Torres e Mueller). O ponto de equilíbrio fica a 114 mm, 41 % ao longo da profundidade média da asa, então o avião pode ficar pouco estável. Espere um planeio lento, com o nariz alto, que balança. Tente um clipe no nariz antes de dobrar as bordas traseiras: ele move o equilíbrio cerca de 10 mm para frente. Esses números são estimativas da geometria das dobras.",
+        "Cada metro quadrado de asa carrega cerca de 137 g (1.3 N/m²), então o modelo prevê um planeio de aproximadamente 2–3 m/s, cerca da velocidade de uma corrida leve. Seu número de Reynolds, que compara velocidade e tamanho com o quão pegajoso é o ar, é 30,000–40,000: mais de mil vezes menor que uma asa de 747 em cruzeiro. Categoria de competição: tempo de voo ou jogos de alvo a partir de um lançamento suave, não distância. Competições pedem uma folha inteira sem cortes, então pratique com a montagem de folha inteira."
+      ]
+    },
+    "zh-Hans": {
+      "lead": "你的投掷是唯一的推力。随后，“上层甲板”会像滑下缓坡的雪橇一样在空气中滑行。",
+      "body": [
+        "重力将飞机向下拉。机翼把这种下落转化为漫长而缓慢的滑翔。阻力（空气的摩擦）会使其减速。",
+        "最重要的是平衡。“上层甲板”拥有短而宽的机翼，空气在靠近机翼前部的地方产生升力。因此，重量也必须集中在前方。机鼻折叠步骤将六层纸压进了前 17 毫米内。",
+        "用 A4 纸张折叠时，其重心应位于机鼻后方约 114 毫米处。我们的估算表明这可能稍微偏后，因此请备好一枚回形针。如果飞机爬升并失速，在弯折后缘之前，先在机鼻滑上一枚回形针。此设计尚未经过实测，欢迎告诉我们它的飞行表现。"
+      ],
+      "grownUps": [
+        "Upper Deck 是一款短而宽的飞翼机：机身上 249 毫米，翼展 144 毫米。它的展弦比（衡量机翼修长程度的指标）仅为 0.64。简单的平板机翼模型将中性点（机头上仰时额外升力作用的位置）定在机头后方 52 毫米处。机翼侧缘的空气涡流会在更靠后的 135 毫米处（靠近机翼中部）增加升力（Polhamus；Torres 与 Mueller）。平衡点位于 114 毫米处，即机翼平均深度的 41 % 处，因此飞机可能勉强保持稳定。预计它会以机头微扬的姿态缓慢滑翔，并伴有上下起伏。在弯折后缘之前，先试着在机头夹一枚回形针：这会让平衡点前移约 10 毫米。以上数据均根据折纸几何形状估算得出。",
+        "每平方米机翼大约承受 137 克（1.3 N/m²）的重量，因此模型预测其滑翔速度约为 2–3 米/秒，大致相当于慢跑的速度。它的雷诺数（用于比较飞行速度、尺寸与空气黏滞度）为 30,000–40,000：比巡航中的 747 机翼低一千多倍。比赛类别：轻柔投掷的滞空时间赛或定点赛，而非距离赛。比赛要求使用整张未裁剪的纸，因此请用整张纸版本进行练习。"
+      ]
+    },
+    "de": {
+      "lead": "Dein Wurf ist der einzige Schub. Danach gleitet Upper Deck durch die Luft, wie ein Schlitten auf einem sanften Hang.",
+      "body": [
+        "Das Gewicht zieht das Flugzeug nach unten. Die Flügel verwandeln dieses Fallen in ein langes, langsames Gleiten. Der Luftwiderstand, das Reiben der Luft, bremst es.",
+        "Am wichtigsten ist die Balance. Upper Deck hat kurze, breite Flügel, und die Luft hebt sie weit vorne. Also muss auch das Gewicht weit vorne sitzen. Die Nasenfalte legt sechs Lagen Papier in die ersten 17 mm.",
+        "Aus A4 gefaltet sollte er etwa 114 mm hinter der Nase ausbalancieren. Unsere Schätzung sagt, dass das etwas zu weit hinten sein könnte, also halte eine Büroklammer bereit. Wenn er steigt und absackt, schiebe die Klammer auf die Nase, bevor du die Hinterkanten biegst. Dieses Modell ist ungetestet. Sag uns, wie es geflogen ist."
+      ],
+      "grownUps": [
+        "Upper Deck ist ein kurzer, breiter Nurflügler: 144 mm von Spitze zu Spitze bei einem 249 mm langen Rumpf. Seine Streckung, ein Maß dafür, wie schlank ein Flügel ist, beträgt nur 0.64. Ein einfaches Flachflügel-Modell setzt den Neutralpunkt, an dem zusätzlicher Auftrieb wirkt, wenn sich die Nase hebt, 52 mm hinter die Nase. Luftwirbel an den Seitenkanten sorgen weiter hinten für zusätzlichen Auftrieb, zur Flügelmitte hin bei 135 mm (Polhamus; Torres und Mueller). Der Schwerpunkt liegt bei 114 mm, also bei 41 % der mittleren Flügeltiefe, sodass das Flugzeug kaum eigenstabil ist. Rechne mit einem langsamen, nasenhohen Gleitflug, der leicht wippt. Probiere eine Nasenklammer aus, bevor du die Hinterkanten hochbiegst: Sie verschiebt den Schwerpunkt um etwa 10 mm nach vorn. Diese Werte sind Schätzungen aus der Faltgeometrie.",
+        "Jeder Quadratmeter Flügel trägt etwa 137 g (1.3 N/m²), daher sagt das Modell eine Gleitgeschwindigkeit von etwa 2–3 m/s voraus, ungefähr Joggingtempo. Seine Reynolds-Zahl, die Geschwindigkeit und Größe mit der Zähigkeit der Luft vergleicht, liegt bei 30,000–40,000: mehr als tausendmal niedriger als bei einem 747-Flügel im Reiseflug. Wettbewerbskategorie: Flugzeit oder Zielwerfen bei sanftem Start, nicht Weite. Wettbewerbe verlangen ein ungeschnittenes Blatt, übe also mit der Ganzblatt-Variante."
+      ]
+    },
+    "fr": {
+      "lead": "Votre lancer est la seule poussée. Ensuite, Upper Deck glisse dans l'air, comme une luge sur une pente douce.",
+      "body": [
+        "Le poids tire l'avion vers le bas. Les ailes transforment cette chute en une longue glissade lente. La traînée, le frottement de l'air, le ralentit.",
+        "Le plus important est l'équilibre. Upper Deck a des ailes courtes et larges, et l'air les soulève près de l'avant. Le poids doit donc aussi se trouver très à l'avant. Le pliage du nez rassemble six couches de papier dans les premiers 17 mm.",
+        "Plié sur A4, il devrait s'équilibrer à environ 114 mm derrière le nez. Notre estimation indique que c'est peut-être un peu trop en arrière, gardez donc un trombone sous la main. S'il monte et décroche, glissez le trombone sur le nez avant de relever les bords arrière. Ce modèle n'est pas testé. Dites-nous comment il a volé."
+      ],
+      "grownUps": [
+        "Upper Deck est une aile volante courte et large : 144 mm d’un bout à l’autre sur un corps de 249 mm. Son allongement, qui mesure à quel point une aile est élancée, n’est que de 0.64. Un modèle simple d’aile plate place le foyer, où s’exerce la portance supplémentaire quand le nez se relève, à 52 mm derrière le nez. Des tourbillons d’air le long des bords latéraux ajoutent de la portance plus en arrière, vers le milieu de l’aile à 135 mm (Polhamus ; Torres et Mueller). Le point d’équilibre est à 114 mm, soit 41 % de la profondeur moyenne de l’aile, donc l’avion peut être à peine stable. Attends-toi à un vol plané lent, nez haut, qui tangue. Essaie un trombone sur le nez avant de plier les bords arrière : cela avance l’équilibre d’environ 10 mm. Ces chiffres sont des estimations tirées de la géométrie du pliage.",
+        "Chaque mètre carré d’aile porte environ 137 g (1.3 N/m²), donc le modèle prévoit un vol plané d’environ 2–3 m/s, soit la vitesse d’un footing. Son nombre de Reynolds, qui compare la vitesse et la taille à la viscosité de l’air, est de 30,000–40,000 : plus de mille fois inférieur à celui d’une aile de 747 en croisière. Catégorie de concours : temps de vol ou jeux de précision avec un lancer doux, pas la distance. Les concours demandent une feuille non découpée, alors entraîne-toi avec le montage sur feuille entière."
+      ]
+    },
+    "it": {
+      "lead": "Il tuo lancio è l'unica spinta. Poi Upper Deck scivola giù nell'aria, come una slitta su un pendio dolce.",
+      "body": [
+        "Il peso tira l'aereo verso il basso. Le ali trasformano quella caduta in una lunga e lenta scivolata. La resistenza, l'attrito dell'aria, lo rallenta.",
+        "La cosa più importante è l'equilibrio. Upper Deck ha ali corte e larghe, e l'aria le solleva vicino alla parte anteriore. Quindi anche il peso deve stare molto avanti. Il gradino del muso piega sei strati di carta nei primi 17 mm.",
+        "Piegato su A4, dovrebbe bilanciarsi a circa 114 mm dietro il muso. La nostra stima dice che potrebbe essere un po' troppo indietro, quindi tieni pronta una graffetta. Se sale e stalla, infila la graffetta sul muso prima di piegare i bordi posteriori. Questo modello non è ancora testato. Raccontaci come ha volato."
+      ],
+      "grownUps": [
+        "Upper Deck è un'ala volante corta e larga: 144 mm da un'estremità all'altra su un corpo di 249 mm. Il suo allungamento alare, una misura di quanto è snella un'ala, è solo 0.64. Un semplice modello ad ala piatta colloca il punto neutro, dove agisce la portanza extra quando il muso si alza, a 52 mm dietro la punta. I vortici d'aria lungo i bordi laterali aggiungono portanza più indietro, verso il centro dell'ala a 135 mm (Polhamus; Torres e Mueller). Il punto di equilibrio è a 114 mm, al 41 % lungo la profondità media dell'ala, quindi l'aereo potrebbe essere appena stabile. Aspettati una planata lenta, a muso alto, che ondeggia. Prova una graffetta sulla punta prima di piegare i bordi posteriori: sposta l'equilibrio in avanti di circa 10 mm. Queste cifre sono stime ricavate dalla geometria delle pieghe.",
+        "Ogni metro quadrato d'ala sostiene circa 137 g (1.3 N/m²), quindi il modello prevede una planata di circa 2–3 m/s, più o meno la velocità di una corsa leggera. Il suo numero di Reynolds, che confronta velocità e dimensioni con la viscosità dell'aria, è 30,000–40,000: oltre mille volte inferiore a quello di un'ala del 747 in crociera. Categoria di gara: tempo di volo o giochi di precisione da un lancio delicato, non distanza. Le gare richiedono un foglio intero non tagliato, quindi esercitati con la costruzione a foglio intero."
+      ]
+    },
+    "ja": {
+      "lead": "あなたの投げが唯一の推進力です。その後、アッパー・デッキは緩やかな坂を滑るソリのように、空気の中を滑り降りていきます。",
+      "body": [
+        "重力が飛行機を下に引っ張ります。翼がその落下を長くゆっくりとした滑空に変えます。空気抵抗（空気の摩擦）がスピードを落とします。",
+        "最も大切なのはバランスです。アッパー・デッキは短くて幅の広い翼を持っており、空気は前の方を持ち上げます。そのため、重さも前方に集中させる必要があります。機首の段差は、最初の17 mmに6層の紙を折り込みます。",
+        "A4で折ると、機首から後ろへ約114 mmのところでバランスが取れるはずです。私たちの推定では、それでは少し後ろすぎる可能性があるため、ゼムクリップを用意しておいてください。機首が上がって失速する場合は、後ろの縁を曲げる前にクリップを機首に差し込んでください。このデザインは未テストです。どう飛んだか教えてください。"
+      ],
+      "grownUps": [
+        "Upper Deckは短くて幅の広い無尾翼機です。翼幅は144 mm、胴体の長さは249 mmです。翼の細長さを表すアスペクト比はわずか0.64です。単純な平板翼のモデルでは、機首が上がったときに余分な揚力が働く中立点は、機首から52 mm後ろにあります。翼の側面のふちで起きる空気のうずが、さらに後ろの翼の中央付近（135 mm地点）に揚力を加えます（Polhamus、Torres and Mueller）。重心は翼の平均奥行きの41 %にあたる114 mmの位置にあるため、機体はかろうじて安定する程度です。機首を高くしてゆっくりと上下にゆれながら滑空します。後ろのふちを曲げる前に、まず機首にクリップを1つ付けてみてください。重心が約10 mm前に移動します。これらの数値は折り方の形状からの推定値です。",
+        "翼1平方メートルあたり約137 g（1.3 N/m²）の重さを支えるため、予測される滑空速度はおよそ2〜3 m/s（ジョギング程度の速さ）です。速度や大きさと空気のねばりけを比べるレイノルズ数は30,000〜40,000で、巡航中の747の翼の1000分の1以下です。競技のカテゴリーは、強い投げ方を必要とする距離競技ではなく、滞空時間や的当てゲームです。競技会では切り込みのない1枚の紙が求められるため、切り取りなしの作り方で練習しましょう。"
+      ]
+    },
+    "tr": {
+      "lead": "Tek itiş atışınızdır. Ardından Upper Deck, hafif bir yokuştan kayan bir kızak gibi havada süzülerek aşağı iner.",
+      "body": [
+        "Ağırlık uçağı aşağı çeker. Kanatlar bu düşüşü uzun, yavaş bir süzülüşe çevirir. Havanın sürtünmesi olan sürükleme ise onu yavaşlatır.",
+        "En önemli şey dengedir. Upper Deck’in kısa, geniş kanatları vardır ve hava onları öne yakın bir yerden kaldırır. Bu yüzden ağırlık da önde durmalıdır. Burun adımı ilk 17 mm’ye altı kat kağıt katlar.",
+        "A4 kağıttan katlandığında burundan yaklaşık 114 mm geride dengelenmelidir. Tahminimiz bunun biraz fazla geride olabileceğini söylüyor, bu yüzden elinizin altında bir ataş bulundurun. Yükselip düşerse arka kenarları bükmeden önce ataşı burna takın. Bu tasarım test edilmemiştir. Nasıl uçtuğunu bize anlatın."
+      ],
+      "grownUps": [
+        "Upper Deck, kısa ve geniş bir uçan kanattır: 249 mm gövde üzerinde uçtan uca 144 mm. Bir kanadın ne kadar ince olduğunun ölçüsü olan en-boy oranı sadece 0.64. Basit bir düz kanat modeli, burun yükseldiğinde fazladan kaldırma kuvvetinin etki ettiği nötr noktayı burnun 52 mm arkasına yerleştirir. Yan kenarlardaki hava girdapları, 135 mm'deki kanat ortasına doğru daha geride ek kaldırma sağlar (Polhamus; Torres ve Mueller). Denge noktası 114 mm'de, kanadın ortalama derinliğinin %41'sındadır; bu yüzden uçak zar zor dengede durabilir. Yavaş, burnu yukarıda ve sallanan bir süzülme bekleyin. Arka kenarları bükmeden önce buruna bir ataç takmayı deneyin: bu, dengeyi yaklaşık 10 mm öne taşır. Bu değerler katlama geometrisinden elde edilen tahminlerdir.",
+        "Kanadın her metrekaresi yaklaşık 137 g (1.3 N/m²) taşır, bu nedenle model kabaca 2–3 m/s, yani koşu temposu civarında bir süzülme öngörür. Hızı ve boyutu havanın yapışkanlığıyla karşılaştıran Reynolds sayısı 30,000–40,000'tir: seyir halindeki bir 747 kanadından bin kat daha düşük. Yarışma kategorisi: mesafe değil, nazik bir fırlatışla havada kalma süresi veya hedef oyunları. Yarışmalarda kesilmemiş tek bir sayfa istenir, bu yüzden tam sayfa yapımla pratik yapın."
       ]
     }
   },
@@ -340,6 +963,90 @@
         "Отметьте, где каждый впервые коснулся пола."
       ],
       "lookFor": "Смотрите, взмывает ли самолёт и сваливается без скрепки и планирует ли дольше и ровнее со скрепкой."
+    },
+    "pt-BR": {
+      "question": "Um clipe de papel ajuda?",
+      "prediction": "Preveja primeiro: onde ele vai se equilibrar com um clipe, e vai voar mais longe? Nossa estimativa: cerca de 10 mm mais à frente, a 103 mm, com menos estóis.",
+      "steps": [
+        "Dobre dois Upper Decks com o mesmo papel.",
+        "Equilibre cada um em um lápis e marque o ponto.",
+        "Deslize um clipe de papel de 33 mm no nariz de uma cópia. Equilibre-a novamente.",
+        "Lance cada cópia cinco vezes do mesmo ponto, com o mesmo empurrão suave.",
+        "Marque onde cada uma toca o chão pela primeira vez."
+      ],
+      "lookFor": "Observe mergulhos e estóis sem o clipe, e um planeio mais longo e nivelado com ele."
+    },
+    "zh-Hans": {
+      "question": "回形针有帮助吗？",
+      "prediction": "先预测一下：加了一枚回形针后，重心会在哪里，它会飞得更远吗？我们的估算：重心向前移动约 10 毫米，位于 103 毫米处，失速次数会减少。",
+      "steps": [
+        "用同样的纸张折两架“上层甲板”。",
+        "将每架飞机放在铅笔上找平衡，并标记出重心位置。",
+        "将一枚 33 毫米的回形针滑到其中一架的机头上。再次找准平衡点。",
+        "从同一位置、用同样轻柔的力度，将每架飞机各放飞五次。",
+        "标记每次飞机最先触地的位置。"
+      ],
+      "lookFor": "观察不加回形针时的急俯与失速，以及加上回形针后更长、更平稳的滑翔。"
+    },
+    "de": {
+      "question": "Hilft eine Büroklammer?",
+      "prediction": "Sage zuerst voraus: Wo liegt der Schwerpunkt mit einer Klammer, und fliegt er weiter? Unsere Schätzung: etwa 10 mm weiter vorn, bei 103 mm, mit weniger Strömungsabrissen.",
+      "steps": [
+        "Falte zwei Upper Decks aus demselben Papier.",
+        "Balanciere jeden auf einem Bleistift aus und markiere die Stelle.",
+        "Schiebe eine 33-mm-Büroklammer auf die Nase eines Exemplars. Balanciere es erneut aus.",
+        "Starte jedes Exemplar fünfmal von derselben Stelle aus mit demselben sanften Schubs.",
+        "Markiere, wo jedes zum ersten Mal den Boden berührt."
+      ],
+      "lookFor": "Achte auf Absacken und Strömungsabrisse ohne Klammer und auf einen längeren, flacheren Gleitflug mit Klammer."
+    },
+    "fr": {
+      "question": "Un trombone aide-t-il ?",
+      "prediction": "Prédisez d'abord : où s'équilibrera-t-il avec un trombone, et volera-t-il plus loin ? Notre estimation : environ 10 mm plus en avant, à 103 mm, avec moins de décrochages.",
+      "steps": [
+        "Pliez deux Upper Deck dans le même papier.",
+        "Équilibrez chacun sur un crayon et marquez l'endroit.",
+        "Glisse un trombone de 33 mm sur le nez d’un exemplaire. Équilibre-le à nouveau.",
+        "Lance chaque exemplaire cinq fois du même endroit, avec la même poussée douce.",
+        "Marque l’endroit où chacun touche le sol en premier."
+      ],
+      "lookFor": "Observe les embardées et les décrochages sans le trombone, et un vol plané plus long et plus plat avec lui."
+    },
+    "it": {
+      "question": "Una graffetta aiuta?",
+      "prediction": "Prevedi prima: dove si bilancerà con una graffetta e volerà più lontano? La nostra stima: circa 10 mm più avanti, a 103 mm, con meno stalli.",
+      "steps": [
+        "Piega due Upper Deck dalla stessa carta.",
+        "Bilancia ciascuno su una matita e segna il punto.",
+        "Fai scorrere una graffetta da 33 mm sulla punta di una copia. Bilanciala di nuovo.",
+        "Lancia ogni copia cinque volte dallo stesso punto, con la stessa spinta delicata.",
+        "Segna dove ognuna tocca il pavimento per la prima volta."
+      ],
+      "lookFor": "Osserva le picchiate e gli stalli senza graffetta, e una planata più lunga e piatta con essa."
+    },
+    "ja": {
+      "question": "ゼムクリップは役に立つ？",
+      "prediction": "まず予測しよう：クリップ1個でどこでバランスが取れ、より遠くまで飛ぶでしょうか？私たちの推定：約10 mm前方の103 mmになり、失速が減ります。",
+      "steps": [
+        "同じ紙から2機のアッパー・デッキを折ります。",
+        "それぞれを鉛筆の上に乗せてバランスを取り、その場所に印をつけます。",
+        "1つの機体の機首に33 mmのゼムクリップを1つ差し込み、もう一度バランスを取ります。",
+        "それぞれの機体を同じ場所から、同じくらいのやさしい力で5回ずつ飛ばします。",
+        "最初に床に触れた場所に印をつけます。"
+      ],
+      "lookFor": "クリップなしでは急上昇や失速が起きやすいか、クリップありではより長く水平に滑空するかを比べます。"
+    },
+    "tr": {
+      "question": "Bir ataş işe yarar mı?",
+      "prediction": "Önce tahmin edin: bir ataşla nerede dengelenecek ve daha uzağa uçacak mı? Tahminimiz: yaklaşık 10 mm daha önde, 103 mm’de, daha az stall ile.",
+      "steps": [
+        "Aynı kağıttan iki Upper Deck katlayın.",
+        "Her birini bir kalem üzerinde dengeleyin ve noktayı işaretleyin.",
+        "Bir kopyanın burnuna 33 mm'lik bir ataç takın. Tekrar dengeleyin.",
+        "Her kopyayı aynı noktadan, aynı nazik itişle beş kez fırlatın.",
+        "Her birinin yere ilk değdiği yeri işaretleyin."
+      ],
+      "lookFor": "Ataçsızken dalgalanma ve perdöviteslere, ataçlıyken daha uzun ve düz bir süzülmeye dikkat edin."
     }
   },
   "why": {
@@ -366,6 +1073,62 @@
         "Ступенька напоминает верхнюю палубу первого Boeing 747, который впервые взлетел 9 февраля 1969 года. Boeing поднял туда кабину экипажа, чтобы у грузовых версий открывался весь нос. На этом сходство заканчивается. У Boeing 747 есть хвост, четыре двигателя и длинные стреловидные крылья. У «Двух палуб» ничего этого нет."
       ],
       "borrows": "От Boeing 747 модель берёт только ступеньку за кабиной."
+    },
+    "pt-BR": {
+      "title": "Por que ele existe",
+      "body": [
+        "Dobrar a ponta de um dardo para trás é uma forma antiga de arredondar o nariz e levar papel para a frente. Open Flight adicionou uma pequena prega, então o nariz tem um degrau que você pode sentir.",
+        "O degrau é uma homenagem ao andar superior elevado do primeiro Boeing 747, que voou em 9 de fevereiro de 1969. A Boeing colocou a cabine de comando lá em cima para que versões de carga pudessem abrir todo o nariz. A semelhança termina aí. O 747 tem cauda, quatro motores e asas longas e enflechadas. O Upper Deck não tem nada disso."
+      ],
+      "borrows": "Ele toma emprestado o degrau atrás da cabine do 747, e nada mais."
+    },
+    "zh-Hans": {
+      "title": "设计渊源",
+      "body": [
+        "将飞镖的尖端向回折，是使机鼻变钝并将纸张重量前移的传统做法。Open Flight 在此基础上增加了一个小褶皱，因此机鼻处有了一个可以摸到的台阶。",
+        "这个阶梯设计致敬了首架波音 747 抬高的上层甲板，该机于 1969 年 2 月 9 日首飞。波音把驾驶舱设在那里，是为了让货运版能够打开整个机头。相似之处也就到此为止了。747 有尾翼、四个发动机和长长的后掠翼，而 Upper Deck 这些都没有。"
+      ],
+      "borrows": "它只借鉴了 747 驾驶舱后方的台阶造型，仅此而已。"
+    },
+    "de": {
+      "title": "Warum es ihn gibt",
+      "body": [
+        "Die Spitze eines Pfeils zurückzufalten ist eine alte Methode, die Nase abzustumpfen und Papier nach vorn zu bringen. Open Flight hat eine kleine Falte ergänzt, sodass die Nase eine fühlbare Stufe hat.",
+        "Die Stufe erinnert an das erhöhte Oberdeck der ersten Boeing 747, die am 9. Februar 1969 flog. Boeing legte das Cockpit nach oben, damit Frachtversionen die ganze Nase öffnen konnten. Damit endet die Ähnlichkeit. Die 747 hat ein Leitwerk, vier Triebwerke und lange Pfeilflügel. Upper Deck hat nichts davon."
+      ],
+      "borrows": "Er übernimmt die Stufe hinter dem Cockpit der 747, und sonst nichts."
+    },
+    "fr": {
+      "title": "Pourquoi il existe",
+      "body": [
+        "Replier la pointe d'une fléchette est une vieille astuce pour émousser le nez et déplacer du papier vers l'avant. Open Flight a ajouté un petit pli, pour que le nez ait une marche que l'on peut sentir.",
+        "La marche est un clin d'œil au pont supérieur surélevé du premier Boeing 747, qui a volé le 9 février 1969. Boeing a placé le poste de pilotage là-haut pour que les versions cargo puissent ouvrir tout le nez. La ressemblance s'arrête là. Le 747 a une queue, quatre moteurs et de longues ailes en flèche. Upper Deck n'a rien de tout cela."
+      ],
+      "borrows": "Il emprunte la marche derrière le cockpit du 747, et rien d'autre."
+    },
+    "it": {
+      "title": "Perché esiste",
+      "body": [
+        "Piegare indietro la punta di una freccia è un vecchio modo per smussare il muso e spostare carta in avanti. Open Flight ha aggiunto una piccola piega, così il muso ha un gradino che puoi sentire.",
+        "Il gradino è un omaggio al ponte superiore rialzato del primo Boeing 747, che volò il 9 febbraio 1969. Boeing mise lì la cabina di pilotaggio perché le versioni cargo potessero aprire l'intero muso. La somiglianza finisce lì. Il 747 ha una coda, quattro motori e lunghe ali a freccia. Upper Deck non ha nulla di tutto ciò."
+      ],
+      "borrows": "Prende in prestito il gradino dietro la cabina del 747, e nient'altro."
+    },
+    "ja": {
+      "title": "誕生の理由",
+      "body": [
+        "ダーツの先端を折り返すのは、機首を丸くして紙の重さを前に移動させる昔ながらの方法です。Open Flightは小さな段折り（プリーツ）を加えたので、機首に手で触ってわかる段差があります。",
+        "この段差は、1969年2月9日に初飛行した初代ボーイング747の盛り上がったアッパーデッキ（2階席）にちなんだものです。ボーイングは、貨物型で機首全体を開けられるように操縦室を上に配置しました。似ているのはそこまでです。747には尾翼、4つのエンジン、長い後退翼があります。アッパー・デッキにはそのどれもありません。"
+      ],
+      "borrows": "747の操縦室の後ろにある段差だけを借りており、それ以外の共通点はありません。"
+    },
+    "tr": {
+      "title": "Neden var",
+      "body": [
+        "Bir okun ucunu geri katlamak, burnu küt hale getirmenin ve kağıdı öne taşımanın eski bir yoludur. Open Flight küçük bir pili ekledi, böylece burunda hissedebileceğiniz bir basamak oluştu.",
+        "Bu basamak, 9 Şubat 1969 tarihinde ilk kez uçan ilk Boeing 747’ün yükseltilmiş üst güvertesine bir göndermedir. Boeing, kargo modellerinin tüm burnu açabilmesi için uçuş güvertesini oraya koydu. Benzerlik burada biter. 747’ün kuyruğu, dört motoru ve uzun geriye doğru açılı kanatları vardır. Upper Deck’te bunların hiçbiri yoktur."
+      ],
+      "borrows": "747’ün kokpitinin arkasındaki basamağı ödünç alır, başka hiçbir şeyi değil."
     }
   },
   "facts": {
@@ -449,6 +1212,195 @@
         "value": "Медленный планёр · мягкий бросок · не испытан",
         "evidence": "estimate"
       }
+    ],
+    "pt-BR": [
+      {
+        "label": "Tempo de montagem",
+        "value": "15–20 min · 7 passos",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Você precisa de",
+        "value": "1 folha de A4 ou US Letter · tesoura · 1–2 clipes de papel",
+        "evidence": null
+      },
+      {
+        "label": "Ponto de equilíbrio",
+        "value": "114 mm atrás do nariz (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Envergadura",
+        "value": "144 mm, pontas dobradas para cima (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Voo esperado",
+        "value": "Planador lento · lançamento suave · não testado",
+        "evidence": "estimate"
+      }
+    ],
+    "zh-Hans": [
+      {
+        "label": "制作时间",
+        "value": "15–20 分钟 · 7 步",
+        "evidence": "estimate"
+      },
+      {
+        "label": "所需材料",
+        "value": "1 张 A4 或 US Letter 纸 · 剪刀 · 1–2 枚回形针",
+        "evidence": null
+      },
+      {
+        "label": "重心位置",
+        "value": "机鼻后方 114 毫米（A4）",
+        "evidence": "estimate"
+      },
+      {
+        "label": "翼展",
+        "value": "144 毫米，翼尖向上折起（A4）",
+        "evidence": "estimate"
+      },
+      {
+        "label": "预期飞行表现",
+        "value": "慢速滑翔机 · 轻柔投掷 · 未测试",
+        "evidence": "estimate"
+      }
+    ],
+    "de": [
+      {
+        "label": "Bauzeit",
+        "value": "15–20 Min. · 7 Schritte",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Du brauchst",
+        "value": "1 Blatt A4 oder US Letter · Schere · 1–2 Büroklammern",
+        "evidence": null
+      },
+      {
+        "label": "Schwerpunkt",
+        "value": "114 mm hinter der Nase (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Spannweite",
+        "value": "144 mm, Spitzen hochgeklappt (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Erwarteter Flug",
+        "value": "Langsamer Gleiter · sanfter Wurf · ungetestet",
+        "evidence": "estimate"
+      }
+    ],
+    "fr": [
+      {
+        "label": "Temps de montage",
+        "value": "15–20 min · 7 étapes",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Il vous faut",
+        "value": "1 feuille de A4 ou US Letter · ciseaux · 1–2 trombones",
+        "evidence": null
+      },
+      {
+        "label": "Point d'équilibre",
+        "value": "114 mm derrière le nez (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Envergure",
+        "value": "144 mm, bouts relevés (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Vol attendu",
+        "value": "Planeur lent · lancer doux · non testé",
+        "evidence": "estimate"
+      }
+    ],
+    "it": [
+      {
+        "label": "Tempo di costruzione",
+        "value": "15–20 min · 7 passaggi",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Ti serve",
+        "value": "1 foglio di A4 o US Letter · forbici · 1–2 graffette",
+        "evidence": null
+      },
+      {
+        "label": "Punto di equilibrio",
+        "value": "114 mm dietro il muso (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Apertura alare",
+        "value": "144 mm, punte piegate verso l'alto (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Volo previsto",
+        "value": "Aliante lento · lancio dolce · non testato",
+        "evidence": "estimate"
+      }
+    ],
+    "ja": [
+      {
+        "label": "製作時間",
+        "value": "15〜20分 · 7ステップ",
+        "evidence": "estimate"
+      },
+      {
+        "label": "必要なもの",
+        "value": "A4またはUS Letterの紙 1枚 · ハサミ · ゼムクリップ 1〜2個",
+        "evidence": null
+      },
+      {
+        "label": "バランスポイント",
+        "value": "機首から後ろへ 114 mm (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "翼幅",
+        "value": "144 mm、翼端を上向きに折る (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "予想される飛び方",
+        "value": "ゆっくり飛ぶグライダー · そっと投げる · 未テスト",
+        "evidence": "estimate"
+      }
+    ],
+    "tr": [
+      {
+        "label": "Yapım süresi",
+        "value": "15–20 dk · 7 adım",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Gerekenler",
+        "value": "1 adet A4 veya US Letter kağıt · makas · 1–2 ataş",
+        "evidence": null
+      },
+      {
+        "label": "Denge noktası",
+        "value": "Burundan 114 mm geride (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Kanat açıklığı",
+        "value": "144 mm, uçları yukarı katlı (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Beklenen uçuş",
+        "value": "Yavaş planör · nazik atış · test edilmedi",
+        "evidence": "estimate"
+      }
     ]
   },
   "references": [
@@ -458,7 +1410,14 @@
       "note": {
         "en": "Weight, lift, drag and thrust.",
         "es": "Peso, sustentación, resistencia y empuje.",
-        "ru": "Вес, подъёмная сила, сопротивление и тяга."
+        "ru": "Вес, подъёмная сила, сопротивление и тяга.",
+        "pt-BR": "Peso, sustentação, arrasto e empuxo.",
+        "zh-Hans": "重力、升力、阻力和推力。",
+        "de": "Gewicht, Auftrieb, Luftwiderstand und Schub.",
+        "fr": "Poids, portance, traînée et poussée.",
+        "it": "Peso, portanza, resistenza e spinta.",
+        "ja": "重力、揚力、空気抵抗、推力。",
+        "tr": "Ağırlık, kaldırma, sürükleme ve itme."
       }
     },
     {
@@ -467,7 +1426,14 @@
       "note": {
         "en": "Where the weight acts, and how to find it.",
         "es": "Dónde actúa el peso y cómo encontrarlo.",
-        "ru": "Где действует вес и как его найти."
+        "ru": "Где действует вес и как его найти.",
+        "pt-BR": "Onde o peso atua e como encontrá-lo.",
+        "zh-Hans": "重力的作用点在哪里，以及如何找到它。",
+        "de": "Wo das Gewicht angreift und wie man es findet.",
+        "fr": "Où le poids agit, et comment le trouver.",
+        "it": "Dove agisce il peso e come trovarlo.",
+        "ja": "重さがどこに働くか、そしてその見つけ方。",
+        "tr": "Ağırlığın nereye etki ettiği ve nasıl bulunacağı."
       }
     },
     {
@@ -476,7 +1442,14 @@
       "note": {
         "en": "How a raised back edge pitches the nose up.",
         "es": "Cómo un borde trasero levantado sube el morro.",
-        "ru": "Как поднятая задняя кромка поднимает нос."
+        "ru": "Как поднятая задняя кромка поднимает нос.",
+        "pt-BR": "Como uma borda traseira levantada empina o nariz para cima.",
+        "zh-Hans": "翘起的后缘如何让机头仰起。",
+        "de": "Wie eine hochgebogene Hinterkante die Nase anhebt.",
+        "fr": "Comment un bord arrière relevé fait cabrer le nez.",
+        "it": "Come un bordo posteriore alzato fa cabrare il muso.",
+        "ja": "持ち上げたうしろのふちが、どうやって機首を上げるか。",
+        "tr": "Yukarı kaldırılmış bir arka kenarın burnu nasıl yukarı eğdiği."
       }
     },
     {
@@ -485,7 +1458,14 @@
       "note": {
         "en": "Flight with no engine: weight against drag.",
         "es": "Vuelo sin motor: el peso contra la resistencia.",
-        "ru": "Полёт без двигателя: вес против сопротивления."
+        "ru": "Полёт без двигателя: вес против сопротивления.",
+        "pt-BR": "Voo sem motor: peso contra arrasto.",
+        "zh-Hans": "无动力飞行：重力对抗阻力。",
+        "de": "Fliegen ohne Motor: Gewicht gegen Luftwiderstand.",
+        "fr": "Vol sans moteur : le poids contre la traînée.",
+        "it": "Volo senza motore: peso contro resistenza.",
+        "ja": "エンジンのない飛行：重力と空気抵抗のつり合い。",
+        "tr": "Motorsuz uçuş: sürüklemeye karşı ağırlık."
       }
     },
     {
@@ -494,7 +1474,14 @@
       "note": {
         "en": "Balance ahead of the lift, nose folds and a bent-up back edge.",
         "es": "El equilibrio por delante de la sustentación, los pliegues del morro y el borde trasero levantado.",
-        "ru": "Центр тяжести впереди подъёмной силы, сгибы носа и отогнутая вверх задняя кромка."
+        "ru": "Центр тяжести впереди подъёмной силы, сгибы носа и отогнутая вверх задняя кромка.",
+        "pt-BR": "Equilíbrio à frente da sustentação, dobras no nariz e uma borda traseira dobrada para cima.",
+        "zh-Hans": "重心在升力中心之前、机头折叠与向上弯折的后缘。",
+        "de": "Schwerpunkt vor dem Auftrieb, Nasenfaltungen und eine hochgebogene Hinterkante.",
+        "fr": "L'équilibre devant la portance, les plis du nez et un bord arrière relevé.",
+        "it": "Equilibrio davanti alla portanza, pieghe del muso e un bordo posteriore piegato in su.",
+        "ja": "揚力より前のバランス、機首の折り方、上に曲げたうしろのふち。",
+        "tr": "Kaldırmanın önünde denge, burun katları ve yukarı bükülmüş arka kenar."
       }
     },
     {
@@ -503,7 +1490,14 @@
       "note": {
         "en": "The first 747 and its raised upper deck.",
         "es": "El primer 747 y su piso superior.",
-        "ru": "Первый Boeing 747 и его верхняя палуба."
+        "ru": "Первый Boeing 747 и его верхняя палуба.",
+        "pt-BR": "O primeiro 747 e seu convés superior elevado.",
+        "zh-Hans": "第一架 747 及其抬高的上层甲板。",
+        "de": "Die erste 747 und ihr erhöhtes Oberdeck.",
+        "fr": "Le premier 747 et son pont supérieur surélevé.",
+        "it": "Il primo 747 e il suo ponte superiore rialzato.",
+        "ja": "最初の 747 と、その持ち上げられた上部デッキ。",
+        "tr": "İlk 747 ve yükseltilmiş üst güvertesi."
       }
     },
     {
@@ -512,7 +1506,14 @@
       "note": {
         "en": "Measured lift and centre of pressure of short, broad wings at paper-plane speeds.",
         "es": "Sustentación y centro de presiones medidos en alas cortas y anchas a velocidades de avión de papel.",
-        "ru": "Измеренные подъёмная сила и центр давления коротких широких крыльев на скоростях бумажных самолётов."
+        "ru": "Измеренные подъёмная сила и центр давления коротких широких крыльев на скоростях бумажных самолётов.",
+        "pt-BR": "Sustentação e centro de pressão medidos de asas curtas e largas em velocidades de avião de papel.",
+        "zh-Hans": "在纸飞机速度下测得的短宽机翼的升力和压力中心。",
+        "de": "Gemessener Auftrieb und Druckpunkt kurzer, breiter Flügel bei Papierflieger-Geschwindigkeiten.",
+        "fr": "Portance et centre de poussée mesurés sur des ailes courtes et larges aux vitesses d'un avion en papier.",
+        "it": "Portanza e centro di pressione misurati di ali corte e larghe a velocità da aereo di carta.",
+        "ja": "紙飛行機の速度域における、短くて幅広いつばさの揚力と風圧中心の測定値。",
+        "tr": "Kağıt uçak hızlarında kısa, geniş kanatların ölçülen kaldırma kuvveti ve basınç merkezi."
       }
     },
     {
@@ -521,7 +1522,14 @@
       "note": {
         "en": "Extra lift from the vortices over sharp edges.",
         "es": "La sustentación extra de los vórtices sobre bordes afilados.",
-        "ru": "Дополнительная подъёмная сила вихрей над острыми кромками."
+        "ru": "Дополнительная подъёмная сила вихрей над острыми кромками.",
+        "pt-BR": "Sustentação extra dos vórtices sobre bordas afiadas.",
+        "zh-Hans": "尖锐边缘上方涡流带来的额外升力。",
+        "de": "Zusätzlicher Auftrieb durch Wirbel über scharfen Kanten.",
+        "fr": "Portance supplémentaire due aux tourbillons au-dessus des bords tranchants.",
+        "it": "Portanza extra dai vortici sopra i bordi affilati.",
+        "ja": "とがったふちの上にできるうずからの追加の揚力。",
+        "tr": "Keskin kenarların üzerindeki girdaplardan gelen ekstra kaldırma kuvveti."
       }
     }
   ],
@@ -529,7 +1537,14 @@
     "urlTemplate": {
       "en": "https://openflight.design/airplanes/boeing-747/{?colors,paper}",
       "es": "https://openflight.design/es/airplanes/boeing-747/{?colors,paper}",
-      "ru": "https://openflight.design/ru/airplanes/boeing-747/{?colors,paper}"
+      "ru": "https://openflight.design/ru/airplanes/boeing-747/{?colors,paper}",
+      "pt-BR": "https://openflight.design/airplanes/boeing-747/%7B?colors,paper}",
+      "zh-Hans": "https://openflight.design/airplanes/boeing-747/%7B?colors,paper}",
+      "de": "https://openflight.design/airplanes/boeing-747/%7B?colors,paper}",
+      "fr": "https://openflight.design/airplanes/boeing-747/%7B?colors,paper}",
+      "it": "https://openflight.design/airplanes/boeing-747/%7B?colors,paper}",
+      "ja": "https://openflight.design/airplanes/boeing-747/%7B?colors,paper}",
+      "tr": "https://openflight.design/airplanes/boeing-747/%7B?colors,paper}"
     },
     "parameters": [
       {
@@ -561,6 +1576,48 @@
             "festival": "Праздничные цвета",
             "pencil": "Графит",
             "airshow": "Авиашоу"
+          },
+          "pt-BR": {
+            "heritage": "Listras clássicas",
+            "festival": "Cores de festival",
+            "pencil": "Grafite",
+            "airshow": "Show aéreo"
+          },
+          "zh-Hans": {
+            "heritage": "经典条纹",
+            "festival": "节日色彩",
+            "pencil": "石墨灰",
+            "airshow": "航展涂装"
+          },
+          "de": {
+            "heritage": "Traditionsstreifen",
+            "festival": "Festivalfarben",
+            "pencil": "Graphit",
+            "airshow": "Flugshow"
+          },
+          "fr": {
+            "heritage": "Rayures classiques",
+            "festival": "Couleurs de festival",
+            "pencil": "Graphite",
+            "airshow": "Meeting aérien"
+          },
+          "it": {
+            "heritage": "Strisce classiche",
+            "festival": "Colori da festival",
+            "pencil": "Grafite",
+            "airshow": "Airshow"
+          },
+          "ja": {
+            "heritage": "ヘリテージ・ストライプ",
+            "festival": "フェスティバル・カラー",
+            "pencil": "グラファイト",
+            "airshow": "エアショー"
+          },
+          "tr": {
+            "heritage": "Miras şeritleri",
+            "festival": "Festival renkleri",
+            "pencil": "Grafit",
+            "airshow": "Hava gösterisi"
           }
         }
       },
@@ -586,7 +1643,14 @@
     "url": {
       "en": "https://openflight.design/planes.html?lang=en&model=boeing-747",
       "es": "https://openflight.design/planes.html?lang=es&model=boeing-747",
-      "ru": "https://openflight.design/planes.html?lang=ru&model=boeing-747"
+      "ru": "https://openflight.design/planes.html?lang=ru&model=boeing-747",
+      "pt-BR": "https://openflight.design/pt-br/planes.html?model=boeing-747",
+      "zh-Hans": "https://openflight.design/zh-hans/planes.html?model=boeing-747",
+      "de": "https://openflight.design/de/planes.html?model=boeing-747",
+      "fr": "https://openflight.design/fr/planes.html?model=boeing-747",
+      "it": "https://openflight.design/it/planes.html?model=boeing-747",
+      "ja": "https://openflight.design/ja/planes.html?model=boeing-747",
+      "tr": "https://openflight.design/tr/planes.html?model=boeing-747"
     },
     "urlTemplate": "https://openflight.design/planes.html?model=boeing-747{&lang,paper,edge,keel,tips,livery,view}",
     "parameters": [
@@ -668,6 +1732,48 @@
             "festival": "Праздничные цвета",
             "pencil": "Графит",
             "airshow": "Авиашоу"
+          },
+          "pt-BR": {
+            "heritage": "Listras clássicas",
+            "festival": "Cores de festival",
+            "pencil": "Grafite",
+            "airshow": "Show aéreo"
+          },
+          "zh-Hans": {
+            "heritage": "经典条纹",
+            "festival": "节日色彩",
+            "pencil": "石墨灰",
+            "airshow": "航展涂装"
+          },
+          "de": {
+            "heritage": "Traditionsstreifen",
+            "festival": "Festivalfarben",
+            "pencil": "Graphit",
+            "airshow": "Flugshow"
+          },
+          "fr": {
+            "heritage": "Rayures classiques",
+            "festival": "Couleurs de festival",
+            "pencil": "Graphite",
+            "airshow": "Meeting aérien"
+          },
+          "it": {
+            "heritage": "Strisce classiche",
+            "festival": "Colori da festival",
+            "pencil": "Grafite",
+            "airshow": "Airshow"
+          },
+          "ja": {
+            "heritage": "ヘリテージ・ストライプ",
+            "festival": "フェスティバル・カラー",
+            "pencil": "グラファイト",
+            "airshow": "エアショー"
+          },
+          "tr": {
+            "heritage": "Miras şeritleri",
+            "festival": "Festival renkleri",
+            "pencil": "Grafit",
+            "airshow": "Hava gösterisi"
           }
         }
       },
@@ -701,18 +1807,39 @@
     "page": {
       "en": "https://openflight.design/print/#m=boeing-747&paper=a4",
       "es": "https://openflight.design/es/print/#m=boeing-747&paper=a4",
-      "ru": "https://openflight.design/ru/print/#m=boeing-747&paper=a4"
+      "ru": "https://openflight.design/ru/print/#m=boeing-747&paper=a4",
+      "pt-BR": "https://openflight.design/pt-br/print/#m=boeing-747&paper=a4",
+      "zh-Hans": "https://openflight.design/zh-hans/print/#m=boeing-747&paper=a4",
+      "de": "https://openflight.design/de/print/#m=boeing-747&paper=a4",
+      "fr": "https://openflight.design/fr/print/#m=boeing-747&paper=a4",
+      "it": "https://openflight.design/it/print/#m=boeing-747&paper=a4",
+      "ja": "https://openflight.design/ja/print/#m=boeing-747&paper=a4",
+      "tr": "https://openflight.design/tr/print/#m=boeing-747&paper=a4"
     },
     "single": {
       "A4": {
         "en": "https://openflight.design/print/singles/A1-a4-en.pdf",
         "es": "https://openflight.design/print/singles/A1-a4-es.pdf",
-        "ru": "https://openflight.design/print/singles/A1-a4-ru.pdf"
+        "ru": "https://openflight.design/print/singles/A1-a4-ru.pdf",
+        "pt-BR": "https://openflight.design/downloads/pt-br/print/singles/A1-a4-pt-BR.pdf",
+        "zh-Hans": "https://openflight.design/downloads/zh-hans/print/singles/A1-a4-zh-Hans.pdf",
+        "de": "https://openflight.design/downloads/de/print/singles/A1-a4-de.pdf",
+        "fr": "https://openflight.design/downloads/fr/print/singles/A1-a4-fr.pdf",
+        "it": "https://openflight.design/downloads/it/print/singles/A1-a4-it.pdf",
+        "ja": "https://openflight.design/downloads/ja/print/singles/A1-a4-ja.pdf",
+        "tr": "https://openflight.design/downloads/tr/print/singles/A1-a4-tr.pdf"
       },
       "US_LETTER": {
         "en": "https://openflight.design/print/singles/A1-letter-en.pdf",
         "es": "https://openflight.design/print/singles/A1-letter-es.pdf",
-        "ru": "https://openflight.design/print/singles/A1-letter-ru.pdf"
+        "ru": "https://openflight.design/print/singles/A1-letter-ru.pdf",
+        "pt-BR": "https://openflight.design/downloads/pt-br/print/singles/A1-letter-pt-BR.pdf",
+        "zh-Hans": "https://openflight.design/downloads/zh-hans/print/singles/A1-letter-zh-Hans.pdf",
+        "de": "https://openflight.design/downloads/de/print/singles/A1-letter-de.pdf",
+        "fr": "https://openflight.design/downloads/fr/print/singles/A1-letter-fr.pdf",
+        "it": "https://openflight.design/downloads/it/print/singles/A1-letter-it.pdf",
+        "ja": "https://openflight.design/downloads/ja/print/singles/A1-letter-ja.pdf",
+        "tr": "https://openflight.design/downloads/tr/print/singles/A1-letter-tr.pdf"
       }
     }
   },
@@ -728,22 +1855,50 @@
     "scope": {
       "en": "The printable sheets and guides for models A1–A8, B1–B3 and F1–F3, their fold, cut and build drawings and steps, the model drawings and colour schemes, and the settings files the labs export.",
       "es": "Las hojas y guías imprimibles de los modelos A1–A8, B1–B3 y F1–F3, sus dibujos y pasos de plegado, corte y montaje, los dibujos de los modelos y sus combinaciones de colores, y los archivos de ajustes que exportan los laboratorios.",
-      "ru": "Листы и инструкции для печати моделей A1–A8, B1–B3 и F1–F3, их схемы и шаги сгибания, вырезания и сборки, рисунки моделей и их раскраски, а также файлы настроек, которые сохраняют лаборатории."
+      "ru": "Листы и инструкции для печати моделей A1–A8, B1–B3 и F1–F3, их схемы и шаги сгибания, вырезания и сборки, рисунки моделей и их раскраски, а также файлы настроек, которые сохраняют лаборатории.",
+      "pt-BR": "As folhas e guias para impressão dos modelos A1–A8, B1–B3 e F1–F3, seus desenhos e passos de dobra, corte e montagem, os desenhos dos modelos e esquemas de cores, e os arquivos de configuração exportados pelos laboratórios.",
+      "zh-Hans": "模型 A1–A8、B1–B3 和 F1–F3 的可打印图纸与指南，其折叠、裁剪和制作图纸与步骤，模型绘图与配色方案，以及实验室导出的设置文件。",
+      "de": "Die druckbaren Blätter und Anleitungen für die Modelle A1–A8, B1–B3 und F1–F3, ihre Falt-, Schnitt- und Bauzeichnungen sowie Schritte, die Modellzeichnungen und Farbschemata sowie die von den Laboren exportierten Einstellungsdateien.",
+      "fr": "Les feuilles et guides imprimables pour les modèles A1–A8, B1–B3 et F1–F3, leurs dessins et étapes de pliage, découpe et construction, les dessins et palettes de couleurs des modèles, et les fichiers de réglages exportés par les laboratoires.",
+      "it": "I fogli stampabili e le guide per i modelli A1–A8, B1–B3 e F1–F3, i loro disegni e passaggi di piegatura, taglio e costruzione, i disegni dei modelli e gli schemi di colori, e i file di impostazioni esportati dai laboratori.",
+      "ja": "モデルA1–A8、B1–B3、F1–F3の印刷用シートとガイド、折り・切り・組み立ての図面と手順、モデル図と配色、およびラボからエクスポートされる設定ファイル。",
+      "tr": "A1–A8, B1–B3 ve F1–F3 modelleri için yazdırılabilir sayfalar ve rehberler; katlama, kesme ve yapım çizimleri ile adımları; model çizimleri ve renk şemaları ile laboratuvarların dışa aktardığı ayar dosyaları."
     },
     "summary": {
       "en": "Print it, share it, adapt it or translate it for any non-commercial purpose, as long as you credit Open Flight. Selling it or using it commercially needs our permission.",
       "es": "Puedes imprimirlo, compartirlo, adaptarlo o traducirlo con cualquier fin no comercial, siempre que cites a Open Flight. Para venderlo o usarlo con fines comerciales, necesitas nuestro permiso.",
-      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение."
+      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение.",
+      "pt-BR": "Imprima, compartilhe, adapte ou traduza para qualquer finalidade não comercial, desde que dê crédito a Open Flight. Vender ou usar comercialmente requer nossa permissão.",
+      "zh-Hans": "你可以出于任何非商业目的打印、分享、改编或翻译它，只要注明 Open Flight 即可。销售或用于商业用途需经我们许可。",
+      "de": "Drucke, teile, passe an oder übersetze es für jeden nicht-kommerziellen Zweck, solange du Open Flight nennst. Für den Verkauf oder die kommerzielle Nutzung ist unsere Erlaubnis nötig.",
+      "fr": "Imprimez-le, partagez-le, adaptez-le ou traduisez-le pour tout usage non commercial, tant que vous créditez Open Flight. Le vendre ou l'utiliser à des fins commerciales nécessite notre autorisation.",
+      "it": "Stampalo, condividilo, adattalo o traducilo per qualsiasi scopo non commerciale, purché citi Open Flight. Venderlo o usarlo commercialmente richiede il nostro permesso.",
+      "ja": "Open Flightへのクレジットを表記すれば、あらゆる非営利目的で印刷、共有、改変、翻訳できます。販売や商業利用には許可が必要です。",
+      "tr": "Open Flight'a atıf yaptığın sürece ticari olmayan herhangi bir amaç için yazdır, paylaş, uyarla veya çevir. Satmak veya ticari olarak kullanmak için iznimiz gerekir."
     }
   },
   "creditHtml": {
     "en": "<a href=\"https://openflight.design/airplanes/boeing-747/\">Upper Deck</a> (A1) by <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
     "es": "<a href=\"https://openflight.design/es/airplanes/boeing-747/\">«Dos pisos»</a> (A1), de <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "ru": "<a href=\"https://openflight.design/ru/airplanes/boeing-747/\">«Две палубы»</a> (A1), <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
+    "ru": "<a href=\"https://openflight.design/ru/airplanes/boeing-747/\">«Две палубы»</a> (A1), <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "pt-BR": "<a href=\"https://openflight.design/airplanes/boeing-747/\">Upper Deck</a> (A1) por <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "zh-Hans": "<a href=\"https://openflight.design/airplanes/boeing-747/\">Upper Deck</a>（A1），作者 <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "de": "<a href=\"https://openflight.design/airplanes/boeing-747/\">Upper Deck</a> (A1) von <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "fr": "<a href=\"https://openflight.design/airplanes/boeing-747/\">Upper Deck</a> (A1) par <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "it": "<a href=\"https://openflight.design/airplanes/boeing-747/\">Upper Deck</a> (A1) di <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "ja": "<a href=\"https://openflight.design/airplanes/boeing-747/\">Upper Deck</a> (A1) 作：<a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "tr": "<a href=\"https://openflight.design/airplanes/boeing-747/\">Upper Deck</a> (A1) · Tasarım: <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
   },
   "evidence": {
     "en": "No Open Flight design has a recorded test flight yet. Performance figures are model estimates. Build it, launch it and record what happens before you describe how it flies.",
     "es": "Ningún diseño de Open Flight tiene todavía un vuelo de prueba registrado. Las cifras de rendimiento son estimaciones del modelo. Constrúyelo, lánzalo y anota lo que pasa antes de describir cómo vuela.",
-    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает."
+    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает.",
+    "pt-BR": "Nenhum modelo Open Flight tem um voo de teste registrado ainda. Os números de desempenho são estimativas do modelo. Construa-o, lance-o e registre o que acontece antes de descrever como ele voa.",
+    "zh-Hans": "目前还没有 Open Flight 设计的试飞记录。性能数据为模型估算值。在描述它的飞行表现前，请先制作、投掷并记录实际飞行情况。",
+    "de": "Für noch kein Open Flight-Design gibt es einen aufgezeichneten Testflug. Die Leistungsdaten sind Modellschätzungen. Baue es, starte es und halte fest, was passiert, bevor du beschreibst, wie es fliegt.",
+    "fr": "Aucun modèle Open Flight n’a encore de vol d’essai enregistré. Les chiffres de performance sont des estimations. Construis-le, lance-le et note ce qui se passe avant de décrire comment il vole.",
+    "it": "Nessun progetto Open Flight ha ancora un volo di prova registrato. I dati sulle prestazioni sono stime del modello. Costruiscilo, lancialo e annota cosa succede prima di descrivere come vola.",
+    "ja": "Open Flightの機体には、まだ記録されたテスト飛行がありません。性能の数値はモデルの推定値です。飛び方を説明する前に、まず作って飛ばし、どう飛んだかを記録しましょう。",
+    "tr": "Henüz hiçbir Open Flight tasarımının kayıtlı bir deneme uçuşu yok. Performans değerleri model tahminleridir. Nasıl uçtuğunu tanımlamadan önce onu yapın, fırlatın ve ne olduğunu kaydedin."
   }
 }

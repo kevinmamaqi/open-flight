@@ -1,14 +1,14 @@
-import { mountZoom, zoomMarkup, zoomWords } from './viewer-zoom.js?v=f622ac1bf4f9'
-import { specimenPath, appearanceChoices } from './model-appearance.js?v=f622ac1bf4f9'
-import { bookFromStudio, studioForBookSheet } from './model-studio.js?v=f622ac1bf4f9'
-import { sheetIdFor, sheetPath } from './family-sheets.js?v=f622ac1bf4f9'
-import { flightObjects } from './assets/objects/activities.js?v=f622ac1bf4f9'
-import { objectIds, coloredPacket } from './assets/objects/appearance.js?v=f622ac1bf4f9'
-import { escapeHtml as e } from './site-navigation.js?v=f622ac1bf4f9'
+import { mountZoom, zoomMarkup, zoomWords } from './viewer-zoom.js?v=ce7d156b2efd'
+import { specimenPath, appearanceChoices } from './model-appearance.js?v=ce7d156b2efd'
+import { bookFromStudio, studioForBookSheet } from './model-studio.js?v=ce7d156b2efd'
+import { sheetIdFor, sheetPath } from './family-sheets.js?v=ce7d156b2efd'
+import { flightObjects } from './assets/objects/activities.js?v=ce7d156b2efd'
+import { objectIds, coloredPacket } from './assets/objects/appearance.js?v=ce7d156b2efd'
+import { escapeHtml as e } from './site-navigation.js?v=ce7d156b2efd'
 
-import { sketchMarkup, mountSketch } from './model-sketch.js?v=f622ac1bf4f9'
-import { studioOrigins } from './studio-origins.js?v=f622ac1bf4f9'
-import { k3Facts, k3SpanRange } from './assets/atlas/k3-facts.js?v=f622ac1bf4f9'
+import { sketchMarkup, mountSketch } from './model-sketch.js?v=ce7d156b2efd'
+import { studioOrigins } from './studio-origins.js?v=ce7d156b2efd'
+import { k3Facts, k3SpanRange } from './assets/atlas/k3-facts.js?v=ce7d156b2efd'
 
 const benchLabels = {
   en: ['Model', 'Flight path', 'Customize', 'Wingspan', 'Book uses the standard span', 'Build settings'],
@@ -238,8 +238,8 @@ export function mountWorkbench(root) {
     if (!steps.length || !id.includes('-') || lessonPaper === paper.value) return
     const requested = paper.value
     const [{ makePlane }, { foldSvg }] = await Promise.all([
-      import('./assets/planes/core.js?v=f622ac1bf4f9'),
-      import('./assets/planes/guide.js?v=f622ac1bf4f9'),
+      import('./assets/planes/core.js?v=ce7d156b2efd'),
+      import('./assets/planes/guide.js?v=ce7d156b2efd'),
     ])
     if (paper.value !== requested) return
     const plan = makePlane({ model_id: id, paper: requested }, lang)
@@ -283,7 +283,7 @@ export function mountWorkbench(root) {
     const version = ++revision
     mode = 'orbit'
     try {
-      opening ??= import('./model-viewer.js?v=f622ac1bf4f9').then(({ createViewer }) =>
+      opening ??= import('./model-viewer.js?v=ce7d156b2efd').then(({ createViewer }) =>
         createViewer($('.model-canvas'), id, lang, (fraction, active) => {
           slider.value = Math.round(fraction * 100)
           slider.setAttribute('aria-valuetext', slider.value + ' %')
@@ -309,7 +309,7 @@ export function mountWorkbench(root) {
     const version = ++posterRevision
     let url = base + specimenPath(id, paint)
     if (customSpan()) {
-      const api = await import('./browser-workshop.js?v=f622ac1bf4f9')
+      const api = await import('./browser-workshop.js?v=ce7d156b2efd')
       if (version !== posterRevision) return
       const plan = api.makeK3({ species: id, appearance_id: paint, span_mm: +span.value })
       url = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(api.k3FinishedSvg(plan))
@@ -395,12 +395,12 @@ export function mountWorkbench(root) {
     event.preventDefault()
     status.textContent = t[15]
     try {
-      const { loadAppearanceSheet } = await import('./appearance-sheet-browser.js?v=f622ac1bf4f9')
+      const { loadAppearanceSheet } = await import('./appearance-sheet-browser.js?v=ce7d156b2efd')
       const name =
         [sheet, paint, ...(customSpan() ? [span.value + 'mm'] : []), paper.value, lang].join('-') + '.pdf'
       let bytes
       if (customSpan()) {
-        const api = await import('./browser-workshop.js?v=f622ac1bf4f9')
+        const api = await import('./browser-workshop.js?v=ce7d156b2efd')
         const plan = api.makeK3({
           species: id,
           span_mm: +span.value,

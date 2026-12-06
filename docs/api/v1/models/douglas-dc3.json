@@ -6,28 +6,63 @@
   "name": {
     "en": "Prairie Skipper",
     "es": "Planeador de la pradera",
-    "ru": "Луговой планёр"
+    "ru": "Луговой планёр",
+    "pt-BR": "Prairie Skipper",
+    "zh-Hans": "草原弄蝶",
+    "de": "Prairie Skipper",
+    "fr": "Prairie Skipper",
+    "it": "Saltatore della Prateria",
+    "ja": "プレーリースキッパー",
+    "tr": "Prairie Skipper"
   },
   "summary": {
     "en": "A slow, broad-winged glider after the Douglas DC-3",
     "es": "Planeador lento de alas anchas inspirado en el Douglas DC-3",
-    "ru": "Медленный ширококрылый планёр по мотивам Douglas DC-3"
+    "ru": "Медленный ширококрылый планёр по мотивам Douglas DC-3",
+    "pt-BR": "Um planador lento de asas largas inspirado no Douglas DC-3",
+    "zh-Hans": "一款飞行缓慢的宽翼滑翔机，灵感源自道格拉斯 DC-3",
+    "de": "Ein langsamer, breitflügeliger Gleiter nach der Douglas DC-3",
+    "fr": "Un planeur lent à larges ailes inspiré du Douglas DC-3",
+    "it": "Un aliante lento ad ali larghe ispirato al Douglas DC-3",
+    "ja": "ダグラスDC-3をモデルにした、ゆっくり飛ぶ幅広翼のグライダー",
+    "tr": "Douglas DC-3 modelinden esinlenen yavaş, geniş kanatlı bir planör"
   },
   "flight": {
     "en": "Slow glider · gentle throw",
     "es": "Planeador lento · lanzamiento suave",
-    "ru": "Медленный планёр · мягкий бросок"
+    "ru": "Медленный планёр · мягкий бросок",
+    "pt-BR": "Planador lento · lançamento suave",
+    "zh-Hans": "慢速滑翔机 · 轻柔投掷",
+    "de": "Langsamgleiter · sanfter Wurf",
+    "fr": "Planeur lent · lancer doux",
+    "it": "Aliante lento · lancio leggero",
+    "ja": "低速グライダー · そっと投げる",
+    "tr": "Yavaş planör · hafif atış"
   },
   "provenance": {
     "en": "Open Flight fold",
     "es": "Pliegue de Open Flight",
-    "ru": "Сгиб Open Flight"
+    "ru": "Сгиб Open Flight",
+    "pt-BR": "Dobra Open Flight",
+    "zh-Hans": "Open Flight 折法",
+    "de": "Open Flight-Faltung",
+    "fr": "Pliage Open Flight",
+    "it": "Piega Open Flight",
+    "ja": "Open Flight折り",
+    "tr": "Open Flight katlama"
   },
   "basedOn": null,
   "page": {
     "en": "https://openflight.design/airplanes/douglas-dc3/",
     "es": "https://openflight.design/es/airplanes/douglas-dc3/",
-    "ru": "https://openflight.design/ru/airplanes/douglas-dc3/"
+    "ru": "https://openflight.design/ru/airplanes/douglas-dc3/",
+    "pt-BR": "https://openflight.design/pt-br/airplanes/douglas-dc3/",
+    "zh-Hans": "https://openflight.design/zh-hans/airplanes/douglas-dc3/",
+    "de": "https://openflight.design/de/airplanes/douglas-dc3/",
+    "fr": "https://openflight.design/fr/airplanes/douglas-dc3/",
+    "it": "https://openflight.design/it/airplanes/douglas-dc3/",
+    "ja": "https://openflight.design/ja/airplanes/douglas-dc3/",
+    "tr": "https://openflight.design/tr/airplanes/douglas-dc3/"
   },
   "detail": "https://openflight.design/api/v1/models/douglas-dc3.json",
   "image": "https://openflight.design/assets/viewer/douglas-dc3-heritage.webp",
@@ -35,29 +70,64 @@
     "A4": {
       "en": "https://openflight.design/library/douglas-dc3-A4-en.pdf",
       "es": "https://openflight.design/library/douglas-dc3-A4-es.pdf",
-      "ru": "https://openflight.design/library/douglas-dc3-A4-ru.pdf"
+      "ru": "https://openflight.design/library/douglas-dc3-A4-ru.pdf",
+      "pt-BR": "https://openflight.design/downloads/pt-br/library/douglas-dc3-A4-pt-BR.pdf",
+      "zh-Hans": "https://openflight.design/downloads/zh-hans/library/douglas-dc3-A4-zh-Hans.pdf",
+      "de": "https://openflight.design/downloads/de/library/douglas-dc3-A4-de.pdf",
+      "fr": "https://openflight.design/downloads/fr/library/douglas-dc3-A4-fr.pdf",
+      "it": "https://openflight.design/downloads/it/library/douglas-dc3-A4-it.pdf",
+      "ja": "https://openflight.design/downloads/ja/library/douglas-dc3-A4-ja.pdf",
+      "tr": "https://openflight.design/downloads/tr/library/douglas-dc3-A4-tr.pdf"
     },
     "US_LETTER": {
       "en": "https://openflight.design/library/douglas-dc3-US_LETTER-en.pdf",
       "es": "https://openflight.design/library/douglas-dc3-US_LETTER-es.pdf",
-      "ru": "https://openflight.design/library/douglas-dc3-US_LETTER-ru.pdf"
+      "ru": "https://openflight.design/library/douglas-dc3-US_LETTER-ru.pdf",
+      "pt-BR": "https://openflight.design/downloads/pt-br/library/douglas-dc3-US_LETTER-pt-BR.pdf",
+      "zh-Hans": "https://openflight.design/downloads/zh-hans/library/douglas-dc3-US_LETTER-zh-Hans.pdf",
+      "de": "https://openflight.design/downloads/de/library/douglas-dc3-US_LETTER-de.pdf",
+      "fr": "https://openflight.design/downloads/fr/library/douglas-dc3-US_LETTER-fr.pdf",
+      "it": "https://openflight.design/downloads/it/library/douglas-dc3-US_LETTER-it.pdf",
+      "ja": "https://openflight.design/downloads/ja/library/douglas-dc3-US_LETTER-ja.pdf",
+      "tr": "https://openflight.design/downloads/tr/library/douglas-dc3-US_LETTER-tr.pdf"
     }
   },
   "lab": {
     "en": "https://openflight.design/planes.html?lang=en&model=douglas-dc3",
     "es": "https://openflight.design/planes.html?lang=es&model=douglas-dc3",
-    "ru": "https://openflight.design/planes.html?lang=ru&model=douglas-dc3"
+    "ru": "https://openflight.design/planes.html?lang=ru&model=douglas-dc3",
+    "pt-BR": "https://openflight.design/pt-br/planes.html?model=douglas-dc3",
+    "zh-Hans": "https://openflight.design/zh-hans/planes.html?model=douglas-dc3",
+    "de": "https://openflight.design/de/planes.html?model=douglas-dc3",
+    "fr": "https://openflight.design/fr/planes.html?model=douglas-dc3",
+    "it": "https://openflight.design/it/planes.html?model=douglas-dc3",
+    "ja": "https://openflight.design/ja/planes.html?model=douglas-dc3",
+    "tr": "https://openflight.design/tr/planes.html?model=douglas-dc3"
   },
   "license": "CC-BY-NC-4.0",
   "credit": {
     "en": "Prairie Skipper (A2) by Open Flight. openflight.design/airplanes/douglas-dc3/ · CC BY-NC 4.0",
     "es": "«Planeador de la pradera» (A2), de Open Flight. openflight.design/es/airplanes/douglas-dc3/ · CC BY-NC 4.0",
-    "ru": "«Луговой планёр» (A2), Open Flight. openflight.design/ru/airplanes/douglas-dc3/ · CC BY-NC 4.0"
+    "ru": "«Луговой планёр» (A2), Open Flight. openflight.design/ru/airplanes/douglas-dc3/ · CC BY-NC 4.0",
+    "pt-BR": "Prairie Skipper (A2) por Open Flight. openflight.design/airplanes/douglas-dc3/ · CC BY-NC 4.0",
+    "zh-Hans": "Prairie Skipper (A2) 由 Open Flight 设计。openflight.design/airplanes/douglas-dc3/ · CC BY-NC 4.0",
+    "de": "Prairie Skipper (A2) von Open Flight. openflight.design/airplanes/douglas-dc3/ · CC BY-NC 4.0",
+    "fr": "Prairie Skipper (A2) par Open Flight. openflight.design/airplanes/douglas-dc3/ · CC BY-NC 4.0",
+    "it": "Prairie Skipper (A2) di Open Flight. openflight.design/airplanes/douglas-dc3/ · CC BY-NC 4.0",
+    "ja": "Prairie Skipper (A2) by Open Flight. openflight.design/airplanes/douglas-dc3/ · CC BY-NC 4.0",
+    "tr": "Prairie Skipper (A2), Open Flight tarafından. openflight.design/airplanes/douglas-dc3/ · CC BY-NC 4.0"
   },
   "materials": {
     "en": "One rectangular sheet and a ruler. You can start with plain paper.",
     "es": "Una hoja rectangular y una regla. Puedes usar papel sin imprimir.",
-    "ru": "Прямоугольный лист и линейка. Подойдёт обычная бумага без рисунка."
+    "ru": "Прямоугольный лист и линейка. Подойдёт обычная бумага без рисунка.",
+    "pt-BR": "Uma folha retangular e uma régua. Você pode começar com papel comum.",
+    "zh-Hans": "一张长方形纸和一把尺子。你可以先用普通白纸练习。",
+    "de": "Ein rechteckiges Blatt und ein Lineal. Du kannst mit normalem Papier anfangen.",
+    "fr": "Une feuille rectangulaire et une règle. Vous pouvez commencer avec du papier ordinaire.",
+    "it": "Un foglio rettangolare e un righello. Puoi iniziare con carta comune.",
+    "ja": "長方形の紙1枚と定規。最初は普通の紙から始められます。",
+    "tr": "Bir dikdörtgen kağıt ve bir cetvel. Düz kağıtla başlayabilirsiniz."
   },
   "steps": {
     "en": [
@@ -170,12 +240,278 @@
         "title": "Поднимите законцовки",
         "action": "Поднимите каждый конец крыла примерно на 10 мм над сгибом корпуса. Отогните вверх по 8 мм вдоль внешнего края каждого крыла. Посмотрите с хвоста и выровняйте законцовки."
       }
+    ],
+    "pt-BR": [
+      {
+        "step": 1,
+        "title": "Encontre o centro",
+        "action": "Recorte a folha ao longo da borda grossa. Lado impresso para cima. Coloque a borda curta no topo. Junte as duas bordas longas, aperte o vinco do meio e abra a folha novamente."
+      },
+      {
+        "step": 2,
+        "title": "Dobre uma aba frontal estreita",
+        "action": "Traga a borda superior curta para baixo 24 mm para fazer uma aba de 12 mm. Pressione toda a largura."
+      },
+      {
+        "step": 3,
+        "title": "Enrole a aba mais uma vez",
+        "action": "Enrole a mesma tira em sua direção sobre a borda inferior dela. A nova frente fica a 24 mm do topo original. Ambas as dobras devem ficar paralelas."
+      },
+      {
+        "step": 4,
+        "title": "Dobre os ombros para dentro",
+        "action": "Em cada lado, dobre o canto da aba na diagonal para dentro na linha 4. A diagonal marcada liga dois pontos a 56 mm daquele canto. Uma tira reta permanece no meio do nariz."
+      },
+      {
+        "step": 5,
+        "title": "Feche o corpo",
+        "action": "Mantenha os detalhes dobrados virados para cima. Dobre a metade direita para longe de você, atrás da esquerda, ao longo da linha central. Os detalhes dobrados ficarão do lado de fora."
+      },
+      {
+        "step": 6,
+        "title": "Dobre uma asa e depois iguale a outra",
+        "action": "Segure o corpo fechado com a borda central à sua direita. Dobre apenas a asa superior para fora na linha a 16 mm dessa borda. Vire o modelo e dobre a outra asa igual. Por trás, as asas formam um T com o corpo pendurado abaixo."
+      },
+      {
+        "step": 7,
+        "title": "Levante as pontas das asas",
+        "action": "Levante cada ponta de asa cerca de 10 mm acima da dobra do corpo. Dobre para cima os 8 mm externos de cada lado longo até que ambas as pontas fiquem em pé. Olhe pela cauda e iguale as alturas."
+      }
+    ],
+    "zh-Hans": [
+      {
+        "step": 1,
+        "title": "找到中心线",
+        "action": "沿粗边框剪下纸张。印刷面朝上，短边放在上方。将两条长边对齐，压出中间折痕，然后再将纸展开。"
+      },
+      {
+        "step": 2,
+        "title": "折出窄前襟",
+        "action": "将短顶边向下折 24 毫米，形成一条 12 毫米宽的折边。压实整条边。"
+      },
+      {
+        "step": 3,
+        "title": "再次卷折前襟",
+        "action": "将同一条折边沿着下缘朝自己方向再卷折一次。新的前缘距离原顶边 24 毫米。两次折叠应保持平行。"
+      },
+      {
+        "step": 4,
+        "title": "向内折出机肩",
+        "action": "在两侧沿线段 4 将前襟角斜向内折。标记的斜线连接距离该角 56 毫米的两个点。机头正中保留一段平直的折边。"
+      },
+      {
+        "step": 5,
+        "title": "合拢机身",
+        "action": "保持折叠细节朝上。沿中心线将右半部分向后折到左半部分后面。折叠细节将留在外侧。"
+      },
+      {
+        "step": 6,
+        "title": "先折一侧机翼，再对称折另一侧",
+        "action": "握住合拢的机身，使中心边朝右。仅将上方的机翼沿距离中心边 16 毫米的线向外折。将模型翻面，以同样方式折出另一侧机翼。从后方看，机翼与下垂的机身呈 T 形。"
+      },
+      {
+        "step": 7,
+        "title": "折起翼尖",
+        "action": "将两侧翼尖抬高至机身折痕上方约 10 毫米处。将每条长边外侧的 8 毫米向上折起，直到两侧翼尖直立。从机尾方向目测并对齐两侧高度。"
+      }
+    ],
+    "de": [
+      {
+        "step": 1,
+        "title": "Die Mitte finden",
+        "action": "Schneide das Blatt entlang des dicken Rahmens aus. Druckseite nach oben. Lege die kurze Kante nach oben. Lege die beiden langen Kanten aufeinander, drücke die Mittelfalte fest und öffne das Blatt wieder."
+      },
+      {
+        "step": 2,
+        "title": "Schmalen vorderen Umschlag falten",
+        "action": "Bringe die kurze Oberkante 24 mm nach unten, sodass ein 12 mm breiter Umschlag entsteht. Streiche ihn über die ganze Breite glatt."
+      },
+      {
+        "step": 3,
+        "title": "Umschlag noch einmal einrollen",
+        "action": "Rolle denselben Streifen zu dir hin über seine Unterkante. Die neue Vorderkante liegt 24 mm von der ursprünglichen Oberkante entfernt. Beide Falze sollten parallel sein."
+      },
+      {
+        "step": 4,
+        "title": "Schultern einfalten",
+        "action": "Falte auf jeder Seite die Umschlagecke schräg nach innen auf Linie 4. Die markierte Diagonale verbindet zwei Punkte 56 mm von dieser Ecke entfernt. In der Mitte der Nase bleibt ein gerader Streifen."
+      },
+      {
+        "step": 5,
+        "title": "Den Rumpf schließen",
+        "action": "Halte die gefalteten Details nach oben. Falte die rechte Hälfte von dir weg, hinter die linke, entlang der Mittellinie. Die gefalteten Details liegen dann außen."
+      },
+      {
+        "step": 6,
+        "title": "Einen Flügel falten, dann den zweiten angleichen",
+        "action": "Halte den geschlossenen Rumpf mit der Mittelkante nach rechts. Falte nur den oberen Flügel auf der Linie 16 mm von dieser Kante nach außen. Drehe das Modell um und falte den anderen Flügel passend dazu. Von hinten bilden die Flügel ein T mit dem Rumpf darunter."
+      },
+      {
+        "step": 7,
+        "title": "Die Flügelspitzen hochstellen",
+        "action": "Hebe jede Flügelspitze etwa 10 mm über den Rumpffalz an. Klappe die äußeren 8 mm jeder Längsseite hoch, bis beide Spitzen senkrecht stehen. Peile vom Heck aus und gleiche die Höhen an."
+      }
+    ],
+    "fr": [
+      {
+        "step": 1,
+        "title": "Trouver le centre",
+        "action": "Découpez la feuille le long de la bordure épaisse. Face imprimée vers le haut. Placez le petit côté en haut. Rapprochez les deux grands côtés, marquez le pli central, puis rouvrez la feuille."
+      },
+      {
+        "step": 2,
+        "title": "Plier un revers étroit à l’avant",
+        "action": "Rabats le petit bord du haut de 24 mm vers le bas pour former un revers de 12 mm. Appuie sur toute la largeur."
+      },
+      {
+        "step": 3,
+        "title": "Rouler le revers une fois de plus",
+        "action": "Roule la même bande vers toi par-dessus son bord inférieur. Le nouvel avant se trouve à 24 mm du haut d’origine. Les deux plis doivent être parallèles."
+      },
+      {
+        "step": 4,
+        "title": "Plier les épaules",
+        "action": "De chaque côté, plie le coin du revers en diagonale vers l’intérieur sur la ligne 4. La diagonale marquée relie deux points à 56 mm de ce coin. Une bande droite reste au milieu du nez."
+      },
+      {
+        "step": 5,
+        "title": "Fermer le fuselage",
+        "action": "Gardez les détails pliés face vers le haut. Pliez la moitié droite loin de vous, derrière la gauche, le long de la ligne centrale. Les détails pliés seront à l'extérieur."
+      },
+      {
+        "step": 6,
+        "title": "Plier une aile, puis sa jumelle",
+        "action": "Tiens le corps fermé avec le bord central à ta droite. Plie seulement l’aile supérieure vers l’extérieur sur la ligne à 16 mm de ce bord. Retourne le modèle et plie l’autre aile à l’identique. Vues de derrière, les ailes forment un T avec le corps qui pend dessous."
+      },
+      {
+        "step": 7,
+        "title": "Relever les bouts d'ailes",
+        "action": "Relève chaque bout d’aile d’environ 10 mm au-dessus du pli du corps. Relève les 8 mm extérieurs de chaque long côté jusqu’à ce que les deux pointes soient droites. Vise depuis la queue et égalise les hauteurs."
+      }
+    ],
+    "it": [
+      {
+        "step": 1,
+        "title": "Trova il centro",
+        "action": "Ritaglia il foglio lungo il bordo spesso. Lato stampato verso l'alto. Metti il lato corto in alto. Avvicina i due lati lunghi, premi la piega centrale, poi riapri il foglio."
+      },
+      {
+        "step": 2,
+        "title": "Piega un risvolto anteriore stretto",
+        "action": "Porta il bordo superiore corto verso il basso di 24 mm per creare un risvolto di 12 mm. Premi su tutta la larghezza."
+      },
+      {
+        "step": 3,
+        "title": "Arrotola il risvolto ancora una volta",
+        "action": "Arrotola la stessa striscia verso di te sopra il suo bordo inferiore. Il nuovo fronte si trova a 24 mm dalla parte superiore originale. Entrambe le pieghe devono essere parallele."
+      },
+      {
+        "step": 4,
+        "title": "Piega le spalle verso l'interno",
+        "action": "Su ciascun lato piega l'angolo del risvolto in diagonale verso l'interno sulla linea 4. La diagonale segnata unisce due punti a 56 mm da quell'angolo. Una striscia dritta rimane al centro della punta."
+      },
+      {
+        "step": 5,
+        "title": "Chiudi il corpo",
+        "action": "Tieni i dettagli piegati rivolti verso l'alto. Piega la metà destra lontano da te, dietro la sinistra, lungo la linea centrale. I dettagli piegati resteranno all'esterno."
+      },
+      {
+        "step": 6,
+        "title": "Piega un'ala, poi abbina la gemella",
+        "action": "Tieni il corpo chiuso con il bordo centrale alla tua destra. Piega solo l'ala superiore verso l'esterno sulla linea a 16 mm da quel bordo. Gira il modello e piega l'altra ala allo stesso modo. Da dietro, le ali formano una T con il corpo che pende sotto."
+      },
+      {
+        "step": 7,
+        "title": "Alza le punte delle ali",
+        "action": "Solleva ogni estremità alare di circa 10 mm sopra la piega del corpo. Piega verso l'alto gli ultimi 8 mm esterni di ciascun lato lungo finché entrambe le punte stanno dritte. Guarda dalla coda e pareggia le altezze."
+      }
+    ],
+    "ja": [
+      {
+        "step": 1,
+        "title": "中心を見つける",
+        "action": "太い枠線に沿って紙を切り抜きます。印刷面を上にします。短い辺を上に向けます。2つの長い辺を合わせ、中央の折り目を押さえてから、紙を再び開きます。"
+      },
+      {
+        "step": 2,
+        "title": "前のふちを細く折る",
+        "action": "短い上のふちを24 mm下げて折り、12 mm幅の折り返しを作ります。端から端までしっかり押さえます。"
+      },
+      {
+        "step": 3,
+        "title": "折り返しをもう一度巻く",
+        "action": "同じ帯を下のふちに沿って手前に折り返します。新しい前のふちは元の端から24 mmの位置になります。2つの折り目が平行になるようにします。"
+      },
+      {
+        "step": 4,
+        "title": "肩の部分を内側に折る",
+        "action": "左右それぞれ、折り返した角を4の線に沿って斜め内側に折ります。印のついた斜めの線は、その角から56 mm離れた2つの点をつないでいます。機首の中央にはまっすぐな帯が残ります。"
+      },
+      {
+        "step": 5,
+        "title": "胴体を閉じる",
+        "action": "折った細部を上にしたままにします。右半分を中央線に沿って左半分の後ろ側へ折ります。折った細部が外側になります。"
+      },
+      {
+        "step": 6,
+        "title": "片方の翼を折り、もう片方を合わせる",
+        "action": "閉じた胴体の中心のふちを右側にして持ちます。上の翼だけを中心のふちから16 mmの線に沿って外側に折ります。裏返して、もう片方の翼も同じように折ります。後ろから見ると、翼がTの字になり、その下に胴体がぶら下がる形になります。"
+      },
+      {
+        "step": 7,
+        "title": "翼端を立てる",
+        "action": "左右の翼端を胴体の折り目より約10 mm上に持ち上げます。長い両ふちの外側8 mmを、両方ともまっすぐ立つまで上に折り上げます。尾翼側から見て左右の高さをそろえます。"
+      }
+    ],
+    "tr": [
+      {
+        "step": 1,
+        "title": "Ortayı bulun",
+        "action": "Kağıdı kalın kenar çizgisi boyunca kesin. Baskılı yüzü yukarı baksın. Kısa kenarı üste koyun. İki uzun kenarı bir araya getirin, orta kat izini bastırın, ardından kağıdı tekrar açın."
+      },
+      {
+        "step": 2,
+        "title": "Dar bir ön manşet katlayın",
+        "action": "Kısa üst kenarı 24 mm aşağı indirerek 12 mm'lik bir manşet yapın. Tüm genişlik boyunca bastırın."
+      },
+      {
+        "step": 3,
+        "title": "Manşeti bir kez daha kıvırın",
+        "action": "Aynı şeridi alt kenarı üzerinden kendinize doğru kıvırın. Yeni ön kenar, orijinal üst kenardan 24 mm uzakta durur. Her iki katlama da paralel olmalıdır."
+      },
+      {
+        "step": 4,
+        "title": "Omuzları içe katlayın",
+        "action": "Her iki tarafta manşet köşesini 4 çizgisi boyunca çapraz olarak içe katlayın. İşaretli köşegen, o köşeden 56 mm uzaklıktaki iki noktayı birleştirir. Burnun ortasında düz bir şerit kalır."
+      },
+      {
+        "step": 5,
+        "title": "Gövdeyi kapatın",
+        "action": "Katlanmış ayrıntıları yüzü yukarı bakacak şekilde tutun. Sağ yarıyı orta çizgi boyunca kendinizden uzağa, sol yarının arkasına katlayın. Katlanmış ayrıntılar dışta kalacaktır."
+      },
+      {
+        "step": 6,
+        "title": "Bir kanadı katlayın, sonra eşini yapın",
+        "action": "Kapalı gövdeyi orta kenar sağınızda olacak şekilde tutun. Yalnızca üst kanadı o kenardan 16 mm uzaklıktaki çizgi boyunca dışa doğru katlayın. Modeli çevirin ve diğer kanadı da aynı şekilde katlayın. Arkadan bakıldığında, kanatlar altında gövdenin sarktığı bir T şekli oluşturur."
+      },
+      {
+        "step": 7,
+        "title": "Kanat uçlarını kaldırın",
+        "action": "Her kanat ucunu gövde katının yaklaşık 10 mm yukarısına kaldırın. Her uzun kenarın dıştaki 8 mm'lik kısmını her iki uç dik durana kadar yukarı kıvırın. Kuyruktan hizalayın ve yükseklikleri eşitleyin."
+      }
     ]
   },
   "launch": {
     "en": "Pinch the body under the wings. Hold it at shoulder height with the nose level or a little down. Push it forward gently, at walking speed, and let it find its own speed.",
     "es": "Sujeta el cuerpo por debajo de las alas. Sostenlo a la altura del hombro, con el morro recto o un poco hacia abajo. Empújalo con suavidad, a paso de caminar, y deja que encuentre su propia velocidad.",
-    "ru": "Возьмите корпус снизу, под крыльями. Держите его на уровне плеча, нос горизонтально или чуть вниз. Мягко толкните вперёд со скоростью шага и дайте модели самой найти свою скорость."
+    "ru": "Возьмите корпус снизу, под крыльями. Держите его на уровне плеча, нос горизонтально или чуть вниз. Мягко толкните вперёд со скоростью шага и дайте модели самой найти свою скорость.",
+    "pt-BR": "Aperte o corpo sob as asas. Segure-o na altura do ombro com o nariz nivelado ou um pouco para baixo. Empurre para frente suavemente, na velocidade de caminhada, e deixe-o encontrar sua própria velocidade.",
+    "zh-Hans": "捏住机翼下方的机身。将其举至齐肩高度，机头保持水平或微微下倾。以步行的速度轻轻向前推出，让它自己找到合适的飞行速度。",
+    "de": "Greife den Rumpf unter den Flügeln. Halte ihn in Schulterhöhe mit waagerechter oder leicht geneigter Nase. Schiebe ihn sanft im Gehtempo nach vorn und lass ihn seine eigene Geschwindigkeit finden.",
+    "fr": "Pince le corps sous les ailes. Tiens-le à hauteur d’épaule, le nez horizontal ou légèrement vers le bas. Pousse-le doucement vers l’avant, à la vitesse de la marche, et laisse-le trouver sa propre vitesse.",
+    "it": "Pizzica il corpo sotto le ali. Tienilo all'altezza delle spalle con la punta dritta o leggermente verso il basso. Spingilo in avanti delicatamente, a passo d'uomo, e lascia che trovi la sua velocità.",
+    "ja": "翼の下の胴体をつまみます。肩の高さで機首を水平か少し下向きに構え、歩くくらいの速さで前へやさしく押し出し、機体自身のスピードで飛ばせます。",
+    "tr": "Gövdeyi kanatların altından tutun. Burun düz veya hafifçe aşağı bakacak şekilde omuz hizasında tutun. Yürüme hızında nazikçe ileri doğru itin ve kendi hızını bulmasına izin verin."
   },
   "trim": {
     "en": {
@@ -252,6 +588,181 @@
         }
       ],
       "note": "Что попробовать. Эти советы основаны на поведении бумажных планёров. На этой модели их ещё не проверяли."
+    },
+    "pt-BR": {
+      "rows": [
+        {
+          "see": "Mergulha e estola",
+          "fix": "Deslize um clipe de papel no nariz. Ele deve então equilibrar cerca de 110 mm atrás do nariz (estimativa)."
+        },
+        {
+          "see": "Vira ou cai uma asa logo após o lançamento",
+          "fix": "Olhe ao longo da borda frontal. Uma aba torcida desvia o avião, então alise-a antes de dobrar qualquer outra coisa."
+        },
+        {
+          "see": "Mergulha direto no chão",
+          "fix": "Dobre para cima os 15 mm traseiros de cada asa, perto do corpo, até que o canto traseiro fique 1 mm acima da asa. Ainda mergulhando: dobre mais 1 mm."
+        },
+        {
+          "see": "Gira e cai em espiral",
+          "fix": "Levante cada ponta até cerca de 10 mm acima da dobra do corpo, ambas na mesma altura."
+        },
+        {
+          "see": "Balança de um lado para o outro",
+          "fix": "Achate um pouco o V e confira se as pontas estão em pé."
+        }
+      ],
+      "note": "O que tentar. Esses ajustes seguem como planadores de papel se comportam. Eles ainda não foram testados neste modelo."
+    },
+    "zh-Hans": {
+      "rows": [
+        {
+          "see": "急俯并失速",
+          "fix": "在机头上滑入一枚回形针。此时平衡点应位于机头后方约 110 毫米处（估算值）。"
+        },
+        {
+          "see": "刚出手就转弯或一侧机翼下沉",
+          "fix": "沿着前缘目测检查。扭曲的前襟会改变飞行方向，因此在弯折其他部位之前，先将其压平。"
+        },
+        {
+          "see": "一头扎向地面",
+          "fix": "将靠近机身处每侧机翼的后部 15 毫米向上弯折，直到后角高于机翼 1 毫米。如果仍然俯冲：再向上弯折 1 毫米。"
+        },
+        {
+          "see": "翻转并螺旋下坠",
+          "fix": "将两侧翼尖抬高至距机身折痕约 10 毫米处，并保持两侧高度一致。"
+        },
+        {
+          "see": "左右摇晃",
+          "fix": "稍微放平 V 字形角度，并检查两侧翼尖是否垂直立起。"
+        }
+      ],
+      "note": "可尝试的调整。这些修正方法基于纸滑翔机的飞行规律，尚未在本款设计上经过实测。"
+    },
+    "de": {
+      "rows": [
+        {
+          "see": "Sackt ab und schmiert ab",
+          "fix": "Schiebe eine Büroklammer auf die Nase. Der Schwerpunkt sollte dann etwa 110 mm hinter der Nase liegen (Schätzung)."
+        },
+        {
+          "see": "Dreht direkt nach dem Start ab oder lässt einen Flügel hängen",
+          "fix": "Peile entlang der Vorderkante. Ein verdrehter Umschlag lenkt das Flugzeug, also drücke ihn flach, bevor du etwas anderes biegst."
+        },
+        {
+          "see": "In den Boden stürzt",
+          "fix": "Biege die hinteren 15 mm jedes Flügels neben dem Rumpf hoch, bis die hintere Ecke 1 mm über dem Flügel steht. Stürzt er weiter: noch 1 mm mehr."
+        },
+        {
+          "see": "Wegkippt und spiralförmig fällt",
+          "fix": "Hebe jede Spitze auf etwa 10 mm über die Rumpffalte, beide gleich hoch."
+        },
+        {
+          "see": "Von Seite zu Seite schaukelt",
+          "fix": "Mache das V etwas flacher und prüfe, dass die Spitzen senkrecht stehen."
+        }
+      ],
+      "note": "Was man ausprobieren kann. Diese Korrekturen folgen dem Verhalten von Papiergleitern. An diesem Modell wurden sie noch nicht getestet."
+    },
+    "fr": {
+      "rows": [
+        {
+          "see": "Fait des embardées et décroche",
+          "fix": "Glisse un trombone sur le nez. Il devrait alors s’équilibrer à environ 110 mm derrière le nez (estimation)."
+        },
+        {
+          "see": "Tourne ou baisse une aile juste après le lancer",
+          "fix": "Vise le long du bord avant. Un revers tordu dirige l’avion, alors aplatis-le avant de plier quoi que ce soit d’autre."
+        },
+        {
+          "see": "Pique vers le sol",
+          "fix": "Relevez les 15 mm arrière de chaque aile, près du fuselage, jusqu'à ce que le coin arrière soit 1 mm au-dessus de l'aile. S'il pique encore : relevez de 1 mm de plus."
+        },
+        {
+          "see": "Bascule et part en vrille",
+          "fix": "Soulevez chaque bout à environ 10 mm au-dessus du pli du fuselage, tous deux à la même hauteur."
+        },
+        {
+          "see": "Tangue d'un côté à l'autre",
+          "fix": "Aplatissez un peu le V et vérifiez que les bouts sont bien droits."
+        }
+      ],
+      "note": "Que tenter. Ces réglages suivent le comportement habituel des planeurs en papier. Ils n'ont pas encore été testés sur ce modèle."
+    },
+    "it": {
+      "rows": [
+        {
+          "see": "Cabra e stalla",
+          "fix": "Fai scorrere una graffetta sulla punta. Dovrebbe poi bilanciarsi a circa 110 mm dietro la punta (stima)."
+        },
+        {
+          "see": "Gira o abbassa un'ala subito dopo il lancio",
+          "fix": "Guarda lungo il bordo anteriore. Un risvolto storto fa virare l'aereo, quindi appiattiscilo prima di piegare qualsiasi altra cosa."
+        },
+        {
+          "see": "Picchia verso il pavimento",
+          "fix": "Piega verso l'alto gli ultimi 15 mm di ciascuna ala, vicino al corpo, finché l'angolo posteriore sta a 1 mm sopra l'ala. Picchia ancora: piega di altri 1 mm."
+        },
+        {
+          "see": "Si ribalta e scende a spirale",
+          "fix": "Solleva ciascuna punta a circa 10 mm sopra la piega del corpo, entrambe alla stessa altezza."
+        },
+        {
+          "see": "Oscilla da un lato all'altro",
+          "fix": "Appiattisci un po' la V e controlla che le punte stiano dritte."
+        }
+      ],
+      "note": "Che cosa provare. Questi aggiustamenti seguono il comportamento degli alianti di carta. Non sono ancora stati testati su questo modello."
+    },
+    "ja": {
+      "rows": [
+        {
+          "see": "急上昇して失速する",
+          "fix": "機首にゼムクリップを1つ差し込みます。これで重心は機首から約110 mm後ろになります（推定）。"
+        },
+        {
+          "see": "投げた直後に曲がったり、片翼が下がったりする",
+          "fix": "前のふちを正面から見てください。折り返しがねじれていると機体が曲がってしまうので、ほかの場所を曲げる前に平らに直します。"
+        },
+        {
+          "see": "床に向かって急降下する",
+          "fix": "胴体の横にある各翼の後ろ15 mmを、後ろの角が翼より1 mm高くなるまで上に曲げます。まだ急降下する場合は、さらに1 mm曲げます。"
+        },
+        {
+          "see": "裏返ってらせん状に落ちる",
+          "fix": "各翼端を胴体の折り目から約10 mm上まで持ち上げ、左右の高さを揃えます。"
+        },
+        {
+          "see": "左右に揺れる",
+          "fix": "V字を少し平らにし、翼端がまっすぐ立っているか確認します。"
+        }
+      ],
+      "note": "試すべきこと。これらの修正方法は紙のグライダーの一般的な性質に基づいています。このデザインではまだテストされていません。"
+    },
+    "tr": {
+      "rows": [
+        {
+          "see": "Dalgalanıyor ve perdövitese giriyor",
+          "fix": "Burna bir ataç takın. Böylece burnun yaklaşık 110 mm arkasında dengelenmelidir (tahmini)."
+        },
+        {
+          "see": "Fırlatıştan hemen sonra dönüyor veya kanat düşürüyor",
+          "fix": "Ön kenar boyunca hizalayın. Bükülmüş bir manşet uçağı yönlendirir, bu yüzden başka bir yeri bükmeden önce onu düzeltin."
+        },
+        {
+          "see": "Yere doğru dalıyorsa",
+          "fix": "Gövdenin hemen yanındaki her kanadın arka 15 mm’lik kısmını, arka köşe kanadın 1 mm üzerinde durana kadar yukarı bükün. Hâlâ dalıyorsa: 1 mm daha bükün."
+        },
+        {
+          "see": "Yana yatıp spiral çizerek düşüyorsa",
+          "fix": "Her iki ucu da aynı yükseklikte olacak şekilde gövde katının yaklaşık 10 mm üzerine kaldırın."
+        },
+        {
+          "see": "Bir yandan diğer yana sallanıyorsa",
+          "fix": "V açısını biraz düzleştirin ve uçların dik durduğunu kontrol edin."
+        }
+      ],
+      "note": "Ne denenmeli. Bu düzeltmeler kağıt planörlerin nasıl davrandığına dayanır. Bu tasarım üzerinde henüz test edilmemiştir."
     }
   },
   "howItFlies": {
@@ -289,6 +800,90 @@
       "grownUps": [
         "Удлинение «Лугового планёра» — мера того, насколько крыло длинное и узкое, — 0,61, примерно в пятнадцать раз меньше, чем 9 у настоящего DC-3 (размах 29 м, площадь крыла 92 м²). Каждый квадратный метр крыла несёт около 123 г (1,2 Н/м²) — меньше всех из четырёх, поэтому модель даёт скорость планирования примерно 1,8–2,6 м/с. Точка равновесия находится на 44 % средней ширины крыла. Простая модель плоского крыла ставит нейтральную точку — место, где действует добавочная подъёмная сила, когда нос приподнимается, — в 46 мм, а середину площади крыла — в 137 мм. Поэтому самолёт устойчив, только если вихри воздуха у боковых кромок добавляют подъёмную силу дальше назад, когда он летит с поднятым носом. Ожидайте медленного полёта с поднятым носом и потребности в грузе на носу: с одной скрепкой точка равновесия должна сместиться примерно к 110 мм. Законцовки по 8 мм не дают воздуху перетекать через концы крыла и работают как маленькие кили позади точки равновесия. Все эти цифры — оценки по геометрии сгибов.",
         "Соревновательная дисциплина: время полёта. На соревнованиях нужен неразрезанный лист, поэтому тренируйтесь с версией из целого листа, а не с вырезанной по рамке. Дома засекайте время мягких запусков: широкое мягкое крыло может не выдержать сильного броска."
+      ]
+    },
+    "pt-BR": {
+      "lead": "O Prairie Skipper tem a maior asa da frota para a mesma folha de papel. Uma asa grande e leve pode voar devagar, então consegue ficar no ar por muito tempo.",
+      "body": [
+        "Seu lançamento o inicia. Depois ele plana ladeira abaixo pelo ar enquanto o peso puxa e o arrasto o desacelera.",
+        "A borda frontal enrolada faz duas coisas. Deixa a frente da asa rígida e coloca três camadas de papel nos 12 mm frontais.",
+        "O que mais importa é o equilíbrio. Dobrado em A4, ele deve equilibrar cerca de 121 mm atrás do nariz. Nossa estimativa diz que isso pode ser muito atrás para uma asa tão larga, então deixe um clipe de papel à mão. Se ele subir e estolar, deslize o clipe no nariz antes de dobrar as bordas traseiras. Este modelo não foi testado. Conte-nos como ele voou."
+      ],
+      "grownUps": [
+        "A razão de aspecto do Prairie Skipper, uma medida de quão longa e estreita é uma asa, é 0.61, cerca de um quinze avos da do DC-3 real, que é 9 (29 m de envergadura, 92 m² de asa). Cada metro quadrado de asa carrega cerca de 123 g (1.2 N/m²), a menor dos quatro, então o modelo prevê um planeio de aproximadamente 1.8–2.6 m/s. O ponto de equilíbrio fica a 44 % da profundidade média da asa. Um modelo simples de asa plana coloca o ponto neutro, o ponto onde a sustentação extra atua quando o nariz sobe, em 46 mm, e o meio da área da asa em 137 mm. Portanto, o avião só pode ficar estável se redemoinhos de ar ao longo das bordas laterais adicionarem sustentação mais para trás quando ele voa com o nariz alto. Espere que ele voe devagar e com o nariz alto, e que precise de peso no nariz: um clipe deve trazer o equilíbrio para cerca de 110 mm. As pontas de 8 mm impedem o ar de escapar pelas extremidades das asas e funcionam como pequenas aletas atrás do ponto de equilíbrio. Todos esses números são estimativas da geometria das dobras.",
+        "Categoria de competição: tempo de voo. Competições pedem uma folha inteira sem cortes, então pratique com a montagem de folha inteira, não com a borda cortada. Em casa, cronometre lançamentos suaves; uma asa larga e macia como esta pode não sobreviver a um lançamento forte."
+      ]
+    },
+    "zh-Hans": {
+      "lead": "在同样大小的纸张下，Prairie Skipper 拥有本系列中最大的机翼。又大又轻的机翼能以更慢的速度飞行，从而在空中停留更长时间。",
+      "body": [
+        "你的投掷让它起飞。随后它在重力拉扯与空气阻力减速的作用下，在空中向下滑翔。",
+        "卷折的前缘有两个作用：它使机翼前部更加坚挺，并在前 12 毫米处叠加了三层纸。",
+        "最重要的是平衡。使用 A4 纸张折叠时，平衡点应位于机头后方约 121 毫米处。我们的估算显示，对于如此宽大的机翼来说，这个位置可能偏后，所以请准备好回形针。如果飞机爬升并失速，请先在机头滑入一枚回形针，再去弯折后缘。此设计尚未经过实测，欢迎告诉我们它的飞行表现。"
+      ],
+      "grownUps": [
+        "Prairie Skipper 的展弦比（衡量机翼修长程度的指标）为 0.61，大约是真实 DC-3 展弦比 9（翼展 29 米，机翼面积 92 平方米）的十五分之一。每平方米机翼承受约 123 克（1.2 N/m²）的重量，是四款飞机中最小的，因此模型预测其滑翔速度约为 1.8–2.6 米/秒。平衡点位于机翼平均深度的 44 % 处。简单的平板机翼模型将中性点（机头上仰时额外升力作用的位置）定在 46 毫米处，而机翼面积的中心位于 137 毫米处。因此，只有当飞机以机头上仰的姿态飞行、且机翼侧缘的空气涡流在更靠后的位置增加升力时，它才能保持稳定。预计它会以机头微扬的姿态缓慢飞行，并需要给机头配重：加一枚回形针可将平衡点移至约 110 毫米处。8 毫米高的翼尖可以阻止空气从翼端溢流，并在平衡点后方起到小型尾翼的作用。以上所有数据均根据折纸几何形状估算得出。",
+        "比赛类别：滞空时间赛。比赛要求使用整张未裁剪的纸，因此请用整张纸版本练习，不要使用裁去边框的版本。在家测试时请轻柔投掷；像这样宽大而柔软的机翼可能经不起用力猛扔。"
+      ]
+    },
+    "de": {
+      "lead": "Prairie Skipper hat bei gleichem Blatt Papier den größten Flügel der Flotte. Ein großer, leichter Flügel kann langsam fliegen und daher lange in der Luft bleiben.",
+      "body": [
+        "Dein Wurf bringt ihn in Schwung. Danach gleitet er bergab durch die Luft, während das Gewicht zieht und der Luftwiderstand ihn abbremst.",
+        "Die eingerollte Vorderkante erfüllt zwei Aufgaben. Sie macht die Flügelvorderseite steif und legt drei Lagen Papier über die vorderen 12 mm.",
+        "Am wichtigsten ist das Gleichgewicht. Auf A4 gefaltet sollte der Schwerpunkt etwa 121 mm hinter der Nase liegen. Unsere Schätzung sagt, dass das für einen so breiten Flügel zu weit hinten sein könnte, halte also eine Büroklammer bereit. Wenn er steigt und abschmiert, schiebe die Klammer auf die Nase, bevor du die Hinterkanten biegst. Dieses Modell ist ungetestet. Schreib uns, wie es geflogen ist."
+      ],
+      "grownUps": [
+        "Die Streckung des Prairie Skipper, ein Maß dafür, wie lang und schlank ein Flügel ist, beträgt 0.61, etwa ein Fünfzehntel der echten DC-3 mit 9 (29 m Spannweite, 92 m² Flügelfläche). Jeder Quadratmeter Flügel trägt etwa 123 g (1.2 N/m²), am wenigsten von den vieren, daher sagt das Modell eine Gleitgeschwindigkeit von etwa 1.8–2.6 m/s voraus. Der Schwerpunkt liegt bei 44 % der mittleren Flügeltiefe. Ein einfaches Flachflügel-Modell setzt den Neutralpunkt, die Stelle, an der zusätzlicher Auftrieb wirkt, wenn sich die Nase hebt, bei 46 mm und die Mitte der Flügelfläche bei 137 mm. Das Flugzeug kann also nur stabil sein, wenn Luftwirbel an den Seitenkanten weiter hinten Auftrieb liefern, wenn es nasenhoch fliegt. Rechne damit, dass es langsam und nasenhoch fliegt und Gewicht an der Nase braucht: Eine Klammer sollte den Schwerpunkt auf etwa 110 mm bringen. Die 8 mm hohen Spitzen verhindern, dass Luft um die Flügelenden strömt, und wirken als kleine Flossen hinter dem Schwerpunkt. Alle diese Werte sind Schätzungen aus der Faltgeometrie.",
+        "Wettbewerbskategorie: Flugzeit. Wettbewerbe verlangen ein ungeschnittenes Blatt, übe also mit der Ganzblatt-Variante, nicht mit dem beschnittenen Rand. Stoppe zu Hause sanfte Starts; ein so breiter, weicher Flügel übersteht einen harten Wurf vielleicht nicht."
+      ]
+    },
+    "fr": {
+      "lead": "Prairie Skipper a la plus grande aile de la flotte pour la même feuille de papier. Une aile grande et légère peut voler lentement, donc rester en l’air longtemps.",
+      "body": [
+        "Ton lancer le met en mouvement. Ensuite, il plane en descendant dans l’air tandis que le poids le tire et que la traînée le ralentit.",
+        "Le bord avant roulé a deux rôles. Il rend l’avant de l’aile rigide et place trois couches de papier sur les 12 premiers mm.",
+        "Le plus important est l’équilibre. Plié sur A4, il devrait s’équilibrer à environ 121 mm derrière le nez. Notre estimation indique que c’est peut-être trop en arrière pour une aile aussi large, alors garde un trombone sous la main. S’il monte et décroche, glisse le trombone sur le nez avant de plier les bords arrière. Ce modèle n’est pas encore testé. Dis-nous comment il a volé."
+      ],
+      "grownUps": [
+        "L’allongement de Prairie Skipper, qui mesure à quel point une aile est longue et élancée, est de 0.61, environ un quinzième de celui du vrai DC-3 qui est de 9 (29 m d’envergure, 92 m² d’aile). Chaque mètre carré d’aile porte environ 123 g (1.2 N/m²), le moins des quatre, donc le modèle prévoit un vol plané d’environ 1.8–2.6 m/s. Le point d’équilibre se situe à 44 % de la profondeur moyenne de l’aile. Un modèle simple d’aile plate place le foyer, l’endroit où la portance supplémentaire agit quand le nez se relève, à 46 mm, et le milieu de la surface de l’aile à 137 mm. L’avion ne peut donc être stable que si des tourbillons d’air le long de ses bords latéraux ajoutent de la portance plus en arrière quand il vole nez haut. Attends-toi à ce qu’il vole lentement et nez haut, et qu’il demande du poids sur le nez : un trombone devrait ramener l’équilibre à environ 110 mm. Les pointes de 8 mm empêchent l’air de s’échapper par les bouts d’ailes et agissent comme de petites dérives derrière le point d’équilibre. Tous ces chiffres sont des estimations tirées de la géométrie du pliage.",
+        "Catégorie de concours : temps de vol. Les concours demandent une feuille non découpée, alors entraîne-toi avec le montage sur feuille entière, pas avec le bord découpé. À la maison, chronomètre des lancers doux ; une aile large et souple comme celle-ci risque de ne pas résister à un lancer fort."
+      ]
+    },
+    "it": {
+      "lead": "Prairie Skipper ha l'ala più grande della flotta a parità di foglio di carta. Un'ala grande e leggera può volare lentamente, quindi può restare in aria a lungo.",
+      "body": [
+        "Il tuo lancio lo fa partire. Poi plana in discesa nell'aria mentre il peso lo tira giù e la resistenza lo frena.",
+        "Il bordo anteriore arrotolato fa due cose: rende rigida la parte anteriore dell'ala e mette tre strati di carta sui primi 12 mm.",
+        "La cosa più importante è l'equilibrio. Piegato su A4, dovrebbe bilanciarsi a circa 121 mm dietro la punta. La nostra stima dice che potrebbe essere troppo indietro per un'ala così larga, quindi tieni pronta una graffetta. Se sale e stalla, fai scorrere la graffetta sulla punta prima di piegare i bordi posteriori. Questo modello non è stato testato. Raccontaci come ha volato."
+      ],
+      "grownUps": [
+        "L'allungamento alare di Prairie Skipper, una misura di quanto è lunga e snella un'ala, è 0.61, circa un quindicesimo del 9 del vero DC-3 (apertura 29 m, 92 m² di ala). Ogni metro quadrato d'ala sostiene circa 123 g (1.2 N/m²), il valore più basso dei quattro, quindi il modello prevede una planata di circa 1.8–2.6 m/s. Il punto di equilibrio si trova al 44 % lungo la profondità media dell'ala. Un semplice modello ad ala piatta colloca il punto neutro, il punto in cui agisce la portanza extra quando il muso si alza, a 46 mm, e il centro della superficie alare a 137 mm. Quindi l'aereo può essere stabile solo se i vortici d'aria lungo i bordi laterali aggiungono portanza più indietro quando vola a muso alto. Aspettati che voli lentamente e a muso alto, e che voglia peso sulla punta: una graffetta dovrebbe portare l'equilibrio a circa 110 mm. Le estremità da 8 mm impediscono all'aria di scivolare oltre i bordi alari e funzionano come piccole pinne dietro il punto di equilibrio. Tutte queste cifre sono stime ricavate dalla geometria delle pieghe.",
+        "Categoria di gara: tempo di volo. Le gare richiedono un foglio intero non tagliato, quindi esercitati con la costruzione a foglio intero, non con il bordo tagliato. A casa, cronometra lanci delicati; un'ala larga e morbida come questa potrebbe non reggere un lancio forte."
+      ]
+    },
+    "ja": {
+      "lead": "Prairie Skipperは、同じ大きさの紙から作る機体の中で最大の翼を持っています。大きくて軽い翼はゆっくり飛べるため、長い時間空中に留まることができます。",
+      "body": [
+        "手で投げて飛び出したあとは、重力が下に引き、空気抵抗がスピードを落とす中、空気の中をすべり降りるように滑空します。",
+        "巻き込んだ前のふちには2つの役割があります。翼の前側をじょうぶにすることと、前の12 mmに紙を3重に重ねることです。",
+        "いちばん大切なのはバランスです。A4で折った場合、重心は機首から約121 mm後ろになります。推定では、これほど幅の広い翼には少し後ろすぎる可能性があるため、ゼムクリップを用意しておきましょう。急上昇して失速する場合は、後ろのふちを曲げる前に機首にクリップを1つ付けてみてください。この設計はまだテストされていません。どんなふうに飛んだかぜひ教えてください。"
+      ],
+      "grownUps": [
+        "Prairie Skipperのアスペクト比（翼の細長さ）は0.61で、実機のDC-3の9（翼幅29 m、翼面積92 m²）のおよそ15分の1です。翼1平方メートルあたり約123 g（1.2 N/m²）の重さを支えており、4機種の中で最も軽いため、予測滑空速度はおよそ1.8〜2.6 m/sになります。重心は翼の平均奥行きの44 %の位置にあります。単純な平板翼モデルでは、機首が上がったときに余分な揚力が働く中立点は46 mm、翼面積の中心は137 mmです。そのため、機首を高くして飛ぶときに側面のふちで起きる空気のうずが後ろに揚力を加えなければ安定しません。機首を高くしてゆっくり飛び、機首に重りが必要になると考えられます。クリップ1個で重心は約110 mmに移動します。8 mmの翼端は翼の端から空気が逃げるのを防ぎ、重心より後ろの小さな尾翼の役割も果たします。これらの数値はすべて折り方の形状からの推定値です。",
+        "競技カテゴリー：滞空時間。競技会では切り込みのない1枚の紙が求められるため、ふちを切り取るタイプではなく切り取りなしの作り方で練習しましょう。家ではやさしく投げて時間を測ってみてください。このような幅広で柔らかい翼は、強く投げると耐えられないことがあります。"
+      ]
+    },
+    "tr": {
+      "lead": "Prairie Skipper, aynı kağıt sayfasıyla filodaki en büyük kanada sahiptir. Büyük ve hafif bir kanat yavaş uçabilir, bu yüzden havada uzun süre kalabilir.",
+      "body": [
+        "Fırlatışınız onu başlatır. Ardından ağırlık aşağı çekerken ve sürüklenme yavaşlatırken havada yokuş aşağı süzülür.",
+        "Kıvrılmış ön kenar iki iş yapar. Kanadın önünü sertleştirir ve ön 12 mm boyunca üç kat kağıt oluşturur.",
+        "En önemli şey dengedir. A4 üzerinde katlandığında, burnun yaklaşık 121 mm arkasında dengelenmelidir. Tahminimiz bunun bu kadar geniş bir kanat için fazla geride olabileceğini söylüyor, bu yüzden bir ataç hazır bulundurun. Tırmanıp perdövitese girerse, arka kenarları bükmeden önce atacı burna takın. Bu tasarım test edilmemiştir. Nasıl uçtuğunu bize bildirin."
+      ],
+      "grownUps": [
+        "Prairie Skipper'ın, bir kanadın ne kadar uzun ve ince olduğunun ölçüsü olan en-boy oranı 0.61'dır; gerçek DC-3'ün 9'sinin (29 m açıklık, 92 m² kanat) yaklaşık on beşte biri. Kanadın her metrekaresi yaklaşık 123 g (1.2 N/m²) taşır, dördü arasında en azı; bu nedenle model kabaca 1.8–2.6 m/s'lik bir süzülme öngörür. Denge noktası kanadın ortalama derinliğinin %44'unda yer alır. Basit bir düz kanat modeli, burun yukarı kalktığında ek kaldırma kuvvetinin etki ettiği nötr noktayı 46 mm'ye, kanat alanının ortasını ise 137 mm'ye yerleştirir. Yani uçak ancak yan kenarlarındaki hava girdapları burun yukarıda uçarken daha geride ek kaldırma sağlarsa dengede kalabilir. Yavaş ve burnu yukarıda uçmasını, burunda ağırlık istemesini bekleyin: bir ataç dengeyi yaklaşık 110 mm'ye getirmelidir. 8 mm'lik uçlar havanın kanat uçlarından taşmasını engeller ve denge noktasının arkasında küçük kanatçıklar gibi çalışır. Tüm bu değerler katlama geometrisinden elde edilen tahminlerdir.",
+        "Yarışma kategorisi: havada kalma süresi. Yarışmalarda kesilmemiş tek bir sayfa istenir, bu yüzden kesilmiş kenarlı değil tam sayfa yapımla pratik yapın. Evde nazik fırlatışları ölçün; bunun gibi geniş ve yumuşak bir kanat sert bir fırlatışa dayanamayabilir."
       ]
     }
   },
@@ -328,6 +923,90 @@
         "Записывайте каждое сваливание."
       ],
       "lookFor": "Смотрите, планирует ли модель медленно и ровно. Если взмывает и сваливается, наденьте скрепку и попробуйте снова."
+    },
+    "pt-BR": {
+      "question": "Qual deles afunda mais devagar?",
+      "prediction": "Preveja primeiro: após um lançamento suave, qual fica no ar por mais tempo, Prairie Skipper ou Delta Comet? Nossa previsão é o Prairie Skipper, se estiver bem equilibrado. Sua asa é 60 % maior para a mesma folha, então ele pode voar mais devagar.",
+      "steps": [
+        "Dobre um Prairie Skipper e um Delta Comet com o mesmo papel.",
+        "Equilibre cada um em um lápis. Adicione um clipe ao Skipper se ele equilibrar atrás de 121 mm.",
+        "Lance cada um cinco vezes da mesma altura, com o mesmo empurrão suave.",
+        "Cronometre cada voo com um cronômetro, do lançamento até o primeiro toque.",
+        "Anote cada estol."
+      ],
+      "lookFor": "Observe um planeio lento e nivelado. Se ele mergulhar e estolar, adicione um clipe e tente novamente."
+    },
+    "zh-Hans": {
+      "question": "哪一架下沉得更慢？",
+      "prediction": "先做预测：轻柔放飞后，Prairie Skipper 和 Delta Comet 哪一架在空中停留的时间更长？我们的预测是：如果平衡良好，Prairie Skipper 会更久。在相同纸张下，它的机翼面积大了 60 %，因此可以飞得更慢。",
+      "steps": [
+        "用同样的纸分别折一架 Prairie Skipper 和一架 Delta Comet。",
+        "将每架飞机放在铅笔上找平衡。如果 Skipper 的平衡点在 121 毫米之后，就给它加一枚回形针。",
+        "从同一高度、用同样轻柔的力度，将每架飞机各放飞五次。",
+        "用秒表记录每次飞行的时间，从松手开始到首次触地为止。",
+        "记录下每一次失速。"
+      ],
+      "lookFor": "观察是否出现缓慢、平稳的滑翔。如果飞机急俯并失速，请加一枚回形针再试一次。"
+    },
+    "de": {
+      "question": "Welcher sinkt langsamer?",
+      "prediction": "Schätze zuerst: Welcher bleibt nach einem sanften Start länger oben, Prairie Skipper oder Delta Comet? Unsere Vorhersage ist Prairie Skipper, wenn er gut ausbalanciert ist. Sein Flügel ist bei gleichem Blatt 60 % größer, sodass er langsamer fliegen kann.",
+      "steps": [
+        "Falte einen Prairie Skipper und einen Delta Comet aus demselben Papier.",
+        "Balanciere jeden auf einem Bleistift aus. Gib dem Skipper eine Klammer, wenn sein Schwerpunkt hinter 121 mm liegt.",
+        "Starte jeden fünfmal aus derselben Höhe mit demselben sanften Schubs.",
+        "Stoppe jeden Flug mit einer Stoppuhr, vom Loslassen bis zur ersten Berührung.",
+        "Notiere jeden Strömungsabriss."
+      ],
+      "lookFor": "Achte auf einen langsamen, flachen Gleitflug. Wenn er absackt und abschmiert, füge eine Klammer hinzu und versuche es erneut."
+    },
+    "fr": {
+      "question": "Lequel descend le plus lentement ?",
+      "prediction": "Fais d’abord une prédiction : après un lancer doux, lequel reste en l’air le plus longtemps, Prairie Skipper ou Delta Comet ? Notre prédiction est Prairie Skipper, s’il est bien équilibré. Son aile est 60 % plus grande pour la même feuille, donc il peut voler plus lentement.",
+      "steps": [
+        "Plie un Prairie Skipper et un Delta Comet avec le même papier.",
+        "Équilibre chacun sur un crayon. Ajoute un trombone au Skipper s’il s’équilibre derrière 121 mm.",
+        "Lance chacun cinq fois de la même hauteur, avec la même poussée douce.",
+        "Chronomètre chaque vol, du lâcher jusqu’au premier contact.",
+        "Note chaque décrochage."
+      ],
+      "lookFor": "Cherche un vol plané lent et plat. S’il fait des embardées et décroche, ajoute un trombone et réessaie."
+    },
+    "it": {
+      "question": "Quale scende più lentamente?",
+      "prediction": "Fai una previsione prima: dopo un lancio delicato, quale resta in aria più a lungo, Prairie Skipper o Delta Comet? La nostra previsione è Prairie Skipper, se è ben bilanciato. La sua ala è più grande del 60 % a parità di foglio, quindi può volare più lentamente.",
+      "steps": [
+        "Piega un Prairie Skipper e un Delta Comet dallo stesso tipo di carta.",
+        "Bilancia ciascuno su una matita. Aggiungi una graffetta allo Skipper se si bilancia dietro i 121 mm.",
+        "Lancia ciascuno cinque volte dalla stessa altezza, con la stessa spinta delicata.",
+        "Cronometra ogni volo con un cronometro, dal rilascio al primo contatto.",
+        "Annota ogni stallo."
+      ],
+      "lookFor": "Cerca una planata lenta e piatta. Se cabra e stalla, aggiungi una graffetta e riprova."
+    },
+    "ja": {
+      "question": "どちらがよりゆっくり沈む？",
+      "prediction": "まず予想してみよう：やさしく投げたあと、Prairie SkipperとDelta Cometのどちらが長く空中に留まるでしょうか？私たちの予想は、バランスがしっかり取れていればPrairie Skipperです。同じ紙から作るのに翼が60 %大きいため、よりゆっくり飛べるからです。",
+      "steps": [
+        "同じ紙でPrairie SkipperとDelta Cometを1機ずつ折ります。",
+        "それぞれ鉛筆の上に乗せてバランスを確かめます。Skipperの重心が121 mmより後ろにある場合はクリップを1つ付けます。",
+        "同じ高さから、同じくらいのやさしい押し出しで、それぞれ5回ずつ飛ばします。",
+        "手を離してから最初に床に触れるまでをストップウォッチで測ります。",
+        "失速が起きたら毎回記録します。"
+      ],
+      "lookFor": "ゆっくりと水平に滑空するか観察しましょう。急上昇して失速する場合は、クリップを追加してもう一度試します。"
+    },
+    "tr": {
+      "question": "Hangisi daha yavaş alçalır?",
+      "prediction": "Önce tahmin edin: nazik bir fırlatıştan sonra hangisi havada daha uzun kalır, Prairie Skipper mı yoksa Delta Comet mi? Bizim tahminimiz, iyi dengelenmişse Prairie Skipper. Aynı kağıt için kanadı %60 daha büyüktür, bu yüzden daha yavaş uçabilir.",
+      "steps": [
+        "Aynı kağıttan bir Prairie Skipper ve bir Delta Comet katlayın.",
+        "Her birini bir kurşun kalem üzerinde dengeleyin. Skipper 121 mm'nin gerisinde dengeleniyorsa bir ataç ekleyin.",
+        "Her birini aynı yükseklikten, aynı nazik itişle beş kez fırlatın.",
+        "Bırakıştan ilk temasa kadar her uçuşu kronometreyle ölçün.",
+        "Her perdövitesi not edin."
+      ],
+      "lookFor": "Yavaş, düz bir süzülme arayın. Dalgalanıp perdövitese girerse bir ataç ekleyin ve tekrar deneyin."
     }
   },
   "why": {
@@ -354,6 +1033,62 @@
         "Название отсылает к Douglas DC-3, пассажирскому самолёту 1930-х годов, на котором авиакомпании начали зарабатывать на перевозке пассажиров. Первая версия взлетела 17 декабря 1935 года, со спальными местами для ночных рейсов. Сходство — только в характере. Крыло DC-3 длинное и узкое, примерно в девять раз длиннее своей ширины. Бумажное крыло короче самого самолёта."
       ],
       "borrows": "От DC-3 модель берёт спокойный, терпеливый полёт, а не длинное узкое крыло."
+    },
+    "pt-BR": {
+      "title": "Por que ele existe",
+      "body": [
+        "Enrolar a borda frontal sobre si mesma é um truque comum em planadores de papel. Isso cria uma borda frontal rígida e pesada. O Prairie Skipper também dobra os ombros para dentro, o que deixa uma asa larga, quase quadrada.",
+        "Seu nome remete ao Douglas DC-3, um avião comercial dos anos 1930 que ajudou as companhias aéreas a ganhar dinheiro transportando passageiros. A primeira versão voou em 17 de dezembro de 1935, com camas para passageiros noturnos. A semelhança é apenas no espírito. A asa do DC-3 é longa e estreita, cerca de nove vezes mais longa do que larga. A asa de papel é mais curta que o comprimento do avião."
+      ],
+      "borrows": "Ele pega emprestado o voo suave e paciente do DC-3, não sua asa longa e estreita."
+    },
+    "zh-Hans": {
+      "title": "设计渊源",
+      "body": [
+        "将前缘反复卷折是纸滑翔机常用的技巧，能做出又硬又重的机头前缘。Prairie Skipper 还向内折出了机肩，从而形成一片宽阔、几乎呈正方形的机翼。",
+        "它的名字致敬道格拉斯 DC-3——一款在 1930 年代帮助航空公司通过客运盈利的经典客机。它的首款机型于 1935 年 17 月首飞，机上甚至设有供夜间乘客休息的卧铺。两者的相似之处仅在于精神层面。DC-3 的机翼修长，长度约为宽度的九倍；而这架纸飞机的机翼宽度比机身长度还要短。"
+      ],
+      "borrows": "它借鉴的是 DC-3 温和、稳重的飞行特性，而非其修长的机翼。"
+    },
+    "de": {
+      "title": "Warum es ihn gibt",
+      "body": [
+        "Die Vorderkante über sich selbst zu rollen ist ein bekannter Trick bei Papiergleitern. So entsteht eine steife, schwere Vorderkante. Prairie Skipper faltet zusätzlich die Schultern ein, was einen breiten, fast quadratischen Flügel ergibt.",
+        "Sein Name verweist auf die Douglas DC-3, ein Verkehrsflugzeug der 1930er-Jahre, mit dem Fluggesellschaften durch Passagiere Geld verdienen konnten. Die erste Version flog am 17. Dezember 1935, mit Betten für Nachtflüge. Die Ähnlichkeit liegt nur im Geist. Der Flügel der DC-3 ist lang und schlank, etwa neunmal so lang wie breit. Der Papierflügel ist kürzer als das Flugzeug lang ist."
+      ],
+      "borrows": "Es übernimmt das sanfte, geduldige Flugverhalten der DC-3, nicht ihren langen, schlanken Flügel."
+    },
+    "fr": {
+      "title": "Pourquoi il existe",
+      "body": [
+        "Rouler le bord avant sur lui-même est une astuce courante pour les planeurs en papier. Cela fait un bord avant rigide et lourd. Prairie Skipper replie aussi ses épaules, ce qui laisse une aile large, presque carrée.",
+        "Son nom fait référence au Douglas DC-3, un avion de ligne des années 1930 qui a aidé les compagnies aériennes à gagner de l’argent en transportant des passagers. La première version a volé le 17 décembre 1935, avec des couchettes pour les vols de nuit. La ressemblance est dans l’esprit seulement. L’aile du DC-3 est longue et élancée, environ neuf fois plus longue que large. L’aile en papier est plus courte que l’avion n’est long."
+      ],
+      "borrows": "Il emprunte au DC-3 son vol doux et patient, pas son aile longue et élancée."
+    },
+    "it": {
+      "title": "Perché esiste",
+      "body": [
+        "Arrotolare il bordo anteriore su se stesso è un trucco comune negli alianti di carta. Crea un bordo anteriore rigido e pesante. Prairie Skipper piega anche le spalle verso l'interno, lasciando un'ala larga, quasi quadrata.",
+        "Il suo nome richiama il Douglas DC-3, un aereo di linea degli anni 1930 che aiutò le compagnie aeree a guadagnare trasportando passeggeri. La prima versione volò il 17 dicembre 1935, con letti per i passeggeri notturni. La somiglianza è solo nello spirito. L'ala del DC-3 è lunga e snella, circa nove volte più lunga che larga. L'ala di carta è più corta della lunghezza dell'aereo."
+      ],
+      "borrows": "Prende in prestito il volo dolce e paziente del DC-3, non la sua ala lunga e snella."
+    },
+    "ja": {
+      "title": "誕生の理由",
+      "body": [
+        "前のふちを折り返して巻き込むのは、紙グライダーでよく使われる工夫です。これにより、前のふちが硬くて重くなります。Prairie Skipperはさらに肩の部分を内側に折ることで、正方形に近い幅広の翼を作っています。",
+        "名前の由来となったダグラス DC-3 は、旅客輸送で航空会社が利益を上げられるようにした1930年代の旅客機です。最初の型は1935年12月17日に初飛行し、夜行便用のベッドも備えていました。似ているのはその精神だけです。DC-3の翼は細長く、長さは幅の約9倍ありますが、この紙飛行機の翼は機体の長さよりも短くなっています。"
+      ],
+      "borrows": "DC-3の細長い翼ではなく、そのおだやかで粘り強い飛び方を受け継いでいます。"
+    },
+    "tr": {
+      "title": "Neden var",
+      "body": [
+        "Ön kenarı kendi üzerine kıvırmak kağıt planörlerde yaygın bir yöntemdir. Sert ve ağır bir ön kenar oluşturur. Prairie Skipper ayrıca omuzlarını içe katlayarak geniş, neredeyse kare bir kanat bırakır.",
+        "Adı, yolcu taşıyarak havayollarının para kazanmasına yardımcı olan 1930'ların yolcu uçağı Douglas DC-3'e işaret eder. İlk versiyonu 17 Aralık 1935'te, gece yolculukları için yataklarla uçtu. Benzerlik sadece ruhtadır. DC-3'ün kanadı uzun ve incedir, genişliğinin yaklaşık dokuz katı uzunluğundadır. Kağıt kanat ise uçağın boyundan kısadır."
+      ],
+      "borrows": "Uzun, ince kanadını değil, DC-3'ün nazik ve sabırlı uçuşunu ödünç alır."
     }
   },
   "facts": {
@@ -437,6 +1172,195 @@
         "value": "Самый медленный планёр · мягкий бросок · не испытан",
         "evidence": "estimate"
       }
+    ],
+    "pt-BR": [
+      {
+        "label": "Tempo de montagem",
+        "value": "15–20 min · 7 passos",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Você precisa de",
+        "value": "1 folha de A4 ou US Letter · tesoura · 1–2 clipes de papel",
+        "evidence": null
+      },
+      {
+        "label": "Ponto de equilíbrio",
+        "value": "121 mm atrás do nariz (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Envergadura",
+        "value": "148 mm, pontas dobradas para cima (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Voo esperado",
+        "value": "Planador mais lento · lançamento suave · não testado",
+        "evidence": "estimate"
+      }
+    ],
+    "zh-Hans": [
+      {
+        "label": "制作时间",
+        "value": "15–20 分钟 · 7 步",
+        "evidence": "estimate"
+      },
+      {
+        "label": "所需材料",
+        "value": "1 张 A4 或 US Letter 纸 · 剪刀 · 1–2 枚回形针",
+        "evidence": null
+      },
+      {
+        "label": "重心位置",
+        "value": "机头后方 121 毫米 (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "翼展",
+        "value": "148 毫米，翼尖向上折起 (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "预期飞行表现",
+        "value": "最慢滑翔机 · 轻柔投掷 · 未测试",
+        "evidence": "estimate"
+      }
+    ],
+    "de": [
+      {
+        "label": "Bauzeit",
+        "value": "15–20 Min. · 7 Schritte",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Du brauchst",
+        "value": "1 Blatt A4 oder US Letter · Schere · 1–2 Büroklammern",
+        "evidence": null
+      },
+      {
+        "label": "Schwerpunkt",
+        "value": "121 mm hinter der Nase (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Spannweite",
+        "value": "148 mm, Spitzen hochgefaltet (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Erwarteter Flug",
+        "value": "Langsamster Gleiter · sanfter Wurf · ungetestet",
+        "evidence": "estimate"
+      }
+    ],
+    "fr": [
+      {
+        "label": "Temps de montage",
+        "value": "15–20 min · 7 étapes",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Il vous faut",
+        "value": "1 feuille de A4 ou US Letter · ciseaux · 1–2 trombones",
+        "evidence": null
+      },
+      {
+        "label": "Point d'équilibre",
+        "value": "121 mm derrière le nez (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Envergure",
+        "value": "148 mm, pointes relevées (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Vol attendu",
+        "value": "Planeur le plus lent · lancer doux · non testé",
+        "evidence": "estimate"
+      }
+    ],
+    "it": [
+      {
+        "label": "Tempo di costruzione",
+        "value": "15–20 min · 7 passaggi",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Ti serve",
+        "value": "1 foglio di A4 o US Letter · forbici · 1–2 graffette",
+        "evidence": null
+      },
+      {
+        "label": "Punto di equilibrio",
+        "value": "121 mm dietro la punta (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Apertura alare",
+        "value": "148 mm, estremità piegate verso l'alto (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Volo previsto",
+        "value": "Aliante più lento · lancio dolce · non testato",
+        "evidence": "estimate"
+      }
+    ],
+    "ja": [
+      {
+        "label": "製作時間",
+        "value": "15〜20分 · 7ステップ",
+        "evidence": "estimate"
+      },
+      {
+        "label": "必要なもの",
+        "value": "A4またはUS Letterの紙 1枚 · ハサミ · ゼムクリップ 1〜2個",
+        "evidence": null
+      },
+      {
+        "label": "バランスポイント",
+        "value": "機首から 121 mm 後ろ（A4）",
+        "evidence": "estimate"
+      },
+      {
+        "label": "翼幅",
+        "value": "148 mm、翼端を上向きに折る（A4）",
+        "evidence": "estimate"
+      },
+      {
+        "label": "予想される飛び方",
+        "value": "最もゆっくり飛ぶグライダー · そっと投げる · 未テスト",
+        "evidence": "estimate"
+      }
+    ],
+    "tr": [
+      {
+        "label": "Yapım süresi",
+        "value": "15–20 dk · 7 adım",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Gerekenler",
+        "value": "1 adet A4 veya US Letter kağıt · makas · 1–2 ataş",
+        "evidence": null
+      },
+      {
+        "label": "Denge noktası",
+        "value": "Burnun 121 mm arkasında (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Kanat açıklığı",
+        "value": "148 mm, uçlar yukarı katlı (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Beklenen uçuş",
+        "value": "En yavaş planör · nazik atış · test edilmedi",
+        "evidence": "estimate"
+      }
     ]
   },
   "references": [
@@ -446,7 +1370,14 @@
       "note": {
         "en": "Span, area, aspect ratio and dihedral.",
         "es": "Envergadura, superficie, alargamiento y diedro.",
-        "ru": "Размах, площадь, удлинение и поперечное V."
+        "ru": "Размах, площадь, удлинение и поперечное V.",
+        "pt-BR": "Envergadura, área, alongamento e diedro.",
+        "zh-Hans": "翼展、面积、展弦比和上反角。",
+        "de": "Spannweite, Fläche, Streckung und V-Form.",
+        "fr": "Envergure, surface, allongement et dièdre.",
+        "it": "Apertura, superficie, allungamento e diedro.",
+        "ja": "翼幅、面積、アスペクト比、上反角。",
+        "tr": "Açıklık, alan, açıklık oranı ve dihedral."
       }
     },
     {
@@ -455,7 +1386,14 @@
       "note": {
         "en": "Flight with no engine: weight against drag.",
         "es": "Vuelo sin motor: el peso contra la resistencia.",
-        "ru": "Полёт без двигателя: вес против сопротивления."
+        "ru": "Полёт без двигателя: вес против сопротивления.",
+        "pt-BR": "Voo sem motor: peso contra arrasto.",
+        "zh-Hans": "无动力飞行：重力对抗阻力。",
+        "de": "Fliegen ohne Motor: Gewicht gegen Luftwiderstand.",
+        "fr": "Vol sans moteur : le poids contre la traînée.",
+        "it": "Volo senza motore: peso contro resistenza.",
+        "ja": "エンジンのない飛行：重力と空気抵抗のつり合い。",
+        "tr": "Motorsuz uçuş: sürüklemeye karşı ağırlık."
       }
     },
     {
@@ -464,7 +1402,14 @@
       "note": {
         "en": "Where the weight acts, and how to find it.",
         "es": "Dónde actúa el peso y cómo encontrarlo.",
-        "ru": "Где действует вес и как его найти."
+        "ru": "Где действует вес и как его найти.",
+        "pt-BR": "Onde o peso atua e como encontrá-lo.",
+        "zh-Hans": "重力的作用点在哪里，以及如何找到它。",
+        "de": "Wo das Gewicht angreift und wie man es findet.",
+        "fr": "Où le poids agit, et comment le trouver.",
+        "it": "Dove agisce il peso e come trovarlo.",
+        "ja": "重さがどこに働くか、そしてその見つけ方。",
+        "tr": "Ağırlığın nereye etki ettiği ve nasıl bulunacağı."
       }
     },
     {
@@ -473,7 +1418,14 @@
       "note": {
         "en": "The real aircraft and its long wing.",
         "es": "El avión real y su ala larga.",
-        "ru": "Настоящий самолёт и его длинное крыло."
+        "ru": "Настоящий самолёт и его длинное крыло.",
+        "pt-BR": "A aeronave real e sua asa longa.",
+        "zh-Hans": "真实的飞机及其修长的机翼。",
+        "de": "Das echte Flugzeug und sein langer Flügel.",
+        "fr": "Le vrai avion et sa longue aile.",
+        "it": "L'aereo vero e la sua ala lunga.",
+        "ja": "実機とその長いつばさ。",
+        "tr": "Gerçek uçak ve uzun kanadı."
       }
     },
     {
@@ -482,7 +1434,14 @@
       "note": {
         "en": "Measured lift and centre of pressure of short, broad wings at paper-plane speeds.",
         "es": "Sustentación y centro de presiones medidos en alas cortas y anchas a velocidades de avión de papel.",
-        "ru": "Измеренные подъёмная сила и центр давления коротких широких крыльев на скоростях бумажных самолётов."
+        "ru": "Измеренные подъёмная сила и центр давления коротких широких крыльев на скоростях бумажных самолётов.",
+        "pt-BR": "Sustentação e centro de pressão medidos de asas curtas e largas em velocidades de avião de papel.",
+        "zh-Hans": "在纸飞机速度下测得的短宽机翼的升力和压力中心。",
+        "de": "Gemessener Auftrieb und Druckpunkt kurzer, breiter Flügel bei Papierflieger-Geschwindigkeiten.",
+        "fr": "Portance et centre de poussée mesurés sur des ailes courtes et larges aux vitesses d'un avion en papier.",
+        "it": "Portanza e centro di pressione misurati di ali corte e larghe a velocità da aereo di carta.",
+        "ja": "紙飛行機の速度域における、短くて幅広いつばさの揚力と風圧中心の測定値。",
+        "tr": "Kağıt uçak hızlarında kısa, geniş kanatların ölçülen kaldırma kuvveti ve basınç merkezi."
       }
     }
   ],
@@ -490,7 +1449,14 @@
     "urlTemplate": {
       "en": "https://openflight.design/airplanes/douglas-dc3/{?colors,paper}",
       "es": "https://openflight.design/es/airplanes/douglas-dc3/{?colors,paper}",
-      "ru": "https://openflight.design/ru/airplanes/douglas-dc3/{?colors,paper}"
+      "ru": "https://openflight.design/ru/airplanes/douglas-dc3/{?colors,paper}",
+      "pt-BR": "https://openflight.design/airplanes/douglas-dc3/%7B?colors,paper}",
+      "zh-Hans": "https://openflight.design/airplanes/douglas-dc3/%7B?colors,paper}",
+      "de": "https://openflight.design/airplanes/douglas-dc3/%7B?colors,paper}",
+      "fr": "https://openflight.design/airplanes/douglas-dc3/%7B?colors,paper}",
+      "it": "https://openflight.design/airplanes/douglas-dc3/%7B?colors,paper}",
+      "ja": "https://openflight.design/airplanes/douglas-dc3/%7B?colors,paper}",
+      "tr": "https://openflight.design/airplanes/douglas-dc3/%7B?colors,paper}"
     },
     "parameters": [
       {
@@ -522,6 +1488,48 @@
             "festival": "Праздничные цвета",
             "pencil": "Графит",
             "airshow": "Авиашоу"
+          },
+          "pt-BR": {
+            "heritage": "Listras clássicas",
+            "festival": "Cores de festival",
+            "pencil": "Grafite",
+            "airshow": "Show aéreo"
+          },
+          "zh-Hans": {
+            "heritage": "经典条纹",
+            "festival": "节日色彩",
+            "pencil": "石墨灰",
+            "airshow": "航展涂装"
+          },
+          "de": {
+            "heritage": "Traditionsstreifen",
+            "festival": "Festivalfarben",
+            "pencil": "Graphit",
+            "airshow": "Flugshow"
+          },
+          "fr": {
+            "heritage": "Rayures classiques",
+            "festival": "Couleurs de festival",
+            "pencil": "Graphite",
+            "airshow": "Meeting aérien"
+          },
+          "it": {
+            "heritage": "Strisce classiche",
+            "festival": "Colori da festival",
+            "pencil": "Grafite",
+            "airshow": "Airshow"
+          },
+          "ja": {
+            "heritage": "ヘリテージ・ストライプ",
+            "festival": "フェスティバル・カラー",
+            "pencil": "グラファイト",
+            "airshow": "エアショー"
+          },
+          "tr": {
+            "heritage": "Miras şeritleri",
+            "festival": "Festival renkleri",
+            "pencil": "Grafit",
+            "airshow": "Hava gösterisi"
           }
         }
       },
@@ -547,7 +1555,14 @@
     "url": {
       "en": "https://openflight.design/planes.html?lang=en&model=douglas-dc3",
       "es": "https://openflight.design/planes.html?lang=es&model=douglas-dc3",
-      "ru": "https://openflight.design/planes.html?lang=ru&model=douglas-dc3"
+      "ru": "https://openflight.design/planes.html?lang=ru&model=douglas-dc3",
+      "pt-BR": "https://openflight.design/pt-br/planes.html?model=douglas-dc3",
+      "zh-Hans": "https://openflight.design/zh-hans/planes.html?model=douglas-dc3",
+      "de": "https://openflight.design/de/planes.html?model=douglas-dc3",
+      "fr": "https://openflight.design/fr/planes.html?model=douglas-dc3",
+      "it": "https://openflight.design/it/planes.html?model=douglas-dc3",
+      "ja": "https://openflight.design/ja/planes.html?model=douglas-dc3",
+      "tr": "https://openflight.design/tr/planes.html?model=douglas-dc3"
     },
     "urlTemplate": "https://openflight.design/planes.html?model=douglas-dc3{&lang,paper,edge,keel,tips,livery,view}",
     "parameters": [
@@ -629,6 +1644,48 @@
             "festival": "Праздничные цвета",
             "pencil": "Графит",
             "airshow": "Авиашоу"
+          },
+          "pt-BR": {
+            "heritage": "Listras clássicas",
+            "festival": "Cores de festival",
+            "pencil": "Grafite",
+            "airshow": "Show aéreo"
+          },
+          "zh-Hans": {
+            "heritage": "经典条纹",
+            "festival": "节日色彩",
+            "pencil": "石墨灰",
+            "airshow": "航展涂装"
+          },
+          "de": {
+            "heritage": "Traditionsstreifen",
+            "festival": "Festivalfarben",
+            "pencil": "Graphit",
+            "airshow": "Flugshow"
+          },
+          "fr": {
+            "heritage": "Rayures classiques",
+            "festival": "Couleurs de festival",
+            "pencil": "Graphite",
+            "airshow": "Meeting aérien"
+          },
+          "it": {
+            "heritage": "Strisce classiche",
+            "festival": "Colori da festival",
+            "pencil": "Grafite",
+            "airshow": "Airshow"
+          },
+          "ja": {
+            "heritage": "ヘリテージ・ストライプ",
+            "festival": "フェスティバル・カラー",
+            "pencil": "グラファイト",
+            "airshow": "エアショー"
+          },
+          "tr": {
+            "heritage": "Miras şeritleri",
+            "festival": "Festival renkleri",
+            "pencil": "Grafit",
+            "airshow": "Hava gösterisi"
           }
         }
       },
@@ -662,18 +1719,39 @@
     "page": {
       "en": "https://openflight.design/print/#m=douglas-dc3&paper=a4",
       "es": "https://openflight.design/es/print/#m=douglas-dc3&paper=a4",
-      "ru": "https://openflight.design/ru/print/#m=douglas-dc3&paper=a4"
+      "ru": "https://openflight.design/ru/print/#m=douglas-dc3&paper=a4",
+      "pt-BR": "https://openflight.design/pt-br/print/#m=douglas-dc3&paper=a4",
+      "zh-Hans": "https://openflight.design/zh-hans/print/#m=douglas-dc3&paper=a4",
+      "de": "https://openflight.design/de/print/#m=douglas-dc3&paper=a4",
+      "fr": "https://openflight.design/fr/print/#m=douglas-dc3&paper=a4",
+      "it": "https://openflight.design/it/print/#m=douglas-dc3&paper=a4",
+      "ja": "https://openflight.design/ja/print/#m=douglas-dc3&paper=a4",
+      "tr": "https://openflight.design/tr/print/#m=douglas-dc3&paper=a4"
     },
     "single": {
       "A4": {
         "en": "https://openflight.design/print/singles/A2-a4-en.pdf",
         "es": "https://openflight.design/print/singles/A2-a4-es.pdf",
-        "ru": "https://openflight.design/print/singles/A2-a4-ru.pdf"
+        "ru": "https://openflight.design/print/singles/A2-a4-ru.pdf",
+        "pt-BR": "https://openflight.design/downloads/pt-br/print/singles/A2-a4-pt-BR.pdf",
+        "zh-Hans": "https://openflight.design/downloads/zh-hans/print/singles/A2-a4-zh-Hans.pdf",
+        "de": "https://openflight.design/downloads/de/print/singles/A2-a4-de.pdf",
+        "fr": "https://openflight.design/downloads/fr/print/singles/A2-a4-fr.pdf",
+        "it": "https://openflight.design/downloads/it/print/singles/A2-a4-it.pdf",
+        "ja": "https://openflight.design/downloads/ja/print/singles/A2-a4-ja.pdf",
+        "tr": "https://openflight.design/downloads/tr/print/singles/A2-a4-tr.pdf"
       },
       "US_LETTER": {
         "en": "https://openflight.design/print/singles/A2-letter-en.pdf",
         "es": "https://openflight.design/print/singles/A2-letter-es.pdf",
-        "ru": "https://openflight.design/print/singles/A2-letter-ru.pdf"
+        "ru": "https://openflight.design/print/singles/A2-letter-ru.pdf",
+        "pt-BR": "https://openflight.design/downloads/pt-br/print/singles/A2-letter-pt-BR.pdf",
+        "zh-Hans": "https://openflight.design/downloads/zh-hans/print/singles/A2-letter-zh-Hans.pdf",
+        "de": "https://openflight.design/downloads/de/print/singles/A2-letter-de.pdf",
+        "fr": "https://openflight.design/downloads/fr/print/singles/A2-letter-fr.pdf",
+        "it": "https://openflight.design/downloads/it/print/singles/A2-letter-it.pdf",
+        "ja": "https://openflight.design/downloads/ja/print/singles/A2-letter-ja.pdf",
+        "tr": "https://openflight.design/downloads/tr/print/singles/A2-letter-tr.pdf"
       }
     }
   },
@@ -689,22 +1767,50 @@
     "scope": {
       "en": "The printable sheets and guides for models A1–A8, B1–B3 and F1–F3, their fold, cut and build drawings and steps, the model drawings and colour schemes, and the settings files the labs export.",
       "es": "Las hojas y guías imprimibles de los modelos A1–A8, B1–B3 y F1–F3, sus dibujos y pasos de plegado, corte y montaje, los dibujos de los modelos y sus combinaciones de colores, y los archivos de ajustes que exportan los laboratorios.",
-      "ru": "Листы и инструкции для печати моделей A1–A8, B1–B3 и F1–F3, их схемы и шаги сгибания, вырезания и сборки, рисунки моделей и их раскраски, а также файлы настроек, которые сохраняют лаборатории."
+      "ru": "Листы и инструкции для печати моделей A1–A8, B1–B3 и F1–F3, их схемы и шаги сгибания, вырезания и сборки, рисунки моделей и их раскраски, а также файлы настроек, которые сохраняют лаборатории.",
+      "pt-BR": "As folhas e guias para impressão dos modelos A1–A8, B1–B3 e F1–F3, seus desenhos e passos de dobra, corte e montagem, os desenhos dos modelos e esquemas de cores, e os arquivos de configuração exportados pelos laboratórios.",
+      "zh-Hans": "模型 A1–A8、B1–B3 和 F1–F3 的可打印图纸与指南，其折叠、裁剪和制作图纸与步骤，模型绘图与配色方案，以及实验室导出的设置文件。",
+      "de": "Die druckbaren Blätter und Anleitungen für die Modelle A1–A8, B1–B3 und F1–F3, ihre Falt-, Schnitt- und Bauzeichnungen sowie Schritte, die Modellzeichnungen und Farbschemata sowie die von den Laboren exportierten Einstellungsdateien.",
+      "fr": "Les feuilles et guides imprimables pour les modèles A1–A8, B1–B3 et F1–F3, leurs dessins et étapes de pliage, découpe et construction, les dessins et palettes de couleurs des modèles, et les fichiers de réglages exportés par les laboratoires.",
+      "it": "I fogli stampabili e le guide per i modelli A1–A8, B1–B3 e F1–F3, i loro disegni e passaggi di piegatura, taglio e costruzione, i disegni dei modelli e gli schemi di colori, e i file di impostazioni esportati dai laboratori.",
+      "ja": "モデルA1–A8、B1–B3、F1–F3の印刷用シートとガイド、折り・切り・組み立ての図面と手順、モデル図と配色、およびラボからエクスポートされる設定ファイル。",
+      "tr": "A1–A8, B1–B3 ve F1–F3 modelleri için yazdırılabilir sayfalar ve rehberler; katlama, kesme ve yapım çizimleri ile adımları; model çizimleri ve renk şemaları ile laboratuvarların dışa aktardığı ayar dosyaları."
     },
     "summary": {
       "en": "Print it, share it, adapt it or translate it for any non-commercial purpose, as long as you credit Open Flight. Selling it or using it commercially needs our permission.",
       "es": "Puedes imprimirlo, compartirlo, adaptarlo o traducirlo con cualquier fin no comercial, siempre que cites a Open Flight. Para venderlo o usarlo con fines comerciales, necesitas nuestro permiso.",
-      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение."
+      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение.",
+      "pt-BR": "Imprima, compartilhe, adapte ou traduza para qualquer finalidade não comercial, desde que dê crédito a Open Flight. Vender ou usar comercialmente requer nossa permissão.",
+      "zh-Hans": "你可以出于任何非商业目的打印、分享、改编或翻译它，只要注明 Open Flight 即可。销售或用于商业用途需经我们许可。",
+      "de": "Drucke, teile, passe an oder übersetze es für jeden nicht-kommerziellen Zweck, solange du Open Flight nennst. Für den Verkauf oder die kommerzielle Nutzung ist unsere Erlaubnis nötig.",
+      "fr": "Imprimez-le, partagez-le, adaptez-le ou traduisez-le pour tout usage non commercial, tant que vous créditez Open Flight. Le vendre ou l'utiliser à des fins commerciales nécessite notre autorisation.",
+      "it": "Stampalo, condividilo, adattalo o traducilo per qualsiasi scopo non commerciale, purché citi Open Flight. Venderlo o usarlo commercialmente richiede il nostro permesso.",
+      "ja": "Open Flightへのクレジットを表記すれば、あらゆる非営利目的で印刷、共有、改変、翻訳できます。販売や商業利用には許可が必要です。",
+      "tr": "Open Flight'a atıf yaptığın sürece ticari olmayan herhangi bir amaç için yazdır, paylaş, uyarla veya çevir. Satmak veya ticari olarak kullanmak için iznimiz gerekir."
     }
   },
   "creditHtml": {
     "en": "<a href=\"https://openflight.design/airplanes/douglas-dc3/\">Prairie Skipper</a> (A2) by <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
     "es": "<a href=\"https://openflight.design/es/airplanes/douglas-dc3/\">«Planeador de la pradera»</a> (A2), de <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "ru": "<a href=\"https://openflight.design/ru/airplanes/douglas-dc3/\">«Луговой планёр»</a> (A2), <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
+    "ru": "<a href=\"https://openflight.design/ru/airplanes/douglas-dc3/\">«Луговой планёр»</a> (A2), <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "pt-BR": "<a href=\"https://openflight.design/airplanes/douglas-dc3/\">Prairie Skipper</a> (A2) por <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "zh-Hans": "<a href=\"https://openflight.design/airplanes/douglas-dc3/\">Prairie Skipper</a>（A2），作者 <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "de": "<a href=\"https://openflight.design/airplanes/douglas-dc3/\">Prairie Skipper</a> (A2) von <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "fr": "<a href=\"https://openflight.design/airplanes/douglas-dc3/\">Prairie Skipper</a> (A2) par <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "it": "<a href=\"https://openflight.design/airplanes/douglas-dc3/\">Prairie Skipper</a> (A2) di <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "ja": "<a href=\"https://openflight.design/airplanes/douglas-dc3/\">Prairie Skipper</a> (A2) 作：<a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "tr": "<a href=\"https://openflight.design/airplanes/douglas-dc3/\">Prairie Skipper</a> (A2) · Tasarım: <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
   },
   "evidence": {
     "en": "No Open Flight design has a recorded test flight yet. Performance figures are model estimates. Build it, launch it and record what happens before you describe how it flies.",
     "es": "Ningún diseño de Open Flight tiene todavía un vuelo de prueba registrado. Las cifras de rendimiento son estimaciones del modelo. Constrúyelo, lánzalo y anota lo que pasa antes de describir cómo vuela.",
-    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает."
+    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает.",
+    "pt-BR": "Nenhum modelo Open Flight tem um voo de teste registrado ainda. Os números de desempenho são estimativas do modelo. Construa-o, lance-o e registre o que acontece antes de descrever como ele voa.",
+    "zh-Hans": "目前还没有 Open Flight 设计的试飞记录。性能数据为模型估算值。在描述它的飞行表现前，请先制作、投掷并记录实际飞行情况。",
+    "de": "Für noch kein Open Flight-Design gibt es einen aufgezeichneten Testflug. Die Leistungsdaten sind Modellschätzungen. Baue es, starte es und halte fest, was passiert, bevor du beschreibst, wie es fliegt.",
+    "fr": "Aucun modèle Open Flight n’a encore de vol d’essai enregistré. Les chiffres de performance sont des estimations. Construis-le, lance-le et note ce qui se passe avant de décrire comment il vole.",
+    "it": "Nessun progetto Open Flight ha ancora un volo di prova registrato. I dati sulle prestazioni sono stime del modello. Costruiscilo, lancialo e annota cosa succede prima di descrivere come vola.",
+    "ja": "Open Flightの機体には、まだ記録されたテスト飛行がありません。性能の数値はモデルの推定値です。飛び方を説明する前に、まず作って飛ばし、どう飛んだかを記録しましょう。",
+    "tr": "Henüz hiçbir Open Flight tasarımının kayıtlı bir deneme uçuşu yok. Performans değerleri model tahminleridir. Nasıl uçtuğunu tanımlamadan önce onu yapın, fırlatın ve ne olduğunu kaydedin."
   }
 }

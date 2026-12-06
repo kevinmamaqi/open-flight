@@ -84,10 +84,25 @@ function drawQR(doc, url, center, y) {
   return y + size;
 }
 
-function frontMatter(book, plan, regular, bold, display, art, artPaths, originArt) {
+function frontMatter(book, plan, regular, bold, display, art, artPaths, originArt, localization) {
   const { lang, paper, theme, cover, sheets, pilot, style } = book;
   const instructions = bookCopy[lang];
   const copy = flightBookCopy[lang];
+  const translate = (value) => {
+    if (!localization || typeof value !== 'string' || value === pilot || (value === cover && cover !== instructions.title)) return value;
+    const { copy } = localization;
+    if (Object.hasOwn(copy, value)) return copy[value];
+    const page = value.match(/^Use page (\d+) whenever /)?.[1];
+    if (page) {
+      const template = copy[value.replace('page ' + page, 'page [[page]]')];
+      if (template) return template.replace('[[page]]', page);
+    }
+    return value.split(' · ').map(part => {
+      const count = part.match(/^(\d+) (models?)$/);
+      if (count) return copy['[[count]] ' + count[2]]?.replace('[[count]]', count[1]) ?? part;
+      return Object.hasOwn(copy, part) ? copy[part] : part;
+    }).join(' · ');
+  };
   const trial = sheets.length === monarchTrialSheets.length && !book.activities?.length
     && monarchTrialSheets.every(id => sheets.includes(id)) ? monarchTrialCopy[lang] : null;
   const palette = themes[theme];
@@ -119,11 +134,11 @@ function frontMatter(book, plan, regular, bold, display, art, artPaths, originAr
     { color = ink, weight = "normal", align = "left" } = {},
   ) => {
     useFont(doc, weight === "display" ? "display" : weight === "bold" ? "bold" : "text");
-    return doc.setFontSize(Math.max(size, print.text.min)).setTextColor(color).text(value, x, y, { align });
+    return doc.setFontSize(Math.max(size, print.text.min)).setTextColor(color).text(translate(value), x, y, { align });
   };
   const wrap = (value, size, maxWidth, weight = "normal") => {
     useFont(doc, weight === "display" ? "display" : weight === "bold" ? "bold" : "text");
-    return doc.setFontSize(Math.max(size, print.text.min)).splitTextToSize(value, maxWidth);
+    return doc.setFontSize(Math.max(size, print.text.min)).splitTextToSize(translate(value), maxWidth);
   };
   const rule = (x1, y1, x2, y2, weight = print.line.min) =>
     doc.setDrawColor(hairline).setLineWidth(Math.max(weight, print.line.min)).line(x1, y1, x2, y2);
@@ -190,7 +205,7 @@ function frontMatter(book, plan, regular, bold, display, art, artPaths, originAr
   const subtitleY = Math.min(h - 39, galleryTop + rows * tileRowHeight + 4);
   text(wrap(instructions.subtitle, 11, heroWidth), left + 3, subtitleY, 11);
   rule(left + 3, h - 33, right - 3, h - 33);
-  byline(copy.pilot.toUpperCase(), left + 3, h - 23);
+  byline(translate(copy.pilot).toLocaleUpperCase(localization?.locale ?? lang), left + 3, h - 23);
   if (pilot) {
     const [name, nameSize] = fit(pilot, 14, width - 43, 1, "bold");
     text(name, left + 31, h - 23, nameSize, {weight:"bold"});
@@ -352,7 +367,7 @@ function frontMatter(book, plan, regular, bold, display, art, artPaths, originAr
   field(copy.date, left + 7, 154, half - 14);
   field(copy.signature, rightCol, 154, half - 7);
 
-  const url = bookURL(book);
+  const url = bookURL(book, localization?.bookPage);
   const qrBottom = drawQR(doc, url, center, 165);
   text(copy.reopen, center, qrBottom + 4, 11, {
     align: "center",
@@ -378,13 +393,16 @@ function frontMatter(book, plan, regular, bold, display, art, artPaths, originAr
   text(copy.credits, center, h - 18, 7.5, { align: "center" });
   byline("05", right, h - 16, "right");
 
-  drawOriginPages(doc, book, plan, { w, h, left, right, width, ink, accent, wash, image, folio, text, wrap }, originArt);
+  drawOriginPages(doc, book, plan, { w, h, left, right, width, ink, accent, wash, image, folio, text, wrap, translate }, originArt);
   return doc.output("arraybuffer");
 }
 
-export async function createBook(input, { loadAsset }) {
+export async function createBook(input, { loadAsset, localization }) {
   const book = normalizeBook(input);
   const plan = bookPlan(book);
+  const personal = book.cover + book.pilot;
+  const font = localization?.font ?? (/\p{Script=Hiragana}|\p{Script=Katakana}/u.test(personal)
+    ? 'assets/fonts/NotoSansJP-Print.ttf' : /\p{Script=Han}/u.test(personal) ? 'assets/fonts/NotoSansSC-Print.ttf' : undefined);
   const artPaths = new Map(
     [...book.sheets, ...(book.activities ?? [])].map((id) => {
       const model = sheetCatalog.find(sheet => sheet.id === id)?.model ?? id;
@@ -392,9 +410,9 @@ export async function createBook(input, { loadAsset }) {
     }),
   );
   const [regular, bold, display, originArt, sheetDocuments, images] = await Promise.all([
-    loadAsset(fontFiles.text),
-    loadAsset(fontFiles.bold),
-    loadAsset(fontFiles.display),
+    loadAsset(font ?? fontFiles.text),
+    loadAsset(font ?? fontFiles.bold),
+    loadAsset(font ?? fontFiles.display),
     loadOriginArt(plan, book.lang, loadAsset),
     Promise.all(
       book.sheets.map(async (id) =>
@@ -416,7 +434,7 @@ export async function createBook(input, { loadAsset }) {
     Array.from(artPaths, ([id, path]) => [id, imageBytes.get(path)]),
   );
   const output = await PDFDocument.load(
-    frontMatter(book, plan, regular, bold, display, art, artPaths, originArt),
+    frontMatter(book, plan, regular, bold, display, art, artPaths, originArt, localization),
     { updateMetadata: false },
   );
   const { width, height } = output.getPage(0).getSize();
@@ -484,10 +502,10 @@ export async function createBook(input, { loadAsset }) {
       });
     }
   }
-  output.setTitle(book.cover);
+  output.setTitle(book.cover === bookCopy[book.lang].title && localization ? localization.copy[book.cover] ?? book.cover : book.cover);
   output.setAuthor("Open Flight");
   output.setCreator("Open Flight");
-  output.setLanguage(book.lang);
+  output.setLanguage(localization?.locale ?? book.lang);
   const prefs = output.catalog.getOrCreateViewerPreferences();
   prefs.setDuplex(Duplex.Simplex);
   prefs.setPrintScaling(PrintScaling.None);

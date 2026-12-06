@@ -1,7 +1,7 @@
-import { coloredPacket, objectIds } from "./assets/objects/appearance.js?v=f622ac1bf4f9";
-import { flightObjects } from "./assets/objects/activities.js?v=f622ac1bf4f9";
-import { currentLocale, homeURL, localizedLinks } from "./atlas-nav.js?v=f622ac1bf4f9";
-import { recordBookEvent } from "./book-metrics.js?v=f622ac1bf4f9";
+import { coloredPacket, objectIds } from "./assets/objects/appearance.js?v=ce7d156b2efd";
+import { flightObjects } from "./assets/objects/activities.js?v=ce7d156b2efd";
+import { currentLocale, homeURL, localizedLinks } from "./atlas-nav.js?v=ce7d156b2efd";
+import { recordBookEvent } from "./book-metrics.js?v=ce7d156b2efd";
 import {
   bookFilename,
   bookPlan,
@@ -13,24 +13,25 @@ import {
   normalizeBook,
   pilotLimit,
   readBookURL,
-} from "./book-model.js?v=f622ac1bf4f9";
+} from "./book-model.js?v=ce7d156b2efd";
 import {
   loadBookServices,
   recoverBookCheckout,
   supportChoices,
-} from "./book-support.js?v=f622ac1bf4f9";
-import { estimateBookBytes } from "./book-size.js?v=f622ac1bf4f9";
-import { mountBookReader } from "./book-reader.js?v=f622ac1bf4f9";
-import { applyStudioColors, studioForBookSheet } from "./model-studio.js?v=f622ac1bf4f9";
-import { mountModelMap } from "./model-map.js?v=f622ac1bf4f9";
-import { appearanceArtPath, appearanceChoices } from "./model-appearance.js?v=f622ac1bf4f9";
-import { builderCopy } from "./book-ui-copy.js?v=f622ac1bf4f9";
+} from "./book-support.js?v=ce7d156b2efd";
+import { estimateBookBytes } from "./book-size.js?v=ce7d156b2efd";
+import { mountBookReader } from "./book-reader.js?v=ce7d156b2efd";
+import { applyStudioColors, studioForBookSheet } from "./model-studio.js?v=ce7d156b2efd";
+import { mountModelMap } from "./model-map.js?v=ce7d156b2efd";
+import { appearanceArtPath, appearanceChoices } from "./model-appearance.js?v=ce7d156b2efd";
+import { builderCopy } from "./book-ui-copy.js?v=ce7d156b2efd";
+import { localizedPrintURL, printDictionary, printLocale } from "./web-locale.js?v=ce7d156b2efd";
 import {
   sheetCatalog,
   sheetIdFor,
   sheetName,
   sheetPath,
-} from "./family-sheets.js?v=f622ac1bf4f9";
+} from "./family-sheets.js?v=ce7d156b2efd";
 
 const sheetVersion = new URL(import.meta.url).search;
 const byId = (id) => document.getElementById(id);
@@ -84,7 +85,7 @@ if (requestedActivity && flightObjects().activities.some(item => item.id === req
 }
 const studioChanges = applyStudioColors(draft, location.href);
 const preferences = { ...draft, ...studioChanges };
-const lang = locales.includes(preferences.lang)
+const lang = printLocale ? 'en' : locales.includes(preferences.lang)
   ? preferences.lang
   : currentLocale();
 const defaults = { lang, paper: localePaper(navigator.languages) };
@@ -306,8 +307,7 @@ function syncFlyer() {
       "aria-pressed",
       String(button.dataset.appearance === activeChoice),
     );
-  byId("model-map").closest("details").hidden = family === "object";
-  if (family !== "object") activeMap?.select(activeModel);
+  activeMap?.select(activeModel);
 }
 
 function selectFlyer(model) {
@@ -508,7 +508,7 @@ function renderLocale() {
   updateLabelHints();
   activeMap?.();
   activeMap = mountModelMap(byId("model-map"), {
-    model: objectIds.includes(activeModel) ? "monarch" : activeModel,
+    model: activeModel,
     lang: state.lang,
     onSelect: selectFlyer,
   });
@@ -751,7 +751,7 @@ function loadAsset(path) {
   let bytes = recentAssets.get(path);
   recentAssets.delete(path);
   if (!bytes) {
-    const url = new URL(path, import.meta.url);
+    const url = new URL(localizedPrintURL(new URL(path, import.meta.url).href), import.meta.url);
     if (path.startsWith("library/") || path.startsWith("assets/objects/")) url.search = sheetVersion;
     bytes = fetch(url).then(async (response) => {
       if (!response.ok) throw new Error("Unable to load " + path);
@@ -770,11 +770,18 @@ function readyPDF(book) {
   const key = JSON.stringify(book);
   if (activePDF?.key === key) return activePDF.promise;
   const promise = Promise.all([
-    import("./book-engine.js?v=f622ac1bf4f9"),
-    import("./assets/planes/vendor/jspdf.js?v=f622ac1bf4f9"),
+    import("./book-engine.js?v=ce7d156b2efd"),
+    import("./assets/planes/vendor/jspdf.js?v=ce7d156b2efd"),
   ]).then(async ([{ createBook }]) => {
-    const data = await createBook(book, { loadAsset });
-    return new File([data], bookFilename(book), { type: "application/pdf" });
+    const font = printLocale === 'ja' ? 'assets/fonts/NotoSansJP-Print.ttf'
+      : printLocale === 'zh-Hans' ? 'assets/fonts/NotoSansSC-Print.ttf' : undefined;
+    const localization = printDictionary ? {
+      locale: printLocale, copy: printDictionary, font,
+      bookPage: new URL(`/${printLocale.toLowerCase()}/book.html`, location.origin).href,
+    } : undefined;
+    const data = await createBook(book, { loadAsset, localization });
+    const name = printLocale && !book.pilot ? bookFilename(book).replace('flight-book-en-', `flight-book-${printLocale}-`) : bookFilename(book);
+    return new File([data], name, { type: "application/pdf" });
   });
   activePDF = { key, promise };
   promise.catch(() => {

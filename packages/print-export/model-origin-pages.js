@@ -20,7 +20,7 @@ export async function loadOriginArt(plan, lang, loadAsset) {
 export function drawOriginPages(doc, book, plan, layout, { world, photos }) {
   const { lang } = book
   const t = copy[lang]
-  const { h, left, right, width, ink, accent, wash, image, folio, text, wrap } = layout
+  const { h, left, right, width, ink, accent, wash, image, folio, text, wrap, translate } = layout
   const featuredPilots = new Set()
   const note = (value, x, y) => text(value, x, y, 9, { color:accent, weight:'bold' })
 
@@ -70,9 +70,9 @@ export function drawOriginPages(doc, book, plan, layout, { world, photos }) {
       { value:entry.story },
       { title:airplane ? t.machine : t.wild, value:entry.discovery },
     ]
-    if (entry.people.length) blocks.push({title:t.team, value:entry.people.map(({name,role}) => name + ' — ' + role).join(' · ')})
+    if (entry.people.length) blocks.push({title:t.team, value:entry.people.map(({name,role}) => name + ' — ' + translate(role)).join(' · ')})
     if (entry.specimen) blocks.push({ value:entry.specimen })
-    if (pilot) blocks.push({ title:t.people, value:pilot.model + ' · ' + pilot.date + '. ' + pilot.story + ' ' + pilot.discovery })
+    if (pilot) blocks.push({ title:t.people, value:translate(pilot.model) + ' · ' + translate(pilot.date) + '. ' + translate(pilot.story) + ' ' + translate(pilot.discovery) })
     let size = 12
     // Fit translated paragraphs above the source notes on either paper size.
     const setLines = () => blocks.map(block => ({ ...block, lines:wrap(block.value, size, width - 6, block.bold ? 'bold' : 'normal') }))
@@ -92,13 +92,13 @@ export function drawOriginPages(doc, book, plan, layout, { world, photos }) {
     doc.setDrawColor(accent).setLineWidth(0.3).line(left, sourceY - 4.8, right, sourceY - 4.8)
     note(t.sources, left + 2, sourceY)
     sources.forEach(({label, url}, index) => {
-      let short = label
+      let short = translate(label)
       useFont(doc, 'text')
       doc.setFontSize(9)
       const host = new URL(url).hostname.replace(/^www\./, '')
       const suffix = ' · ' + host
       while (short.length && doc.getTextWidth(short + suffix) > width - 6) short = short.slice(0,-1)
-      const title = (short === label ? short : short.trimEnd() + '…') + suffix
+      const title = (short === translate(label) ? short : short.trimEnd() + '…') + suffix
       const lineY = sourceY + 5 + index * 5
       text(title, left + 2, lineY, 9)
       doc.link(left + 2, lineY - 3.7, width - 4, 4.5, { url })

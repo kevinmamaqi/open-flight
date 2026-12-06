@@ -6,28 +6,63 @@
   "name": {
     "en": "Tailwind",
     "es": "Viento de cola",
-    "ru": "Попутный ветер"
+    "ru": "Попутный ветер",
+    "pt-BR": "Tailwind",
+    "zh-Hans": "顺风",
+    "de": "Tailwind",
+    "fr": "Tailwind",
+    "it": "Vento in Coda",
+    "ja": "テイルウィンド",
+    "tr": "Tailwind"
   },
   "summary": {
     "en": "A swept, steady flyer after the Ilyushin Il-62",
     "es": "Avión de alas en flecha y vuelo estable inspirado en el Ilyushin Il-62",
-    "ru": "Устойчивый самолёт со стреловидным крылом по мотивам Ил-62"
+    "ru": "Устойчивый самолёт со стреловидным крылом по мотивам Ил-62",
+    "pt-BR": "Um voador enflechado e estável inspirado no Ilyushin Il-62",
+    "zh-Hans": "一款后掠翼稳定飞行器，灵感源自伊尔 Il-62",
+    "de": "Ein gepfeilter, ruhiger Flieger nach der Ilyushin Il-62",
+    "fr": "Un avion en flèche stable inspiré de l'Iliouchine Il-62",
+    "it": "Un volatore stabile a freccia ispirato all'Ilyushin Il-62",
+    "ja": "イリューシンIl-62をモデルにした、後退翼の安定した機体",
+    "tr": "Ilyushin Il-62 modelinden esinlenen ok açılı, dengeli bir uçucu"
   },
   "flight": {
     "en": "Straight flyer · steady throw",
     "es": "Vuelo recto · lanzamiento firme",
-    "ru": "Прямой полёт · ровный бросок"
+    "ru": "Прямой полёт · ровный бросок",
+    "pt-BR": "Voador reto · lançamento firme",
+    "zh-Hans": "直线飞行器 · 稳定投掷",
+    "de": "Geradeausflieger · ruhiger Wurf",
+    "fr": "Vol droit · lancer régulier",
+    "it": "Volatore dritto · lancio costante",
+    "ja": "直進機 · 安定して投げる",
+    "tr": "Düz uçucu · dengeli atış"
   },
   "provenance": {
     "en": "Open Flight fold",
     "es": "Pliegue de Open Flight",
-    "ru": "Сгиб Open Flight"
+    "ru": "Сгиб Open Flight",
+    "pt-BR": "Dobra Open Flight",
+    "zh-Hans": "Open Flight 折法",
+    "de": "Open Flight-Faltung",
+    "fr": "Pliage Open Flight",
+    "it": "Piega Open Flight",
+    "ja": "Open Flight折り",
+    "tr": "Open Flight katlama"
   },
   "basedOn": null,
   "page": {
     "en": "https://openflight.design/airplanes/ilyushin-il62/",
     "es": "https://openflight.design/es/airplanes/ilyushin-il62/",
-    "ru": "https://openflight.design/ru/airplanes/ilyushin-il62/"
+    "ru": "https://openflight.design/ru/airplanes/ilyushin-il62/",
+    "pt-BR": "https://openflight.design/pt-br/airplanes/ilyushin-il62/",
+    "zh-Hans": "https://openflight.design/zh-hans/airplanes/ilyushin-il62/",
+    "de": "https://openflight.design/de/airplanes/ilyushin-il62/",
+    "fr": "https://openflight.design/fr/airplanes/ilyushin-il62/",
+    "it": "https://openflight.design/it/airplanes/ilyushin-il62/",
+    "ja": "https://openflight.design/ja/airplanes/ilyushin-il62/",
+    "tr": "https://openflight.design/tr/airplanes/ilyushin-il62/"
   },
   "detail": "https://openflight.design/api/v1/models/ilyushin-il62.json",
   "image": "https://openflight.design/assets/viewer/ilyushin-il62-heritage.webp",
@@ -35,29 +70,64 @@
     "A4": {
       "en": "https://openflight.design/library/ilyushin-il62-A4-en.pdf",
       "es": "https://openflight.design/library/ilyushin-il62-A4-es.pdf",
-      "ru": "https://openflight.design/library/ilyushin-il62-A4-ru.pdf"
+      "ru": "https://openflight.design/library/ilyushin-il62-A4-ru.pdf",
+      "pt-BR": "https://openflight.design/downloads/pt-br/library/ilyushin-il62-A4-pt-BR.pdf",
+      "zh-Hans": "https://openflight.design/downloads/zh-hans/library/ilyushin-il62-A4-zh-Hans.pdf",
+      "de": "https://openflight.design/downloads/de/library/ilyushin-il62-A4-de.pdf",
+      "fr": "https://openflight.design/downloads/fr/library/ilyushin-il62-A4-fr.pdf",
+      "it": "https://openflight.design/downloads/it/library/ilyushin-il62-A4-it.pdf",
+      "ja": "https://openflight.design/downloads/ja/library/ilyushin-il62-A4-ja.pdf",
+      "tr": "https://openflight.design/downloads/tr/library/ilyushin-il62-A4-tr.pdf"
     },
     "US_LETTER": {
       "en": "https://openflight.design/library/ilyushin-il62-US_LETTER-en.pdf",
       "es": "https://openflight.design/library/ilyushin-il62-US_LETTER-es.pdf",
-      "ru": "https://openflight.design/library/ilyushin-il62-US_LETTER-ru.pdf"
+      "ru": "https://openflight.design/library/ilyushin-il62-US_LETTER-ru.pdf",
+      "pt-BR": "https://openflight.design/downloads/pt-br/library/ilyushin-il62-US_LETTER-pt-BR.pdf",
+      "zh-Hans": "https://openflight.design/downloads/zh-hans/library/ilyushin-il62-US_LETTER-zh-Hans.pdf",
+      "de": "https://openflight.design/downloads/de/library/ilyushin-il62-US_LETTER-de.pdf",
+      "fr": "https://openflight.design/downloads/fr/library/ilyushin-il62-US_LETTER-fr.pdf",
+      "it": "https://openflight.design/downloads/it/library/ilyushin-il62-US_LETTER-it.pdf",
+      "ja": "https://openflight.design/downloads/ja/library/ilyushin-il62-US_LETTER-ja.pdf",
+      "tr": "https://openflight.design/downloads/tr/library/ilyushin-il62-US_LETTER-tr.pdf"
     }
   },
   "lab": {
     "en": "https://openflight.design/planes.html?lang=en&model=ilyushin-il62",
     "es": "https://openflight.design/planes.html?lang=es&model=ilyushin-il62",
-    "ru": "https://openflight.design/planes.html?lang=ru&model=ilyushin-il62"
+    "ru": "https://openflight.design/planes.html?lang=ru&model=ilyushin-il62",
+    "pt-BR": "https://openflight.design/pt-br/planes.html?model=ilyushin-il62",
+    "zh-Hans": "https://openflight.design/zh-hans/planes.html?model=ilyushin-il62",
+    "de": "https://openflight.design/de/planes.html?model=ilyushin-il62",
+    "fr": "https://openflight.design/fr/planes.html?model=ilyushin-il62",
+    "it": "https://openflight.design/it/planes.html?model=ilyushin-il62",
+    "ja": "https://openflight.design/ja/planes.html?model=ilyushin-il62",
+    "tr": "https://openflight.design/tr/planes.html?model=ilyushin-il62"
   },
   "license": "CC-BY-NC-4.0",
   "credit": {
     "en": "Tailwind (A3) by Open Flight. openflight.design/airplanes/ilyushin-il62/ · CC BY-NC 4.0",
     "es": "«Viento de cola» (A3), de Open Flight. openflight.design/es/airplanes/ilyushin-il62/ · CC BY-NC 4.0",
-    "ru": "«Попутный ветер» (A3), Open Flight. openflight.design/ru/airplanes/ilyushin-il62/ · CC BY-NC 4.0"
+    "ru": "«Попутный ветер» (A3), Open Flight. openflight.design/ru/airplanes/ilyushin-il62/ · CC BY-NC 4.0",
+    "pt-BR": "Tailwind (A3) por Open Flight. openflight.design/airplanes/ilyushin-il62/ · CC BY-NC 4.0",
+    "zh-Hans": "Tailwind (A3) 由 Open Flight 设计。openflight.design/airplanes/ilyushin-il62/ · CC BY-NC 4.0",
+    "de": "Tailwind (A3) von Open Flight. openflight.design/airplanes/ilyushin-il62/ · CC BY-NC 4.0",
+    "fr": "Tailwind (A3) par Open Flight. openflight.design/airplanes/ilyushin-il62/ · CC BY-NC 4.0",
+    "it": "Tailwind (A3) di Open Flight. openflight.design/airplanes/ilyushin-il62/ · CC BY-NC 4.0",
+    "ja": "Tailwind (A3) by Open Flight. openflight.design/airplanes/ilyushin-il62/ · CC BY-NC 4.0",
+    "tr": "Tailwind (A3), Open Flight tarafından. openflight.design/airplanes/ilyushin-il62/ · CC BY-NC 4.0"
   },
   "materials": {
     "en": "One rectangular sheet and a ruler. You can start with plain paper.",
     "es": "Una hoja rectangular y una regla. Puedes usar papel sin imprimir.",
-    "ru": "Прямоугольный лист и линейка. Подойдёт обычная бумага без рисунка."
+    "ru": "Прямоугольный лист и линейка. Подойдёт обычная бумага без рисунка.",
+    "pt-BR": "Uma folha retangular e uma régua. Você pode começar com papel comum.",
+    "zh-Hans": "一张长方形纸和一把尺子。你可以先用普通白纸练习。",
+    "de": "Ein rechteckiges Blatt und ein Lineal. Du kannst mit normalem Papier anfangen.",
+    "fr": "Une feuille rectangulaire et une règle. Vous pouvez commencer avec du papier ordinaire.",
+    "it": "Un foglio rettangolare e un righello. Puoi iniziare con carta comune.",
+    "ja": "長方形の紙1枚と定規。最初は普通の紙から始められます。",
+    "tr": "Bir dikdörtgen kağıt ve bir cetvel. Düz kağıtla başlayabilirsiniz."
   },
   "steps": {
     "en": [
@@ -170,12 +240,278 @@
         "title": "Поднимите законцовки",
         "action": "Поднимите каждый конец крыла примерно на 10 мм над сгибом корпуса. Отогните вверх по 10 мм вдоль внешнего края каждого крыла. Посмотрите с хвоста и выровняйте законцовки."
       }
+    ],
+    "pt-BR": [
+      {
+        "step": 1,
+        "title": "Encontre o centro",
+        "action": "Recorte a folha ao longo da borda grossa. Lado impresso para cima. Coloque a borda curta no topo. Junte as duas bordas longas, aperte o vinco do meio e abra a folha novamente."
+      },
+      {
+        "step": 2,
+        "title": "Dê peso à borda frontal",
+        "action": "Dobre a borda superior para baixo até a marca de 36 mm. Isso cria uma faixa de 18 mm atravessando a folha."
+      },
+      {
+        "step": 3,
+        "title": "Dobre os cantos da bainha",
+        "action": "Usando a nova borda frontal, dobre ambos os cantos até o centro. Alise cada diagonal grossa para fora a partir da ponta."
+      },
+      {
+        "step": 4,
+        "title": "Modele os ombros enflechados",
+        "action": "Dobre cada ombro inclinado para dentro na linha 4. O vinco vai do nariz até uma marca 160 mm abaixo em cada lado a partir da nova frente. As bordas dobradas ficam separadas."
+      },
+      {
+        "step": 5,
+        "title": "Feche o corpo",
+        "action": "Mantenha os detalhes dobrados virados para cima. Dobre a metade direita para longe de você, atrás da esquerda, ao longo da linha central. Os detalhes dobrados ficarão do lado de fora."
+      },
+      {
+        "step": 6,
+        "title": "Dobre uma asa e depois iguale a outra",
+        "action": "Segure o corpo fechado com a borda central à sua direita. Dobre apenas a asa superior para fora na linha a 22 mm dessa borda. Vire o modelo e dobre a outra asa igual. Por trás, as asas formam um T com o corpo pendurado abaixo."
+      },
+      {
+        "step": 7,
+        "title": "Levante as pontas das asas",
+        "action": "Levante cada ponta de asa cerca de 10 mm acima da dobra do corpo. Dobre para cima os 10 mm externos de cada lado longo até que ambas as pontas fiquem em pé. Olhe pela cauda e iguale as alturas."
+      }
+    ],
+    "zh-Hans": [
+      {
+        "step": 1,
+        "title": "找到中心线",
+        "action": "沿粗边框剪下纸张。印刷面朝上，短边放在上方。将两条长边对齐，压出中间折痕，然后再将纸展开。"
+      },
+      {
+        "step": 2,
+        "title": "给前缘配重",
+        "action": "将顶边向下折至 36 毫米标记处，在纸张上折出一条 18 毫米宽的折边。"
+      },
+      {
+        "step": 3,
+        "title": "折叠包边机角",
+        "action": "利用新的前缘，将两个顶角向中心线折齐。从机头尖端向外抚平两条较厚的斜边。"
+      },
+      {
+        "step": 4,
+        "title": "折出后掠机肩",
+        "action": "沿线段 4 将两侧倾斜的机肩向内折。折痕从机头延伸至距离新前缘下方 160 毫米的侧边标记处。折叠后的两条边之间留有空隙。"
+      },
+      {
+        "step": 5,
+        "title": "合拢机身",
+        "action": "保持折叠细节朝上。沿中心线将右半部分向后折到左半部分后面。折叠细节将留在外侧。"
+      },
+      {
+        "step": 6,
+        "title": "先折一侧机翼，再对称折另一侧",
+        "action": "握住合拢的机身，使中心边朝右。仅将上方的机翼沿距离中心边 22 毫米的线向外折。将模型翻面，以同样方式折出另一侧机翼。从后方看，机翼与下垂的机身呈 T 形。"
+      },
+      {
+        "step": 7,
+        "title": "折起翼尖",
+        "action": "将两侧翼尖抬高至机身折痕上方约 10 毫米处。将每条长边外侧的 10 毫米向上折起，直到两侧翼尖直立。从机尾方向目测并对齐两侧高度。"
+      }
+    ],
+    "de": [
+      {
+        "step": 1,
+        "title": "Die Mitte finden",
+        "action": "Schneide das Blatt entlang des dicken Rahmens aus. Druckseite nach oben. Lege die kurze Kante nach oben. Lege die beiden langen Kanten aufeinander, drücke die Mittelfalte fest und öffne das Blatt wieder."
+      },
+      {
+        "step": 2,
+        "title": "Vorderkante beschweren",
+        "action": "Falte die Oberkante bis zur 36-mm-Markierung nach unten. So entsteht ein 18 mm breites Band über das Blatt."
+      },
+      {
+        "step": 3,
+        "title": "Gesäumte Ecken falten",
+        "action": "Falte von der neuen Vorderkante aus beide Ecken zur Mitte. Streiche jede dicke Diagonale von der Spitze nach außen glatt."
+      },
+      {
+        "step": 4,
+        "title": "Gepfeilte Schultern formen",
+        "action": "Falte jede schräge Schulter auf Linie 4 nach innen. Der Falz läuft von der Nase zu einer Markierung 160 mm unterhalb der neuen Vorderkante an jeder Seite. Die gefalteten Kanten bleiben auseinander."
+      },
+      {
+        "step": 5,
+        "title": "Den Rumpf schließen",
+        "action": "Halte die gefalteten Details nach oben. Falte die rechte Hälfte von dir weg, hinter die linke, entlang der Mittellinie. Die gefalteten Details liegen dann außen."
+      },
+      {
+        "step": 6,
+        "title": "Einen Flügel falten, dann den zweiten angleichen",
+        "action": "Halte den geschlossenen Rumpf mit der Mittelkante nach rechts. Falte nur den oberen Flügel auf der Linie 22 mm von dieser Kante nach außen. Drehe das Modell um und falte den anderen Flügel passend dazu. Von hinten bilden die Flügel ein T mit dem Rumpf darunter."
+      },
+      {
+        "step": 7,
+        "title": "Die Flügelspitzen hochstellen",
+        "action": "Hebe jede Flügelspitze etwa 10 mm über den Rumpffalz an. Klappe die äußeren 10 mm jeder Längsseite hoch, bis beide Spitzen senkrecht stehen. Peile vom Heck aus und gleiche die Höhen an."
+      }
+    ],
+    "fr": [
+      {
+        "step": 1,
+        "title": "Trouver le centre",
+        "action": "Découpez la feuille le long de la bordure épaisse. Face imprimée vers le haut. Placez le petit côté en haut. Rapprochez les deux grands côtés, marquez le pli central, puis rouvrez la feuille."
+      },
+      {
+        "step": 2,
+        "title": "Lester le bord avant",
+        "action": "Plie le bord supérieur vers le bas jusqu’au repère de 36 mm. Cela forme une bande de 18 mm en travers de la feuille."
+      },
+      {
+        "step": 3,
+        "title": "Plier les coins ourlés",
+        "action": "En utilisant le nouveau bord avant, plie les deux coins vers le centre. Lisse chaque diagonale épaisse en partant de la pointe."
+      },
+      {
+        "step": 4,
+        "title": "Former les épaules en flèche",
+        "action": "Plie chaque épaule inclinée vers l’intérieur sur la ligne 4. Le pli va du nez à un repère à 160 mm sous le nouvel avant de chaque côté. Les bords pliés restent séparés."
+      },
+      {
+        "step": 5,
+        "title": "Fermer le fuselage",
+        "action": "Gardez les détails pliés face vers le haut. Pliez la moitié droite loin de vous, derrière la gauche, le long de la ligne centrale. Les détails pliés seront à l'extérieur."
+      },
+      {
+        "step": 6,
+        "title": "Plier une aile, puis sa jumelle",
+        "action": "Tiens le corps fermé avec le bord central à ta droite. Plie seulement l’aile supérieure vers l’extérieur sur la ligne à 22 mm de ce bord. Retourne le modèle et plie l’autre aile à l’identique. Vues de derrière, les ailes forment un T avec le corps qui pend dessous."
+      },
+      {
+        "step": 7,
+        "title": "Relever les bouts d'ailes",
+        "action": "Relève chaque bout d’aile d’environ 10 mm au-dessus du pli du corps. Relève les 10 mm extérieurs de chaque long côté jusqu’à ce que les deux pointes soient droites. Vise depuis la queue et égalise les hauteurs."
+      }
+    ],
+    "it": [
+      {
+        "step": 1,
+        "title": "Trova il centro",
+        "action": "Ritaglia il foglio lungo il bordo spesso. Lato stampato verso l'alto. Metti il lato corto in alto. Avvicina i due lati lunghi, premi la piega centrale, poi riapri il foglio."
+      },
+      {
+        "step": 2,
+        "title": "Appesantisci il bordo anteriore",
+        "action": "Piega il bordo superiore verso il basso fino al segno di 36 mm. Questo crea una fascia di 18 mm lungo il foglio."
+      },
+      {
+        "step": 3,
+        "title": "Piega gli angoli orlati",
+        "action": "Usando il nuovo bordo anteriore, piega entrambi gli angoli verso il centro. Liscia ogni diagonale spessa dalla punta verso l'esterno."
+      },
+      {
+        "step": 4,
+        "title": "Modella le spalle inclinate",
+        "action": "Piega ciascuna spalla inclinata verso l'interno sulla linea 4. La piega va dalla punta a un segno a 160 mm lungo ciascun lato dal nuovo fronte. I bordi piegati restano separati."
+      },
+      {
+        "step": 5,
+        "title": "Chiudi il corpo",
+        "action": "Tieni i dettagli piegati rivolti verso l'alto. Piega la metà destra lontano da te, dietro la sinistra, lungo la linea centrale. I dettagli piegati resteranno all'esterno."
+      },
+      {
+        "step": 6,
+        "title": "Piega un'ala, poi abbina la gemella",
+        "action": "Tieni il corpo chiuso con il bordo centrale alla tua destra. Piega solo l'ala superiore verso l'esterno sulla linea a 22 mm da quel bordo. Gira il modello e piega l'altra ala allo stesso modo. Da dietro, le ali formano una T con il corpo che pende sotto."
+      },
+      {
+        "step": 7,
+        "title": "Alza le punte delle ali",
+        "action": "Solleva ogni estremità alare di circa 10 mm sopra la piega del corpo. Piega verso l'alto gli ultimi 10 mm esterni di ciascun lato lungo finché entrambe le punte stanno dritte. Guarda dalla coda e pareggia le altezze."
+      }
+    ],
+    "ja": [
+      {
+        "step": 1,
+        "title": "中心を見つける",
+        "action": "太い枠線に沿って紙を切り抜きます。印刷面を上にします。短い辺を上に向けます。2つの長い辺を合わせ、中央の折り目を押さえてから、紙を再び開きます。"
+      },
+      {
+        "step": 2,
+        "title": "前のふちに重みをつける",
+        "action": "上のふちを36 mmの印まで折り下げます。これで紙の端に沿って18 mm幅の帯ができます。"
+      },
+      {
+        "step": 3,
+        "title": "折り返した角を折る",
+        "action": "新しくできた前のふちを使って、左右の角を中心線に合わせて折ります。厚くなった斜めの折り目を先端から外側へしっかり伸ばします。"
+      },
+      {
+        "step": 4,
+        "title": "後退した肩の形を作る",
+        "action": "斜めの肩の部分をそれぞれ4の線に沿って内側に折ります。折り目は機首から、新しい前のふちより160 mm下の両側の印まで続きます。折ったふち同士は離しておきます。"
+      },
+      {
+        "step": 5,
+        "title": "胴体を閉じる",
+        "action": "折った細部を上にしたままにします。右半分を中央線に沿って左半分の後ろ側へ折ります。折った細部が外側になります。"
+      },
+      {
+        "step": 6,
+        "title": "片方の翼を折り、もう片方を合わせる",
+        "action": "閉じた胴体の中心のふちを右側にして持ちます。上の翼だけを中心のふちから22 mmの線に沿って外側に折ります。裏返して、もう片方の翼も同じように折ります。後ろから見ると、翼がTの字になり、その下に胴体がぶら下がる形になります。"
+      },
+      {
+        "step": 7,
+        "title": "翼端を立てる",
+        "action": "左右の翼端を胴体の折り目より約10 mm上に持ち上げます。長い両ふちの外側10 mmを、両方ともまっすぐ立つまで上に折り上げます。尾翼側から見て左右の高さをそろえます。"
+      }
+    ],
+    "tr": [
+      {
+        "step": 1,
+        "title": "Ortayı bulun",
+        "action": "Kağıdı kalın kenar çizgisi boyunca kesin. Baskılı yüzü yukarı baksın. Kısa kenarı üste koyun. İki uzun kenarı bir araya getirin, orta kat izini bastırın, ardından kağıdı tekrar açın."
+      },
+      {
+        "step": 2,
+        "title": "Ön kenara ağırlık verin",
+        "action": "Üst kenarı 36 mm işaretine kadar aşağı katlayın. Bu, sayfa boyunca 18 mm'lik bir şerit oluşturur."
+      },
+      {
+        "step": 3,
+        "title": "Kenarlı köşeleri katlayın",
+        "action": "Yeni ön kenarı kullanarak her iki köşeyi ortaya doğru katlayın. Her kalın köşegeni uçtan dışa doğru düzleştirin."
+      },
+      {
+        "step": 4,
+        "title": "Ok açılı omuzları şekillendirin",
+        "action": "Her eğimli omzu 4 çizgisi boyunca içe doğru katlayın. Kat izi burundan, yeni ön kenardan her iki yan kenar boyunca 160 mm aşağıda bulunan bir işarete gider. Katlanan kenarlar ayrı kalır."
+      },
+      {
+        "step": 5,
+        "title": "Gövdeyi kapatın",
+        "action": "Katlanmış ayrıntıları yüzü yukarı bakacak şekilde tutun. Sağ yarıyı orta çizgi boyunca kendinizden uzağa, sol yarının arkasına katlayın. Katlanmış ayrıntılar dışta kalacaktır."
+      },
+      {
+        "step": 6,
+        "title": "Bir kanadı katlayın, sonra eşini yapın",
+        "action": "Kapalı gövdeyi orta kenar sağınızda olacak şekilde tutun. Yalnızca üst kanadı o kenardan 22 mm uzaklıktaki çizgi boyunca dışa doğru katlayın. Modeli çevirin ve diğer kanadı da aynı şekilde katlayın. Arkadan bakıldığında, kanatlar altında gövdenin sarktığı bir T şekli oluşturur."
+      },
+      {
+        "step": 7,
+        "title": "Kanat uçlarını kaldırın",
+        "action": "Her kanat ucunu gövde katının yaklaşık 10 mm yukarısına kaldırın. Her uzun kenarın dıştaki 10 mm'lik kısmını her iki uç dik durana kadar yukarı kıvırın. Kuyruktan hizalayın ve yükseklikleri eşitleyin."
+      }
     ]
   },
   "launch": {
     "en": "Pinch the body under the wings and hold it level at shoulder height. Throw at a steady, medium speed, as if you were passing a ball to someone 3 m away.",
     "es": "Sujeta el cuerpo por debajo de las alas y sostenlo recto a la altura del hombro. Lánzalo a una velocidad media y constante, como si pasaras una pelota a alguien a 3 m.",
-    "ru": "Возьмите корпус снизу, под крыльями, и держите его ровно на уровне плеча. Бросайте с ровной средней скоростью, как будто передаёте мяч человеку в 3 м от вас."
+    "ru": "Возьмите корпус снизу, под крыльями, и держите его ровно на уровне плеча. Бросайте с ровной средней скоростью, как будто передаёте мяч человеку в 3 м от вас.",
+    "pt-BR": "Aperte o corpo sob as asas e segure-o nivelado na altura do ombro. Lance em velocidade média e firme, como se estivesse passando uma bola para alguém a 3 m de distância.",
+    "zh-Hans": "捏住机翼下方的机身，将其平举至齐肩高度。以稳定、中等的力度投出，就像把球传给 3 米外的人一样。",
+    "de": "Greife den Rumpf unter den Flügeln und halte ihn waagerecht in Schulterhöhe. Wirf mit ruhiger, mittlerer Geschwindigkeit, als würdest du jemandem in 3 m Entfernung einen Ball zupassen.",
+    "fr": "Pince le corps sous les ailes et tiens-le à l’horizontale à hauteur d’épaule. Lance à une vitesse régulière et moyenne, comme si tu passais une balle à quelqu’un à 3 m.",
+    "it": "Pizzica il corpo sotto le ali e tienilo dritto all'altezza delle spalle. Lancia a velocità media e regolare, come se passassi una palla a qualcuno a 3 m di distanza.",
+    "ja": "翼の下の胴体をつまみ、肩の高さで水平に構えます。3 m先の人にボールをパスするような、安定した中くらいの速さで投げます。",
+    "tr": "Gövdeyi kanatların altından tutun ve omuz hizasında düz tutun. 3 m uzaktaki birine top atar gibi dengeli, orta bir hızla fırlatın."
   },
   "trim": {
     "en": {
@@ -252,6 +588,181 @@
         }
       ],
       "note": "Что попробовать. Эти советы основаны на поведении бумажных планёров. На этой модели их ещё не проверяли."
+    },
+    "pt-BR": {
+      "rows": [
+        {
+          "see": "Vira para algum lado",
+          "fix": "Olhe por trás primeiro. Ambas as pontas devem ficar retas para cima e medir 10 mm. Uma ponta inclinada funciona como um leme."
+        },
+        {
+          "see": "Mergulha direto no chão",
+          "fix": "Dobre para cima os 15 mm traseiros de cada asa, perto do corpo, até que o canto traseiro fique 1 mm acima da asa. Ainda mergulhando: dobre mais 1 mm."
+        },
+        {
+          "see": "Sobe bruscamente, para e depois cai",
+          "fix": "Alise um pouco as bordas traseiras e lance com mais suavidade. Ainda subindo bruscamente: deslize um clipe de papel no nariz."
+        },
+        {
+          "see": "Gira e cai em espiral",
+          "fix": "Levante cada ponta até cerca de 10 mm acima da dobra do corpo, ambas na mesma altura."
+        },
+        {
+          "see": "Balança de um lado para o outro",
+          "fix": "Achate um pouco o V e confira se as pontas estão em pé."
+        }
+      ],
+      "note": "O que tentar. Esses ajustes seguem como planadores de papel se comportam. Eles ainda não foram testados neste modelo."
+    },
+    "zh-Hans": {
+      "rows": [
+        {
+          "see": "向一侧偏转",
+          "fix": "先从后方目测检查。两侧翼尖应直立且高度均为 10 毫米。倾斜的翼尖会像方向舵一样使飞机偏转。"
+        },
+        {
+          "see": "一头扎向地面",
+          "fix": "将靠近机身处每侧机翼的后部 15 毫米向上弯折，直到后角高于机翼 1 毫米。如果仍然俯冲：再向上弯折 1 毫米。"
+        },
+        {
+          "see": "先急剧爬升，停顿后下坠",
+          "fix": "将后缘稍微压平一些，并更轻柔地投掷。如果仍然爬升失速：在机头上滑入一枚回形针。"
+        },
+        {
+          "see": "翻转并螺旋下坠",
+          "fix": "将两侧翼尖抬高至距机身折痕约 10 毫米处，并保持两侧高度一致。"
+        },
+        {
+          "see": "左右摇晃",
+          "fix": "稍微放平 V 字形角度，并检查两侧翼尖是否垂直立起。"
+        }
+      ],
+      "note": "可尝试的调整。这些修正方法基于纸滑翔机的飞行规律，尚未在本款设计上经过实测。"
+    },
+    "de": {
+      "rows": [
+        {
+          "see": "Dreht zu einer Seite ab",
+          "fix": "Schau zuerst von hinten. Beide Spitzen sollten gerade nach oben stehen und 10 mm messen. Eine schräge Spitze wirkt wie ein Seitenruder."
+        },
+        {
+          "see": "In den Boden stürzt",
+          "fix": "Biege die hinteren 15 mm jedes Flügels neben dem Rumpf hoch, bis die hintere Ecke 1 mm über dem Flügel steht. Stürzt er weiter: noch 1 mm mehr."
+        },
+        {
+          "see": "Steigt steil, stoppt und fällt dann",
+          "fix": "Drücke die Hinterkanten etwas flacher und wirf sanfter. Steigt er immer noch steil: schiebe eine Büroklammer auf die Nase."
+        },
+        {
+          "see": "Wegkippt und spiralförmig fällt",
+          "fix": "Hebe jede Spitze auf etwa 10 mm über die Rumpffalte, beide gleich hoch."
+        },
+        {
+          "see": "Von Seite zu Seite schaukelt",
+          "fix": "Mache das V etwas flacher und prüfe, dass die Spitzen senkrecht stehen."
+        }
+      ],
+      "note": "Was man ausprobieren kann. Diese Korrekturen folgen dem Verhalten von Papiergleitern. An diesem Modell wurden sie noch nicht getestet."
+    },
+    "fr": {
+      "rows": [
+        {
+          "see": "Tourne d’un côté ou de l’autre",
+          "fix": "Regarde d’abord par-derrière. Les deux pointes doivent être bien droites et mesurer 10 mm. Une pointe qui penche agit comme un gouvernail."
+        },
+        {
+          "see": "Pique vers le sol",
+          "fix": "Relevez les 15 mm arrière de chaque aile, près du fuselage, jusqu'à ce que le coin arrière soit 1 mm au-dessus de l'aile. S'il pique encore : relevez de 1 mm de plus."
+        },
+        {
+          "see": "Monte en flèche, s’arrête, puis tombe",
+          "fix": "Aplatis un peu les bords arrière et lance plus doucement. S’il cabre encore : glisse un trombone sur le nez."
+        },
+        {
+          "see": "Bascule et part en vrille",
+          "fix": "Soulevez chaque bout à environ 10 mm au-dessus du pli du fuselage, tous deux à la même hauteur."
+        },
+        {
+          "see": "Tangue d'un côté à l'autre",
+          "fix": "Aplatissez un peu le V et vérifiez que les bouts sont bien droits."
+        }
+      ],
+      "note": "Que tenter. Ces réglages suivent le comportement habituel des planeurs en papier. Ils n'ont pas encore été testés sur ce modèle."
+    },
+    "it": {
+      "rows": [
+        {
+          "see": "Gira da una parte o dall'altra",
+          "fix": "Guarda prima da dietro. Entrambe le estremità devono stare dritte e misurare 10 mm. Un'estremità inclinata funziona come un timone."
+        },
+        {
+          "see": "Picchia verso il pavimento",
+          "fix": "Piega verso l'alto gli ultimi 15 mm di ciascuna ala, vicino al corpo, finché l'angolo posteriore sta a 1 mm sopra l'ala. Picchia ancora: piega di altri 1 mm."
+        },
+        {
+          "see": "Cabra, si ferma, poi cade",
+          "fix": "Appiattisci un po' i bordi posteriori e lancia più delicatamente. Se cabra ancora: fai scorrere una graffetta sulla punta."
+        },
+        {
+          "see": "Si ribalta e scende a spirale",
+          "fix": "Solleva ciascuna punta a circa 10 mm sopra la piega del corpo, entrambe alla stessa altezza."
+        },
+        {
+          "see": "Oscilla da un lato all'altro",
+          "fix": "Appiattisci un po' la V e controlla che le punte stiano dritte."
+        }
+      ],
+      "note": "Che cosa provare. Questi aggiustamenti seguono il comportamento degli alianti di carta. Non sono ancora stati testati su questo modello."
+    },
+    "ja": {
+      "rows": [
+        {
+          "see": "左右どちらかに曲がってしまう",
+          "fix": "まず後ろから見てみましょう。左右の翼端はまっすぐ立ち、高さが10 mmになっているはずです。傾いた翼端は方向舵のように働きます。"
+        },
+        {
+          "see": "床に向かって急降下する",
+          "fix": "胴体の横にある各翼の後ろ15 mmを、後ろの角が翼より1 mm高くなるまで上に曲げます。まだ急降下する場合は、さらに1 mm曲げます。"
+        },
+        {
+          "see": "急上昇して止まり、そのまま落ちてしまう",
+          "fix": "後ろのふちを少し平らに戻し、もう少しやさしく投げてみます。それでも急上昇する場合は、機首にゼムクリップを1つ差し込んでみてください。"
+        },
+        {
+          "see": "裏返ってらせん状に落ちる",
+          "fix": "各翼端を胴体の折り目から約10 mm上まで持ち上げ、左右の高さを揃えます。"
+        },
+        {
+          "see": "左右に揺れる",
+          "fix": "V字を少し平らにし、翼端がまっすぐ立っているか確認します。"
+        }
+      ],
+      "note": "試すべきこと。これらの修正方法は紙のグライダーの一般的な性質に基づいています。このデザインではまだテストされていません。"
+    },
+    "tr": {
+      "rows": [
+        {
+          "see": "İki yöne de dönüyor",
+          "fix": "Önce arkadan bakın. Her iki uç da dik durmalı ve 10 mm ölçülmelidir. Eğik bir uç dümen gibi çalışır."
+        },
+        {
+          "see": "Yere doğru dalıyorsa",
+          "fix": "Gövdenin hemen yanındaki her kanadın arka 15 mm’lik kısmını, arka köşe kanadın 1 mm üzerinde durana kadar yukarı bükün. Hâlâ dalıyorsa: 1 mm daha bükün."
+        },
+        {
+          "see": "Yukarı fırlıyor, duruyor, sonra düşüyor",
+          "fix": "Arka kenarları biraz düzleştirin ve daha nazik fırlatın. Hala yukarı fırlıyorsa burna bir ataç takın."
+        },
+        {
+          "see": "Yana yatıp spiral çizerek düşüyorsa",
+          "fix": "Her iki ucu da aynı yükseklikte olacak şekilde gövde katının yaklaşık 10 mm üzerine kaldırın."
+        },
+        {
+          "see": "Bir yandan diğer yana sallanıyorsa",
+          "fix": "V açısını biraz düzleştirin ve uçların dik durduğunu kontrol edin."
+        }
+      ],
+      "note": "Ne denenmeli. Bu düzeltmeler kağıt planörlerin nasıl davrandığına dayanır. Bu tasarım üzerinde henüz test edilmemiştir."
     }
   },
   "howItFlies": {
@@ -289,6 +800,90 @@
       "grownUps": [
         "Удлинение «Попутного ветра» — мера того, насколько крыло длинное и узкое, — 0,75, а передние кромки отведены назад на 58,5°. Точка равновесия находится на 28 % средней ширины крыла. Это между нейтральной точкой простой модели плоского крыла (118 мм, 18 %) и серединой площади крыла (175 мм, 50 %), поэтому на углах планирования самолёт должен быть едва устойчив. Сильный бросок заставляет крыло встречать воздух под более пологим углом, сдвигает давление воздуха вперёд и может заставить самолёт взмыть. Законцовки держат нос по ветру, как флюгер, и не дают воздуху перетекать через концы крыла. Поскольку они стоят над крылом, они ещё и помогают углу V выравнивать крен. Глубокий корпус 22 мм под крылом действует наоборот: боковая площадь ниже точки равновесия немного замедляет выравнивание. Если распрямить законцовки, размах вырастет на 15 %, а площадь крыла — на 10 %: снижение медленнее, но полёт менее прямой. Все эти цифры — оценки по геометрии сгибов.",
         "Соревновательная дисциплина: точность и полёт в цель, а также дальность в помещении при ровном броске."
+      ]
+    },
+    "pt-BR": {
+      "lead": "O Tailwind fica entre o dardo e o planador. Suas pontas altas o mantêm apontando para o ar, como as penas de uma flecha.",
+      "body": [
+        "Uma faixa dobrada adiciona peso à borda frontal. Duas dobras enflecham as asas para trás. Seu lançamento o inicia, depois ele plana enquanto o peso puxa e o arrasto o desacelera.",
+        "Suas pontas de 10 mm são as mais altas da frota. Elas ficam atrás do ponto de equilíbrio. Se o nariz balançar para um lado, o ar empurra as pontas e o traz de volta.",
+        "O que mais importa são pontas iguais. Se uma ponta ficar mais alta ou inclinada, ela desvia o avião como um leme. Dobrado em A4, ele deve equilibrar cerca de 135 mm atrás do nariz. Este modelo não foi testado. Conte-nos como ele voou."
+      ],
+      "grownUps": [
+        "A razão de aspecto do Tailwind, uma medida de quão longa e estreita é uma asa, é 0.75, e suas bordas frontais enflecham para trás a 58.5°. O ponto de equilíbrio fica a 28 % da profundidade média da asa. Isso fica entre o ponto neutro de um modelo simples de asa plana (118 mm, 18 %) e o meio da área da asa (175 mm, 50 %), então o avião deve ficar apenas estável em ângulos de planeio. Um lançamento forte faz a asa encontrar o ar em um ângulo mais plano, move o empurrão do ar para frente e pode fazê-lo subir. As pontas mantêm o nariz apontando contra o vento, como um cata-vento, e impedem o ar de escapar pelas extremidades das asas. Como ficam acima da asa, também ajudam o V a nivelar o avião de volta. O corpo fundo de 22 mm abaixo da asa age ao contrário: área lateral abaixo do ponto de equilíbrio o torna um pouco mais lento para nivelar. Achatar as pontas dá 15 % mais envergadura e 10 % mais asa: uma descida mais lenta, mas uma trajetória menos reta. Todos esses números são estimativas da geometria das dobras.",
+        "Categoria de competição: voo de precisão e alvo, e distância em ambiente fechado a partir de um lançamento firme."
+      ]
+    },
+    "zh-Hans": {
+      "lead": "Tailwind 介于飞镖机与滑翔机之间。它高耸的翼尖能让机头始终朝向气流方向，就像箭羽一样。",
+      "body": [
+        "折叠的折边为前缘增加了重量，两次折叠则使机翼向后掠。你的投掷让它起飞，随后它在重力拉扯与空气阻力减速的作用下滑翔。",
+        "它 10 毫米高的翼尖是本系列中最高的，位于平衡点后方。如果机头向一侧偏转，空气就会推动翼尖将其拉回。",
+        "最重要的是两侧翼尖高度一致。如果一侧翼尖更高或倾斜，它就会像方向舵一样让飞机偏航。使用 A4 纸张折叠时，平衡点应位于机头后方约 135 毫米处。此设计尚未经过实测，欢迎告诉我们它的飞行表现。"
+      ],
+      "grownUps": [
+        "Tailwind 的展弦比（衡量机翼修长程度的指标）为 0.75，前缘后掠角为 58.5°。平衡点位于机翼平均深度的 28 % 处，介于简单平板机翼模型的中性点（118 毫米，18 %）与机翼面积中心（175 毫米，50 %）之间，因此飞机在滑翔迎角下应该刚好保持稳定。用力投掷会使机翼以更平的角度迎风，使空气推力前移，并可能导致飞机爬升。翼尖就像风向标一样，使机头始终迎风，同时阻止空气从翼端溢流。由于翼尖立在机翼上方，它们还能像 V 形机翼一样帮助飞机滚转回平。而机翼下方 22 毫米深的机身则起到相反的作用：平衡点下方的侧面面积会让飞机回平得稍微慢一些。将翼尖展平可使翼展增加 15 %、机翼面积增加 10 %：这样下沉更慢，但航线不如带翼尖时笔直。以上所有数据均根据折纸几何形状估算得出。",
+        "比赛类别：精确飞行与定点赛，以及稳健投掷的室内距离赛。"
+      ]
+    },
+    "de": {
+      "lead": "Tailwind liegt zwischen Pfeil und Gleiter. Seine hohen Spitzen halten ihn in der Luft ausgerichtet, wie die Federn an einem Pfeil.",
+      "body": [
+        "Ein gefaltetes Band beschwert die Vorderkante. Zwei Falze pfeilen die Flügel nach hinten. Dein Wurf startet ihn, dann gleitet er, während das Gewicht zieht und der Luftwiderstand bremst.",
+        "Seine 10 mm hohen Spitzen sind die höchsten der Flotte. Sie sitzen hinter dem Schwerpunkt. Wenn die Nase zur Seite schwenkt, drückt die Luft auf die Spitzen und dreht sie zurück.",
+        "Am wichtigsten sind gleich hohe Spitzen. Steht eine Spitze höher oder lehnt sich zur Seite, lenkt sie das Flugzeug wie ein Seitenruder. Auf A4 gefaltet sollte der Schwerpunkt etwa 135 mm hinter der Nase liegen. Dieses Modell ist ungetestet. Schreib uns, wie es geflogen ist."
+      ],
+      "grownUps": [
+        "Die Streckung des Tailwind, ein Maß dafür, wie lang und schlank ein Flügel ist, beträgt 0.75, und seine Vorderkanten sind um 58.5° nach hinten gepfeilt. Der Schwerpunkt liegt bei 28 % der mittleren Flügeltiefe. Das liegt zwischen dem Neutralpunkt aus einem einfachen Flachflügel-Modell (118 mm, 18 %) und der Mitte der Flügelfläche (175 mm, 50 %), sodass das Flugzeug bei Gleitwinkeln gerade stabil sein sollte. Ein harter Wurf lässt den Flügel flacher auf die Luft treffen, schiebt den Druckpunkt nach vorn und kann ihn steigen lassen. Die Spitzen halten die Nase im Wind wie eine Wetterfahne und verhindern, dass Luft um die Flügelenden strömt. Weil sie über dem Flügel stehen, helfen sie der V-Form auch, das Flugzeug wieder waagerecht zu rollen. Der tiefe 22 mm Rumpf unter dem Flügel wirkt andersherum: Seitenfläche unterhalb des Schwerpunkts macht das Aufrichten etwas langsamer. Flache Spitzen geben 15 % mehr Spannweite und 10 % mehr Flügelfläche: langsameres Sinken, aber eine weniger gerade Bahn. Alle diese Werte sind Schätzungen aus der Faltgeometrie.",
+        "Wettbewerbskategorie: Ziel- und Genauigkeitsfliegen sowie Hallenweite bei ruhigem Wurf."
+      ]
+    },
+    "fr": {
+      "lead": "Tailwind se situe entre la fléchette et le planeur. Ses hautes pointes le gardent orienté dans l’air, comme les plumes d’une flèche.",
+      "body": [
+        "Une bande pliée ajoute du poids au bord avant. Deux plis inclinent les ailes en flèche vers l’arrière. Ton lancer le met en mouvement, puis il plane tandis que le poids le tire et que la traînée le ralentit.",
+        "Ses pointes de 10 mm sont les plus hautes de la flotte. Elles se trouvent derrière le point d’équilibre. Si le nez pivote d’un côté, l’air pousse sur les pointes et le ramène dans l’axe.",
+        "Le plus important est d’avoir des pointes égales. Si une pointe est plus haute ou penche, elle dirige l’avion comme un gouvernail. Plié sur A4, il devrait s’équilibrer à environ 135 mm derrière le nez. Ce modèle n’est pas encore testé. Dis-nous comment il a volé."
+      ],
+      "grownUps": [
+        "L’allongement de Tailwind, qui mesure à quel point une aile est longue et élancée, est de 0.75, et ses bords avant sont en flèche à 58.5°. Le point d’équilibre se situe à 28 % de la profondeur moyenne de l’aile. C’est entre le foyer d’un modèle simple d’aile plate (118 mm, 18 %) et le milieu de la surface de l’aile (175 mm, 50 %), donc l’avion devrait être tout juste stable aux angles de vol plané. Un lancer fort fait rencontrer l’air à l’aile sous un angle plus plat, déplace la poussée de l’air vers l’avant et peut le faire monter. Les pointes gardent le nez face au vent, comme une girouette, et empêchent l’air de s’échapper par les bouts d’ailes. Comme elles dépassent au-dessus de l’aile, elles aident aussi le V à ramener l’avion à plat. Le corps profond de 22 mm sous l’aile agit en sens inverse : la surface latérale sous le point d’équilibre le rend un peu plus lent à se remettre à plat. Aplatir les pointes donne 15 % d’envergure en plus et 10 % d’aile en plus : une descente plus lente, mais une trajectoire moins droite. Tous ces chiffres sont des estimations tirées de la géométrie du pliage.",
+        "Catégorie de concours : précision et vol sur cible, et distance en intérieur avec un lancer régulier."
+      ]
+    },
+    "it": {
+      "lead": "Tailwind si colloca tra il dardo e l'aliante. Le sue estremità alte lo mantengono puntato nell'aria, come le piume di una freccia.",
+      "body": [
+        "Una fascia piegata aggiunge peso al bordo anteriore. Due pieghe inclinano le ali all'indietro. Il tuo lancio lo fa partire, poi plana mentre il peso lo tira giù e la resistenza lo frena.",
+        "Le sue estremità da 10 mm sono le più alte della flotta. Si trovano dietro il punto di equilibrio. Se il muso devia da un lato, l'aria spinge sulle estremità e lo riporta dritto.",
+        "La cosa più importante sono estremità uguali. Se un'estremità è più alta o inclinata, fa virare l'aereo come un timone. Piegato su A4, dovrebbe bilanciarsi a circa 135 mm dietro la punta. Questo modello non è stato testato. Raccontaci come ha volato."
+      ],
+      "grownUps": [
+        "L'allungamento alare di Tailwind, una misura di quanto è lunga e snella un'ala, è 0.75, e i suoi bordi anteriori sono inclinati indietro di 58.5°. Il punto di equilibrio si trova al 28 % lungo la profondità media dell'ala. È tra il punto neutro di un semplice modello ad ala piatta (118 mm, 18 %) e il centro della superficie alare (175 mm, 50 %), quindi l'aereo dovrebbe essere appena stabile agli angoli di planata. Un lancio forte fa incontrare l'aria all'ala con un angolo più piatto, sposta in avanti la spinta dell'aria e può farlo salire. Le estremità mantengono il muso puntato controvento, come una banderuola, e impediscono all'aria di scivolare oltre i bordi alari. Poiché stanno sopra l'ala, aiutano anche la V a riportare l'aereo in assetto livellato. Il corpo profondo 22 mm sotto l'ala agisce al contrario: la superficie laterale sotto il punto di equilibrio lo rende un po' più lento a livellarsi. Appiattire le estremità dà il 15 % di apertura in più e il 10 % di ala in più: una discesa più lenta, ma una traiettoria meno dritta. Tutte queste cifre sono stime ricavate dalla geometria delle pieghe.",
+        "Categoria di gara: precisione e volo a bersaglio, e distanza al chiuso da un lancio regolare."
+      ]
+    },
+    "ja": {
+      "lead": "Tailwindはダーツ型とグライダー型の中間にあたる機体です。背の高い翼端が、矢の羽根のように機首を風上に向けて安定させます。",
+      "body": [
+        "折り重ねた帯が前のふちに重みを加え、2つの折り目が翼を後ろへ流します。手で投げて飛び出したあとは、重力が下に引き、空気抵抗がスピードを落とす中を滑空します。",
+        "10 mmの翼端は、このシリーズの中で最も高いものです。重心より後ろにあるため、機首がどちらかに振れると空気が翼端を押して元に戻してくれます。",
+        "いちばん大切なのは、左右の翼端を同じ高さにすることです。片方が高かったり傾いたりしていると、方向舵（ラダー）のように機体を曲げてしまいます。A4で折った場合、重心は機首から約135 mm後ろになります。この設計はまだテストされていません。どんなふうに飛んだかぜひ教えてください。"
+      ],
+      "grownUps": [
+        "Tailwindのアスペクト比（翼の細長さ）は0.75で、前のふちは58.5°後ろに傾いています。重心は翼の平均奥行きの28 %の位置にあり、単純な平板翼モデルの中立点（118 mm、18 %）と翼面積の中心（175 mm、50 %）の間にあるため、滑空角ではちょうど安定するはずです。強く投げると翼がより浅い角度で空気を受け、空気の押す力が前に移動して上昇することがあります。翼端は風見鶏のように機首を風上へ向け続け、翼の端から空気が逃げるのを防ぎます。翼より上に立っているため、V字型の翼と協力して機体を水平に戻す働きもあります。一方、翼の下にある22 mmの深い胴体は逆の働きをし、重心より下の側面面積が大きいため水平に戻るのが少しゆっくりになります。翼端を平らにすると翼幅が15 %、翼面積が10 %増えるため、沈み方はゆっくりになりますが、まっすぐ飛びにくくなります。これらの数値はすべて折り方の形状からの推定値です。",
+        "競技カテゴリー：正確性・的当て競技、および安定した投げ方での屋内距離競技。"
+      ]
+    },
+    "tr": {
+      "lead": "Tailwind, ok uçak ile planör arasında yer alır. Uzun uçları, bir okun tüyleri gibi burnunu havaya doğru yöneltmesini sağlar.",
+      "body": [
+        "Katlanmış bir şerit ön kenara ağırlık ekler. İki katlama kanatları geriye doğru eğer. Fırlatışınız onu başlatır, ardından ağırlık aşağı çekerken ve sürüklenme yavaşlatırken süzülür.",
+        "10 mm'lik uçları filodaki en uzun uçlardır. Denge noktasının arkasında yer alırlar. Burun bir tarafa kayarsa, hava uçlara çarpar ve onu geri döndürür.",
+        "En önemli şey eşit uçlardır. Bir uç daha uzun durur veya eğilirse, uçağı dümen gibi yönlendirir. A4 üzerinde katlandığında, burnun yaklaşık 135 mm arkasında dengelenmelidir. Bu tasarım test edilmemiştir. Nasıl uçtuğunu bize bildirin."
+      ],
+      "grownUps": [
+        "Tailwind'in, bir kanadın ne kadar uzun ve ince olduğunun ölçüsü olan en-boy oranı 0.75'dır ve ön kenarları 58.5° geriye eğimlidir. Denge noktası kanadın ortalama derinliğinin %28'sinde yer alır. Bu, basit bir düz kanat modelindeki nötr nokta (118 mm, %18) ile kanat alanının ortası (175 mm, %50) arasındadır; bu nedenle uçak süzülme açılarında tam dengede olmalıdır. Sert bir fırlatış kanadın havayla daha düz bir açıyla buluşmasına neden olur, havanın itişini öne taşır ve uçağı tırmandırabilir. Uçlar, bir rüzgar gülü gibi burnu rüzgara doğru tutar ve havanın kanat uçlarından taşmasını engeller. Kanadın üzerinde durdukları için V şeklinin uçağı tekrar düz konuma döndürmesine de yardımcı olurlar. Kanadın altındaki 22 mm'lik derin gövde ise ters yönde çalışır: denge noktasının altındaki yan alan, uçağın düzleşmesini biraz yavaşlatır. Uçları düzleştirmek %15 daha fazla açıklık ve %10 daha fazla kanat sağlar: daha yavaş bir alçalma, ancak daha az düz bir rota. Tüm bu değerler katlama geometrisinden elde edilen tahminlerdir.",
+        "Yarışma kategorisi: isabet ve hedef uçuşu ile dengeli bir fırlatıştan kapalı alan mesafesi."
       ]
     }
   },
@@ -328,6 +923,90 @@
         "Не меняйте другие сгибы, пока не сравните оба самолёта."
       ],
       "lookFor": "Смотрите, летит ли модель прямо внутри дорожки. Если поворачивает, одна законцовка наклонена: проверьте обе сзади."
+    },
+    "pt-BR": {
+      "question": "Pontas altas valem a pena?",
+      "prediction": "Preveja primeiro: qual pousa dentro da pista com mais frequência? Nossa previsão é a cópia com pontas. Suas asas são 20 mm mais curtas, porém, então ela pode pousar um pouco antes.",
+      "steps": [
+        "Dobre um Tailwind com pontas planas e um com pontas de 10 mm.",
+        "Marque uma pista de 1 m de largura no chão com dois barbantes.",
+        "Dê a cada um cinco lançamentos nivelados do mesmo ponto.",
+        "Anote cada pouso à esquerda ou à direita da pista.",
+        "Não mude nenhuma outra dobra até comparar ambos."
+      ],
+      "lookFor": "Observe um voo reto dentro da pista. Uma curva significa que uma ponta está inclinada: confira ambas por trás."
+    },
+    "zh-Hans": {
+      "question": "高翼尖值得折吗？",
+      "prediction": "先做预测：哪一架更容易落在跑道内？我们的预测是带翼尖的那一架。不过它的机翼窄了 20 毫米，所以可能会更早落地。",
+      "steps": [
+        "折一架平翼尖的 Tailwind，再折一架带 10 毫米高翼尖的 Tailwind。",
+        "用两根绳子在地板上拉出一条 1 米宽的跑道。",
+        "从同一位置将两架飞机各水平放飞五次。",
+        "记录每一次落在跑道左侧还是右侧。",
+        "在对比完两架飞机之前，不要改动其他任何折痕。"
+      ],
+      "lookFor": "观察是否能在跑道内直线飞行。如果出现偏转，说明翼尖倾斜了：请从后方检查两侧翼尖。"
+    },
+    "de": {
+      "question": "Lohnen sich hohe Spitzen?",
+      "prediction": "Schätze zuerst: Welcher landet häufiger in der Bahn? Unsere Vorhersage ist das Exemplar mit Spitzen. Seine Flügel sind allerdings 20 mm kürzer, daher landet es vielleicht etwas früher.",
+      "steps": [
+        "Falte einen Tailwind mit flachen Spitzen und einen mit 10 mm hohen Spitzen.",
+        "Lege mit zwei Schnüren eine 1 m breite Bahn auf dem Boden aus.",
+        "Starte jeden fünfmal waagerecht von derselben Stelle.",
+        "Notiere jede Landung links oder rechts der Bahn.",
+        "Ändere keinen anderen Falz, bis du beide verglichen hast."
+      ],
+      "lookFor": "Achte auf einen geraden Flug in der Bahn. Eine Kurve bedeutet, dass eine Spitze schief steht: prüfe beide von hinten."
+    },
+    "fr": {
+      "question": "Les hautes pointes valent-elles le coup ?",
+      "prediction": "Fais d’abord une prédiction : lequel atterrit le plus souvent dans le couloir ? Notre prédiction est l’exemplaire avec pointes. Ses ailes sont toutefois 20 mm plus courtes, donc il peut atterrir un peu plus tôt.",
+      "steps": [
+        "Plie un Tailwind avec des pointes plates et un avec des pointes de 10 mm.",
+        "Trace un couloir de 1 m de large au sol avec deux ficelles.",
+        "Fais cinq lancers horizontaux avec chacun depuis le même endroit.",
+        "Note chaque atterrissage à gauche ou à droite du couloir.",
+        "Ne change aucun autre pli avant d’avoir comparé les deux."
+      ],
+      "lookFor": "Cherche un vol droit à l’intérieur du couloir. Un virage signifie qu’une pointe penche : vérifie les deux par-derrière."
+    },
+    "it": {
+      "question": "Le estremità alte servono davvero?",
+      "prediction": "Fai una previsione prima: quale atterra dentro la corsia più spesso? La nostra previsione è la copia con le estremità. Le sue ali però sono più corte di 20 mm, quindi potrebbe atterrare un po' prima.",
+      "steps": [
+        "Piega un Tailwind con estremità piatte e uno con estremità da 10 mm.",
+        "Prepara una corsia larga 1 m sul pavimento con due spaghi.",
+        "Fai cinque lanci dritti per ciascuno dallo stesso punto.",
+        "Annota ogni atterraggio a sinistra o a destra della corsia.",
+        "Non cambiare nessun'altra piega finché non li hai confrontati entrambi."
+      ],
+      "lookFor": "Cerca un volo dritto dentro la corsia. Una virata significa che un'estremità è inclinata: controllale entrambe da dietro."
+    },
+    "ja": {
+      "question": "背の高い翼端は効果がある？",
+      "prediction": "まず予想してみよう：レーンの中に着陸する回数が多いのはどちらでしょうか？私たちの予想は翼端ありの機体です。ただし翼が20 mm短くなるため、少し早く着陸するかもしれません。",
+      "steps": [
+        "翼端を平らにしたTailwindと、10 mmの翼端を立てたTailwindを1機ずつ折ります。",
+        "床に2本のひもで幅1 mのレーンを作ります。",
+        "同じ場所から、それぞれ5回ずつ水平に飛ばします。",
+        "レーンの左と右のどちらに着陸したか、毎回記録します。",
+        "両方を比べ終わるまで、ほかの折り目は変えないでください。"
+      ],
+      "lookFor": "レーンの中をまっすぐ飛ぶか観察しましょう。曲がってしまう場合は翼端が傾いているサインです。後ろから両方を確認してください。"
+    },
+    "tr": {
+      "question": "Uzun uçlara değer mi?",
+      "prediction": "Önce tahmin edin: hangisi şeridin içine daha sık iner? Bizim tahminimiz uçları olan kopya. Ancak kanatları 20 mm daha kısa olduğu için biraz daha erken inebilir.",
+      "steps": [
+        "Biri düz uçlu, biri 10 mm uçlu iki Tailwind katlayın.",
+        "Yere iki iple 1 m genişliğinde bir şerit serin.",
+        "Her birine aynı noktadan beş düz fırlatış yapın.",
+        "Şeridin soluna veya sağına yapılan her inişi kaydedin.",
+        "İkisini karşılaştırana kadar başka hiçbir katlamayı değiştirmeyin."
+      ],
+      "lookFor": "Şerit içinde düz bir uçuş arayın. Bir dönüş, bir ucun eğildiği anlamına gelir: ikisini de arkadan kontrol edin."
     }
   },
   "why": {
@@ -354,6 +1033,62 @@
         "Название отсылает к Ил-62, дальнему реактивному самолёту, который впервые взлетел в январе 1963 года. Четыре двигателя Ил-62 стояли у хвоста. Из-за большого веса сзади пустой Ил-62 мог опрокинуться на хвост, поэтому на стоянке под хвост выпускалась небольшая дополнительная опора. Балансировка важна для любого летательного аппарата. У бумажной модели нет ни двигателей, ни хвоста. Парные полосы на её крыльях напоминают о двигателях."
       ],
       "borrows": "От Ил-62 модель берёт стреловидное крыло и урок о балансировке."
+    },
+    "pt-BR": {
+      "title": "Por que ele existe",
+      "body": [
+        "O Tailwind é uma variação de Open Flight que mistura duas famílias. A faixa frontal dobrada vem dos planadores. Os ombros enflechados vêm dos dardos.",
+        "Seu nome remete ao Ilyushin Il-62, um jato de longo alcance que voou pela primeira vez em janeiro de 1963. O Il-62 levava seus quatro motores na cauda. Com tanto peso atrás, um Il-62 vazio podia inclinar para trás no chão, então ele abaixava uma pequena haste extra sob a cauda quando estacionado. O equilíbrio importa para toda aeronave. O avião de papel não tem motores nem cauda. As listras em pares nas asas são uma lembrança dos motores."
+      ],
+      "borrows": "Ele pega emprestada a asa enflechada do Il-62 e sua lição sobre equilíbrio."
+    },
+    "zh-Hans": {
+      "title": "设计渊源",
+      "body": [
+        "Tailwind 是一种 Open Flight 变体，融合了两类飞机的特点：折叠的前缘来自滑翔机，后掠的机肩来自飞镖机。",
+        "它的名字致敬伊尔 Il-62——一款于 1963 年 1 月首飞的远程喷气式客机。Il-62 将四台发动机全部安装在机尾。由于尾部重量很大，空载的 Il-62 在地面停放时可能会向后翘起，因此它在机尾下方设计了一个可放下的小支柱。平衡对每一架飞机都至关重要。这架纸飞机没有发动机，也没有尾翼，机翼上的成对条纹正是为了致敬它的发动机布局。"
+      ],
+      "borrows": "它借鉴了 Il-62 的后掠翼以及关于平衡的设计智慧。"
+    },
+    "de": {
+      "title": "Warum es ihn gibt",
+      "body": [
+        "Tailwind ist eine Open Flight-Variante, die zwei Familien mischt. Das gefaltete Vorderband stammt von Gleitern. Die gepfeilten Schultern stammen von Pfeilen.",
+        "Sein Name verweist auf die Ilyushin Il-62, ein Langstrecken-Jet, der im Januar 1963 zum ersten Mal flog. Die Il-62 trug ihre vier Triebwerke am Heck. Bei so viel Gewicht hinten konnte eine leere Il-62 am Boden aufs Heck kippen, daher fuhr sie beim Parken eine kleine Zusatzstütze unter dem Heck aus. Gleichgewicht zählt bei jedem Flugzeug. Der Papierflieger hat weder Triebwerke noch Heck. Die paarigen Streifen auf seinen Flügeln erinnern an die Triebwerke."
+      ],
+      "borrows": "Er übernimmt den gepfeilten Flügel der Il-62 und ihre Lehre über das Gleichgewicht."
+    },
+    "fr": {
+      "title": "Pourquoi il existe",
+      "body": [
+        "Tailwind est une variante Open Flight qui mélange deux familles. La bande avant pliée vient des planeurs. Les épaules en flèche viennent des fléchettes.",
+        "Son nom fait référence à l’Ilyushin Il-62, un avion de ligne long-courrier qui a volé pour la première fois en janvier 1963. Le Il-62 portait ses quatre moteurs à la queue. Avec autant de poids à l’arrière, un Il-62 vide pouvait basculer sur la queue au sol, donc il abaissait une petite béquille supplémentaire sous la queue à l’arrêt. L’équilibre compte pour chaque avion. L’avion en papier n’a ni moteurs ni queue. Les bandes doubles sur ses ailes rappellent les moteurs."
+      ],
+      "borrows": "Il emprunte au Il-62 son aile en flèche et sa leçon sur l’équilibre."
+    },
+    "it": {
+      "title": "Perché esiste",
+      "body": [
+        "Tailwind è una variante Open Flight che mescola due famiglie. La fascia anteriore piegata viene dagli alianti. Le spalle inclinate vengono dai dardi.",
+        "Il suo nome richiama l'Ilyushin Il-62, un jet a lungo raggio che volò per la prima volta nel gennaio 1963. L'Il-62 portava i suoi quattro motori in coda. Con così tanto peso dietro, un Il-62 vuoto poteva ribaltarsi sulla coda a terra, quindi abbassava un piccolo puntone extra sotto la coda quando era parcheggiato. L'equilibrio conta per ogni velivolo. L'aereo di carta non ha motori né coda. Le strisce appaiate sulle sue ali ricordano i motori."
+      ],
+      "borrows": "Prende in prestito l'ala a freccia dell'Il-62 e la sua lezione sull'equilibrio."
+    },
+    "ja": {
+      "title": "誕生の理由",
+      "body": [
+        "Tailwindは2つの系統を組み合わせたOpen Flightのバリエーションです。折り返した前の帯はグライダーから、後ろに流した肩の部分はダーツから取り入れています。",
+        "名前の由来となったイリューシン Il-62 は、1963年1月に初飛行した長距離ジェット旅客機です。Il-62は4基のエンジンをすべて尾部に搭載していました。後ろにこれほど重さがあるため、空の状態のIl-62は地上で尻もちをついてしまうことがあり、駐機時には尾部の下に小さな補助脚を下ろしていました。どんな飛行機にとってもバランスは重要です。この紙飛行機にはエンジンも尾翼もありませんが、翼の2本ずつの線はエンジンの名残を表しています。"
+      ],
+      "borrows": "Il-62の後退翼と、バランスについての教訓を受け継いでいます。"
+    },
+    "tr": {
+      "title": "Neden var",
+      "body": [
+        "Tailwind, iki aileyi birleştiren bir Open Flight varyasyonudur. Katlanmış ön şerit planörlerden gelir. Ok açılı omuzlar ise ok uçaklardan gelir.",
+        "Adı, ilk kez Ocak 1963'te uçan uzun menzilli jet Ilyushin Il-62'ye işaret eder. Il-62, dört motorunu kuyruğunda taşıyordu. Arkada bu kadar çok ağırlık varken, boş bir Il-62 yerde kuyruğu üzerine devrilebilirdi, bu yüzden park halindeyken kuyruğun altına küçük bir ek destek indirirdi. Denge her uçak için önemlidir. Kağıt uçağın motoru ve kuyruğu yoktur. Kanatlarındaki ikili şeritler motorların bir hatırlatıcısıdır."
+      ],
+      "borrows": "Il-62'nin ok açılı kanadını ve denge hakkındaki dersini ödünç alır."
     }
   },
   "facts": {
@@ -437,6 +1172,195 @@
         "value": "Прямой полёт · ровный бросок · не испытан",
         "evidence": "estimate"
       }
+    ],
+    "pt-BR": [
+      {
+        "label": "Tempo de montagem",
+        "value": "15–20 min · 7 passos",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Você precisa de",
+        "value": "1 folha de A4 ou US Letter · tesoura · uma régua",
+        "evidence": null
+      },
+      {
+        "label": "Ponto de equilíbrio",
+        "value": "135 mm atrás do nariz (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Envergadura",
+        "value": "132 mm, pontas dobradas para cima (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Voo esperado",
+        "value": "Voador reto · lançamento firme · não testado",
+        "evidence": "estimate"
+      }
+    ],
+    "zh-Hans": [
+      {
+        "label": "制作时间",
+        "value": "15–20 分钟 · 7 步",
+        "evidence": "estimate"
+      },
+      {
+        "label": "所需材料",
+        "value": "1 张 A4 或 US Letter 纸 · 剪刀 · 一把尺子",
+        "evidence": null
+      },
+      {
+        "label": "重心位置",
+        "value": "机头后方 135 毫米 (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "翼展",
+        "value": "132 毫米，翼尖向上折起 (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "预期飞行表现",
+        "value": "直飞型 · 平稳投掷 · 未测试",
+        "evidence": "estimate"
+      }
+    ],
+    "de": [
+      {
+        "label": "Bauzeit",
+        "value": "15–20 Min. · 7 Schritte",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Du brauchst",
+        "value": "1 Blatt A4 oder US Letter · Schere · ein Lineal",
+        "evidence": null
+      },
+      {
+        "label": "Schwerpunkt",
+        "value": "135 mm hinter der Nase (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Spannweite",
+        "value": "132 mm, Spitzen hochgefaltet (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Erwarteter Flug",
+        "value": "Geradeausflieger · gleichmäßiger Wurf · ungetestet",
+        "evidence": "estimate"
+      }
+    ],
+    "fr": [
+      {
+        "label": "Temps de montage",
+        "value": "15–20 min · 7 étapes",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Il vous faut",
+        "value": "1 feuille de A4 ou US Letter · ciseaux · une règle",
+        "evidence": null
+      },
+      {
+        "label": "Point d'équilibre",
+        "value": "135 mm derrière le nez (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Envergure",
+        "value": "132 mm, pointes relevées (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Vol attendu",
+        "value": "Vol droit · lancer régulier · non testé",
+        "evidence": "estimate"
+      }
+    ],
+    "it": [
+      {
+        "label": "Tempo di costruzione",
+        "value": "15–20 min · 7 passaggi",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Ti serve",
+        "value": "1 foglio di A4 o US Letter · forbici · un righello",
+        "evidence": null
+      },
+      {
+        "label": "Punto di equilibrio",
+        "value": "135 mm dietro la punta (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Apertura alare",
+        "value": "132 mm, estremità piegate verso l'alto (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Volo previsto",
+        "value": "Volo dritto · lancio costante · non testato",
+        "evidence": "estimate"
+      }
+    ],
+    "ja": [
+      {
+        "label": "製作時間",
+        "value": "15〜20分 · 7ステップ",
+        "evidence": "estimate"
+      },
+      {
+        "label": "必要なもの",
+        "value": "A4 または US Letter の紙 1枚 · はさみ · 定規",
+        "evidence": null
+      },
+      {
+        "label": "バランスポイント",
+        "value": "機首から 135 mm 後ろ（A4）",
+        "evidence": "estimate"
+      },
+      {
+        "label": "翼幅",
+        "value": "132 mm、翼端を上向きに折る（A4）",
+        "evidence": "estimate"
+      },
+      {
+        "label": "予想される飛び方",
+        "value": "まっすぐ飛ぶ · 安定した投げ方 · 未テスト",
+        "evidence": "estimate"
+      }
+    ],
+    "tr": [
+      {
+        "label": "Yapım süresi",
+        "value": "15–20 dk · 7 adım",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Gerekenler",
+        "value": "1 sayfa A4 veya US Letter · makas · bir cetvel",
+        "evidence": null
+      },
+      {
+        "label": "Denge noktası",
+        "value": "Burnun 135 mm arkasında (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Kanat açıklığı",
+        "value": "132 mm, uçlar yukarı katlı (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Beklenen uçuş",
+        "value": "Düz uçan · sabit atış · test edilmedi",
+        "evidence": "estimate"
+      }
     ]
   },
   "references": [
@@ -446,7 +1370,14 @@
       "note": {
         "en": "Span, area, aspect ratio and dihedral.",
         "es": "Envergadura, superficie, alargamiento y diedro.",
-        "ru": "Размах, площадь, удлинение и поперечное V."
+        "ru": "Размах, площадь, удлинение и поперечное V.",
+        "pt-BR": "Envergadura, área, alongamento e diedro.",
+        "zh-Hans": "翼展、面积、展弦比和上反角。",
+        "de": "Spannweite, Fläche, Streckung und V-Form.",
+        "fr": "Envergure, surface, allongement et dièdre.",
+        "it": "Apertura, superficie, allungamento e diedro.",
+        "ja": "翼幅、面積、アスペクト比、上反角。",
+        "tr": "Açıklık, alan, açıklık oranı ve dihedral."
       }
     },
     {
@@ -455,7 +1386,14 @@
       "note": {
         "en": "Pitch, roll and yaw.",
         "es": "Cabeceo, alabeo y guiñada.",
-        "ru": "Тангаж, крен и рыскание."
+        "ru": "Тангаж, крен и рыскание.",
+        "pt-BR": "Arfagem, rolagem e guinada.",
+        "zh-Hans": "俯仰、滚转和偏航。",
+        "de": "Nicken, Rollen und Gieren.",
+        "fr": "Tangage, roulis et lacet.",
+        "it": "Beccheggio, rollio e imbardata.",
+        "ja": "ピッチ、ロール、ヨー。",
+        "tr": "Yunuslama, yatış ve sapma."
       }
     },
     {
@@ -464,7 +1402,14 @@
       "note": {
         "en": "Where the weight acts, and how to find it.",
         "es": "Dónde actúa el peso y cómo encontrarlo.",
-        "ru": "Где действует вес и как его найти."
+        "ru": "Где действует вес и как его найти.",
+        "pt-BR": "Onde o peso atua e como encontrá-lo.",
+        "zh-Hans": "重力的作用点在哪里，以及如何找到它。",
+        "de": "Wo das Gewicht angreift und wie man es findet.",
+        "fr": "Où le poids agit, et comment le trouver.",
+        "it": "Dove agisce il peso e come trovarlo.",
+        "ja": "重さがどこに働くか、そしてその見つけ方。",
+        "tr": "Ağırlığın nereye etki ettiği ve nasıl bulunacağı."
       }
     },
     {
@@ -473,7 +1418,14 @@
       "note": {
         "en": "The real aircraft, with its four engines at the tail.",
         "es": "El avión real, con sus cuatro motores junto a la cola.",
-        "ru": "Настоящий самолёт с четырьмя двигателями у хвоста."
+        "ru": "Настоящий самолёт с четырьмя двигателями у хвоста.",
+        "pt-BR": "A aeronave real, com seus quatro motores na cauda.",
+        "zh-Hans": "真实的飞机，尾部装有四台发动机。",
+        "de": "Das echte Flugzeug mit seinen vier Triebwerken am Heck.",
+        "fr": "Le vrai avion, avec ses quatre moteurs à l'arrière.",
+        "it": "L'aereo vero, con i suoi quattro motori in coda.",
+        "ja": "尾部に4基のエンジンを備えた実機。",
+        "tr": "Kuyruğunda dört motoru olan gerçek uçak."
       }
     }
   ],
@@ -481,7 +1433,14 @@
     "urlTemplate": {
       "en": "https://openflight.design/airplanes/ilyushin-il62/{?colors,paper}",
       "es": "https://openflight.design/es/airplanes/ilyushin-il62/{?colors,paper}",
-      "ru": "https://openflight.design/ru/airplanes/ilyushin-il62/{?colors,paper}"
+      "ru": "https://openflight.design/ru/airplanes/ilyushin-il62/{?colors,paper}",
+      "pt-BR": "https://openflight.design/airplanes/ilyushin-il62/%7B?colors,paper}",
+      "zh-Hans": "https://openflight.design/airplanes/ilyushin-il62/%7B?colors,paper}",
+      "de": "https://openflight.design/airplanes/ilyushin-il62/%7B?colors,paper}",
+      "fr": "https://openflight.design/airplanes/ilyushin-il62/%7B?colors,paper}",
+      "it": "https://openflight.design/airplanes/ilyushin-il62/%7B?colors,paper}",
+      "ja": "https://openflight.design/airplanes/ilyushin-il62/%7B?colors,paper}",
+      "tr": "https://openflight.design/airplanes/ilyushin-il62/%7B?colors,paper}"
     },
     "parameters": [
       {
@@ -513,6 +1472,48 @@
             "festival": "Праздничные цвета",
             "pencil": "Графит",
             "airshow": "Авиашоу"
+          },
+          "pt-BR": {
+            "heritage": "Listras clássicas",
+            "festival": "Cores de festival",
+            "pencil": "Grafite",
+            "airshow": "Show aéreo"
+          },
+          "zh-Hans": {
+            "heritage": "经典条纹",
+            "festival": "节日色彩",
+            "pencil": "石墨灰",
+            "airshow": "航展涂装"
+          },
+          "de": {
+            "heritage": "Traditionsstreifen",
+            "festival": "Festivalfarben",
+            "pencil": "Graphit",
+            "airshow": "Flugshow"
+          },
+          "fr": {
+            "heritage": "Rayures classiques",
+            "festival": "Couleurs de festival",
+            "pencil": "Graphite",
+            "airshow": "Meeting aérien"
+          },
+          "it": {
+            "heritage": "Strisce classiche",
+            "festival": "Colori da festival",
+            "pencil": "Grafite",
+            "airshow": "Airshow"
+          },
+          "ja": {
+            "heritage": "ヘリテージ・ストライプ",
+            "festival": "フェスティバル・カラー",
+            "pencil": "グラファイト",
+            "airshow": "エアショー"
+          },
+          "tr": {
+            "heritage": "Miras şeritleri",
+            "festival": "Festival renkleri",
+            "pencil": "Grafit",
+            "airshow": "Hava gösterisi"
           }
         }
       },
@@ -538,7 +1539,14 @@
     "url": {
       "en": "https://openflight.design/planes.html?lang=en&model=ilyushin-il62",
       "es": "https://openflight.design/planes.html?lang=es&model=ilyushin-il62",
-      "ru": "https://openflight.design/planes.html?lang=ru&model=ilyushin-il62"
+      "ru": "https://openflight.design/planes.html?lang=ru&model=ilyushin-il62",
+      "pt-BR": "https://openflight.design/pt-br/planes.html?model=ilyushin-il62",
+      "zh-Hans": "https://openflight.design/zh-hans/planes.html?model=ilyushin-il62",
+      "de": "https://openflight.design/de/planes.html?model=ilyushin-il62",
+      "fr": "https://openflight.design/fr/planes.html?model=ilyushin-il62",
+      "it": "https://openflight.design/it/planes.html?model=ilyushin-il62",
+      "ja": "https://openflight.design/ja/planes.html?model=ilyushin-il62",
+      "tr": "https://openflight.design/tr/planes.html?model=ilyushin-il62"
     },
     "urlTemplate": "https://openflight.design/planes.html?model=ilyushin-il62{&lang,paper,edge,keel,tips,livery,view}",
     "parameters": [
@@ -620,6 +1628,48 @@
             "festival": "Праздничные цвета",
             "pencil": "Графит",
             "airshow": "Авиашоу"
+          },
+          "pt-BR": {
+            "heritage": "Listras clássicas",
+            "festival": "Cores de festival",
+            "pencil": "Grafite",
+            "airshow": "Show aéreo"
+          },
+          "zh-Hans": {
+            "heritage": "经典条纹",
+            "festival": "节日色彩",
+            "pencil": "石墨灰",
+            "airshow": "航展涂装"
+          },
+          "de": {
+            "heritage": "Traditionsstreifen",
+            "festival": "Festivalfarben",
+            "pencil": "Graphit",
+            "airshow": "Flugshow"
+          },
+          "fr": {
+            "heritage": "Rayures classiques",
+            "festival": "Couleurs de festival",
+            "pencil": "Graphite",
+            "airshow": "Meeting aérien"
+          },
+          "it": {
+            "heritage": "Strisce classiche",
+            "festival": "Colori da festival",
+            "pencil": "Grafite",
+            "airshow": "Airshow"
+          },
+          "ja": {
+            "heritage": "ヘリテージ・ストライプ",
+            "festival": "フェスティバル・カラー",
+            "pencil": "グラファイト",
+            "airshow": "エアショー"
+          },
+          "tr": {
+            "heritage": "Miras şeritleri",
+            "festival": "Festival renkleri",
+            "pencil": "Grafit",
+            "airshow": "Hava gösterisi"
           }
         }
       },
@@ -653,18 +1703,39 @@
     "page": {
       "en": "https://openflight.design/print/#m=ilyushin-il62&paper=a4",
       "es": "https://openflight.design/es/print/#m=ilyushin-il62&paper=a4",
-      "ru": "https://openflight.design/ru/print/#m=ilyushin-il62&paper=a4"
+      "ru": "https://openflight.design/ru/print/#m=ilyushin-il62&paper=a4",
+      "pt-BR": "https://openflight.design/pt-br/print/#m=ilyushin-il62&paper=a4",
+      "zh-Hans": "https://openflight.design/zh-hans/print/#m=ilyushin-il62&paper=a4",
+      "de": "https://openflight.design/de/print/#m=ilyushin-il62&paper=a4",
+      "fr": "https://openflight.design/fr/print/#m=ilyushin-il62&paper=a4",
+      "it": "https://openflight.design/it/print/#m=ilyushin-il62&paper=a4",
+      "ja": "https://openflight.design/ja/print/#m=ilyushin-il62&paper=a4",
+      "tr": "https://openflight.design/tr/print/#m=ilyushin-il62&paper=a4"
     },
     "single": {
       "A4": {
         "en": "https://openflight.design/print/singles/A3-a4-en.pdf",
         "es": "https://openflight.design/print/singles/A3-a4-es.pdf",
-        "ru": "https://openflight.design/print/singles/A3-a4-ru.pdf"
+        "ru": "https://openflight.design/print/singles/A3-a4-ru.pdf",
+        "pt-BR": "https://openflight.design/downloads/pt-br/print/singles/A3-a4-pt-BR.pdf",
+        "zh-Hans": "https://openflight.design/downloads/zh-hans/print/singles/A3-a4-zh-Hans.pdf",
+        "de": "https://openflight.design/downloads/de/print/singles/A3-a4-de.pdf",
+        "fr": "https://openflight.design/downloads/fr/print/singles/A3-a4-fr.pdf",
+        "it": "https://openflight.design/downloads/it/print/singles/A3-a4-it.pdf",
+        "ja": "https://openflight.design/downloads/ja/print/singles/A3-a4-ja.pdf",
+        "tr": "https://openflight.design/downloads/tr/print/singles/A3-a4-tr.pdf"
       },
       "US_LETTER": {
         "en": "https://openflight.design/print/singles/A3-letter-en.pdf",
         "es": "https://openflight.design/print/singles/A3-letter-es.pdf",
-        "ru": "https://openflight.design/print/singles/A3-letter-ru.pdf"
+        "ru": "https://openflight.design/print/singles/A3-letter-ru.pdf",
+        "pt-BR": "https://openflight.design/downloads/pt-br/print/singles/A3-letter-pt-BR.pdf",
+        "zh-Hans": "https://openflight.design/downloads/zh-hans/print/singles/A3-letter-zh-Hans.pdf",
+        "de": "https://openflight.design/downloads/de/print/singles/A3-letter-de.pdf",
+        "fr": "https://openflight.design/downloads/fr/print/singles/A3-letter-fr.pdf",
+        "it": "https://openflight.design/downloads/it/print/singles/A3-letter-it.pdf",
+        "ja": "https://openflight.design/downloads/ja/print/singles/A3-letter-ja.pdf",
+        "tr": "https://openflight.design/downloads/tr/print/singles/A3-letter-tr.pdf"
       }
     }
   },
@@ -680,22 +1751,50 @@
     "scope": {
       "en": "The printable sheets and guides for models A1–A8, B1–B3 and F1–F3, their fold, cut and build drawings and steps, the model drawings and colour schemes, and the settings files the labs export.",
       "es": "Las hojas y guías imprimibles de los modelos A1–A8, B1–B3 y F1–F3, sus dibujos y pasos de plegado, corte y montaje, los dibujos de los modelos y sus combinaciones de colores, y los archivos de ajustes que exportan los laboratorios.",
-      "ru": "Листы и инструкции для печати моделей A1–A8, B1–B3 и F1–F3, их схемы и шаги сгибания, вырезания и сборки, рисунки моделей и их раскраски, а также файлы настроек, которые сохраняют лаборатории."
+      "ru": "Листы и инструкции для печати моделей A1–A8, B1–B3 и F1–F3, их схемы и шаги сгибания, вырезания и сборки, рисунки моделей и их раскраски, а также файлы настроек, которые сохраняют лаборатории.",
+      "pt-BR": "As folhas e guias para impressão dos modelos A1–A8, B1–B3 e F1–F3, seus desenhos e passos de dobra, corte e montagem, os desenhos dos modelos e esquemas de cores, e os arquivos de configuração exportados pelos laboratórios.",
+      "zh-Hans": "模型 A1–A8、B1–B3 和 F1–F3 的可打印图纸与指南，其折叠、裁剪和制作图纸与步骤，模型绘图与配色方案，以及实验室导出的设置文件。",
+      "de": "Die druckbaren Blätter und Anleitungen für die Modelle A1–A8, B1–B3 und F1–F3, ihre Falt-, Schnitt- und Bauzeichnungen sowie Schritte, die Modellzeichnungen und Farbschemata sowie die von den Laboren exportierten Einstellungsdateien.",
+      "fr": "Les feuilles et guides imprimables pour les modèles A1–A8, B1–B3 et F1–F3, leurs dessins et étapes de pliage, découpe et construction, les dessins et palettes de couleurs des modèles, et les fichiers de réglages exportés par les laboratoires.",
+      "it": "I fogli stampabili e le guide per i modelli A1–A8, B1–B3 e F1–F3, i loro disegni e passaggi di piegatura, taglio e costruzione, i disegni dei modelli e gli schemi di colori, e i file di impostazioni esportati dai laboratori.",
+      "ja": "モデルA1–A8、B1–B3、F1–F3の印刷用シートとガイド、折り・切り・組み立ての図面と手順、モデル図と配色、およびラボからエクスポートされる設定ファイル。",
+      "tr": "A1–A8, B1–B3 ve F1–F3 modelleri için yazdırılabilir sayfalar ve rehberler; katlama, kesme ve yapım çizimleri ile adımları; model çizimleri ve renk şemaları ile laboratuvarların dışa aktardığı ayar dosyaları."
     },
     "summary": {
       "en": "Print it, share it, adapt it or translate it for any non-commercial purpose, as long as you credit Open Flight. Selling it or using it commercially needs our permission.",
       "es": "Puedes imprimirlo, compartirlo, adaptarlo o traducirlo con cualquier fin no comercial, siempre que cites a Open Flight. Para venderlo o usarlo con fines comerciales, necesitas nuestro permiso.",
-      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение."
+      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение.",
+      "pt-BR": "Imprima, compartilhe, adapte ou traduza para qualquer finalidade não comercial, desde que dê crédito a Open Flight. Vender ou usar comercialmente requer nossa permissão.",
+      "zh-Hans": "你可以出于任何非商业目的打印、分享、改编或翻译它，只要注明 Open Flight 即可。销售或用于商业用途需经我们许可。",
+      "de": "Drucke, teile, passe an oder übersetze es für jeden nicht-kommerziellen Zweck, solange du Open Flight nennst. Für den Verkauf oder die kommerzielle Nutzung ist unsere Erlaubnis nötig.",
+      "fr": "Imprimez-le, partagez-le, adaptez-le ou traduisez-le pour tout usage non commercial, tant que vous créditez Open Flight. Le vendre ou l'utiliser à des fins commerciales nécessite notre autorisation.",
+      "it": "Stampalo, condividilo, adattalo o traducilo per qualsiasi scopo non commerciale, purché citi Open Flight. Venderlo o usarlo commercialmente richiede il nostro permesso.",
+      "ja": "Open Flightへのクレジットを表記すれば、あらゆる非営利目的で印刷、共有、改変、翻訳できます。販売や商業利用には許可が必要です。",
+      "tr": "Open Flight'a atıf yaptığın sürece ticari olmayan herhangi bir amaç için yazdır, paylaş, uyarla veya çevir. Satmak veya ticari olarak kullanmak için iznimiz gerekir."
     }
   },
   "creditHtml": {
     "en": "<a href=\"https://openflight.design/airplanes/ilyushin-il62/\">Tailwind</a> (A3) by <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
     "es": "<a href=\"https://openflight.design/es/airplanes/ilyushin-il62/\">«Viento de cola»</a> (A3), de <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "ru": "<a href=\"https://openflight.design/ru/airplanes/ilyushin-il62/\">«Попутный ветер»</a> (A3), <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
+    "ru": "<a href=\"https://openflight.design/ru/airplanes/ilyushin-il62/\">«Попутный ветер»</a> (A3), <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "pt-BR": "<a href=\"https://openflight.design/airplanes/ilyushin-il62/\">Tailwind</a> (A3) por <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "zh-Hans": "<a href=\"https://openflight.design/airplanes/ilyushin-il62/\">Tailwind</a>（A3），作者 <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "de": "<a href=\"https://openflight.design/airplanes/ilyushin-il62/\">Tailwind</a> (A3) von <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "fr": "<a href=\"https://openflight.design/airplanes/ilyushin-il62/\">Tailwind</a> (A3) par <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "it": "<a href=\"https://openflight.design/airplanes/ilyushin-il62/\">Tailwind</a> (A3) di <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "ja": "<a href=\"https://openflight.design/airplanes/ilyushin-il62/\">Tailwind</a> (A3) 作：<a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "tr": "<a href=\"https://openflight.design/airplanes/ilyushin-il62/\">Tailwind</a> (A3) · Tasarım: <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
   },
   "evidence": {
     "en": "No Open Flight design has a recorded test flight yet. Performance figures are model estimates. Build it, launch it and record what happens before you describe how it flies.",
     "es": "Ningún diseño de Open Flight tiene todavía un vuelo de prueba registrado. Las cifras de rendimiento son estimaciones del modelo. Constrúyelo, lánzalo y anota lo que pasa antes de describir cómo vuela.",
-    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает."
+    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает.",
+    "pt-BR": "Nenhum modelo Open Flight tem um voo de teste registrado ainda. Os números de desempenho são estimativas do modelo. Construa-o, lance-o e registre o que acontece antes de descrever como ele voa.",
+    "zh-Hans": "目前还没有 Open Flight 设计的试飞记录。性能数据为模型估算值。在描述它的飞行表现前，请先制作、投掷并记录实际飞行情况。",
+    "de": "Für noch kein Open Flight-Design gibt es einen aufgezeichneten Testflug. Die Leistungsdaten sind Modellschätzungen. Baue es, starte es und halte fest, was passiert, bevor du beschreibst, wie es fliegt.",
+    "fr": "Aucun modèle Open Flight n’a encore de vol d’essai enregistré. Les chiffres de performance sont des estimations. Construis-le, lance-le et note ce qui se passe avant de décrire comment il vole.",
+    "it": "Nessun progetto Open Flight ha ancora un volo di prova registrato. I dati sulle prestazioni sono stime del modello. Costruiscilo, lancialo e annota cosa succede prima di descrivere come vola.",
+    "ja": "Open Flightの機体には、まだ記録されたテスト飛行がありません。性能の数値はモデルの推定値です。飛び方を説明する前に、まず作って飛ばし、どう飛んだかを記録しましょう。",
+    "tr": "Henüz hiçbir Open Flight tasarımının kayıtlı bir deneme uçuşu yok. Performans değerleri model tahminleridir. Nasıl uçtuğunu tanımlamadan önce onu yapın, fırlatın ve ne olduğunu kaydedin."
   }
 }

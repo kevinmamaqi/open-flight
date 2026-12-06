@@ -1,16 +1,33 @@
 // Interactive worktables keep using the paper and saved-file locales they support.
 // Localized HTML sets its display language separately.
-import labels from './assets/copy/web-interface.json?v=f622ac1bf4f9' with { type: 'json' }
+import labels from './assets/copy/web-interface.json?v=ce7d156b2efd' with { type: 'json' }
 
 export const webLocale = typeof document === 'undefined' ? undefined : document.documentElement.dataset.webLocale
 
 let dictionary
+let materials
 if (webLocale) {
   const url = new URL('./assets/copy/web/' + webLocale + '.json', import.meta.url)
   url.search = new URL(import.meta.url).search
-  const response = await fetch(url)
+  const manifest = document.documentElement.dataset.printManifest
+  const [response, downloads] = await Promise.all([
+    fetch(url), manifest && fetch(manifest).catch(() => undefined),
+  ])
   if (response.ok) dictionary = await response.json()
+  if (downloads?.ok) materials = await downloads.json()
 }
+
+export const printLocale = materials && webLocale
+export const printDictionary = printLocale && dictionary
+
+export function localizedPrintURL(path) {
+  if (!materials) return path
+  const url = new URL(path, document.baseURI)
+  const file = url.origin === location.origin && materials.links[url.pathname]
+  return file ? file + url.search + url.hash : path
+}
+
+export const localizedPrintSize = path => materials?.sizes?.[localizedPrintURL(path)]
 
 export function webText(text) {
   if (!dictionary || typeof text !== 'string') return text
@@ -35,6 +52,11 @@ if (webLocale && dictionary) {
     if (!node.matches('a[href]:not([hreflang])')) return
     const url = new URL(node.getAttribute('href'), document.baseURI)
     if (url.origin !== location.origin) return
+    const print = materials?.links[url.pathname]
+    if (print && print !== url.pathname) {
+      node.href = print + url.search + url.hash
+      return
+    }
     const path = paths.has(url.pathname) ? url.pathname : url.pathname.replace(/\/index\.html$/, '/')
     if (!paths.has(path)) return
     if (url.searchParams.get('lang') === 'en') url.searchParams.delete('lang')

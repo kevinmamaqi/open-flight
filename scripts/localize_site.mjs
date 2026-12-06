@@ -116,10 +116,11 @@ function urlsFor(source, indexed) {
   return urls
 }
 
-function localHref(href, base, paths, locale) {
+function localHref(href, base, paths, locale, downloads) {
   if (!href || /^(?:data:|mailto:|tel:|javascript:)/i.test(href)) return href
   const url = new URL(href, domain + base)
   if (url.origin !== domain) return href
+  if (downloads?.links[url.pathname]) return downloads.links[url.pathname] + url.search + url.hash
   const file = url.pathname.endsWith('/index.html') ? url.pathname.slice(0, -10) : url.pathname
   const path = paths.has(file) ? file : paths.has(file + '/') ? file + '/' : null
   if (path && !url.searchParams.has('previous')) {
@@ -129,7 +130,7 @@ function localHref(href, base, paths, locale) {
   return url.pathname + url.search + url.hash
 }
 
-function decorate(html, { locale, source, paths, urls, indexed, translate, assetKey }) {
+function decorate(html, { locale, source, paths, urls, indexed, translate, assetKey, downloads }) {
   const localized = webLocales.includes(locale)
   const canonical = urls[locale].split('?')[0]
   const alternates = Object.entries(urls).map(([code, href]) =>
@@ -160,6 +161,7 @@ function decorate(html, { locale, source, paths, urls, indexed, translate, asset
   rw.on('html', { element(el) {
     el.setAttribute('lang', locale)
     el.setAttribute('data-web-locale', locale)
+    if (downloads) el.setAttribute('data-print-manifest', `/downloads/${localePath(locale)}/manifest.json`)
   } })
     .on('link[rel="canonical"]', { element(el) { el.remove() } })
     .on('meta[property="og:url"]', { element(el) { el.setAttribute('content', domain + canonical) } })
@@ -173,7 +175,7 @@ function decorate(html, { locale, source, paths, urls, indexed, translate, asset
     .on('a[href],form[action]', { element(el) {
       if (el.hasAttribute('hreflang')) return
       const attr = el.tagName === 'form' ? 'action' : 'href'
-      el.setAttribute(attr, localHref(el.getAttribute(attr), source, paths, locale))
+      el.setAttribute(attr, localHref(el.getAttribute(attr), source, paths, locale, downloads))
     } })
     .on('[data-base]', { element(el) { el.setAttribute('data-base', new URL(el.getAttribute('data-base'), domain + source).pathname) } })
     .on('script[type="application/ld+json"], script[data-cover-plates]', { text(node) {
@@ -185,7 +187,7 @@ function decorate(html, { locale, source, paths, urls, indexed, translate, asset
           if (typeof child === 'string') {
             if (['name','lineage','headline','description','text'].includes(key) && words(child.trim())) value[key] = translate(child.trim())
             if (['href','url','item'].includes(key)) {
-              const href = localHref(child, source, paths, locale)
+              const href = localHref(child, source, paths, locale, downloads)
               value[key] = child.startsWith(domain) && href.startsWith('/') ? domain + href : href
             }
             if (key === 'inLanguage') value[key] = locale
@@ -195,8 +197,19 @@ function decorate(html, { locale, source, paths, urls, indexed, translate, asset
       visit(data)
       node.replace(JSON.stringify(data).replaceAll('<', '\\u003c'), { html:true })
     } })
-  if (/href="[^"]+\.pdf(?:[#"?])/.test(html) || source === '/print/' || source === '/book.html') {
+  if (!downloads && (/href="[^"]+\.pdf(?:[#"?])/.test(html) || source === '/print/' || source === '/book.html')) {
     rw.on('main', { element(el) { el.prepend(`<p class="web-pdf-language">${escape(labels.pdfLanguage[locale])}</p>`, { html:true }) } })
+  }
+  if (downloads) {
+    const lesson = source.startsWith('/teachers/') && source !== '/teachers/' ? 'workshops/' + source.split('/')[2]
+      : source === '/contest-scorecard/' ? 'classroom/contest-scorecard'
+      : source === '/library/family-lesson-en.html' ? 'classroom/family-lesson' : null
+    const links = lesson ? ['A4', 'Letter'].map(paper => {
+      const file = downloads.lessons[`${lesson}-${paper}-${locale}.pdf`]
+      return file ? `<a class="text-link" href="${escape(file)}">${escape(translate('Download PDF'))} · ${paper === 'Letter' ? 'US Letter' : paper}</a>` : ''
+    }).filter(Boolean) : []
+    if (source === '/print/') links.push(`<a class="text-link" href="/downloads/${localePath(locale)}/">${escape(translate('Printable materials'))}</a>`)
+    if (links.length) rw.on('main', { element(el) { el.append(`<div class="actions">${links.join(' ')}</div>`, { html:true }) } })
   }
   return render()
 }
@@ -231,6 +244,8 @@ export function publishLocalized(out, assetKey) {
   }
   for (const locale of webLocales) {
     const dictionary = JSON.parse(readFileSync(join(folder, locale + '.json'), 'utf8'))
+    const manifest = join(out, 'downloads', localePath(locale), 'manifest.json')
+    const downloads = existsSync(manifest) ? JSON.parse(readFileSync(manifest, 'utf8')) : undefined
     for (const info of sources) {
       const missing = new Set()
       const translate = (text, required = false) => {
@@ -240,7 +255,7 @@ export function publishLocalized(out, assetKey) {
       }
       const html = transformCopy(info.html, text => translate(text, true))
       if (missing.size) throw Error(`${locale} ${info.file}: ${missing.size} missing translation entries. First: ${[...missing][0]}`)
-      write(localePath(locale) + '/' + info.file, decorate(html, { ...info, locale, translate }))
+      write(localePath(locale) + '/' + info.file, decorate(html, { ...info, locale, translate, downloads }))
     }
     const home = langPrefix(locale) + '/'
     const title = labels.notFound[locale]

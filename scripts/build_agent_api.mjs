@@ -22,6 +22,7 @@ import { flightNoteLabels, flightNotesFor } from '../apps/editor/book/flight-not
 import { defaultPrintPath, plateSteps } from '../apps/editor/plate.js'
 import { selectionHash, singlePath } from '../apps/editor/print-and-play.js'
 import { publicPath, siteLocales } from '../apps/editor/site-navigation.js'
+import { localePath, webLocales } from './localize_site.mjs'
 import { basedOn, creditHtml, creditLine, designLicense, licenseScope } from '../apps/editor/design-license.js'
 import { pageTools } from '../apps/editor/agent-tool-specs.js'
 import { balloonRoute } from '../apps/editor/book/chapters/paper-balloons.js'
@@ -183,17 +184,16 @@ function index(domain) {
   }
 }
 
-const localized = { type: 'object', required: siteLocales, properties: Object.fromEntries(siteLocales.map(lang => [lang, {}])) }
-const parameter = {
-  type: 'object', required: ['name', 'type', 'default', 'description'],
-  properties: {
-    name: { type: 'string' }, type: { enum: ['string', 'integer'] }, enum: { type: 'array' }, minimum: { type: 'integer' },
-    maximum: { type: 'integer' }, multipleOf: { type: 'integer' }, unit: { type: 'string' }, default: {}, description: { type: 'string' }, labels: localized,
-  },
-}
-
 /** The OpenAPI document for the static catalog. Its schemas also check the build (tests/agent-catalog.test.js). */
-export function catalogOpenApi(domain) {
+export function catalogOpenApi(domain, locales = siteLocales) {
+  const localized = { type: 'object', required: siteLocales, properties: Object.fromEntries(locales.map(lang => [lang, {}])) }
+  const parameter = {
+    type: 'object', required: ['name', 'type', 'default', 'description'],
+    properties: {
+      name: { type: 'string' }, type: { enum: ['string', 'integer'] }, enum: { type: 'array' }, minimum: { type: 'integer' },
+      maximum: { type: 'integer' }, multipleOf: { type: 'integer' }, unit: { type: 'string' }, default: {}, description: { type: 'string' }, labels: localized,
+    },
+  }
   const json = ref => ({ content: { 'application/json': { schema: { $ref: '#/components/schemas/' + ref } } } })
   return {
     openapi: '3.1.1',
@@ -201,7 +201,7 @@ export function catalogOpenApi(domain) {
       title: 'Open Flight design catalog',
       version: '1',
       summary: 'Static JSON describing the Open Flight paper models. Read-only, no account or key.',
-      description: 'GET only. Every localized field is an object with en, es and ru. Designs are licensed CC BY-NC 4.0: credit Open Flight with each model\'s credit line and do not use them commercially without permission. For editing with revisions and durable export jobs, run the local API from the source repository.',
+      description: 'GET only. Localized fields are keyed by language tag. The index lists the built languages. Designs are licensed CC BY-NC 4.0: credit Open Flight with each model\'s credit line and do not use them commercially without permission. For editing with revisions and durable export jobs, run the local API from the source repository.',
       license: { name: designLicense.name, identifier: designLicense.spdx },
     },
     servers: [{ url: domain.replace(/\/$/, '') }],
@@ -257,20 +257,20 @@ export function catalogOpenApi(domain) {
 }
 
 /** Everything an agent needs to start, in one short page. */
-function llms(domain, models) {
+function llms(domain, models, locales) {
   const line = item => `- [${item.id} ${item.name.en}](${item.page.en}): ${item.summary.en}. JSON: ${item.detail}`
   const families = [['airplane', 'Airplanes'], ['butterfly', 'Butterflies'], ['object', 'Flying objects']]
   const tools = group => Object.keys(pageTools[group]).map(name => '`' + name + '`').join(', ')
   return `# Open Flight
 
-> ${book.title.en} (${book.collection.en}): fourteen paper models that fly, each from one sheet, with build steps, launch and trim notes and an experiment for each. Free to read and print in English, Spanish (/es/) and Russian (/ru/). The designs are licensed CC BY-NC 4.0: use, adapt and translate them for non-commercial purposes and credit Open Flight with the model's credit line. Selling them or other commercial use needs permission.
+> ${book.title.en} (${book.collection.en}): fourteen paper models that fly, each from one sheet, with build steps, launch and trim notes and an experiment for each. Read and print in ${locales.map(lang => `[${lang}](${domain}${siteLocales.includes(lang) ? publicPath('home', lang) : localePath(lang) + '/'})`).join(', ')}. The designs are licensed CC BY-NC 4.0: use, adapt and translate them for non-commercial purposes and credit Open Flight with the model's credit line. Selling them or other commercial use needs permission.
 
 Model pages and chapters are plain HTML that reads without JavaScript; the labs need it. Every design is also available as JSON, and the labs can be driven by URL or by browser tools.
 
 ## Start here
 
 - [Design catalog index](${domain}api/v1/index.json): models, labs, browser tools, licence and how to credit.
-- [All fourteen designs](${domain}api/v1/models.json): names, pages, printable PDFs, labs and credit lines in en, es and ru.
+- [All fourteen designs](${domain}api/v1/models.json): names, pages, printable PDFs, labs and credit lines by language tag.
 - [OpenAPI for the catalog](${domain}api/v1/openapi.json): read-only static JSON, no account or key, CORS open.
 - [Whole catalog as text](${domain}llms-full.txt): every design's steps, launch, trim and lab settings in English.
 - [Use our designs](${domain}use/): what you may do, what needs permission, how to credit.
@@ -281,7 +281,7 @@ ${families.map(([family, title]) => '### ' + title + '\n\n' + models.filter(item
 
 Also: [The Art of Floating](${domain}${publicPath(balloonRoute, 'en')}), a paper balloon lesson with folding guides.
 
-Classroom workshops (plain HTML, printable, en/es/ru): ${workshops.map(item => `[${item.name.en}](${domain}${publicPath('teachers/' + item.slug, 'en')}) (${item.facts.time.en}, ${item.model.en})`).join(', ')}. Each has a timed plan, materials, a team log and a follow-up question. [All workshops](${domain}${publicPath('teachers', 'en')}).
+Classroom workshops (plain HTML and printable): ${workshops.map(item => `[${item.name.en}](${domain}${publicPath('teachers/' + item.slug, 'en')}) (${item.facts.time.en}, ${item.model.en})`).join(', ')}. Each has a timed plan, materials, a team log and a follow-up question. [All workshops](${domain}${publicPath('teachers', 'en')}).
 
 ## Change a design
 
@@ -405,14 +405,49 @@ export function buildAgentApi(out, { domain, verify = true }) {
     mkdirSync(dirname(join(out, path)), { recursive: true })
     writeFileSync(join(out, path), typeof value === 'string' ? value : JSON.stringify(value, null, 2) + '\n')
   }
-  const models = plates.map(plate => summary(plate, domain))
-  const details = plates.map(plate => detail(plate, domain))
+  const translations = webLocales.flatMap(locale => {
+    const slug = localePath(locale)
+    const path = join(out, 'downloads', slug, 'manifest.json')
+    if (!existsSync(path) || !existsSync(join(out, slug, 'index.html'))) return []
+    const { links } = JSON.parse(readFileSync(path, 'utf8'))
+    const dictionary = JSON.parse(readFileSync(join(out, 'assets/copy/web', locale + '.json'), 'utf8'))
+    return [{ locale, slug, links, dictionary }]
+  })
+  function translate(value, { slug, links, dictionary }) {
+    if (value.startsWith(domain)) {
+      const url = new URL(value)
+      if (links[url.pathname]) url.pathname = links[url.pathname]
+      else if (existsSync(join(out, slug, url.pathname, url.pathname.endsWith('/') ? 'index.html' : ''))) {
+        url.pathname = '/' + slug + url.pathname
+        if (url.searchParams.get('lang') === 'en') url.searchParams.delete('lang')
+      }
+      return url.href
+    }
+    return Object.hasOwn(dictionary, value) ? dictionary[value] : value
+  }
+  const visit = (value, map) => {
+    if (typeof value === 'string') return map(value)
+    if (Array.isArray(value)) return value.map(item => visit(item, map))
+    if (value && typeof value === 'object') return Object.fromEntries(Object.entries(value).map(([key, item]) => [key, visit(item, map)]))
+    return value
+  }
+  function localize(value) {
+    if (Array.isArray(value)) return value.map(localize)
+    if (!value || typeof value !== 'object') return value
+    if (siteLocales.every(lang => Object.hasOwn(value, lang))) return {
+      ...value, ...Object.fromEntries(translations.map(item => [item.locale, visit(value.en, text => translate(text, item))])),
+    }
+    return Object.fromEntries(Object.entries(value).map(([key, item]) => [key, localize(item)]))
+  }
+  const models = localize(plates.map(plate => summary(plate, domain)))
+  const details = localize(plates.map(plate => detail(plate, domain)))
+  const locales = [...siteLocales, ...translations.map(item => item.locale)]
   // Every file and page the catalog points to must exist in this build.
   if (verify) checkLinks(out, domain, details)
-  write('api/v1/index.json', index(domain))
-  write('api/v1/models.json', { license: { ...designLicense, summary: licenseScope.summary }, evidence: catalogEvidence, models })
+  write('api/v1/index.json', { ...localize(index(domain)), languages: locales })
+  write('api/v1/models.json', localize({ license: { ...designLicense, summary: licenseScope.summary }, evidence: catalogEvidence, models }))
   for (const item of details) write('api/v1/models/' + item.slug + '.json', item)
-  write('api/v1/openapi.json', catalogOpenApi(domain))
+  write('api/v1/openapi.json', catalogOpenApi(domain, locales))
   write('.well-known/api-catalog', {
     linkset: [
       { anchor: domain + '.well-known/api-catalog', item: [{ href: domain + 'api/v1/index.json' }] },
@@ -424,7 +459,7 @@ export function buildAgentApi(out, { domain, verify = true }) {
       },
     ],
   })
-  write('llms.txt', llms(domain, models))
+  write('llms.txt', llms(domain, models, locales))
   write('llms-full.txt', llmsFull(domain, details))
   const existing = existsSync(join(out, '_headers')) ? readFileSync(join(out, '_headers'), 'utf8') + '\n' : ''
   write('_headers', existing + headers)

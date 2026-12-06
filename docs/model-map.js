@@ -1,6 +1,7 @@
-import localizedCopy from "./assets/copy/model-map.json?v=f622ac1bf4f9" with { type: "json" }
-import {modelOrigin, originModelIds, pilotStories} from './model-origins.js?v=f622ac1bf4f9';
-import {planeCatalog} from './assets/planes/catalog.js?v=f622ac1bf4f9';
+import localizedCopy from "./assets/copy/model-map.json?v=ce7d156b2efd" with { type: "json" }
+import flyingObjectCopy from './assets/copy/flying-object-map.json?v=ce7d156b2efd' with { type: 'json' };
+import {modelOrigin, originModelIds, pilotStories} from './model-origins.js?v=ce7d156b2efd';
+import {planeCatalog} from './assets/planes/catalog.js?v=ce7d156b2efd';
 
 // Offset the labels to keep their touch targets readable. Lines lead to the sites.
 const labelPositions = {
@@ -18,6 +19,9 @@ const labelPositions = {
   'shaheen-shin': [[57, 31], [57, 29]],
   'crescent-boomerang': [[50, 38], [48, 40]],
   'sky-king': [[94, 27], [90, 17]],
+  ring: [[10, 68], [10, 66]],
+  samara: [[26, 42], [31, 39]],
+  tandem: [[44, 13], [44, 12]],
 };
 
 const labels = localizedCopy["labels"];
@@ -30,7 +34,8 @@ let mapCount = 0;
 export function mountModelMap(element, {model, lang = 'en', onSelect} = {}) {
   const doc = element.ownerDocument;
   const t = labels[lang] ?? labels.en;
-  const records = [...originModelIds.map(id => modelOrigin(id, lang)), ...pilotStories(lang)];
+  const displayLocale = doc.documentElement.dataset.webLocale || lang;
+  const records = [...originModelIds.map(id => modelOrigin(id, displayLocale)), ...pilotStories(lang)];
   const byId = new Map(records.map(record => [record.id, record]));
   let selectedModel = modelOrigin(model, lang)?.id ?? originModelIds[0];
   let active = selectedModel;
@@ -116,6 +121,7 @@ export function mountModelMap(element, {model, lang = 'en', onSelect} = {}) {
     ...Object.fromEntries(planeCatalog.filter(plane => plane.record).map(plane => [plane.model_id, plane.name[lang] ?? plane.name.en])),
     'yuri-gagarin': t.gagarin,
     'john-glenn': t.glenn,
+    ring: 'F1', samara: 'F2', tandem: 'F3',
   };
   const markers = new Map();
 
@@ -152,7 +158,8 @@ export function mountModelMap(element, {model, lang = 'en', onSelect} = {}) {
     markers.set(record.id, ties);
   }
 
-  const groups = [['butterfly', t.butterflies], ['airplane', t.airplanes], ['record', t.records], ['pilot', t.pilots]];
+  const groups = [['butterfly', t.butterflies], ['airplane', t.airplanes], ['record', t.records],
+    ['object', flyingObjectCopy.group[displayLocale] ?? flyingObjectCopy.group.en], ['pilot', t.pilots]];
   const groupOf = record => (record.kind === 'airplane' && record.record ? 'record' : record.kind);
   for (const [kind, label] of groups) {
     const group = node('div', 'of-model-map__list-group');
@@ -203,7 +210,7 @@ export function mountModelMap(element, {model, lang = 'en', onSelect} = {}) {
     detailsTitle.tabIndex = -1;
     detail.append(detailsTitle);
     if (record.scientificName) detail.append(node('p', 'of-model-map__scientific', record.scientificName));
-    detail.append(node('p', 'of-model-map__dateline', `${record.date} · ${record.place}`));
+    detail.append(node('p', 'of-model-map__dateline', [record.date, record.place].filter(Boolean).join(' · ')));
     if (record.locations.length === 1) {
       detail.append(node('p', 'of-model-map__map-note', record.locations[0].label));
     }
@@ -264,7 +271,7 @@ export function mountModelMap(element, {model, lang = 'en', onSelect} = {}) {
     if (record.kind !== 'pilot') selectedModel = id;
     active = id;
     render();
-    if (fromUser) status.textContent = `${record.model}. ${record.date}. ${record.place}.`;
+    if (fromUser) status.textContent = [record.model, record.date, record.place].filter(Boolean).join('. ') + '.';
     if (fromUser && changed) onSelect?.(id);
   }
 

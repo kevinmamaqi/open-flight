@@ -1,6 +1,6 @@
-import { appearanceArtPath } from './model-appearance.js?v=f622ac1bf4f9'
-import { coverSizes, measuredSizes } from './book-size-data.js?v=f622ac1bf4f9'
-import { sheetCatalog } from './family-sheets.js?v=f622ac1bf4f9'
+import { appearanceArtPath } from './model-appearance.js?v=ce7d156b2efd'
+import { coverSizes, measuredSizes } from './book-size-data.js?v=ce7d156b2efd'
+import { sheetCatalog } from './family-sheets.js?v=ce7d156b2efd'
 
 const sheetsById = new Map(sheetCatalog.map(entry => [entry.id,entry]))
 

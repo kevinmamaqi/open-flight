@@ -7,11 +7,13 @@ import {modelOrigin, originModelIds, pilotStories, relatedPilotStories} from '..
 test('each workshop model has localized atlas content, places and sources', () => {
   const butterflies = ['monarch', 'morpho', 'swallowtail'];
   const planeIds = planeCatalog.map(plane => plane.model_id);
-  assert.deepEqual([...originModelIds].sort(), [...butterflies, ...planeIds].sort());
+  assert.deepEqual([...originModelIds].sort(), [...butterflies, ...planeIds, 'ring', 'samara', 'tandem'].sort());
   for (const lang of ['en', 'es', 'ru']) {
     for (const id of originModelIds) {
       const entry = modelOrigin(id, lang);
-      assert.ok(entry.model && entry.place && entry.date && entry.story && entry.discovery);
+      assert.ok(entry.model && entry.place && entry.story && entry.discovery);
+      if (entry.kind === 'object') assert.ok(['lesson', 'publication'].includes(entry.locations[0].kind));
+      else assert.ok(entry.date);
       if (lang !== 'en') assert.notEqual(entry.story, modelOrigin(id, 'en').story);
       assert.ok(entry.sources.every(({label, url}) => label && new URL(url).protocol === 'https:'));
       assert.ok(entry.locations.every(({lat, lon}) => Math.abs(lat) <= 90 && Math.abs(lon) <= 180));

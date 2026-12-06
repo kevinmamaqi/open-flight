@@ -6,32 +6,74 @@
   "name": {
     "en": "Maple spinner",
     "es": "Semilla giratoria",
-    "ru": "Кленовая крылатка"
+    "ru": "Кленовая крылатка",
+    "pt-BR": "Semente de bordo giratória",
+    "zh-Hans": "枫叶旋翼",
+    "de": "Ahorn-Wirbler",
+    "fr": "Samare d'érable",
+    "it": "Elica d'acero",
+    "ja": "カエデの種スピナー",
+    "tr": "Akçaağaç fırıldağı"
   },
   "summary": {
     "en": "A paper maple seed that spins as it falls",
     "es": "Una semilla de arce de papel que gira al caer",
-    "ru": "Бумажная крылатка клёна, которая вращается при падении"
+    "ru": "Бумажная крылатка клёна, которая вращается при падении",
+    "pt-BR": "Uma semente de bordo de papel que gira enquanto cai",
+    "zh-Hans": "一粒下落时会旋转的纸质枫树种子",
+    "de": "Ein Papier-Ahornsamen, der sich im Fall dreht",
+    "fr": "Une graine d'érable en papier qui tournoie en tombant",
+    "it": "Un seme d'acero di carta che gira mentre cade",
+    "ja": "落ちながら回転する紙のカエデの種",
+    "tr": "Düşerken dönen bir kâğıt akçaağaç tohumu"
   },
   "flight": {
     "en": "Spinner · drop from high",
     "es": "Semilla giratoria · suéltala desde lo alto",
-    "ru": "Крылатка · отпустить с высоты"
+    "ru": "Крылатка · отпустить с высоты",
+    "pt-BR": "Girador · soltar do alto",
+    "zh-Hans": "旋翼 · 从高处松手",
+    "de": "Wirbler · aus der Höhe fallen lassen",
+    "fr": "Toupie · lâcher de haut",
+    "it": "Elica · lascia cadere dall'alto",
+    "ja": "スピナー · 高い所から落とす",
+    "tr": "Fırıldak · yüksekten bırak"
   },
   "provenance": {
     "en": "Classic design",
     "es": "Diseño clásico",
-    "ru": "Классическая модель"
+    "ru": "Классическая модель",
+    "pt-BR": "Modelo clássico",
+    "zh-Hans": "经典设计",
+    "de": "Klassisches Design",
+    "fr": "Modèle classique",
+    "it": "Modello classico",
+    "ja": "クラシックなデザイン",
+    "tr": "Klasik tasarım"
   },
   "basedOn": {
     "en": "after the maple seed activity by Gregory Vogt, NASA Glenn",
     "es": "basado en la actividad de la semilla de arce de Gregory Vogt, NASA Glenn",
-    "ru": "по мотивам занятия Грегори Вогта (NASA Glenn) о крылатке клёна"
+    "ru": "по мотивам занятия Грегори Вогта (NASA Glenn) о крылатке клёна",
+    "pt-BR": "inspirado na atividade da semente de bordo de Gregory Vogt, NASA Glenn",
+    "zh-Hans": "仿自 NASA 格伦研究中心 Gregory Vogt 的枫树种子活动",
+    "de": "nach der Ahornsamen-Aktivität von Gregory Vogt, NASA Glenn",
+    "fr": "d’après l’activité samare d’érable de Gregory Vogt, NASA Glenn",
+    "it": "da un'attività sul seme d'acero di Gregory Vogt, NASA Glenn",
+    "ja": "NASAグレンのGregory Vogtによるカエデの種アクティビティをもとに設計",
+    "tr": "Gregory Vogt, NASA Glenn'in akçaağaç tohumu etkinliğinden uyarlanmıştır"
   },
   "page": {
     "en": "https://openflight.design/flying-objects/samara/",
     "es": "https://openflight.design/es/flying-objects/samara/",
-    "ru": "https://openflight.design/ru/flying-objects/samara/"
+    "ru": "https://openflight.design/ru/flying-objects/samara/",
+    "pt-BR": "https://openflight.design/pt-br/flying-objects/samara/",
+    "zh-Hans": "https://openflight.design/zh-hans/flying-objects/samara/",
+    "de": "https://openflight.design/de/flying-objects/samara/",
+    "fr": "https://openflight.design/fr/flying-objects/samara/",
+    "it": "https://openflight.design/it/flying-objects/samara/",
+    "ja": "https://openflight.design/ja/flying-objects/samara/",
+    "tr": "https://openflight.design/tr/flying-objects/samara/"
   },
   "detail": "https://openflight.design/api/v1/models/samara.json",
   "image": "https://openflight.design/assets/viewer/samara-field.webp",
@@ -39,12 +81,26 @@
     "A4": {
       "en": "https://openflight.design/print/singles/F2-a4-en.pdf",
       "es": "https://openflight.design/print/singles/F2-a4-es.pdf",
-      "ru": "https://openflight.design/print/singles/F2-a4-ru.pdf"
+      "ru": "https://openflight.design/print/singles/F2-a4-ru.pdf",
+      "pt-BR": "https://openflight.design/downloads/pt-br/print/singles/F2-a4-pt-BR.pdf",
+      "zh-Hans": "https://openflight.design/downloads/zh-hans/print/singles/F2-a4-zh-Hans.pdf",
+      "de": "https://openflight.design/downloads/de/print/singles/F2-a4-de.pdf",
+      "fr": "https://openflight.design/downloads/fr/print/singles/F2-a4-fr.pdf",
+      "it": "https://openflight.design/downloads/it/print/singles/F2-a4-it.pdf",
+      "ja": "https://openflight.design/downloads/ja/print/singles/F2-a4-ja.pdf",
+      "tr": "https://openflight.design/downloads/tr/print/singles/F2-a4-tr.pdf"
     },
     "US_LETTER": {
       "en": "https://openflight.design/print/singles/F2-letter-en.pdf",
       "es": "https://openflight.design/print/singles/F2-letter-es.pdf",
-      "ru": "https://openflight.design/print/singles/F2-letter-ru.pdf"
+      "ru": "https://openflight.design/print/singles/F2-letter-ru.pdf",
+      "pt-BR": "https://openflight.design/downloads/pt-br/print/singles/F2-letter-pt-BR.pdf",
+      "zh-Hans": "https://openflight.design/downloads/zh-hans/print/singles/F2-letter-zh-Hans.pdf",
+      "de": "https://openflight.design/downloads/de/print/singles/F2-letter-de.pdf",
+      "fr": "https://openflight.design/downloads/fr/print/singles/F2-letter-fr.pdf",
+      "it": "https://openflight.design/downloads/it/print/singles/F2-letter-it.pdf",
+      "ja": "https://openflight.design/downloads/ja/print/singles/F2-letter-ja.pdf",
+      "tr": "https://openflight.design/downloads/tr/print/singles/F2-letter-tr.pdf"
     }
   },
   "lab": null,
@@ -52,12 +108,26 @@
   "credit": {
     "en": "Maple spinner (F2) by Open Flight, after the maple seed activity by Gregory Vogt, NASA Glenn. openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
     "es": "«Semilla giratoria» (F2), de Open Flight, basado en la actividad de la semilla de arce de Gregory Vogt, NASA Glenn. openflight.design/es/flying-objects/samara/ · CC BY-NC 4.0",
-    "ru": "«Кленовая крылатка» (F2), Open Flight, по мотивам занятия Грегори Вогта (NASA Glenn) о крылатке клёна. openflight.design/ru/flying-objects/samara/ · CC BY-NC 4.0"
+    "ru": "«Кленовая крылатка» (F2), Open Flight, по мотивам занятия Грегори Вогта (NASA Glenn) о крылатке клёна. openflight.design/ru/flying-objects/samara/ · CC BY-NC 4.0",
+    "pt-BR": "Rotor de bordo (F2) por Open Flight, inspirado na atividade de semente de bordo por Gregory Vogt, NASA Glenn. openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
+    "zh-Hans": "枫树旋转翼（F2），作者 Open Flight，改编自 NASA Glenn 的 Gregory Vogt 设计的枫树种子活动。openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
+    "de": "Ahorn-Wirbler (F2) von Open Flight, nach der Ahornsamen-Aktivität von Gregory Vogt, NASA Glenn. openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
+    "fr": "Graine d’érable tournante (F2) par Open Flight, d’après l’activité graine d’érable de Gregory Vogt, NASA Glenn. openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
+    "it": "Elica d'acero (F2) di Open Flight, ispirata all'attività sul seme d'acero di Gregory Vogt, NASA Glenn. openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
+    "ja": "カエデスピナー (F2) 作成: Open Flight（Gregory Vogt, NASA Glenn のカエデの種アクティビティに基づく）。openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
+    "tr": "Akçaağaç fırıldağı (F2), Open Flight tarafından, Gregory Vogt, NASA Glenn'in akçaağaç tohumu etkinliğinden esinlenerek. openflight.design/flying-objects/samara/ · CC BY-NC 4.0"
   },
   "materials": {
     "en": "The maple wing template, scissors and one small metal paper clip. A helper can cut the outline.",
     "es": "La plantilla del ala de arce, tijeras y un clip metálico pequeño. Pide ayuda para recortar el contorno.",
-    "ru": "Шаблон крылатки, ножницы и одна небольшая металлическая скрепка. Вырезать удобнее вдвоём."
+    "ru": "Шаблон крылатки, ножницы и одна небольшая металлическая скрепка. Вырезать удобнее вдвоём.",
+    "pt-BR": "O molde da asa de bordo, tesoura e um clipe de papel pequeno de metal. Um ajudante pode recortar o contorno.",
+    "zh-Hans": "枫树机翼模板、剪刀和一枚小号金属回形针。助手可以帮忙剪下轮廓。",
+    "de": "Die Ahornflügel-Vorlage, eine Schere und eine kleine Metall-Büroklammer. Eine Hilfsperson kann den Umriss ausschneiden.",
+    "fr": "Le modèle d’aile d’érable, des ciseaux et un petit trombone en métal. Un accompagnateur peut découper le contour.",
+    "it": "Il modello dell'ala d'acero, forbici e una piccola graffetta metallica. Un aiutante può ritagliare il contorno.",
+    "ja": "カエデの翼の型紙、はさみ、小さな金属製ゼムクリップ1個。大人が輪郭を切るのを手伝ってもよいでしょう。",
+    "tr": "Akçaağaç kanat şablonu, makas ve bir küçük metal ataş. Bir yardımcı dış hattı kesebilir."
   },
   "steps": {
     "en": [
@@ -113,12 +183,145 @@
         "step": 4,
         "action": "Помощник повыше держит кончик крыла как можно выше, около 2 м и не ниже 1,5 м, скрепкой вниз, и разжимает пальцы. Считайте полные обороты."
       }
+    ],
+    "pt-BR": [
+      {
+        "step": 1,
+        "action": "Recorte ao longo da linha contínua ao redor da asa impressa. Mantenha a asa e sua base arredondada em uma única peça."
+      },
+      {
+        "step": 2,
+        "action": "Deslize o clipe na borda curta no ponto A. O lado comprido deve ficar plano sobre o papel."
+      },
+      {
+        "step": 3,
+        "action": "Com o lado impresso para cima, levante levemente a borda longa pontilhada com os dedos para dar à asa uma leve curvatura."
+      },
+      {
+        "step": 4,
+        "action": "Um ajudante alto segura a ponta da asa o mais alto que puder, cerca de 2 m e nunca menos de 1.5 m, com o clipe apontando para baixo, e abre os dedos. Observe as voltas completas."
+      }
+    ],
+    "zh-Hans": [
+      {
+        "step": 1,
+        "action": "沿着打印机翼外侧的实线剪下。保持机翼和圆弧形的翼根连成一体。"
+      },
+      {
+        "step": 2,
+        "action": "将回形针滑套在圆点 A 处的短边上。回形针较长的一侧应平贴在纸面上。"
+      },
+      {
+        "step": 3,
+        "action": "打印面朝上，用手指轻轻向上托起带虚线的长边，让机翼形成浅浅的卷曲。"
+      },
+      {
+        "step": 4,
+        "action": "请高个子助手尽可能高地捏住翼尖（约 2 米，绝不低于 1.5 米），回形针朝下，松开手指。数一数完整旋转的圈数。"
+      }
+    ],
+    "de": [
+      {
+        "step": 1,
+        "action": "Schneide entlang der durchgezogenen Linie um den gedruckten Flügel. Lass den Flügel und seinen abgerundeten Ansatz an einem Stück."
+      },
+      {
+        "step": 2,
+        "action": "Schiebe die Klammer an Punkt A auf die kurze Kante. Ihre lange Seite sollte flach auf dem Papier liegen."
+      },
+      {
+        "step": 3,
+        "action": "Hebe mit der bedruckten Seite nach oben die gepunktete lange Kante leicht mit den Fingern an, um dem Flügel eine leichte Wölbung zu geben."
+      },
+      {
+        "step": 4,
+        "action": "Eine große Hilfsperson hält die Flügelspitze so hoch wie möglich, etwa 2 m und nie tiefer als 1.5 m, mit der Klammer nach unten, und öffnet die Finger. Achte auf vollständige Drehungen."
+      }
+    ],
+    "fr": [
+      {
+        "step": 1,
+        "action": "Découpe le long du trait plein autour de l’aile imprimée. Garde l’aile et sa base arrondie d’un seul tenant."
+      },
+      {
+        "step": 2,
+        "action": "Glisse le trombone sur le bord court au point A. Son grand côté doit reposer à plat sur le papier."
+      },
+      {
+        "step": 3,
+        "action": "Face imprimée vers le haut, relève légèrement le grand bord en pointillés avec tes doigts pour donner à l’aile une légère courbure."
+      },
+      {
+        "step": 4,
+        "action": "Un grand accompagnateur tient le bout de l’aile aussi haut qu’il peut, environ 2 m et jamais moins de 1.5 m, trombone vers le bas, et ouvre les doigts. Compte les tours complets."
+      }
+    ],
+    "it": [
+      {
+        "step": 1,
+        "action": "Ritaglia lungo la linea continua attorno all'ala stampata. Tieni l'ala e la sua radice arrotondata in un unico pezzo."
+      },
+      {
+        "step": 2,
+        "action": "Fai scorrere la graffetta sul bordo corto al punto A. Il suo lato lungo deve appoggiarsi piatto sulla carta."
+      },
+      {
+        "step": 3,
+        "action": "Con il lato stampato rivolto verso l'alto, solleva leggermente con le dita il bordo lungo tratteggiato per dare all'ala una leggera curvatura."
+      },
+      {
+        "step": 4,
+        "action": "Un aiutante alto tiene la punta dell'ala il più in alto possibile, a circa 2 m e mai sotto 1.5 m, con la graffetta rivolta verso il basso, e apre le dita. Osserva i giri completi."
+      }
+    ],
+    "ja": [
+      {
+        "step": 1,
+        "action": "印刷された翼の周りの実線に沿って切り抜きます。翼と丸い付け根が1つのパーツになるようにします。"
+      },
+      {
+        "step": 2,
+        "action": "短い辺の点 A の位置にクリップを差し込みます。クリップの長い面が紙に平らに沿うようにします。"
+      },
+      {
+        "step": 3,
+        "action": "印刷面を上にして、点線の長い縁を指で少し持ち上げ、翼に浅いカーブをつけます。"
+      },
+      {
+        "step": 4,
+        "action": "背の高い大人が、クリップを下に向けて翼の先端をできるだけ高く（約 2 m、最低でも 1.5 m）持ち、指を離します。完全に1回転した回数を数えます。"
+      }
+    ],
+    "tr": [
+      {
+        "step": 1,
+        "action": "Yazdırılan kanadın etrafındaki düz çizgi boyunca kes. Kanadı ve yuvarlak kökünü tek parça halinde tut."
+      },
+      {
+        "step": 2,
+        "action": "Ataşı A noktasındaki kısa kenara geçir. Uzun tarafı kâğıdın üzerinde düz durmalıdır."
+      },
+      {
+        "step": 3,
+        "action": "Yazdırılan yüzü yukarı bakacak şekilde, kanada hafif bir kıvrım vermek için noktalı uzun kenarı parmaklarınla hafifçe kaldır."
+      },
+      {
+        "step": 4,
+        "action": "Uzun boylu bir yardımcı kanat ucunu uzanabildiği kadar yüksekte tutar, yaklaşık 2 m ve asla 1.5 m'den alçak değil, ataş aşağı bakacak şekilde, ve parmaklarını açar. Tam dönüşleri izle."
+      }
     ]
   },
   "launch": {
     "en": "An adult standing on the floor holds the wing tip with the clip pointing down. Release from the same height each time (at least 1.5 m) without pushing. Watch from the side, outside the drop zone. Count complete turns, including zero.",
     "es": "Un adulto de pie en el suelo sujeta la punta del ala con el clip hacia abajo. La suelta sin empujar, siempre desde la misma altura (al menos 1,5 m). Observa de lado, fuera de la zona de caída. Cuenta las vueltas completas, incluso si son cero.",
-    "ru": "Взрослый, стоя на полу, держит крыло за кончик, скрепкой вниз. Каждый раз отпускает с одной высоты (не менее 1,5 м), без толчка. Наблюдайте сбоку, вне зоны падения. Считайте полные обороты, записывая и нули."
+    "ru": "Взрослый, стоя на полу, держит крыло за кончик, скрепкой вниз. Каждый раз отпускает с одной высоты (не менее 1,5 м), без толчка. Наблюдайте сбоку, вне зоны падения. Считайте полные обороты, записывая и нули.",
+    "pt-BR": "Um adulto em pé no chão segura a ponta da asa com o clipe apontando para baixo. Solte da mesma altura todas as vezes (pelo menos 1.5 m) sem empurrar. Observe de lado, fora da zona de queda. Conte as voltas completas, incluindo zero.",
+    "zh-Hans": "一位站在地板上的成年人捏住翼尖，回形针朝下。每次从相同高度（至少 1.5 米）松手，不要用力推。从侧面、下落区域外观察。数出完整旋转的圈数，包括零圈。",
+    "de": "Ein Erwachsener steht auf dem Boden und hält die Flügelspitze mit der Klammer nach unten. Jedes Mal aus derselben Höhe (mindestens 1.5 m) ohne Schubsen loslassen. Von der Seite außerhalb der Fallzone beobachten. Vollständige Drehungen zählen, einschließlich null.",
+    "fr": "Un adulte debout sur le sol tient le bout de l’aile avec le trombone vers le bas. Lâche de la même hauteur à chaque fois (au moins 1.5 m) sans pousser. Observe de côté, hors de la zone de chute. Compte les tours complets, y compris zéro.",
+    "it": "Un adulto in piedi sul pavimento tiene la punta dell'ala con la graffetta rivolta verso il basso. Lascia andare ogni volta dalla stessa altezza (almeno 1.5 m) senza spingere. Osserva di lato, fuori dalla zona di caduta. Conta i giri completi, compreso lo zero.",
+    "ja": "床に立った大人が、クリップを下に向けて翼の先端を持ちます。毎回同じ高さ（少なくとも 1.5 m）から、押さずに手を離します。落下地点の外側から横目で観察し、0回を含めて完全に1回転した回数を数えます。",
+    "tr": "Yerde duran bir yetişkin kanat ucunu ataş aşağı bakacak şekilde tutar. Her seferinde itmeden aynı yükseklikten (en az 1.5 m) bırakır. Düşme alanının dışından, yandan izle. Sıfır dahil tam dönüşleri say."
   },
   "trim": {
     "en": {
@@ -183,6 +386,153 @@
         }
       ],
       "note": "Что попробовать. Эти советы основаны на поведении бумажных планёров. На этой модели их ещё не проверяли."
+    },
+    "pt-BR": {
+      "rows": [
+        {
+          "see": "Cai reto para baixo",
+          "fix": "Solte de mais alto. Depois curve a borda pontilhada um pouco mais."
+        },
+        {
+          "see": "Balança ou cambaleia",
+          "fix": "Coloque o clipe em A, mais perto da borda dianteira."
+        },
+        {
+          "see": "Gira, mas cai rápido",
+          "fix": "Use papel mais leve ou um clipe menor. Achate a metade externa da asa."
+        },
+        {
+          "see": "O clipe escorrega",
+          "fix": "Empurre-o mais para dentro, bem plano contra o papel."
+        }
+      ],
+      "note": "O que tentar. Esses ajustes seguem como planadores de papel se comportam. Eles ainda não foram testados neste modelo."
+    },
+    "zh-Hans": {
+      "rows": [
+        {
+          "see": "直直往下掉",
+          "fix": "从更高处松手。然后再把虚线边多卷曲一点。"
+        },
+        {
+          "see": "左右飘荡或翻滚",
+          "fix": "把回形针移到更靠近前缘的 A 处。"
+        },
+        {
+          "see": "会旋转但下落很快",
+          "fix": "换用更轻的纸或更小的回形针。把机翼外侧的一半压平一些。"
+        },
+        {
+          "see": "回形针滑落",
+          "fix": "把它再往里推一些，平贴在纸面上。"
+        }
+      ],
+      "note": "可尝试的调整。这些修正方法基于纸滑翔机的飞行规律，尚未在本款设计上经过实测。"
+    },
+    "de": {
+      "rows": [
+        {
+          "see": "Fällt gerade nach unten",
+          "fix": "Lass ihn aus größerer Höhe fallen. Wölbe dann die gepunktete Kante etwas stärker."
+        },
+        {
+          "see": "Flattert oder taumelt",
+          "fix": "Setze die Klammer auf A, näher an die Vorderkante."
+        },
+        {
+          "see": "Dreht sich, fällt aber schnell",
+          "fix": "Verwende leichteres Papier oder eine kleinere Klammer. Drücke die äußere Hälfte des Flügels flacher."
+        },
+        {
+          "see": "Die Klammer rutscht",
+          "fix": "Schiebe sie weiter auf, flach an das Papier gedrückt."
+        }
+      ],
+      "note": "Was man ausprobieren kann. Diese Korrekturen folgen dem Verhalten von Papiergleitern. An diesem Modell wurden sie noch nicht getestet."
+    },
+    "fr": {
+      "rows": [
+        {
+          "see": "Tombe tout droit",
+          "fix": "Lâche-la de plus haut. Puis courbe un peu plus le bord en pointillés."
+        },
+        {
+          "see": "Volettement ou culbute",
+          "fix": "Mets le trombone en A, plus près du bord avant."
+        },
+        {
+          "see": "Tourne mais tombe vite",
+          "fix": "Utilise du papier plus léger ou un trombone plus petit. Aplatis la moitié extérieure de l’aile."
+        },
+        {
+          "see": "Le trombone glisse",
+          "fix": "Enfonce-le davantage, bien à plat contre le papier."
+        }
+      ],
+      "note": "Que tenter. Ces réglages suivent le comportement habituel des planeurs en papier. Ils n'ont pas encore été testés sur ce modèle."
+    },
+    "it": {
+      "rows": [
+        {
+          "see": "Cade dritto verso il basso",
+          "fix": "Lascialo cadere da più in alto. Poi curva un po' di più il bordo tratteggiato."
+        },
+        {
+          "see": "Sfarfalla o si ribalta",
+          "fix": "Metti la graffetta in A, più vicino al bordo anteriore."
+        },
+        {
+          "see": "Ruota ma cade veloce",
+          "fix": "Usa carta più leggera o una graffetta più piccola. Appiattisci la metà esterna dell'ala."
+        },
+        {
+          "see": "La graffetta scivola",
+          "fix": "Spingila più a fondo, piatta contro la carta."
+        }
+      ],
+      "note": "Che cosa provare. Questi aggiustamenti seguono il comportamento degli alianti di carta. Non sono ancora stati testati su questo modello."
+    },
+    "ja": {
+      "rows": [
+        {
+          "see": "まっすぐ下に落ちる",
+          "fix": "もっと高い位置から落としてみてください。それでもだめなら、点線の縁をもう少しだけカールさせます。"
+        },
+        {
+          "see": "ひらひら揺れたり、宙返りしたりする",
+          "fix": "クリップを前端に近い A の位置に付けます。"
+        },
+        {
+          "see": "回転するが、速く落ちる",
+          "fix": "もっと軽い紙か、小さなクリップを使います。翼の外側の半分を平らにしてください。"
+        },
+        {
+          "see": "クリップがすべる",
+          "fix": "紙に平らに沿うように、もっと奥までしっかり差し込みます。"
+        }
+      ],
+      "note": "試すべきこと。これらの修正方法は紙のグライダーの一般的な性質に基づいています。このデザインではまだテストされていません。"
+    },
+    "tr": {
+      "rows": [
+        {
+          "see": "Dümdüz aşağı düşer",
+          "fix": "Daha yüksekten bırak. Sonra noktalı kenarı biraz daha kıvır."
+        },
+        {
+          "see": "Çırpınır veya takla atar",
+          "fix": "Ataşı ön kenara daha yakın olan A'ya tak."
+        },
+        {
+          "see": "Döner ama hızlı düşer",
+          "fix": "Daha hafif kâğıt veya daha küçük bir ataş kullan. Kanadın dış yarısını düzleştir."
+        },
+        {
+          "see": "Ataş kayıyor",
+          "fix": "Kâğıda düz basacak şekilde daha ileri it."
+        }
+      ],
+      "note": "Ne denenmeli. Bu düzeltmeler kağıt planörlerin nasıl davrandığına dayanır. Bu tasarım üzerinde henüz test edilmemiştir."
     }
   },
   "howItFlies": {
@@ -224,6 +574,97 @@
         "Лентинк с коллегами (2009) показали устойчивый вихрь у передней кромки вращающихся крылаток клёна, который увеличивает их подъёмную силу. Шеффер с коллегами (2024) обнаружили, что скорость снижения подчиняется простому балансу сопротивления по площади крыла, видимой снизу, и что крылатки продолжают вращаться, даже потеряв до 40 % площади крыла, а скорость снижения меняется меньше чем на 15 %, когда масса увеличивается более чем вдвое.",
         "Метки A и B находятся в 4,4 и 13,4 мм от передней кромки на основании шириной 16,3 мм, поэтому скрепка смещает равновесие поперёк крыла. Со скрепкой 0,3 г на бумаге 80 г/м² по нашей оценке точка равновесия примерно в 26 мм от основания. Это оценки по печатной форме."
       ]
+    },
+    "pt-BR": {
+      "lead": "Uma semente de bordo é uma asa com uma semente pesada na base. Seu clipe é a semente. Solte, e a asa começa a girar como a hélice de um helicóptero.",
+      "body": [
+        "Quando você solta, a ponta pesada vai na frente e a asa inclina. O ar empurrando a asa inclinada e curvada faz ela girar.",
+        "Assim que gira, toda a asa varre o ar como a hélice de um helicóptero, e o ar a empurra para cima. Esse empurrão desacelera a queda. Ela gira em torno do seu ponto de equilíbrio, perto do clipe, e a asa sobe um pouco em direção à ponta, traçando um cone.",
+        "Solte de pelo menos 1.5 m. De mais baixo, pode cair no chão antes de começar a girar."
+      ],
+      "grownUps": [
+        "Cada seção da asa encontra ar que combina seu movimento circular com o fluxo ascendente da queda. Na maior parte da envergadura, a força resultante inclina-se para a frente e impulsiona a rotação, enquanto o arrasto perto da base resiste a ela. A autorrotação estável, um giro que o próprio ar da queda mantém, equilibra os dois, e a força vertical equilibra o peso. A atividade da NASA Glenn explica que o centro de massa da semente fica perto de uma ponta enquanto seu centro de sustentação fica perto do meio, e que a rotação traça um cone ao redor do eixo de queda.",
+        "Lentink e colegas (2009) mostraram um vórtice de bordo de ataque estável em sementes de bordo giratórias, o que aumenta sua sustentação. Schaeffer e colegas (2024) descobriram que a velocidade de descida segue um equilíbrio simples de arrasto na área da asa vista de baixo, e que sâmaras continuam autorrotacionando após perder até 40% da área da asa, com a velocidade de descida mudando menos de 15% quando sua massa mais que dobra.",
+        "As posições A e B do clipe ficam a 4.4 e 13.4 mm da borda dianteira na base de 16.3 mm, então mover o clipe desloca o equilíbrio ao longo da corda. Com um clipe de 0.3 g em papel de 80 g/m², nossa estimativa coloca o equilíbrio a cerca de 26 mm da base. Essas são estimativas a partir da forma impressa."
+      ]
+    },
+    "zh-Hans": {
+      "lead": "枫树种子是一片带有沉重种子的单翼。你的回形针就是那颗种子。松开手，机翼就会像直升机桨叶一样开始旋转。",
+      "body": [
+        "当你松手时，较重的一端朝下，机翼倾斜。空气推挤倾斜且略微卷曲的机翼，使其转动起来。",
+        "一旦转动起来，整片机翼就会像直升机桨叶一样扫过空气，空气向上托举机翼。这股推力减缓了下落速度。它围绕靠近回形针的重心旋转，翼尖略微向上扬起，划出一个圆锥形。",
+        "请从至少 1.5 米高处松手。如果高度太低，它可能在开始旋转前就落地了。"
+      ],
+      "grownUps": [
+        "机翼的每一段都迎面遇到由圆周运动和下落上升气流合成的气流。在翼展的大部分区域，合成力向前倾斜并驱动旋转，而翼根附近的阻力则阻碍旋转。稳定的自转——即由下落气流自身维持的旋转——使两者达到平衡，垂直方向的力也与重力平衡。NASA Glenn 的活动解释说，种子的质心靠近一端，而升力中心靠近中部，旋转时围绕下落轴线划出一个圆锥。",
+        "Lentink 及其同事（2009）证明了旋转的枫树种子上存在稳定的前缘涡，这提高了它们的升力。Schaeffer 及其同事（2024）发现，下落速度遵循基于俯视翼面积的简单阻力平衡模型，且翅果在失去高达 40% 的翼面积后仍能保持自转；当质量增加一倍以上时，下落速度的变化不到 15%。",
+        "在 16.3 毫米宽的翼根上，回形针位置 A 和 B 分别距前缘 4.4 毫米和 13.4 毫米，因此移动回形针会改变弦向的重心位置。在 80 克/平方米的纸张上使用 0.3 克回形针时，我们的估算认为重心距离翼根约 26 毫米。这些均为根据打印形状得出的估算值。"
+      ]
+    },
+    "de": {
+      "lead": "Ein Ahornsamen ist ein einzelner Flügel mit einem schweren Samen am Ansatz. Deine Klammer ist der Samen. Lass los, und der Flügel beginnt sich wie ein Hubschrauberrotorblatt zu drehen.",
+      "body": [
+        "Wenn du loslässt, geht das schwere Ende voran und der Flügel kippt. Die Luft, die gegen den gekippten, gewölbten Flügel drückt, bringt ihn zum Drehen.",
+        "Sobald er sich dreht, streicht der ganze Flügel wie ein Hubschrauberrotorblatt durch die Luft, und die Luft drückt von unten gegen ihn. Dieser Druck bremst den Fall. Er dreht sich um seinen Schwerpunkt nahe der Klammer, und der Flügel hebt sich zur Spitze hin leicht an, wodurch er einen Kegel beschreibt.",
+        "Lass ihn aus mindestens 1.5 m Höhe fallen. Aus geringerer Höhe landet er möglicherweise, bevor er sich zu drehen beginnt."
+      ],
+      "grownUps": [
+        "Jeder Abschnitt des Flügels trifft auf Luft, die seine Kreisbewegung mit der Aufwärtsströmung des Falls kombiniert. Über einen Großteil der Spannweite neigt sich die resultierende Kraft nach vorne und treibt die Drehung an, während der Luftwiderstand nahe dem Ansatz ihr entgegenwirkt. Eine gleichmäßige Autorotation – eine Drehung, die die fallende Luft selbst aufrechterhält – gleicht beides aus, und die vertikale Kraft gleicht das Gewicht aus. Die Aktivität von NASA Glenn erklärt, dass der Schwerpunkt des Samens nahe einem Ende liegt, während sein Auftriebszentrum nahe der Mitte liegt, und dass die Drehung einen Kegel um die Fallachse beschreibt.",
+        "Lentink und Kolleginnen (2009) wiesen einen stabilen Vorderkantenwirbel an sich drehenden Ahornsamen nach, der deren Auftrieb erhöht. Schaeffer und Kolleginnen (2024) fanden heraus, dass die Sinkgeschwindigkeit einem einfachen Widerstandsgleichgewicht auf der von unten sichtbaren Flügelfläche folgt und dass Flügelnüsse auch nach dem Verlust von bis zu 40 % ihrer Flügelfläche weiter autorotieren, wobei sich die Sinkgeschwindigkeit um weniger als 15 % ändert, wenn sich ihre Masse mehr als verdoppelt.",
+        "Die Klammerpositionen A und B liegen 4.4 und 13.4 mm von der Vorderkante entfernt über den 16.3 mm breiten Ansatz, sodass das Verschieben der Klammer das Gleichgewicht über die Flügeltiefe verlagert. Mit einer 0.3-g-Klammer auf 80-g/m²-Papier liegt unsere Schätzung für den Schwerpunkt bei etwa 26 mm vom Ansatz entfernt. Dies sind Schätzungen anhand der gedruckten Form."
+      ]
+    },
+    "fr": {
+      "lead": "Une graine d’érable est une aile avec une graine lourde à sa base. Ton trombone est la graine. Lâche-la, et l’aile se met à tourner comme une pale d’hélicoptère.",
+      "body": [
+        "Quand tu lâches, le bout lourd part en premier et l’aile s’incline. L’air qui pousse sur l’aile inclinée et courbée la fait tourner.",
+        "Une fois qu’elle tourne, toute l’aile balaie l’air comme une pale d’hélicoptère, et l’air pousse dessus vers le haut. Cette poussée ralentit la chute. Elle tourne autour de son point d’équilibre, près du trombone, et l’aile remonte un peu vers le bout, en traçant un cône.",
+        "Lâche-la d’au moins 1.5 m. De plus bas, elle risque d’atterrir avant de commencer à tourner."
+      ],
+      "grownUps": [
+        "Chaque section de l’aile rencontre de l’air qui combine son mouvement circulaire avec le flux ascendant de la chute. Sur une grande partie de l’envergure, la force résultante s’incline vers l’avant et entretient la rotation, tandis que la traînée près de la base y résiste. L’autorotation stable, une rotation que l’air de la chute entretient lui-même, équilibre les deux, et la force verticale équilibre le poids. L’activité de NASA Glenn explique que le centre de masse de la graine se trouve près d’une extrémité tandis que son centre de portance est près du milieu, et que la rotation trace un cône autour de l’axe de chute.",
+        "Lentink et ses collègues (2009) ont mis en évidence un tourbillon de bord d’attaque stable sur les graines d’érable en rotation, ce qui augmente leur portance. Schaeffer et ses collègues (2024) ont montré que la vitesse de descente suit un simple équilibre de traînée sur la surface de l’aile vue de dessous, et que les samares continuent d’autoroter après avoir perdu jusqu’à 40 % de la surface de leur aile, avec une vitesse de descente variant de moins de 15 % lorsque leur masse fait plus que doubler.",
+        "Les positions A et B du trombone se trouvent à 4.4 et 13.4 mm du bord avant sur les 16.3 mm de la base, donc déplacer le trombone décale l’équilibre le long de la corde. Avec un trombone de 0.3 g sur du papier de 80 g/m², notre estimation place l’équilibre à environ 26 mm de la base. Ce sont des estimations d’après la forme imprimée."
+      ]
+    },
+    "it": {
+      "lead": "Un seme d'acero è un'ala con un seme pesante alla radice. La tua graffetta è il seme. Lascialo andare e l'ala inizia a ruotare come la pala di un elicottero.",
+      "body": [
+        "Quando lo lasci andare, l'estremità pesante scende per prima e l'ala si inclina. L'aria che spinge sull'ala inclinata e curvata la fa girare.",
+        "Una volta che gira, tutta l'ala fende l'aria come la pala di un elicottero e l'aria spinge verso l'alto su di essa. Questa spinta rallenta la caduta. Ruota attorno al suo punto di equilibrio, vicino alla graffetta, e l'ala si alza leggermente verso la punta, tracciando un cono.",
+        "Lascialo cadere da almeno 1.5 m. Da più in basso, potrebbe toccare terra prima di iniziare a ruotare."
+      ],
+      "grownUps": [
+        "Ogni sezione dell'ala incontra aria che combina il moto circolare con il flusso verso l'alto della caduta. Su gran parte dell'apertura alare la forza risultante si inclina in avanti e alimenta la rotazione, mentre la resistenza vicino alla radice la frena. L'autorotazione stazionaria, una rotazione che l'aria stessa della caduta mantiene attiva, bilancia le due forze, e la forza verticale bilancia il peso. L'attività della NASA Glenn spiega che il centro di massa del seme si trova vicino a un'estremità mentre il centro di portanza è vicino al centro, e che la rotazione traccia un cono attorno all'asse di caduta.",
+        "Lentink e colleghi (2009) hanno mostrato un vortice di bordo d'attacco stabile sui semi d'acero rotanti, che ne aumenta la portanza. Schaeffer e colleghi (2024) hanno scoperto che la velocità di discesa segue un semplice equilibrio di resistenza sull'area alare vista dal basso, e che le samare continuano l'autorotazione dopo aver perso fino al 40% dell'area alare, con una variazione della velocità di discesa inferiore al 15% quando la massa più che raddoppia.",
+        "Le posizioni A e B della graffetta si trovano a 4.4 e 13.4 mm dal bordo anteriore lungo la radice di 16.3 mm, quindi spostare la graffetta sposta l'equilibrio lungo la corda. Con una graffetta da 0.3 g su carta da 80 g/m², la nostra stima colloca l'equilibrio a circa 26 mm dalla radice. Queste sono stime ricavate dalla forma stampata."
+      ]
+    },
+    "ja": {
+      "lead": "カエデの種は、付け根に重い種が付いた1枚の翼です。クリップが種の役目をします。手を離すと、翼はヘリコプターの羽根のように回転し始めます。",
+      "body": [
+        "手を離すと、重い方が先になって翼が傾きます。傾いてカーブした翼に空気が当たることで回転が始まります。",
+        "一度回り始めると、翼全体がヘリコプターの羽根のように空気を切り、空気が翼を押し上げます。その押し上げる力が落下をゆっくりにします。クリップの近くの重心を中心に回転し、翼は先端に向かって少し上がりながら円錐（コーン）を描きます。",
+        "少なくとも 1.5 m の高さから落としてください。それより低いと、回転が始まる前に地面に着いてしまうことがあります。"
+      ],
+      "grownUps": [
+        "翼の各部分は、円運動と落下による上昇気流が合わさった空気を受けます。翼の大部分ではその結果生じる力が前向きに傾いて回転を駆動し、付け根付近の抗力がそれに抵抗します。落下する空気自体が回転を維持する定常的なオートローテーション（自動回転）ではこの2つが釣り合い、垂直方向の力が重さと釣り合います。NASA Glenn の教材では、種の重心は片方の端近くにあり、揚力の中心は中央付近にあって、回転が落下軸の周りに円錐を描くと説明されています。",
+        "Lentink ら（2009）は、回転するカエデの種に安定した前縁渦が生じ、それが揚力を高めることを示しました。Schaeffer ら（2024）は、落下速度が下から見た翼面積に対する単純な抗力の釣り合いに従うこと、また翼面積の最大 40% を失ってもオートローテーションを続け、質量が2倍以上になっても落下速度の変化は 15% 未満であることを発見しました。",
+        "クリップの位置 A と B は、16.3 mm の付け根の前端からそれぞれ 4.4 mm と 13.4 mm の位置にあり、クリップを動かすと翼弦方向の重心が移動します。80 g/m² の紙に 0.3 g のクリップを付けた場合、重心は付け根から約 26 mm の位置にあると推定されます。これらは印刷された形状からの推定値です。"
+      ]
+    },
+    "tr": {
+      "lead": "Akçaağaç tohumu, kökünde ağır bir tohum bulunan tek bir kanattır. Ataşın tohumdur. Bıraktığında, kanat bir helikopter pervanesi gibi dönmeye başlar.",
+      "body": [
+        "Bıraktığında, ağır uç öne geçer ve kanat eğilir. Eğik, kıvrık kanada çarpan hava onu döndürür.",
+        "Dönmeye başladığında, tüm kanat bir helikopter pervanesi gibi havayı süpürür ve hava onu yukarı iter. Bu itiş düşüşü yavaşlatır. Ataşın yakınındaki denge noktası etrafında döner ve kanat uca doğru biraz yükselerek bir koni çizer.",
+        "En az 1.5 m yükseklikten bırak. Daha alçaktan bırakılırsa dönmeye başlamadan yere inebilir."
+      ],
+      "grownUps": [
+        "Kanadın her bölümü, dairesel hareketini düşüşün yukarı doğru akışıyla birleştiren havayla karşılaşır. Açıklığın büyük bölümünde ortaya çıkan kuvvet öne doğru eğilir ve dönmeyi sağlar, köke yakın sürükleme ise buna direnir. Düşen havanın kendisinin sürdürdüğü bir dönüş olan kararlı otorotasyon ikisini dengeler ve dikey kuvvet ağırlığı dengeler. NASA Glenn'in etkinliği, tohumun kütle merkezinin bir uca yakınken kaldırma merkezinin ortada olduğunu ve dönüşün düşüş ekseni etrafında bir koni çizdiğini açıklar.",
+        "Lentink ve arkadaşları (2009), dönen akçaağaç tohumlarında kaldırma kuvvetini artıran kararlı bir hücum kenarı girdabı gösterdi. Schaeffer ve arkadaşları (2024), iniş hızının aşağıdan görülen kanat alanındaki basit bir sürükleme dengesini izlediğini ve samaraların kanat alanlarının %40'ına kadarını kaybettikten sonra bile otorotasyona devam ettiğini, kütleleri iki katından fazla arttığında iniş hızının %15'den az değiştiğini buldu.",
+        "A ve B ataş konumları 16.3 mm'lik kök boyunca ön kenardan 4.4 ve 13.4 mm uzaklıktadır, bu nedenle ataşı hareket ettirmek dengeyi veter boyunca kaydırır. 80 g/m² kâğıt üzerinde 0.3 g'lık bir ataşla, tahminimiz dengeyi kökten yaklaşık 26 mm uzağa koyar. Bunlar yazdırılan şekilden yapılan tahminlerdir."
+      ]
     }
   },
   "tryThis": {
@@ -259,6 +700,83 @@
         "Каждый раз считайте полные обороты, даже если их ноль."
       ],
       "lookFor": "Где больше оборотов и медленнее падение и не кувыркается ли крылатка в одном из положений."
+    },
+    "pt-BR": {
+      "question": "Onde o clipe deve ir?",
+      "prediction": "Qual posição do clipe gira com mais frequência: A, mais perto da borda dianteira, ou B, mais perto da borda traseira curvada? Uma asa equilibrada em direção à borda dianteira costuma ser mais estável, então nosso palpite é A.",
+      "steps": [
+        "Curve a borda pontilhada da mesma forma em todas as quedas.",
+        "Clipe em A. Um ajudante alto solta cinco vezes da mesma altura, pelo menos 1.5 m.",
+        "Mova o mesmo clipe para B e solte mais cinco vezes.",
+        "Conte as voltas completas de cada vez, incluindo zero."
+      ],
+      "lookFor": "Qual posição dá mais voltas e uma queda mais lenta, e se alguma delas cambaleia."
+    },
+    "zh-Hans": {
+      "question": "回形针应该放在哪里？",
+      "prediction": "哪个回形针位置旋转得更频繁：更靠近前缘的 A，还是更靠近卷曲后缘的 B？重心靠向前缘的机翼通常更稳，所以我们猜测是 A。",
+      "steps": [
+        "每次下落前，都以相同方式卷曲虚线边。",
+        "回形针放在 A 处。由高个子助手从至少 1.5 米的同一高度松手五次。",
+        "将同一枚回形针移到 B 处，再松手五次。",
+        "每次数出完整旋转的圈数，包括零圈。"
+      ],
+      "lookFor": "哪个位置旋转圈数更多、下落更慢，以及其中是否有某个位置会翻滚。"
+    },
+    "de": {
+      "question": "Wohin gehört die Klammer?",
+      "prediction": "Welche Klammerposition dreht sich häufiger: A, näher an der Vorderkante, oder B, näher an der gewölbten Hinterkante? Ein zur Vorderkante hin ausbalancierter Flügel ist meist stabiler, daher tippen wir auf A.",
+      "steps": [
+        "Wölbe die gepunktete Kante für jeden Abwurf gleich.",
+        "Klammer bei A. Eine große Hilfsperson lässt ihn fünfmal aus derselben Höhe fallen, mindestens 1.5 m.",
+        "Setze dieselbe Klammer auf B und lass ihn noch fünfmal fallen.",
+        "Zähle jedes Mal die vollen Drehungen, einschließlich null."
+      ],
+      "lookFor": "Welche Position mehr Drehungen und einen langsameren Fall ergibt und ob eine davon taumelt."
+    },
+    "fr": {
+      "question": "Où faut-il mettre le trombone ?",
+      "prediction": "Quelle position du trombone fait tourner le plus souvent : A, plus près du bord avant, ou B, plus près du bord arrière courbé ? Une aile équilibrée vers son bord avant est généralement plus stable, donc notre hypothèse est A.",
+      "steps": [
+        "Courbe le bord en pointillés de la même façon pour chaque lâcher.",
+        "Trombone en A. Un grand accompagnateur la lâche cinq fois de la même hauteur, au moins 1.5 m.",
+        "Déplace le même trombone en B et lâche cinq autres fois.",
+        "Compte les tours complets à chaque fois, y compris zéro."
+      ],
+      "lookFor": "Quelle position donne le plus de tours et une chute plus lente, et si l’une d’elles culbute."
+    },
+    "it": {
+      "question": "Dove deve andare la graffetta?",
+      "prediction": "Quale posizione della graffetta fa ruotare più spesso: A, più vicino al bordo anteriore, o B, più vicino al bordo posteriore curvato? Un'ala bilanciata verso il bordo anteriore di solito è più stabile, quindi la nostra ipotesi è A.",
+      "steps": [
+        "Curva il bordo tratteggiato allo stesso modo per ogni caduta.",
+        "Graffetta in A. Un aiutante alto la lascia cadere cinque volte dalla stessa altezza, almeno 1.5 m.",
+        "Sposta la stessa graffetta in B e lascia cadere altre cinque volte.",
+        "Conta ogni volta i giri completi, compreso lo zero."
+      ],
+      "lookFor": "Quale posizione dà più giri e una caduta più lenta, e se una delle due si ribalta."
+    },
+    "ja": {
+      "question": "クリップはどこに付けるべき？",
+      "prediction": "どちらのクリップ位置の方がよく回るでしょうか？前端に近い A でしょうか、それともカールした後ろの縁に近い B でしょうか？前端側に重心がある翼の方が安定しやすいため、私たちの予想は A です。",
+      "steps": [
+        "毎回、点線の縁を同じようにカールさせます。",
+        "クリップを A に付けます。背の高い大人が同じ高さ（少なくとも 1.5 m）から5回落とします。",
+        "同じクリップを B に付け替えて、さらに5回落とします。",
+        "毎回、0回も含めて完全に1回転した回数を数えます。"
+      ],
+      "lookFor": "どちらの位置の方が多く回転してゆっくり落ちるか、また、どちらかが宙返りしてしまうか。"
+    },
+    "tr": {
+      "question": "Ataş nereye gitmeli?",
+      "prediction": "Hangi ataş konumu daha sık döner: ön kenara daha yakın olan A mı, yoksa kıvrık arka kenara daha yakın olan B mi? Ön kenarına doğru dengelenmiş bir kanat genellikle daha kararlıdır, bu yüzden tahminimiz A.",
+      "steps": [
+        "Her bırakışta noktalı kenarı aynı şekilde kıvır.",
+        "Ataş A'da. Uzun boylu bir yardımcı en az 1.5 m olan aynı yükseklikten beş kez bırakır.",
+        "Aynı ataşı B'ye taşı ve beş kez daha bırak.",
+        "Sıfır dahil her seferinde tam dönüşleri say."
+      ],
+      "lookFor": "Hangi konumun daha fazla dönüş ve daha yavaş düşüş sağladığı, ve birinin takla atıp atmadığı."
     }
   },
   "why": {
@@ -285,6 +803,62 @@
         "Учёные нашли маленький воздушный вихрь вдоль передней кромки вращающегося крыла. Он увеличивает подъёмную силу, как похожие вихри у насекомых, зависающих в воздухе. Настоящие крылатки продолжают вращаться, даже потеряв до 40 % площади крыла."
       ],
       "borrows": "Наша вертушка позаимствовала у кленовой крылатки тяжёлое основание и одно изогнутое крыло."
+    },
+    "pt-BR": {
+      "title": "Uma semente que viaja",
+      "body": [
+        "Bordos, sicômoros e freixos produzem sementes aladas chamadas sâmaras. Uma semente de bordo gira enquanto cai, então cai devagar e o vento pode levá-la para longe da árvore-mãe.",
+        "Cientistas descobriram um pequeno redemoinho de ar ao longo da borda dianteira da asa giratória. Ele aumenta a sustentação, assim como redemoinhos semelhantes fazem para insetos pairando. Sâmaras reais continuam girando mesmo depois de perder até cerca de 40% da área da asa."
+      ],
+      "borrows": "Nosso rotor pega emprestado a base pesada e a única asa curva de uma semente de bordo."
+    },
+    "zh-Hans": {
+      "title": "会旅行的种子",
+      "body": [
+        "枫树、槭树和白蜡树都会结出带翅膀的种子，叫做翅果。枫树种子在下落时会旋转，因此落得很慢，风就能把它带离母树。",
+        "科学家发现，旋转机翼的前缘有一小团空气旋涡。它能提高升力，就像悬停的昆虫翅膀上的旋涡一样。真实的翅果即使失去高达约 40% 的翼面，依然能继续旋转。"
+      ],
+      "borrows": "我们的旋转翼借鉴了枫树翅果沉重的翼根和单片弧形机翼。"
+    },
+    "de": {
+      "title": "Ein Samen, der reist",
+      "body": [
+        "Ahorne, Bergahorne und Eschen bilden geflügelte Samen, sogenannte Flügelnüsse (Samaras). Ein Ahornsamen dreht sich beim Fallen, sodass er langsam sinkt und der Wind ihn weit weg von seinem Mutterbaum tragen kann.",
+        "Forschende entdeckten einen kleinen Luftwirbel entlang der Vorderkante des sich drehenden Flügels. Er erhöht den Auftrieb, genau wie ähnliche Wirbel bei schwebenden Insekten. Echte Flügelnüsse drehen sich selbst dann noch weiter, wenn sie bis zu etwa 40 % ihrer Flügelfläche verloren haben."
+      ],
+      "borrows": "Unser Wirbler übernimmt den schweren Ansatz und den einzelnen geschwungenen Flügel eines Ahornsamens."
+    },
+    "fr": {
+      "title": "Une graine qui voyage",
+      "body": [
+        "Les érables, les sycomores et les frênes produisent des graines ailées appelées samares. Une graine d’érable tourne en tombant, ce qui ralentit sa chute et permet au vent de l’emporter loin de son arbre parent.",
+        "Les scientifiques ont découvert un petit tourbillon d’air le long du bord avant de l’aile en rotation. Il augmente la portance, comme le font des tourbillons similaires pour les insectes en vol stationnaire. Les vraies samares continuent de tourner même après avoir perdu jusqu’à environ 40 % de la surface de leur aile."
+      ],
+      "borrows": "Notre hélice emprunte la base lourde et l’aile unique courbée d’une samare d’érable."
+    },
+    "it": {
+      "title": "Un seme che viaggia",
+      "body": [
+        "Aceri, sicomori e frassini producono semi alati chiamati samare. Un seme d'acero ruota mentre cade, così scende lentamente e il vento può portarlo lontano dall'albero madre.",
+        "Gli scienziati hanno scoperto un piccolo vortice d'aria lungo il bordo anteriore dell'ala rotante. Aumenta la portanza, come fanno vortici simili per gli insetti che restano fermi in volo. Le samare vere continuano a ruotare anche dopo aver perso fino a circa il 40% della superficie dell'ala."
+      ],
+      "borrows": "La nostra elica riprende la radice pesante e la singola ala curva di una samara d'acero."
+    },
+    "ja": {
+      "title": "旅をする種",
+      "body": [
+        "カエデやプラタナス、トネリコの木は「翼果（よくか／サマラ）」と呼ばれる翼のある種を作ります。カエデの種は落ちるときに回転するため、ゆっくり落下し、風に乗って親の木から遠くへ運ばれます。",
+        "科学者たちは、回転する翼の前端に沿って小さな空気の渦ができることを発見しました。これはホバリングする昆虫と同じように揚力を高めます。本物のカエデの種は、翼の面積の約 40% を失っても回転し続けることができます。"
+      ],
+      "borrows": "このスピナーは、カエデの種の重い付け根と1枚のカーブした翼の仕組みを取り入れています。"
+    },
+    "tr": {
+      "title": "Yolculuk eden bir tohum",
+      "body": [
+        "Akçaağaç, çınar ve dişbudak ağaçları samara adı verilen kanatlı tohumlar üretir. Akçaağaç tohumu düşerken döner, böylece yavaşça düşer ve rüzgâr onu ana ağacından uzağa taşıyabilir.",
+        "Bilim insanları dönen kanadın ön kenarı boyunca küçük bir hava girdabı buldular. Bu girdap, süzülen böceklerdeki benzer girdaplar gibi kaldırma kuvvetini artırır. Gerçek samaralar kanat alanlarının yaklaşık %40'ını kaybetseler bile dönmeye devam ederler."
+      ],
+      "borrows": "Fırıldağımız, bir akçaağaç tohumunun ağır kökünü ve tek kavisli kanadını ödünç alır."
     }
   },
   "facts": {
@@ -368,6 +942,195 @@
         "value": "Посчитайте: записей пока нет",
         "evidence": "not-yet-measured"
       }
+    ],
+    "pt-BR": [
+      {
+        "label": "Asa",
+        "value": "121 mm, recortada da folha",
+        "evidence": null
+      },
+      {
+        "label": "Clipe",
+        "value": "Um clipe de metal pequeno, em A ou B",
+        "evidence": null
+      },
+      {
+        "label": "Altura da queda",
+        "value": "Pelo menos 1.5 m; um ajudante alto com o braço erguido, cerca de 2 m",
+        "evidence": null
+      },
+      {
+        "label": "Gira em torno de",
+        "value": "um ponto a cerca de 26 mm da base",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Voltas por queda",
+        "value": "Conte-as: sem registro ainda",
+        "evidence": "not-yet-measured"
+      }
+    ],
+    "zh-Hans": [
+      {
+        "label": "机翼",
+        "value": "121 毫米，从纸张上剪下",
+        "evidence": null
+      },
+      {
+        "label": "回形针",
+        "value": "一枚小号金属回形针，夹在 A 或 B 处",
+        "evidence": null
+      },
+      {
+        "label": "下落高度",
+        "value": "至少 1.5 米；由高个子助手举起手臂，约 2 米",
+        "evidence": null
+      },
+      {
+        "label": "旋转中心",
+        "value": "距离翼根约 26 毫米处",
+        "evidence": "estimate"
+      },
+      {
+        "label": "每次下落旋转圈数",
+        "value": "数一数：暂无记录",
+        "evidence": "not-yet-measured"
+      }
+    ],
+    "de": [
+      {
+        "label": "Flügel",
+        "value": "121 mm, aus dem Bogen geschnitten",
+        "evidence": null
+      },
+      {
+        "label": "Klammer",
+        "value": "Eine kleine Metallklammer, bei A oder B",
+        "evidence": null
+      },
+      {
+        "label": "Fallhöhe",
+        "value": "Mindestens 1.5 m; eine große Hilfsperson mit erhobenem Arm, etwa 2 m",
+        "evidence": null
+      },
+      {
+        "label": "Dreht sich um",
+        "value": "einen Punkt etwa 26 mm vom Ansatz entfernt",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Umdrehungen pro Fall",
+        "value": "Zähle sie: noch kein Rekord",
+        "evidence": "not-yet-measured"
+      }
+    ],
+    "fr": [
+      {
+        "label": "Aile",
+        "value": "121 mm, découpée dans la feuille",
+        "evidence": null
+      },
+      {
+        "label": "Trombone",
+        "value": "Un petit trombone en métal, en A ou en B",
+        "evidence": null
+      },
+      {
+        "label": "Hauteur de lâcher",
+        "value": "Au moins 1.5 m ; un grand accompagnateur bras levé, environ 2 m",
+        "evidence": null
+      },
+      {
+        "label": "Tourne autour de",
+        "value": "un point à environ 26 mm de la base",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Tours par chute",
+        "value": "Comptez-les : aucun record pour l'instant",
+        "evidence": "not-yet-measured"
+      }
+    ],
+    "it": [
+      {
+        "label": "Ala",
+        "value": "121 mm, ritagliata dal foglio",
+        "evidence": null
+      },
+      {
+        "label": "Graffetta",
+        "value": "Una piccola graffetta metallica, in A o in B",
+        "evidence": null
+      },
+      {
+        "label": "Altezza di caduta",
+        "value": "Almeno 1.5 m; un aiutante alto con il braccio alzato, circa 2 m",
+        "evidence": null
+      },
+      {
+        "label": "Ruota attorno a",
+        "value": "un punto a circa 26 mm dalla radice",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Giri per caduta",
+        "value": "Contali: nessun record ancora",
+        "evidence": "not-yet-measured"
+      }
+    ],
+    "ja": [
+      {
+        "label": "翼",
+        "value": "シートから切り抜く 121 mm",
+        "evidence": null
+      },
+      {
+        "label": "クリップ",
+        "value": "小さな金属製クリップ1個（AまたはBの位置）",
+        "evidence": null
+      },
+      {
+        "label": "落とす高さ",
+        "value": "少なくとも 1.5 m（背の高い大人が腕を上げた高さ、約 2 m）",
+        "evidence": null
+      },
+      {
+        "label": "回転の中心",
+        "value": "付け根から約 26 mm の点",
+        "evidence": "estimate"
+      },
+      {
+        "label": "落下1回あたりの回転数",
+        "value": "数えてみよう：まだ記録はありません",
+        "evidence": "not-yet-measured"
+      }
+    ],
+    "tr": [
+      {
+        "label": "Kanat",
+        "value": "121 mm, sayfadan kesilmiş",
+        "evidence": null
+      },
+      {
+        "label": "Ataş",
+        "value": "Bir adet küçük metal ataş, A veya B noktasında",
+        "evidence": null
+      },
+      {
+        "label": "Bırakma yüksekliği",
+        "value": "En az 1.5 m; kolunu kaldırmış uzun boylu bir yardımcı, yaklaşık 2 m",
+        "evidence": null
+      },
+      {
+        "label": "Etrafında döner",
+        "value": "kökten yaklaşık 26 mm uzaklıkta bir nokta",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Düşüş başına tur",
+        "value": "Onları sayın: henüz kayıt yok",
+        "evidence": "not-yet-measured"
+      }
     ]
   },
   "references": [
@@ -377,7 +1140,14 @@
       "note": {
         "en": "The original activity, the 5 ft (1.5 m) drop and the cone. Open Flight drew a new outline. Linked.",
         "es": "La actividad original, la caída de 5 pies (1,5 m) y el cono. Open Flight dibujó un contorno nuevo. Enlazado.",
-        "ru": "Исходное задание, высота 5 футов (1,5 м) и конус. Open Flight нарисовал новый контур. Ссылка."
+        "ru": "Исходное задание, высота 5 футов (1,5 м) и конус. Open Flight нарисовал новый контур. Ссылка.",
+        "pt-BR": "A atividade original, a queda de 5 pés (1.5 m) e o cone. Open Flight desenhou um novo contorno. Com link.",
+        "zh-Hans": "原始活动、5 英尺（1.5 米）下落测试和圆锥体。Open Flight 绘制了新的轮廓。已链接。",
+        "de": "Die ursprüngliche Aktivität, der 5 ft (1.5 m) Fall und der Kegel. Open Flight zeichnete eine neue Vorlage. Verlinkt.",
+        "fr": "L'activité d'origine, la chute de 5 ft (1.5 m) et le cône. Open Flight a dessiné un nouveau contour. Lien.",
+        "it": "L'attività originale, la caduta da 5 ft (1.5 m) e il cono. Open Flight ha disegnato un nuovo contorno. Collegata.",
+        "ja": "元の工作、5 ft（1.5 m）からの落下と円すい。Open Flight が新しい輪郭を描き起こしました。リンクあり。",
+        "tr": "Orijinal etkinlik, 5 ft (1.5 m) düşüş ve koni. Open Flight yeni bir taslak çizdi. Bağlantı verildi."
       }
     },
     {
@@ -386,7 +1156,14 @@
       "note": {
         "en": "The leading-edge vortex on maple seeds. Cited only; no figures reused.",
         "es": "El vórtice del borde delantero en semillas de arce. Solo citado; sin reutilizar figuras.",
-        "ru": "Вихрь у передней кромки крылаток. Только цитата, без рисунков."
+        "ru": "Вихрь у передней кромки крылаток. Только цитата, без рисунков.",
+        "pt-BR": "O vórtice de borda dianteira em sementes de bordo. Apenas citado; nenhuma figura reutilizada.",
+        "zh-Hans": "枫树种子上的前缘涡流。仅引用；未复用图表。",
+        "de": "Der Vorderkantenwirbel an Ahornsamen. Nur zitiert; keine Abbildungen übernommen.",
+        "fr": "Le tourbillon de bord d'attaque sur les graines d'érable. Cité uniquement ; aucune figure réutilisée.",
+        "it": "Il vortice sul bordo d'attacco nei semi d'acero. Solo citato; nessuna figura riutilizzata.",
+        "ja": "カエデの種の前縁うず。引用のみ、図の再利用なし。",
+        "tr": "Akçaağaç tohumlarındaki hücum kenarı girdabı. Yalnızca atıf yapıldı; şekil kullanılmadı."
       }
     },
     {
@@ -395,7 +1172,14 @@
       "note": {
         "en": "Robustness and the drag model; Fig. 2 may be reused with credit. CC BY 4.0.",
         "es": "Robustez y modelo de resistencia; la fig. 2 se puede reutilizar con crédito. CC BY 4.0.",
-        "ru": "Устойчивость и модель сопротивления; рис. 2 можно использовать с указанием авторов. CC BY 4.0."
+        "ru": "Устойчивость и модель сопротивления; рис. 2 можно использовать с указанием авторов. CC BY 4.0.",
+        "pt-BR": "Robustez e o modelo de arrasto; a Fig. 2 pode ser reutilizada com crédito. CC BY 4.0.",
+        "zh-Hans": "稳健性与阻力模型；图 2 可在注明出处的情况下复用。CC BY 4.0。",
+        "de": "Robustheit und das Widerstandsmodell; Abb. 2 darf mit Quellenangabe wiederverwendet werden. CC BY 4.0.",
+        "fr": "Robustesse et modèle de traînée ; la Fig. 2 peut être réutilisée avec mention de la source. CC BY 4.0.",
+        "it": "Robustezza e modello di resistenza; la Fig. 2 può essere riutilizzata con credito. CC BY 4.0.",
+        "ja": "頑丈さと空気抵抗モデル；Fig. 2 はクレジット表記により再利用可。CC BY 4.0。",
+        "tr": "Sağlamlık ve sürükleme modeli; Şekil 2 kaynak gösterilerek yeniden kullanılabilir. CC BY 4.0."
       }
     },
     {
@@ -404,7 +1188,14 @@
       "note": {
         "en": "The seed photo on this page. CC BY 3.0; resized.",
         "es": "La foto de semillas de esta página. CC BY 3.0; reducida.",
-        "ru": "Фото семян на этой странице. CC BY 3.0, уменьшено."
+        "ru": "Фото семян на этой странице. CC BY 3.0, уменьшено.",
+        "pt-BR": "A foto da semente nesta página. CC BY 3.0; redimensionada.",
+        "zh-Hans": "本页上的种子照片。CC BY 3.0；已调整尺寸。",
+        "de": "Das Samenfoto auf dieser Seite. CC BY 3.0; verkleinert.",
+        "fr": "La photo de graine sur cette page. CC BY 3.0 ; redimensionnée.",
+        "it": "La foto del seme in questa pagina. CC BY 3.0; ridimensionata.",
+        "ja": "このページの種の写真。CC BY 3.0；サイズ変更済み。",
+        "tr": "Bu sayfadaki tohum fotoğrafı. CC BY 3.0; yeniden boyutlandırıldı."
       }
     }
   ],
@@ -412,7 +1203,14 @@
     "urlTemplate": {
       "en": "https://openflight.design/flying-objects/samara/{?colors,paper}",
       "es": "https://openflight.design/es/flying-objects/samara/{?colors,paper}",
-      "ru": "https://openflight.design/ru/flying-objects/samara/{?colors,paper}"
+      "ru": "https://openflight.design/ru/flying-objects/samara/{?colors,paper}",
+      "pt-BR": "https://openflight.design/flying-objects/samara/%7B?colors,paper}",
+      "zh-Hans": "https://openflight.design/flying-objects/samara/%7B?colors,paper}",
+      "de": "https://openflight.design/flying-objects/samara/%7B?colors,paper}",
+      "fr": "https://openflight.design/flying-objects/samara/%7B?colors,paper}",
+      "it": "https://openflight.design/flying-objects/samara/%7B?colors,paper}",
+      "ja": "https://openflight.design/flying-objects/samara/%7B?colors,paper}",
+      "tr": "https://openflight.design/flying-objects/samara/%7B?colors,paper}"
     },
     "parameters": [
       {
@@ -440,6 +1238,41 @@
             "field": "Исходные цвета",
             "sunset": "Закат",
             "indigo": "Индиго"
+          },
+          "pt-BR": {
+            "field": "Cores originais",
+            "sunset": "Pôr do sol",
+            "indigo": "Índigo"
+          },
+          "zh-Hans": {
+            "field": "原版配色",
+            "sunset": "日落橙",
+            "indigo": "靛蓝"
+          },
+          "de": {
+            "field": "Originalfarben",
+            "sunset": "Sonnenuntergang",
+            "indigo": "Indigo"
+          },
+          "fr": {
+            "field": "Couleurs d'origine",
+            "sunset": "Coucher de soleil",
+            "indigo": "Indigo"
+          },
+          "it": {
+            "field": "Colori originali",
+            "sunset": "Tramonto",
+            "indigo": "Indaco"
+          },
+          "ja": {
+            "field": "オリジナルカラー",
+            "sunset": "サンセット",
+            "indigo": "インディゴ"
+          },
+          "tr": {
+            "field": "Orijinal renkler",
+            "sunset": "Gün batımı",
+            "indigo": "Çivit"
           }
         }
       },
@@ -465,18 +1298,39 @@
     "page": {
       "en": "https://openflight.design/print/#m=&activities=samara&paper=a4",
       "es": "https://openflight.design/es/print/#m=&activities=samara&paper=a4",
-      "ru": "https://openflight.design/ru/print/#m=&activities=samara&paper=a4"
+      "ru": "https://openflight.design/ru/print/#m=&activities=samara&paper=a4",
+      "pt-BR": "https://openflight.design/pt-br/print/#m=&activities=samara&paper=a4",
+      "zh-Hans": "https://openflight.design/zh-hans/print/#m=&activities=samara&paper=a4",
+      "de": "https://openflight.design/de/print/#m=&activities=samara&paper=a4",
+      "fr": "https://openflight.design/fr/print/#m=&activities=samara&paper=a4",
+      "it": "https://openflight.design/it/print/#m=&activities=samara&paper=a4",
+      "ja": "https://openflight.design/ja/print/#m=&activities=samara&paper=a4",
+      "tr": "https://openflight.design/tr/print/#m=&activities=samara&paper=a4"
     },
     "single": {
       "A4": {
         "en": "https://openflight.design/print/singles/F2-a4-en.pdf",
         "es": "https://openflight.design/print/singles/F2-a4-es.pdf",
-        "ru": "https://openflight.design/print/singles/F2-a4-ru.pdf"
+        "ru": "https://openflight.design/print/singles/F2-a4-ru.pdf",
+        "pt-BR": "https://openflight.design/downloads/pt-br/print/singles/F2-a4-pt-BR.pdf",
+        "zh-Hans": "https://openflight.design/downloads/zh-hans/print/singles/F2-a4-zh-Hans.pdf",
+        "de": "https://openflight.design/downloads/de/print/singles/F2-a4-de.pdf",
+        "fr": "https://openflight.design/downloads/fr/print/singles/F2-a4-fr.pdf",
+        "it": "https://openflight.design/downloads/it/print/singles/F2-a4-it.pdf",
+        "ja": "https://openflight.design/downloads/ja/print/singles/F2-a4-ja.pdf",
+        "tr": "https://openflight.design/downloads/tr/print/singles/F2-a4-tr.pdf"
       },
       "US_LETTER": {
         "en": "https://openflight.design/print/singles/F2-letter-en.pdf",
         "es": "https://openflight.design/print/singles/F2-letter-es.pdf",
-        "ru": "https://openflight.design/print/singles/F2-letter-ru.pdf"
+        "ru": "https://openflight.design/print/singles/F2-letter-ru.pdf",
+        "pt-BR": "https://openflight.design/downloads/pt-br/print/singles/F2-letter-pt-BR.pdf",
+        "zh-Hans": "https://openflight.design/downloads/zh-hans/print/singles/F2-letter-zh-Hans.pdf",
+        "de": "https://openflight.design/downloads/de/print/singles/F2-letter-de.pdf",
+        "fr": "https://openflight.design/downloads/fr/print/singles/F2-letter-fr.pdf",
+        "it": "https://openflight.design/downloads/it/print/singles/F2-letter-it.pdf",
+        "ja": "https://openflight.design/downloads/ja/print/singles/F2-letter-ja.pdf",
+        "tr": "https://openflight.design/downloads/tr/print/singles/F2-letter-tr.pdf"
       }
     }
   },
@@ -492,22 +1346,50 @@
     "scope": {
       "en": "The printable sheets and guides for models A1–A8, B1–B3 and F1–F3, their fold, cut and build drawings and steps, the model drawings and colour schemes, and the settings files the labs export.",
       "es": "Las hojas y guías imprimibles de los modelos A1–A8, B1–B3 y F1–F3, sus dibujos y pasos de plegado, corte y montaje, los dibujos de los modelos y sus combinaciones de colores, y los archivos de ajustes que exportan los laboratorios.",
-      "ru": "Листы и инструкции для печати моделей A1–A8, B1–B3 и F1–F3, их схемы и шаги сгибания, вырезания и сборки, рисунки моделей и их раскраски, а также файлы настроек, которые сохраняют лаборатории."
+      "ru": "Листы и инструкции для печати моделей A1–A8, B1–B3 и F1–F3, их схемы и шаги сгибания, вырезания и сборки, рисунки моделей и их раскраски, а также файлы настроек, которые сохраняют лаборатории.",
+      "pt-BR": "As folhas e guias para impressão dos modelos A1–A8, B1–B3 e F1–F3, seus desenhos e passos de dobra, corte e montagem, os desenhos dos modelos e esquemas de cores, e os arquivos de configuração exportados pelos laboratórios.",
+      "zh-Hans": "模型 A1–A8、B1–B3 和 F1–F3 的可打印图纸与指南，其折叠、裁剪和制作图纸与步骤，模型绘图与配色方案，以及实验室导出的设置文件。",
+      "de": "Die druckbaren Blätter und Anleitungen für die Modelle A1–A8, B1–B3 und F1–F3, ihre Falt-, Schnitt- und Bauzeichnungen sowie Schritte, die Modellzeichnungen und Farbschemata sowie die von den Laboren exportierten Einstellungsdateien.",
+      "fr": "Les feuilles et guides imprimables pour les modèles A1–A8, B1–B3 et F1–F3, leurs dessins et étapes de pliage, découpe et construction, les dessins et palettes de couleurs des modèles, et les fichiers de réglages exportés par les laboratoires.",
+      "it": "I fogli stampabili e le guide per i modelli A1–A8, B1–B3 e F1–F3, i loro disegni e passaggi di piegatura, taglio e costruzione, i disegni dei modelli e gli schemi di colori, e i file di impostazioni esportati dai laboratori.",
+      "ja": "モデルA1–A8、B1–B3、F1–F3の印刷用シートとガイド、折り・切り・組み立ての図面と手順、モデル図と配色、およびラボからエクスポートされる設定ファイル。",
+      "tr": "A1–A8, B1–B3 ve F1–F3 modelleri için yazdırılabilir sayfalar ve rehberler; katlama, kesme ve yapım çizimleri ile adımları; model çizimleri ve renk şemaları ile laboratuvarların dışa aktardığı ayar dosyaları."
     },
     "summary": {
       "en": "Print it, share it, adapt it or translate it for any non-commercial purpose, as long as you credit Open Flight. Selling it or using it commercially needs our permission.",
       "es": "Puedes imprimirlo, compartirlo, adaptarlo o traducirlo con cualquier fin no comercial, siempre que cites a Open Flight. Para venderlo o usarlo con fines comerciales, necesitas nuestro permiso.",
-      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение."
+      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение.",
+      "pt-BR": "Imprima, compartilhe, adapte ou traduza para qualquer finalidade não comercial, desde que dê crédito a Open Flight. Vender ou usar comercialmente requer nossa permissão.",
+      "zh-Hans": "你可以出于任何非商业目的打印、分享、改编或翻译它，只要注明 Open Flight 即可。销售或用于商业用途需经我们许可。",
+      "de": "Drucke, teile, passe an oder übersetze es für jeden nicht-kommerziellen Zweck, solange du Open Flight nennst. Für den Verkauf oder die kommerzielle Nutzung ist unsere Erlaubnis nötig.",
+      "fr": "Imprimez-le, partagez-le, adaptez-le ou traduisez-le pour tout usage non commercial, tant que vous créditez Open Flight. Le vendre ou l'utiliser à des fins commerciales nécessite notre autorisation.",
+      "it": "Stampalo, condividilo, adattalo o traducilo per qualsiasi scopo non commerciale, purché citi Open Flight. Venderlo o usarlo commercialmente richiede il nostro permesso.",
+      "ja": "Open Flightへのクレジットを表記すれば、あらゆる非営利目的で印刷、共有、改変、翻訳できます。販売や商業利用には許可が必要です。",
+      "tr": "Open Flight'a atıf yaptığın sürece ticari olmayan herhangi bir amaç için yazdır, paylaş, uyarla veya çevir. Satmak veya ticari olarak kullanmak için iznimiz gerekir."
     }
   },
   "creditHtml": {
     "en": "<a href=\"https://openflight.design/flying-objects/samara/\">Maple spinner</a> (F2) by <a href=\"https://openflight.design/\">Open Flight</a>, after the maple seed activity by Gregory Vogt, NASA Glenn · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
     "es": "<a href=\"https://openflight.design/es/flying-objects/samara/\">«Semilla giratoria»</a> (F2), de <a href=\"https://openflight.design/\">Open Flight</a>, basado en la actividad de la semilla de arce de Gregory Vogt, NASA Glenn · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "ru": "<a href=\"https://openflight.design/ru/flying-objects/samara/\">«Кленовая крылатка»</a> (F2), <a href=\"https://openflight.design/\">Open Flight</a>, по мотивам занятия Грегори Вогта (NASA Glenn) о крылатке клёна · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
+    "ru": "<a href=\"https://openflight.design/ru/flying-objects/samara/\">«Кленовая крылатка»</a> (F2), <a href=\"https://openflight.design/\">Open Flight</a>, по мотивам занятия Грегори Вогта (NASA Glenn) о крылатке клёна · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "pt-BR": "<a href=\"https://openflight.design/flying-objects/samara/\">Maple spinner</a> (F2) por <a href=\"https://openflight.design/\">Open Flight</a>, inspirado na atividade da semente de bordo de Gregory Vogt, NASA Glenn · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "zh-Hans": "<a href=\"https://openflight.design/flying-objects/samara/\">Maple spinner</a>（F2），作者 <a href=\"https://openflight.design/\">Open Flight</a>，仿自 NASA 格伦研究中心 Gregory Vogt 的枫树种子活动 · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "de": "<a href=\"https://openflight.design/flying-objects/samara/\">Maple spinner</a> (F2) von <a href=\"https://openflight.design/\">Open Flight</a>, nach der Ahornsamen-Aktivität von Gregory Vogt, NASA Glenn · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "fr": "<a href=\"https://openflight.design/flying-objects/samara/\">Maple spinner</a> (F2) par <a href=\"https://openflight.design/\">Open Flight</a>, d’après l’activité samare d’érable de Gregory Vogt, NASA Glenn · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "it": "<a href=\"https://openflight.design/flying-objects/samara/\">Maple spinner</a> (F2) di <a href=\"https://openflight.design/\">Open Flight</a>, da un'attività sul seme d'acero di Gregory Vogt, NASA Glenn · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "ja": "<a href=\"https://openflight.design/flying-objects/samara/\">Maple spinner</a> (F2) 作：<a href=\"https://openflight.design/\">Open Flight</a>（NASAグレンのGregory Vogtによるカエデの種アクティビティをもとに設計） · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "tr": "<a href=\"https://openflight.design/flying-objects/samara/\">Maple spinner</a> (F2) · Tasarım: <a href=\"https://openflight.design/\">Open Flight</a>, Gregory Vogt, NASA Glenn'in akçaağaç tohumu etkinliğinden uyarlanmıştır · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
   },
   "evidence": {
     "en": "No Open Flight design has a recorded test flight yet. Performance figures are model estimates. Build it, launch it and record what happens before you describe how it flies.",
     "es": "Ningún diseño de Open Flight tiene todavía un vuelo de prueba registrado. Las cifras de rendimiento son estimaciones del modelo. Constrúyelo, lánzalo y anota lo que pasa antes de describir cómo vuela.",
-    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает."
+    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает.",
+    "pt-BR": "Nenhum modelo Open Flight tem um voo de teste registrado ainda. Os números de desempenho são estimativas do modelo. Construa-o, lance-o e registre o que acontece antes de descrever como ele voa.",
+    "zh-Hans": "目前还没有 Open Flight 设计的试飞记录。性能数据为模型估算值。在描述它的飞行表现前，请先制作、投掷并记录实际飞行情况。",
+    "de": "Für noch kein Open Flight-Design gibt es einen aufgezeichneten Testflug. Die Leistungsdaten sind Modellschätzungen. Baue es, starte es und halte fest, was passiert, bevor du beschreibst, wie es fliegt.",
+    "fr": "Aucun modèle Open Flight n’a encore de vol d’essai enregistré. Les chiffres de performance sont des estimations. Construis-le, lance-le et note ce qui se passe avant de décrire comment il vole.",
+    "it": "Nessun progetto Open Flight ha ancora un volo di prova registrato. I dati sulle prestazioni sono stime del modello. Costruiscilo, lancialo e annota cosa succede prima di descrivere come vola.",
+    "ja": "Open Flightの機体には、まだ記録されたテスト飛行がありません。性能の数値はモデルの推定値です。飛び方を説明する前に、まず作って飛ばし、どう飛んだかを記録しましょう。",
+    "tr": "Henüz hiçbir Open Flight tasarımının kayıtlı bir deneme uçuşu yok. Performans değerleri model tahminleridir. Nasıl uçtuğunu tanımlamadan önce onu yapın, fırlatın ve ne olduğunu kaydedin."
   }
 }

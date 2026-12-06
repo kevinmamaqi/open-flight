@@ -1,8 +1,8 @@
-import { objects } from './assets/objects/activities.js?v=f622ac1bf4f9'
-import { appearanceChoices, appearanceArtPath, appearanceArtStyles } from './model-appearance.js?v=f622ac1bf4f9'
-import { paperSizes, sheetCatalog, sheetIdFor, sheetLocales } from './family-sheets.js?v=f622ac1bf4f9'
-import { sheetEdges } from './assets/print-faces.js?v=f622ac1bf4f9'
-import { workshopHome } from './assets/workshop-address.js?v=f622ac1bf4f9'
+import { objects } from './assets/objects/activities.js?v=ce7d156b2efd'
+import { appearanceChoices, appearanceArtPath, appearanceArtStyles } from './model-appearance.js?v=ce7d156b2efd'
+import { paperSizes, sheetCatalog, sheetIdFor, sheetLocales } from './family-sheets.js?v=ce7d156b2efd'
+import { sheetEdges } from './assets/print-faces.js?v=ce7d156b2efd'
+import { workshopHome } from './assets/workshop-address.js?v=ce7d156b2efd'
 
 export const monarchTrialSheets = Object.freeze(['monarch-k1', 'monarch-k2'])
 
@@ -31,7 +31,7 @@ const levels = Object.freeze({
 export const modelOrder = Object.freeze([...Object.keys(levels), ...objects.map(item => item.id)])
 export const starterModels = Object.freeze(['monarch', 'boeing-747', 'morpho'])
 export const defaultSheets = Object.freeze(Object.keys(levels).map(model => sheetIdFor(model)))
-const textPattern = /^[\p{Script=Latin}\p{Script=Cyrillic}\p{M}\d .,!?'’“”«»()&+\-–#№:]*$/u
+const textPattern = /^[\p{Script=Latin}\p{Script=Cyrillic}\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{M}\d .,!?'’“”«»()&+\-–#№:・ー「」]*$/u
 function label(value, limit, field) {
   if (typeof value !== 'string') throw new TypeError('Invalid ' + field + '.')
   const clean = value.trim().normalize('NFC')

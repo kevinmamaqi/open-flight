@@ -6,32 +6,74 @@
   "name": {
     "en": "Ring glider",
     "es": "Planeador de anillo",
-    "ru": "Кольцеплан"
+    "ru": "Кольцеплан",
+    "pt-BR": "Planador anelar",
+    "zh-Hans": "环形滑翔机",
+    "de": "Ringgleiter",
+    "fr": "Planeur anneau",
+    "it": "Aliante ad anello",
+    "ja": "リンググライダー",
+    "tr": "Halka planör"
   },
   "summary": {
     "en": "A ring wing rolled from one sheet",
     "es": "Un ala en anillo hecha con una sola hoja",
-    "ru": "Кольцевое крыло из одного листа"
+    "ru": "Кольцевое крыло из одного листа",
+    "pt-BR": "Uma asa em anel enrolada a partir de uma folha",
+    "zh-Hans": "用一张纸卷成的环形机翼",
+    "de": "Ein Ringflügel aus einem einzigen Blatt gerollt",
+    "fr": "Une aile en anneau roulée à partir d'une feuille",
+    "it": "Un'ala ad anello arrotolata da un solo foglio",
+    "ja": "1枚の紙を丸めて作るリング翼",
+    "tr": "Tek yapraktan kıvrılmış bir halka kanat"
   },
   "flight": {
     "en": "Ring wing · overarm release",
     "es": "Ala en anillo · lanzamiento por encima del hombro",
-    "ru": "Кольцевое крыло · запуск из-за плеча"
+    "ru": "Кольцевое крыло · запуск из-за плеча",
+    "pt-BR": "Asa em anel · lançamento por cima do ombro",
+    "zh-Hans": "环形机翼 · 过肩投出",
+    "de": "Ringflügel · Überkopfwurf",
+    "fr": "Aile en anneau · lancer par-dessus l'épaule",
+    "it": "Ala ad anello · lancio dall'alto",
+    "ja": "リング翼 · 上から投げる",
+    "tr": "Halka kanat · omuz üstü bırakma"
   },
   "provenance": {
     "en": "Classic design",
     "es": "Diseño clásico",
-    "ru": "Классическая модель"
+    "ru": "Классическая модель",
+    "pt-BR": "Modelo clássico",
+    "zh-Hans": "经典设计",
+    "de": "Klassisches Design",
+    "fr": "Modèle classique",
+    "it": "Modello classico",
+    "ja": "クラシックなデザイン",
+    "tr": "Klasik tasarım"
   },
   "basedOn": {
     "en": "after the ring glider activity by NASA/JPL Education",
     "es": "basado en la actividad del planeador de anillo de NASA/JPL Education",
-    "ru": "по мотивам занятия NASA/JPL Education о кольцевом планёре"
+    "ru": "по мотивам занятия NASA/JPL Education о кольцевом планёре",
+    "pt-BR": "inspirado na atividade do planador em anel da NASA/JPL Education",
+    "zh-Hans": "仿自 NASA/JPL 教育部的环翼滑翔机活动",
+    "de": "nach der Ringgleiter-Aktivität von NASA/JPL Education",
+    "fr": "d’après l’activité planeur annulaire de NASA/JPL Education",
+    "it": "da un'attività sull'aliante ad anello di NASA/JPL Education",
+    "ja": "NASA/JPL Educationのリンググライダー教材をもとに設計",
+    "tr": "NASA/JPL Education'ın halka planör etkinliğinden uyarlanmıştır"
   },
   "page": {
     "en": "https://openflight.design/flying-objects/ring/",
     "es": "https://openflight.design/es/flying-objects/ring/",
-    "ru": "https://openflight.design/ru/flying-objects/ring/"
+    "ru": "https://openflight.design/ru/flying-objects/ring/",
+    "pt-BR": "https://openflight.design/pt-br/flying-objects/ring/",
+    "zh-Hans": "https://openflight.design/zh-hans/flying-objects/ring/",
+    "de": "https://openflight.design/de/flying-objects/ring/",
+    "fr": "https://openflight.design/fr/flying-objects/ring/",
+    "it": "https://openflight.design/it/flying-objects/ring/",
+    "ja": "https://openflight.design/ja/flying-objects/ring/",
+    "tr": "https://openflight.design/tr/flying-objects/ring/"
   },
   "detail": "https://openflight.design/api/v1/models/ring.json",
   "image": "https://openflight.design/assets/viewer/ring-field.webp",
@@ -39,12 +81,26 @@
     "A4": {
       "en": "https://openflight.design/assets/objects/flight-lab-A4-en.pdf#page=1",
       "es": "https://openflight.design/assets/objects/flight-lab-A4-es.pdf#page=1",
-      "ru": "https://openflight.design/assets/objects/flight-lab-A4-ru.pdf#page=1"
+      "ru": "https://openflight.design/assets/objects/flight-lab-A4-ru.pdf#page=1",
+      "pt-BR": "https://openflight.design/downloads/pt-br/assets/objects/flight-lab-A4-pt-BR.pdf#page=1",
+      "zh-Hans": "https://openflight.design/downloads/zh-hans/assets/objects/flight-lab-A4-zh-Hans.pdf#page=1",
+      "de": "https://openflight.design/downloads/de/assets/objects/flight-lab-A4-de.pdf#page=1",
+      "fr": "https://openflight.design/downloads/fr/assets/objects/flight-lab-A4-fr.pdf#page=1",
+      "it": "https://openflight.design/downloads/it/assets/objects/flight-lab-A4-it.pdf#page=1",
+      "ja": "https://openflight.design/downloads/ja/assets/objects/flight-lab-A4-ja.pdf#page=1",
+      "tr": "https://openflight.design/downloads/tr/assets/objects/flight-lab-A4-tr.pdf#page=1"
     },
     "US_LETTER": {
       "en": "https://openflight.design/assets/objects/flight-lab-US_LETTER-en.pdf#page=1",
       "es": "https://openflight.design/assets/objects/flight-lab-US_LETTER-es.pdf#page=1",
-      "ru": "https://openflight.design/assets/objects/flight-lab-US_LETTER-ru.pdf#page=1"
+      "ru": "https://openflight.design/assets/objects/flight-lab-US_LETTER-ru.pdf#page=1",
+      "pt-BR": "https://openflight.design/downloads/pt-br/assets/objects/flight-lab-US_LETTER-pt-BR.pdf#page=1",
+      "zh-Hans": "https://openflight.design/downloads/zh-hans/assets/objects/flight-lab-US_LETTER-zh-Hans.pdf#page=1",
+      "de": "https://openflight.design/downloads/de/assets/objects/flight-lab-US_LETTER-de.pdf#page=1",
+      "fr": "https://openflight.design/downloads/fr/assets/objects/flight-lab-US_LETTER-fr.pdf#page=1",
+      "it": "https://openflight.design/downloads/it/assets/objects/flight-lab-US_LETTER-it.pdf#page=1",
+      "ja": "https://openflight.design/downloads/ja/assets/objects/flight-lab-US_LETTER-ja.pdf#page=1",
+      "tr": "https://openflight.design/downloads/tr/assets/objects/flight-lab-US_LETTER-tr.pdf#page=1"
     }
   },
   "lab": null,
@@ -52,12 +108,26 @@
   "credit": {
     "en": "Ring glider (F1) by Open Flight, after the ring glider activity by NASA/JPL Education. openflight.design/flying-objects/ring/ · CC BY-NC 4.0",
     "es": "«Planeador de anillo» (F1), de Open Flight, basado en la actividad del planeador de anillo de NASA/JPL Education. openflight.design/es/flying-objects/ring/ · CC BY-NC 4.0",
-    "ru": "«Кольцеплан» (F1), Open Flight, по мотивам занятия NASA/JPL Education о кольцевом планёре. openflight.design/ru/flying-objects/ring/ · CC BY-NC 4.0"
+    "ru": "«Кольцеплан» (F1), Open Flight, по мотивам занятия NASA/JPL Education о кольцевом планёре. openflight.design/ru/flying-objects/ring/ · CC BY-NC 4.0",
+    "pt-BR": "Planador anel (F1) por Open Flight, inspirado na atividade do planador anel da NASA/JPL Education. openflight.design/flying-objects/ring/ · CC BY-NC 4.0",
+    "zh-Hans": "环形滑翔机（F1），作者 Open Flight，改编自 NASA/JPL Education 的环形滑翔机活动。openflight.design/flying-objects/ring/ · CC BY-NC 4.0",
+    "de": "Ringgleiter (F1) von Open Flight, nach der Ringgleiter-Aktivität von NASA/JPL Education. openflight.design/flying-objects/ring/ · CC BY-NC 4.0",
+    "fr": "Planeur anneau (F1) par Open Flight, d’après l’activité du planeur anneau de NASA/JPL Education. openflight.design/flying-objects/ring/ · CC BY-NC 4.0",
+    "it": "Aliante ad anello (F1) di Open Flight, ispirato all'attività sull'aliante ad anello della NASA/JPL Education. openflight.design/flying-objects/ring/ · CC BY-NC 4.0",
+    "ja": "リンググライダー (F1) 作成: Open Flight（NASA/JPL Education のリンググライダー・アクティビティに基づく）。openflight.design/flying-objects/ring/ · CC BY-NC 4.0",
+    "tr": "Halka planör (F1), Open Flight tarafından, NASA/JPL Education'ın halka planör etkinliğinden esinlenerek. openflight.design/flying-objects/ring/ · CC BY-NC 4.0"
   },
   "materials": {
     "en": "No printing needed: one plain A4 or US Letter sheet (write down which) and a ruler. A small piece of tape is optional.",
     "es": "No hace falta imprimir: una hoja normal A4 o Carta (apunta cuál) y una regla. Un trocito de cinta adhesiva es opcional.",
-    "ru": "Печатать не нужно: чистый лист A4 или US Letter (запишите, какой) и линейка. Кусочек скотча по желанию."
+    "ru": "Печатать не нужно: чистый лист A4 или US Letter (запишите, какой) и линейка. Кусочек скотча по желанию.",
+    "pt-BR": "Não precisa imprimir: uma folha comum A4 ou US Letter (anote qual) e uma régua. Um pedacinho de fita adesiva é opcional.",
+    "zh-Hans": "无需打印：只需一张普通 A4 或 US Letter 白纸（记下所用规格）和一把尺。一小块胶带可选。",
+    "de": "Kein Drucken nötig: ein einfaches A4- oder US Letter-Blatt (notiere welches) und ein Lineal. Ein kleines Stück Klebeband ist optional.",
+    "fr": "Pas besoin d'imprimer : une feuille ordinaire A4 ou US Letter (note laquelle) et une règle. Un petit bout de ruban adhésif est facultatif.",
+    "it": "Non serve stampare: un semplice foglio A4 o US Letter (scrivi quale) e un righello. Un pezzetto di nastro adesivo è facoltativo.",
+    "ja": "印刷は不要です：無地のA4またはUS Letterの紙1枚（どちらを使ったかメモします）と定規。小さなテープ片は任意です。",
+    "tr": "Yazdırmaya gerek yok: bir düz A4 veya US Letter sayfası (hangisi olduğunu not et) ve bir cetvel. Küçük bir parça bant isteğe bağlıdır."
   },
   "steps": {
     "en": [
@@ -113,12 +183,145 @@
         "step": 4,
         "action": "Возьмите кольцо за дно V между вершинами: два пальца внутри, большой снаружи, обод впереди. Отведите руку назад, поднимите её и мягко отпустите кольцо у уха."
       }
+    ],
+    "pt-BR": [
+      {
+        "step": 1,
+        "action": "Deite a folha de lado. Dobre na diagonal entre os cantos opostos. Os outros dois cantos formam dois picos separados."
+      },
+      {
+        "step": 2,
+        "action": "Dobre a borda comprida dobrada cerca de 13 mm para cima e depois mais uma vez com a mesma largura. A NASA/JPL dobra uma vez; a segunda dobra dá mais peso na frente."
+      },
+      {
+        "step": 3,
+        "action": "Curve essa borda grossa até formar um anel com a tira dobrada por dentro. Encaixe uma ponta na dobra da outra, ou use um pedacinho de fita adesiva."
+      },
+      {
+        "step": 4,
+        "action": "Segure o anel no fundo do V entre os picos, com dois dedos por dentro e o polegar por fora, borda para a frente. Leve o braço para trás, balance para cima e solte suavemente ao lado da orelha."
+      }
+    ],
+    "zh-Hans": [
+      {
+        "step": 1,
+        "action": "将纸横放。沿相对两角的对角线对折。另外两个角形成两个分开的尖角。"
+      },
+      {
+        "step": 2,
+        "action": "将长折边向内折约 13 mm，然后再以同样宽度折一次。NASA/JPL 只折一次；第二次折边能增加前端重量。"
+      },
+      {
+        "step": 3,
+        "action": "把这条厚边弯成圆环，让折边朝内。将一端插进另一端的折缝里，或贴一小块胶带固定。"
+      },
+      {
+        "step": 4,
+        "action": "握住两个尖角之间 V 形谷底的位置，两根手指在环内，拇指在环外，卷边朝前。手臂向后伸，向前上方挥动，在手经过耳旁时轻轻放手。"
+      }
+    ],
+    "de": [
+      {
+        "step": 1,
+        "action": "Lege das Blatt quer. Falte es diagonal zwischen gegenüberliegenden Ecken. Die anderen beiden Ecken bilden zwei getrennte Spitzen."
+      },
+      {
+        "step": 2,
+        "action": "Falte die lange gefaltete Kante etwa 13 mm um, dann noch einmal um dieselbe Breite. NASA/JPL faltet einmal; die zweite Faltung gibt vorn mehr Gewicht."
+      },
+      {
+        "step": 3,
+        "action": "Biege diese dicke Kante zu einem Ring mit dem gefalteten Streifen innen. Stecke ein Ende in die Falte des anderen oder klebe ein kleines Stück Klebeband darüber."
+      },
+      {
+        "step": 4,
+        "action": "Halte den Ring unten im V zwischen den Spitzen, zwei Finger innen und Daumen außen, Rand nach vorn. Nimm den Arm zurück, schwinge ihn hoch und lass neben deinem Ohr sanft los."
+      }
+    ],
+    "fr": [
+      {
+        "step": 1,
+        "action": "Pose la feuille en travers. Plie le long de la diagonale entre deux coins opposés. Les deux autres coins forment deux pointes séparées."
+      },
+      {
+        "step": 2,
+        "action": "Plie le long bord plié d'environ 13 mm, puis encore une fois de la même largeur. NASA/JPL le plie une fois ; le deuxième pli ajoute du poids à l'avant."
+      },
+      {
+        "step": 3,
+        "action": "Courbe ce bord épais en anneau avec la bande pliée à l'intérieur. Glisse une extrémité dans le pli de l'autre, ou ajoute un petit bout de ruban adhésif."
+      },
+      {
+        "step": 4,
+        "action": "Tiens l'anneau au fond du V entre les pointes, deux doigts à l'intérieur et le pouce à l'extérieur, rebord vers l'avant. Recule le bras, balance-le vers le haut et lâche doucement à côté de ton oreille."
+      }
+    ],
+    "it": [
+      {
+        "step": 1,
+        "action": "Appoggia il foglio di lato. Piega lungo la diagonale tra gli angoli opposti. Gli altri due angoli formano due punte separate."
+      },
+      {
+        "step": 2,
+        "action": "Piega il bordo lungo piegato di circa 13 mm, poi ancora una volta della stessa larghezza. NASA/JPL lo piega una volta; la seconda piega aggiunge peso davanti."
+      },
+      {
+        "step": 3,
+        "action": "Piega quel bordo spesso a formare un anello con la striscia piegata all'interno. Infila un'estremità nella piega dell'altra, oppure aggiungi un pezzetto di nastro adesivo."
+      },
+      {
+        "step": 4,
+        "action": "Tieni l'anello alla base della V tra le punte, con due dita dentro e il pollice fuori, con il bordo in avanti. Porta il braccio indietro, fallo oscillare verso l'alto e lascia andare dolcemente accanto all'orecchio."
+      }
+    ],
+    "ja": [
+      {
+        "step": 1,
+        "action": "紙を横向きに置きます。向かい合う角と角を結ぶ対角線に沿って折ります。残りの2つの角が2つの別々の山になります。"
+      },
+      {
+        "step": 2,
+        "action": "長い折り辺を約13 mm幅で折り上げ、さらにもう一度同じ幅で折ります。NASA/JPLは1回だけ折りますが、2回折ると前側に重さが加わります。"
+      },
+      {
+        "step": 3,
+        "action": "その厚くなった辺を、折った帯が内側になるように丸めてリングにします。片方の端をもう片方の折り目に差し込むか、小さなテープ片で留めます。"
+      },
+      {
+        "step": 4,
+        "action": "2つの山の間のV字の底で、指2本を内側、親指を外側にして縁を前に向けて持ちます。腕を後ろに引き、上へ振り上げて耳の横あたりでそっと離します。"
+      }
+    ],
+    "tr": [
+      {
+        "step": 1,
+        "action": "Sayfayı yan yatır. Karşı köşeler arasındaki köşegen boyunca katla. Diğer iki köşe iki ayrı tepe noktası oluşturur."
+      },
+      {
+        "step": 2,
+        "action": "Uzun katlanmış kenarı yaklaşık 13 mm katla, ardından aynı genişlikte bir kez daha katla. NASA/JPL bir kez katlar; ikinci katlama öne ağırlık ekler."
+      },
+      {
+        "step": 3,
+        "action": "Bu kalın kenarı, katlanmış şerit içte kalacak şekilde bükerek bir halka yap. Bir ucunu diğerinin katının içine sok veya küçük bir parça bant ekle."
+      },
+      {
+        "step": 4,
+        "action": "Halkayı tepe noktaları arasındaki V'nin altından, iki parmak içeride ve başparmağın dışarıda olacak şekilde, kenar önde tut. Kolunu geriye uzat, yukarı savur ve kulağının yanında nazikçe bırak."
+      }
     ]
   },
   "launch": {
     "en": "Find the V between the two peaks. Hold the ring at the bottom of the V, two fingers inside and your thumb outside, with the rolled rim forward. Reach your arm back, swing it up and let go gently when your hand is beside your ear.",
     "es": "Busca la V entre los dos picos. Sujeta el anillo por el fondo de la V, con dos dedos dentro y el pulgar fuera, y el borde enrollado hacia delante. Lleva el brazo atrás, súbelo y suéltalo con suavidad cuando la mano pase junto a la oreja.",
-    "ru": "Найдите V между двумя выступами. Возьмите кольцо за дно V: два пальца внутри, большой снаружи, свёрнутый обод смотрит вперёд. Отведите руку назад, поднимите её и мягко отпустите кольцо, когда кисть окажется у уха."
+    "ru": "Найдите V между двумя выступами. Возьмите кольцо за дно V: два пальца внутри, большой снаружи, свёрнутый обод смотрит вперёд. Отведите руку назад, поднимите её и мягко отпустите кольцо, когда кисть окажется у уха.",
+    "pt-BR": "Encontre o V entre os dois picos. Segure o anel no fundo do V, com dois dedos por dentro e o polegar por fora, com a borda enrolada para a frente. Leve o braço para trás, balance para cima e solte suavemente quando a mão estiver ao lado da orelha.",
+    "zh-Hans": "找到两个尖角之间的 V 形谷底。握住谷底位置，两根手指在环内，拇指在环外，卷起的前缘朝前。手臂向后伸，向前上方挥动，当手经过耳旁时轻轻放手。",
+    "de": "Finde das V zwischen den beiden Spitzen. Halte den Ring unten im V, zwei Finger innen und Daumen außen, mit dem gerollten Rand nach vorn. Nimm den Arm zurück, schwinge ihn hoch und lass sanft los, wenn deine Hand neben deinem Ohr ist.",
+    "fr": "Trouve le V entre les deux pointes. Tiens l'anneau au fond du V, deux doigts à l'intérieur et le pouce à l'extérieur, avec le rebord roulé vers l'avant. Recule le bras, balance-le vers le haut et lâche doucement quand ta main est à côté de ton oreille.",
+    "it": "Trova la V tra le due punte. Tieni l'anello alla base della V, con due dita dentro e il pollice fuori, con il bordo arrotolato in avanti. Porta il braccio indietro, fallo oscillare verso l'alto e lascia andare dolcemente quando la mano è accanto all'orecchio.",
+    "ja": "2つの山の間のV字を見つけます。V字の底で指2本を内側、親指を外側にして、丸めた縁を前に向けて持ちます。腕を後ろに引き、上へ振り上げて手が耳の横に来たときにそっと離します。",
+    "tr": "İki tepe noktası arasındaki V'yi bul. Halkayı V'nin altından, iki parmak içeride ve başparmağın dışarıda, yuvarlanmış kenar önde olacak şekilde tut. Kolunu geriye uzat, yukarı savur ve elin kulağının yanındayken nazikçe bırak."
   },
   "trim": {
     "en": {
@@ -183,6 +386,153 @@
         }
       ],
       "note": "Что попробовать. Эти советы основаны на поведении бумажных планёров. На этой модели их ещё не проверяли."
+    },
+    "pt-BR": {
+      "rows": [
+        {
+          "see": "Mergulha",
+          "fix": "A frente está pesada demais. Desenrole uma dobra da borda."
+        },
+        {
+          "see": "Sobe, desacelera e cai para trás",
+          "fix": "Lance com mais suavidade. Adicione uma dobra na borda."
+        },
+        {
+          "see": "Balança ou vira",
+          "fix": "Deixe o anel redondo. Alise o encaixe para nada ficar saltado."
+        },
+        {
+          "see": "O anel abre",
+          "fix": "Encaixe mais fundo ou coloque um pedacinho de fita adesiva."
+        }
+      ],
+      "note": "O que tentar. Esses ajustes seguem como planadores de papel se comportam. Eles ainda não foram testados neste modelo."
+    },
+    "zh-Hans": {
+      "rows": [
+        {
+          "see": "俯冲",
+          "fix": "前端太重了。展开一层前缘折边。"
+        },
+        {
+          "see": "爬升、减速并向后落下",
+          "fix": "投掷时再轻柔一些。增加一层前缘折边。"
+        },
+        {
+          "see": "晃动或偏转",
+          "fix": "把圆环整理成正圆。抚平插接处，不要有凸起。"
+        },
+        {
+          "see": "圆环散开了",
+          "fix": "插得更深一些，或贴一小块胶带。"
+        }
+      ],
+      "note": "可尝试的调整。这些修正方法基于纸滑翔机的飞行规律，尚未在本款设计上经过实测。"
+    },
+    "de": {
+      "rows": [
+        {
+          "see": "Taucht ab",
+          "fix": "Die Vorderseite ist zu schwer. Rolle eine Randfaltung wieder auf."
+        },
+        {
+          "see": "Steigt, wird langsamer und fällt zurück",
+          "fix": "Wirf sanfter. Füge eine Randfaltung hinzu."
+        },
+        {
+          "see": "Wackelt oder dreht",
+          "fix": "Mache den Ring rund. Glätte die Steckstelle, damit nichts absteht."
+        },
+        {
+          "see": "Der Ring geht auf",
+          "fix": "Stecke ihn tiefer ein oder klebe ein kleines Stück Klebeband darüber."
+        }
+      ],
+      "note": "Was man ausprobieren kann. Diese Korrekturen folgen dem Verhalten von Papiergleitern. An diesem Modell wurden sie noch nicht getestet."
+    },
+    "fr": {
+      "rows": [
+        {
+          "see": "Pique",
+          "fix": "L'avant est trop lourd. Déroule un pli du rebord."
+        },
+        {
+          "see": "Monte, ralentit et retombe en arrière",
+          "fix": "Lance plus doucement. Ajoute un pli au rebord."
+        },
+        {
+          "see": "Oscille ou tourne",
+          "fix": "Rends l'anneau bien rond. Lisse l'emboîtement pour que rien ne dépasse."
+        },
+        {
+          "see": "L'anneau s'ouvre",
+          "fix": "Emboîte plus profondément, ou ajoute un petit bout de ruban adhésif."
+        }
+      ],
+      "note": "Que tenter. Ces réglages suivent le comportement habituel des planeurs en papier. Ils n'ont pas encore été testés sur ce modèle."
+    },
+    "it": {
+      "rows": [
+        {
+          "see": "Picchia",
+          "fix": "La parte anteriore è troppo pesante. Srotola una piega del bordo."
+        },
+        {
+          "see": "Sale, rallenta e ricade indietro",
+          "fix": "Lancia più dolcemente. Aggiungi una piega al bordo."
+        },
+        {
+          "see": "Oscilla o gira",
+          "fix": "Rendi l'anello rotondo. Liscia l'incastro in modo che nulla sporga."
+        },
+        {
+          "see": "L'anello si apre",
+          "fix": "Infila più a fondo, oppure aggiungi un pezzetto di nastro adesivo."
+        }
+      ],
+      "note": "Che cosa provare. Questi aggiustamenti seguono il comportamento degli alianti di carta. Non sono ancora stati testati su questo modello."
+    },
+    "ja": {
+      "rows": [
+        {
+          "see": "急降下する",
+          "fix": "前側が重すぎます。縁の折りを1回分戻してください。"
+        },
+        {
+          "see": "上昇し、減速して後ろへ落ちる",
+          "fix": "もっとそっと飛ばします。縁の折りを1回増やします。"
+        },
+        {
+          "see": "ふらつく、または曲がる",
+          "fix": "リングを丸く整えます。差し込んだ部分が出っ張らないよう滑らかにします。"
+        },
+        {
+          "see": "リングが開いてしまう",
+          "fix": "もっと深く差し込むか、小さなテープ片を1枚貼ります。"
+        }
+      ],
+      "note": "試すべきこと。これらの修正方法は紙のグライダーの一般的な性質に基づいています。このデザインではまだテストされていません。"
+    },
+    "tr": {
+      "rows": [
+        {
+          "see": "Dalış yapıyor",
+          "fix": "Ön kısım çok ağır. Bir kenar katlamasını aç."
+        },
+        {
+          "see": "Yükselir, yavaşlar ve geriye düşer",
+          "fix": "Daha nazikçe fırlat. Bir kenar katlaması ekle."
+        },
+        {
+          "see": "Yalpalar veya döner",
+          "fix": "Halkayı yuvarlak yap. Hiçbir şeyin dışarı çıkmaması için kıvırmayı düzelt."
+        },
+        {
+          "see": "Halka açılır",
+          "fix": "Daha derine sok veya küçük bir parça bant ekle."
+        }
+      ],
+      "note": "Ne denenmeli. Bu düzeltmeler kağıt planörlerin nasıl davrandığına dayanır. Bu tasarım üzerinde henüz test edilmemiştir."
     }
   },
   "howItFlies": {
@@ -217,6 +567,83 @@
       "grownUps": [
         "Сложенный по диагонали лист US Letter даёт обод длиной около 353 мм, на котором два выступа находятся в 132 и 221 мм. В кольце диаметром около 95–100 мм выступы расположены примерно в 106° друг от друга и уходят назад до 145 мм за обод. В двух сгибах обода по 13 мм около 28 % бумаги; по нашей оценке, точка равновесия примерно в 46 мм от передней кромки. Это геометрические оценки, а не измерения.",
         "Бумажное кольцо устойчиво по тангажу и рысканию, потому что сила воздуха на длинном хвосте приложена позади точки равновесия, как у оперения стрелы. У идеально круглого кольца нет предпочтительного угла крена; два выступа нарушают эту симметрию. При том же размахе и подъёмной силе замкнутое крыло может иметь меньшее индуктивное сопротивление, чем одно плоское (Прандтль, 1924), но у него больше поверхность и трение, а на скоростях бумажного планёра это важно."
+      ]
+    },
+    "pt-BR": {
+      "lead": "O planador em anel é uma asa dobrada em círculo. A borda enrolada deixa a frente mais pesada, e o papel atrás dela guia como as penas de uma peteca.",
+      "body": [
+        "A borda enrolada na frente é a parte mais grossa, então o anel se equilibra perto da frente. O papel que vem atrás funciona como as penas de uma peteca de badminton: se o nariz inclinar para cima, para baixo ou para os lados, o ar empurra a cauda e o alinha de novo.",
+        "Enquanto voa com o nariz um pouco para cima, a parte de cima e a de baixo do anel empurram o ar para baixo, e o ar empurra o anel para cima. Os lados agem como estabilizadores e o mantêm reto."
+      ],
+      "grownUps": [
+        "Dobrada na diagonal, uma folha US Letter forma uma borda de cerca de 353 mm de comprimento com os dois picos a 132 e 221 mm ao longo dela. Enrolada em um anel de cerca de 95–100 mm de diâmetro, os picos ficam a cerca de 106° de distância e se estendem até 145 mm atrás da borda. Duas dobras de borda de 13 mm retêm cerca de 28% do papel; nossa estimativa coloca o ponto de equilíbrio cerca de 46 mm atrás da borda dianteira. Essas são estimativas geométricas, não medições.",
+        "O anel de papel é estável em arfagem e guinada porque a força do ar em sua cauda longa atua atrás do seu ponto de equilíbrio, como as penas de uma flecha. Um anel perfeitamente redondo não tem ângulo de rolagem preferido; os dois picos quebram essa simetria. Para a mesma envergadura e sustentação, uma asa fechada pode ter menos arrasto induzido do que uma única asa plana (Prandtl, 1924), mas adiciona arrasto de superfície e atrito, o que importa muito nas velocidades de planadores de papel."
+      ]
+    },
+    "zh-Hans": {
+      "lead": "环形滑翔机是弯成圆环的机翼。卷起的前缘让前端更重，后方的纸面像羽毛球的羽毛一样负责稳住方向。",
+      "body": [
+        "前端卷起的边缘是最厚的地方，因此圆环在靠近前端处平衡。拖在后面的纸面就像羽毛球的羽毛：如果前端向上、向下或向侧面偏斜，气流就会推压尾部，把它重新摆正。",
+        "当它略微仰头飞行时，圆环的顶部和底部将空气向下推，空气则把圆环向上托起。两侧起到类似尾翼的作用，保持直飞。"
+      ],
+      "grownUps": [
+        "沿对角线对折后，一张 US Letter 纸张可折出约 353 毫米长的边沿，两个尖峰分别位于沿边 132 毫米和 221 毫米处。卷成直径约 95–100 毫米的圆环时，两个尖峰相距约 106°，向后拖尾至多 145 毫米。两道 13 毫米的边沿折痕约占纸张的 28%；我们的估算认为重心位于前缘后方约 46 毫米处。这些均为几何估算，并非实测数据。",
+        "纸环在俯仰和偏航方向上很稳定，因为长尾上的空气作用力位于重心之后，就像箭羽一样。完美的圆环没有固定的滚转角，而两个尖峰打破了这种对称性。在相同翼展和升力下，闭合翼的诱导阻力可小于单平翼（Prandtl，1924），但它会增加表面摩擦阻力，这在纸滑翔机的速度下影响很大。"
+      ]
+    },
+    "de": {
+      "lead": "Der Ringgleiter ist ein zu einer Schleife gebogener Flügel. Der gerollte Rand macht die Vorderseite schwerer, und das Papier dahinter steuert wie die Federn eines Federballs.",
+      "body": [
+        "Der gerollte Rand vorne ist der dickste Teil, daher balanciert der Ring nahe der Vorderseite. Das Papier hinten wirkt wie die Federn eines Badminton-Federballs: Kippt die Nase nach oben, unten oder zur Seite, drückt die Luft gegen das Heck und richtet ihn wieder aus.",
+        "Während er leicht mit der Nase nach oben fliegt, drücken Ober- und Unterseite des Rings Luft nach unten, und die Luft drückt den Ring nach oben. Die Seiten wirken wie Flossen und halten ihn gerade."
+      ],
+      "grownUps": [
+        "Diagonal gefaltet ergibt ein US Letter-Blatt einen Rand von etwa 353 mm Länge, wobei die beiden Spitzen bei 132 und 221 mm liegen. Zu einem Ring von etwa 95–100 mm Durchmesser gerollt, liegen die Spitzen etwa 106° auseinander und ragen bis zu 145 mm hinter den Rand. Zwei 13-mm-Randfalten halten etwa 28 % des Papiers; unserer Schätzung nach liegt der Schwerpunkt etwa 46 mm hinter der Vorderkante. Dies sind geometrische Schätzungen, keine Messungen.",
+        "Der Papierring ist stabil um Nick- und Gierachse, da die Luftkraft an seinem langen Schwanz hinter dem Schwerpunkt angreift, ähnlich wie bei der Befiederung eines Pfeils. Ein vollkommen runder Ring hat keinen bevorzugten Rollwinkel; die beiden Spitzen brechen diese Symmetrie. Bei gleicher Spannweite und gleichem Auftrieb kann ein geschlossener Flügel weniger induzierten Widerstand haben als ein einzelner flacher Flügel (Prandtl, 1924), aber er erhöht den Oberflächen- und Reibungswiderstand, was bei Papiergleiter-Geschwindigkeiten eine große Rolle spielt."
+      ]
+    },
+    "fr": {
+      "lead": "Le planeur anneau est une aile courbée en boucle. Le rebord roulé rend l'avant plus lourd, et le papier derrière lui dirige comme les plumes d'un volant de badminton.",
+      "body": [
+        "Le rebord roulé à l'avant est la partie la plus épaisse, donc l'anneau s'équilibre près de l'avant. Le papier qui traîne derrière fonctionne comme les plumes d'un volant de badminton : si le nez se lève, pique ou part sur le côté, l'air pousse sur la queue et le réaligne.",
+        "Comme il vole le nez un peu relevé, le haut et le bas de l'anneau poussent l'air vers le bas, et l'air pousse l'anneau vers le haut. Les côtés agissent comme des dérives et le gardent droit."
+      ],
+      "grownUps": [
+        "Pliée sur sa diagonale, une feuille US Letter forme un bord d’environ 353 mm de long avec les deux pointes à 132 et 221 mm le long de ce bord. Roulée en un anneau d’environ 95–100 mm de diamètre, les pointes se trouvent à environ 106° l’une de l’autre et traînent jusqu’à 145 mm derrière le bord. Deux plis de bord de 13 mm retiennent environ 28 % du papier ; notre estimation place le point d’équilibre à environ 46 mm derrière le bord avant. Ce sont des estimations géométriques, pas des mesures.",
+        "L’anneau de papier est stable en tangage et en lacet parce que la force de l’air sur sa longue queue agit derrière son point d’équilibre, comme l’empennage d’une flèche. Un anneau parfaitement rond n’a pas d’angle de roulis privilégié ; les deux pointes brisent cette symétrie. Pour une même envergure et une même portance, une aile fermée peut avoir moins de traînée induite qu’une seule aile plate (Prandtl, 1924), mais elle ajoute de la traînée de surface et de frottement, ce qui compte beaucoup aux vitesses d’un planeur en papier."
+      ]
+    },
+    "it": {
+      "lead": "L'aliante ad anello è un'ala piegata ad anello. Il bordo arrotolato rende la parte anteriore più pesante e la carta dietro di esso guida come le piume di un volano.",
+      "body": [
+        "Il bordo arrotolato davanti è la parte più spessa, quindi l'anello si bilancia vicino alla parte anteriore. La carta che segue dietro funziona come le piume di un volano da badminton: se il naso si inclina in su, in giù o di lato, l'aria spinge sulla coda e lo riallinea.",
+        "Mentre vola leggermente con il naso in su, la parte superiore e inferiore dell'anello spingono l'aria verso il basso e l'aria spinge l'anello verso l'alto. I lati agiscono come derive e lo mantengono dritto."
+      ],
+      "grownUps": [
+        "Piegato sulla diagonale, un foglio US Letter forma un bordo lungo circa 353 mm con i due picchi a 132 e 221 mm lungo di esso. Arrotolato in un anello di circa 95–100 mm di diametro, i picchi si trovano a circa 106° di distanza e sporgono fino a 145 mm dietro il bordo. Due pieghe del bordo di 13 mm trattengono circa il 28% della carta; la nostra stima colloca il punto di equilibrio a circa 46 mm dietro il bordo anteriore. Queste sono stime geometriche, non misurazioni.",
+        "L'anello di carta è stabile in beccheggio e imbardata perché la forza dell'aria sulla sua lunga coda agisce dietro il punto di equilibrio, come l'impennaggio di una freccia. Un anello perfettamente rotondo non ha un angolo di rollio preferito; i due picchi rompono questa simmetria. A parità di apertura alare e portanza, un'ala chiusa può avere meno resistenza indotta di una singola ala piatta (Prandtl, 1924), ma aggiunge resistenza di superficie e di attrito, che conta molto alle velocità degli alianti di carta."
+      ]
+    },
+    "ja": {
+      "lead": "リンググライダーは輪の形に曲げた翼です。丸めた縁が前側を重くし、その後ろの紙がシャトルコックの羽のように向きを安定させます。",
+      "body": [
+        "前側の丸めた縁がいちばん厚いため、リングは前寄りでつり合います。後ろに続く紙はバドミントンのシャトルコックの羽と同じ働きをし、鼻先が上下左右に傾いても空気が尾部を押してまっすぐに戻します。",
+        "少し鼻先を上げて飛ぶと、リングの上下が空気を下に押し下げ、空気がリングを上に押し上げます。左右の側面はフィンのように働いて直進を保ちます。"
+      ],
+      "grownUps": [
+        "対角線で折ると、US Letter の紙は約 353 mm の縁になり、2つの頂点はそれに沿って 132 mm と 221 mm の位置にきます。直径約 95–100 mm のリング状に丸めると、2つの頂点は約 106° 離れ、縁の後ろに最大 145 mm まで伸びます。2つの 13 mm の縁の折り目には紙の約 28% が含まれ、計算上の重心は前端から約 46 mm 後ろになります。これらは測定値ではなく幾何学的な推定値です。",
+        "紙のリングは、長い尾部に働く空気の力が矢の羽根のように重心より後ろに作用するため、ピッチ（縦揺れ）とヨー（横揺れ）に対して安定しています。完全な円形のリングには決まったロール（傾き）の角度がありませんが、2つの頂点がその対称性を崩します。同じ翼幅と揚力であれば、閉じた翼（リング翼）は1枚の平らな翼よりも誘導抗力を減らすことができます（Prandtl, 1924）が、表面積と摩擦抗力が増えるため、紙飛行機の速度域ではそれが大きく影響します。"
+      ]
+    },
+    "tr": {
+      "lead": "Halka planör, halka şeklinde bükülmüş bir kanattır. Yuvarlanan kenar ön kısmı daha ağır yapar ve arkasındaki kâğıt bir badminton topunun tüyleri gibi yön verir.",
+      "body": [
+        "Öndeki yuvarlanmış kenar en kalın kısımdır, bu yüzden halka öne yakın dengelenir. Arkadan uzanan kâğıt bir badminton topunun tüyleri gibi çalışır: burun yukarı, aşağı veya yana eğilirse hava kuyruğu iter ve onu tekrar hizalar.",
+        "Burnu biraz yukarıda uçarken halkanın üstü ve altı havayı aşağı iter, hava da halkayı yukarı iter. Yanlar kanatçık gibi davranır ve onu düz tutar."
+      ],
+      "grownUps": [
+        "Köşegeninden katlandığında, bir US Letter kâğıt yaklaşık 353 mm uzunluğunda bir kenar oluşturur ve iki tepe noktası bunun boyunca 132 ve 221 mm'de yer alır. Yaklaşık 95–100 mm çapında bir halka şeklinde kıvrıldığında, tepe noktaları yaklaşık 106° arayla durur ve kenarın 145 mm kadar gerisine uzanır. İki adet 13 mm kenar katlaması kâğıdın yaklaşık %28'unu tutar; tahminimiz denge noktasını ön kenarın yaklaşık 46 mm gerisine koyar. Bunlar geometri tahminleridir, ölçüm değildir.",
+        "Kâğıt halka, yunuslama ve sapma eksenlerinde kararlıdır çünkü uzun kuyruğundaki hava kuvveti, bir okun tüyleri gibi denge noktasının gerisinde etki eder. Kusursuz yuvarlak bir halkanın tercih ettiği bir yuvarlanma açısı yoktur; iki tepe noktası bu simetriyi bozar. Aynı açıklık ve kaldırma kuvveti için kapalı bir kanat, tek bir düz kanattan daha az indüklenmiş sürüklemeye sahip olabilir (Prandtl, 1924), ancak kâğıt planör hızlarında çok önemli olan yüzey ve sürtünme direncini artırır."
       ]
     }
   },
@@ -253,6 +680,83 @@
         "Отмечайте каждое первое касание пола."
       ],
       "lookFor": "Какая группа отметок дальше и какое кольцо летит прямее."
+    },
+    "pt-BR": {
+      "question": "Um anel menor voa mais longe?",
+      "prediction": "Qual voa mais longe: um anel com cerca de 100 mm de diâmetro ou um com cerca de 70 mm? O anel pequeno tem o mesmo papel em uma volta menor, então fica mais pesado para o tamanho e voa mais rápido.",
+      "steps": [
+        "Faça dois anéis com o mesmo papel. Encaixe um mais fundo para que sua abertura fique com cerca de 70 mm.",
+        "Meça as duas aberturas e anote.",
+        "Lance cada um cinco vezes da mesma linha, com o mesmo movimento.",
+        "Marque cada primeiro toque no chão."
+      ],
+      "lookFor": "Qual conjunto de marcas cai mais longe e qual voa mais reto."
+    },
+    "zh-Hans": {
+      "question": "更小的圆环飞得更远吗？",
+      "prediction": "哪个飞得更远：直径约 100 mm 的圆环，还是约 70 mm 的圆环？小圆环用同样多的纸围成更短的圈，因此按尺寸算更重，飞得也更快。",
+      "steps": [
+        "用同一种纸做两个圆环。把其中一个插得更深，使它的开口直径约为 70 mm。",
+        "测量两个圆环的开口直径并记下来。",
+        "站在同一条线后，用同样的挥臂力度各投掷五次。",
+        "记下每一次的首次落地点。"
+      ],
+      "lookFor": "哪一组落点更远，哪一个飞得更直。"
+    },
+    "de": {
+      "question": "Fliegt ein kleinerer Ring weiter?",
+      "prediction": "Welcher fliegt weiter: ein Ring mit etwa 100 mm Durchmesser oder einer mit etwa 70 mm? Der kleine Ring hat dasselbe Papier in einer kürzeren Schleife, ist also für seine Größe schwerer und fliegt schneller.",
+      "steps": [
+        "Mache zwei Ringe aus demselben Papier. Stecke einen tiefer zusammen, sodass seine Öffnung etwa 70 mm beträgt.",
+        "Miss beide Öffnungen und schreibe sie auf.",
+        "Starte jeden fünfmal von derselben Linie, mit demselben Schwung.",
+        "Markiere jede erste Bodenberührung."
+      ],
+      "lookFor": "Welche Gruppe von Markierungen weiter landet und welcher gerader fliegt."
+    },
+    "fr": {
+      "question": "Un anneau plus petit vole-t-il plus loin ?",
+      "prediction": "Lequel vole le plus loin : un anneau d'environ 100 mm de diamètre ou un d'environ 70 mm ? Le petit anneau a le même papier dans une boucle plus courte, donc il est plus lourd pour sa taille et vole plus vite.",
+      "steps": [
+        "Fabrique deux anneaux avec le même papier. Emboîte-en un plus profondément pour que son ouverture soit d'environ 70 mm.",
+        "Mesure les deux ouvertures et note-les.",
+        "Lance chacun cinq fois depuis la même ligne, avec le même geste.",
+        "Marque chaque premier point d'impact."
+      ],
+      "lookFor": "Quelle série de marques atterrit le plus loin, et laquelle vole le plus droit."
+    },
+    "it": {
+      "question": "Un anello più piccolo vola più lontano?",
+      "prediction": "Quale vola più lontano: un anello di circa 100 mm di diametro o uno di circa 70 mm di diametro? L'anello piccolo ha la stessa carta in un anello più corto, quindi è più pesante per le sue dimensioni e vola più veloce.",
+      "steps": [
+        "Fai due anelli con la stessa carta. Infila uno più a fondo in modo che la sua apertura sia di circa 70 mm.",
+        "Misura entrambe le aperture e scrivile.",
+        "Lancia ciascuno cinque volte dalla stessa linea, con la stessa oscillazione.",
+        "Segna ogni primo punto di atterraggio."
+      ],
+      "lookFor": "Quale serie di segni atterra più lontano, e quale vola più dritto."
+    },
+    "ja": {
+      "question": "小さいリングのほうが遠くまで飛ぶ？",
+      "prediction": "直径約100 mmのリングと約70 mmのリングでは、どちらが遠くまで飛ぶでしょうか？小さいリングは同じ紙を短い輪にしているため、大きさのわりに重く、速く飛びます。",
+      "steps": [
+        "同じ紙から2つのリングを作ります。1つは深く差し込んで直径が約70 mmになるようにします。",
+        "両方の直径を測って書き留めます。",
+        "同じ線から同じ振りで、それぞれ5回ずつ飛ばします。",
+        "最初に床に触れた場所すべてに印をつけます。"
+      ],
+      "lookFor": "どちらの印の集まりがより遠くに着地するか、またどちらがよりまっすぐ飛ぶかを調べます。"
+    },
+    "tr": {
+      "question": "Daha küçük bir halka daha uzağa uçar mı?",
+      "prediction": "Hangisi daha uzağa uçar: yaklaşık 100 mm çapındaki bir halka mı yoksa yaklaşık 70 mm çapındaki mi? Küçük halka daha kısa bir döngüde aynı kâğıda sahiptir, bu yüzden boyutuna göre daha ağırdır ve daha hızlı uçar.",
+      "steps": [
+        "Aynı kâğıttan iki halka yap. Birini, açıklığı yaklaşık 70 mm olacak şekilde daha derine sok.",
+        "Her iki açıklığı da ölç ve not et.",
+        "Her birini aynı çizgiden, aynı savuruşla beş kez fırlat.",
+        "Her ilk yere inişi işaretle."
+      ],
+      "lookFor": "Hangi işaret kümesinin daha uzağa indiğini ve hangisinin daha düz uçtuğunu gözlemle."
     }
   },
   "why": {
@@ -279,6 +783,62 @@
         "Вращающиеся игрушечные кольца вроде X-Zylo держатся устойчиво благодаря вращению. Ваше кольцо не вращается, эту работу делает его хвост."
       ],
       "borrows": "Наше кольцо складывается и запускается как у JPL, а второй сгиб обода можно попробовать отдельно."
+    },
+    "pt-BR": {
+      "title": "Um clássico de sala de aula",
+      "body": [
+        "O planador em anel é um clássico de sala de aula. O Laboratório de Propulsão a Jato (JPL) da NASA o usa para perguntar se um anel com abertura menor ou maior voa mais longe. Um guia de professores de 1990, Of Wings and Things, já trazia uma atividade de asa em anel.",
+        "Brinquedos de anel que giram, como o X-Zylo, são estabilizados pelo giro. Seu anel não gira, então a cauda faz esse trabalho."
+      ],
+      "borrows": "Nosso anel segue a dobra e o lançamento do JPL, com uma segunda dobra na borda para experimentar."
+    },
+    "zh-Hans": {
+      "title": "课堂经典",
+      "body": [
+        "环形滑翔机是课堂上的经典项目。NASA 喷气推进实验室（JPL）用它来探究开口更小还是更大的圆环飞得更远。早在 1990 年的教师指南《Of Wings and Things》中就已有环形翼活动。",
+        "像 X-Zylo 这样的旋转飞环靠旋转保持稳定。你的圆环不旋转，因此由尾部来完成这项工作。"
+      ],
+      "borrows": "我们的圆环沿用了 JPL 的折法与投掷方式，并增加了第二层前缘折边供尝试。"
+    },
+    "de": {
+      "title": "Ein Klassiker im Unterricht",
+      "body": [
+        "Der Ringgleiter ist ein Klassiker im Unterricht. Das Jet Propulsion Laboratory der NASA nutzt ihn für die Frage, ob ein Ring mit kleinerer oder größerer Öffnung weiter fliegt. Schon ein Lehrerhandbuch von 1990, Of Wings and Things, enthielt eine Ringflügel-Übung.",
+        "Drehende Ringspielzeuge wie der X-Zylo werden durch Drehung stabilisiert. Dein Ring dreht sich nicht, also übernimmt sein Heck diese Aufgabe."
+      ],
+      "borrows": "Unser Ring folgt der JPL-Faltung und dem JPL-Wurf, mit einer zweiten Randfaltung zum Ausprobieren."
+    },
+    "fr": {
+      "title": "Un classique de la classe",
+      "body": [
+        "Le planeur anneau est un classique de la classe. Le Jet Propulsion Laboratory de la NASA l'utilise pour demander si un anneau avec une ouverture plus petite ou plus grande vole plus loin. Un guide pour enseignants de 1990, Of Wings and Things, proposait déjà une activité d'aile en anneau.",
+        "Les jouets anneaux tournants comme le X-Zylo sont stabilisés par la rotation. Ton anneau ne tourne pas, donc c'est sa queue qui fait ce travail."
+      ],
+      "borrows": "Notre anneau suit le pliage et le lancer du JPL, avec un deuxième pli au rebord à essayer."
+    },
+    "it": {
+      "title": "Un classico da classe",
+      "body": [
+        "L'aliante ad anello è un classico da classe. Il Jet Propulsion Laboratory della NASA lo usa per chiedere se voli più lontano un anello con un'apertura più piccola o più grande. Una guida per insegnanti del 1990, Of Wings and Things, aveva già un'attività sull'ala ad anello.",
+        "I giocattoli ad anello rotanti come l'X-Zylo sono stabilizzati dalla rotazione. Il tuo anello non ha rotazione, quindi è la sua coda a fare quel lavoro."
+      ],
+      "borrows": "Il nostro anello segue la piega e il lancio del JPL, con una seconda piega del bordo da provare."
+    },
+    "ja": {
+      "title": "教室の定番",
+      "body": [
+        "リンググライダーは教室の定番です。NASAのジェット推進研究所（JPL）では、穴の小さいリングと大きいリングのどちらが遠くまで飛ぶかを調べるのに使われています。1990年の教師向けガイド『Of Wings and Things』にも、すでにリング翼の活動が載っていました。",
+        "X-Zyloのような回転するリングのおもちゃは回転によって安定します。あなたのリングは回転しないため、尾部がその役割を果たします。"
+      ],
+      "borrows": "私たちのリングはJPLの折り方と飛ばし方に従いつつ、2回目の縁折りを試せるようにしています。"
+    },
+    "tr": {
+      "title": "Bir sınıf klasiği",
+      "body": [
+        "Halka planör bir sınıf klasiğidir. NASA'nın Jet Propulsion Laboratory'si (JPL) bunu, daha küçük mü yoksa daha büyük açıklığa sahip bir halkanın mı daha uzağa uçtuğunu sormak için kullanır. 1990 tarihli bir öğretmen rehberi olan Of Wings and Things'te zaten bir halka kanat etkinliği vardı.",
+        "X-Zylo gibi dönen halka oyuncakları dönme hareketiyle dengelenir. Senin halkanda dönme yoktur, bu yüzden bu işi kuyruğu yapar."
+      ],
+      "borrows": "Halkamız JPL katlamasını ve fırlatmasını takip eder, denenebilecek ikinci bir kenar katlamasıyla birlikte."
     }
   },
   "facts": {
@@ -362,6 +922,195 @@
         "value": "Нашей версии — пока нет",
         "evidence": "not-yet-measured"
       }
+    ],
+    "pt-BR": [
+      {
+        "label": "Papel",
+        "value": "Uma folha comum A4 ou US Letter. Não precisa imprimir.",
+        "evidence": null
+      },
+      {
+        "label": "Borda",
+        "value": "Duas dobras de 13 mm (a NASA/JPL usa uma)",
+        "evidence": null
+      },
+      {
+        "label": "Diâmetro do anel",
+        "value": "cerca de 95–100 mm em Carta",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Ponto de equilíbrio",
+        "value": "cerca de 46 mm atrás da borda dianteira",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Voos registrados",
+        "value": "Nenhum ainda para nossa versão",
+        "evidence": "not-yet-measured"
+      }
+    ],
+    "zh-Hans": [
+      {
+        "label": "原色纸张",
+        "value": "一张普通 A4 或 US Letter 白纸即可，无需打印。",
+        "evidence": null
+      },
+      {
+        "label": "前缘卷边",
+        "value": "两次 13 mm 折边（NASA/JPL 只折一次）",
+        "evidence": null
+      },
+      {
+        "label": "圆环直径",
+        "value": "Letter 纸约 95–100 mm",
+        "evidence": "estimate"
+      },
+      {
+        "label": "重心位置",
+        "value": "约在前缘后方 46 mm",
+        "evidence": "estimate"
+      },
+      {
+        "label": "记录在案的飞行",
+        "value": "我们的版本暂无记录",
+        "evidence": "not-yet-measured"
+      }
+    ],
+    "de": [
+      {
+        "label": "Papier",
+        "value": "Ein einfaches A4 oder US Letter Blatt. Kein Drucken nötig.",
+        "evidence": null
+      },
+      {
+        "label": "Rand",
+        "value": "Zwei 13 mm Faltungen (NASA/JPL nutzt eine)",
+        "evidence": null
+      },
+      {
+        "label": "Ringdurchmesser",
+        "value": "etwa 95–100 mm bei Letter",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Schwerpunkt",
+        "value": "etwa 46 mm hinter der Vorderkante",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Aufgezeichnete Flüge",
+        "value": "Noch keine für unsere Version",
+        "evidence": "not-yet-measured"
+      }
+    ],
+    "fr": [
+      {
+        "label": "Papier",
+        "value": "Une feuille ordinaire A4 ou US Letter. Pas besoin d'imprimer.",
+        "evidence": null
+      },
+      {
+        "label": "Rebord",
+        "value": "Deux plis de 13 mm (NASA/JPL en utilise un)",
+        "evidence": null
+      },
+      {
+        "label": "Diamètre de l'anneau",
+        "value": "environ 95–100 mm sur Letter",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Point d'équilibre",
+        "value": "environ 46 mm derrière le bord avant",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Vols enregistrés",
+        "value": "Aucun pour l'instant pour notre version",
+        "evidence": "not-yet-measured"
+      }
+    ],
+    "it": [
+      {
+        "label": "Carta",
+        "value": "Un semplice foglio A4 o US Letter. Non serve stampare.",
+        "evidence": null
+      },
+      {
+        "label": "Bordo",
+        "value": "Due pieghe da 13 mm (NASA/JPL ne usa una)",
+        "evidence": null
+      },
+      {
+        "label": "Diametro dell'anello",
+        "value": "circa 95–100 mm su Letter",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Punto di equilibrio",
+        "value": "circa 46 mm dietro il bordo anteriore",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Voli registrati",
+        "value": "Nessuno ancora per la nostra versione",
+        "evidence": "not-yet-measured"
+      }
+    ],
+    "ja": [
+      {
+        "label": "紙",
+        "value": "無地のA4またはUS Letterの紙1枚。印刷は不要です。",
+        "evidence": null
+      },
+      {
+        "label": "縁",
+        "value": "13 mmの折り返し2回（NASA/JPLは1回）",
+        "evidence": null
+      },
+      {
+        "label": "リングの直径",
+        "value": "レターサイズで約95〜100 mm",
+        "evidence": "estimate"
+      },
+      {
+        "label": "バランスポイント",
+        "value": "前端から約46 mm後ろ",
+        "evidence": "estimate"
+      },
+      {
+        "label": "記録された飛行",
+        "value": "当サイト版はまだありません",
+        "evidence": "not-yet-measured"
+      }
+    ],
+    "tr": [
+      {
+        "label": "Kağıt",
+        "value": "Tek bir düz A4 veya US Letter sayfası. Yazdırmaya gerek yok.",
+        "evidence": null
+      },
+      {
+        "label": "Kenar",
+        "value": "İki 13 mm katlama (NASA/JPL bir tane kullanır)",
+        "evidence": null
+      },
+      {
+        "label": "Halka çapı",
+        "value": "Letter boyutunda yaklaşık 95–100 mm",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Denge noktası",
+        "value": "ön kenarın yaklaşık 46 mm gerisinde",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Kaydedilen uçuşlar",
+        "value": "Bizim sürümümüz için henüz yok",
+        "evidence": "not-yet-measured"
+      }
     ]
   },
   "references": [
@@ -371,7 +1120,14 @@
       "note": {
         "en": "Build, grip and launch, and the diameter experiment. Paraphrased with credit; no images copied.",
         "es": "Construcción, agarre, lanzamiento y el experimento del diámetro. Parafraseado con crédito; sin copiar imágenes.",
-        "ru": "Сборка, хват, запуск и опыт с диаметром. Пересказ со ссылкой, без копирования рисунков."
+        "ru": "Сборка, хват, запуск и опыт с диаметром. Пересказ со ссылкой, без копирования рисунков.",
+        "pt-BR": "Construção, pegada e lançamento, e o experimento do diâmetro. Parafraseado com crédito; nenhuma imagem copiada.",
+        "zh-Hans": "制作、握持与投掷，以及直径实验。已改写并注明出处；未复制图片。",
+        "de": "Bau, Griff und Wurf sowie das Durchmesser-Experiment. Mit Quellenangabe zusammengefasst; keine Bilder kopiert.",
+        "fr": "Construction, prise en main et lancer, et l'expérience sur le diamètre. Paraphrasé avec mention de la source ; aucune image copiée.",
+        "it": "Costruzione, presa e lancio, e l'esperimento sul diametro. Parafrasato con credito; nessuna immagine copiata.",
+        "ja": "作り方、持ち方と投げ方、そして直径の実験。クレジット表記のうえ要約；画像のコピーなし。",
+        "tr": "Yapım, tutuş ve fırlatma ile çap deneyi. Kaynak gösterilerek özetlendi; görsel kopyalanmadı."
       }
     },
     {
@@ -380,7 +1136,14 @@
       "note": {
         "en": "Classroom lesson. Linked; its printable template stays link-only.",
         "es": "Lección para el aula. Enlazada; su plantilla imprimible solo se enlaza.",
-        "ru": "Урок для класса. Только ссылка, включая шаблон для печати."
+        "ru": "Урок для класса. Только ссылка, включая шаблон для печати.",
+        "pt-BR": "Lição de sala de aula. Com link; seu molde para impressão permanece apenas como link.",
+        "zh-Hans": "课堂课程。已链接；其可打印模板仅保留链接。",
+        "de": "Unterrichtseinheit. Verlinkt; die druckbare Vorlage bleibt nur als Link.",
+        "fr": "Leçon pour la classe. Lien ; son gabarit imprimable reste uniquement en lien.",
+        "it": "Lezione scolastica. Collegata; il suo modello stampabile resta solo come link.",
+        "ja": "授業用レッスン。リンクあり；印刷用テンプレートはリンクのみ。",
+        "tr": "Sınıf dersi. Bağlantı verildi; yazdırılabilir şablonu yalnızca bağlantı olarak kalır."
       }
     },
     {
@@ -389,7 +1152,14 @@
       "note": {
         "en": "An early ring-wing activity for teachers. Linked.",
         "es": "Una actividad temprana de ala en anillo para docentes. Enlazado.",
-        "ru": "Раннее задание с кольцевым крылом для учителей. Ссылка."
+        "ru": "Раннее задание с кольцевым крылом для учителей. Ссылка.",
+        "pt-BR": "Uma atividade antiga de asa em anel para professores. Com link.",
+        "zh-Hans": "面向教师的早期环形翼活动。已链接。",
+        "de": "Eine frühe Ringflügel-Aktivität für Lehrkräfte. Verlinkt.",
+        "fr": "Une première activité d'aile annulaire pour les enseignants. Lien.",
+        "it": "Una prima attività sull'ala ad anello per insegnanti. Collegata.",
+        "ja": "先生向けの初期のリング翼工作。リンクあり。",
+        "tr": "Öğretmenler için erken dönem bir halka kanat etkinliği. Bağlantı verildi."
       }
     },
     {
@@ -398,7 +1168,14 @@
       "note": {
         "en": "Closed and box wings and induced drag. Public NASA record.",
         "es": "Alas cerradas y en caja, y la resistencia inducida. Registro público de la NASA.",
-        "ru": "Замкнутые и коробчатые крылья и индуктивное сопротивление. Открытый архив NASA."
+        "ru": "Замкнутые и коробчатые крылья и индуктивное сопротивление. Открытый архив NASA.",
+        "pt-BR": "Asas fechadas e em caixa e arrasto induzido. Registro público da NASA.",
+        "zh-Hans": "封闭翼、箱形翼与诱导阻力。NASA 公开记录。",
+        "de": "Geschlossene Flügel, Boxwings und induzierter Widerstand. Öffentlicher NASA-Bericht.",
+        "fr": "Ailes fermées, ailes-caissons et traînée induite. Archive publique de la NASA.",
+        "it": "Ali chiuse e a scatola e resistenza indotta. Documento pubblico NASA.",
+        "ja": "閉じた翼・箱型翼と誘導抗力。NASA の公開記録。",
+        "tr": "Kapalı ve kutu kanatlar ile indüklenmiş sürükleme. Kamuya açık NASA kaydı."
       }
     },
     {
@@ -407,7 +1184,14 @@
       "note": {
         "en": "A spinning ring wing, modelled and tested. CC BY 4.0.",
         "es": "Un ala en anillo que gira, modelada y probada. CC BY 4.0.",
-        "ru": "Вращающееся кольцевое крыло: модель и опыты. CC BY 4.0."
+        "ru": "Вращающееся кольцевое крыло: модель и опыты. CC BY 4.0.",
+        "pt-BR": "Uma asa em anel giratória, modelada e testada. CC BY 4.0.",
+        "zh-Hans": "经过建模和测试的旋转环形翼。CC BY 4.0。",
+        "de": "Ein drehender Ringflügel, modelliert und getestet. CC BY 4.0.",
+        "fr": "Une aile annulaire tournante, modélisée et testée. CC BY 4.0.",
+        "it": "Un'ala ad anello rotante, modellata e testata. CC BY 4.0.",
+        "ja": "モデル化およびテストされた回転リング翼。CC BY 4.0。",
+        "tr": "Modellenmiş ve test edilmiş dönen bir halka kanat. CC BY 4.0."
       }
     }
   ],
@@ -415,7 +1199,14 @@
     "urlTemplate": {
       "en": "https://openflight.design/flying-objects/ring/{?colors,paper}",
       "es": "https://openflight.design/es/flying-objects/ring/{?colors,paper}",
-      "ru": "https://openflight.design/ru/flying-objects/ring/{?colors,paper}"
+      "ru": "https://openflight.design/ru/flying-objects/ring/{?colors,paper}",
+      "pt-BR": "https://openflight.design/flying-objects/ring/%7B?colors,paper}",
+      "zh-Hans": "https://openflight.design/flying-objects/ring/%7B?colors,paper}",
+      "de": "https://openflight.design/flying-objects/ring/%7B?colors,paper}",
+      "fr": "https://openflight.design/flying-objects/ring/%7B?colors,paper}",
+      "it": "https://openflight.design/flying-objects/ring/%7B?colors,paper}",
+      "ja": "https://openflight.design/flying-objects/ring/%7B?colors,paper}",
+      "tr": "https://openflight.design/flying-objects/ring/%7B?colors,paper}"
     },
     "parameters": [
       {
@@ -443,6 +1234,41 @@
             "field": "Исходные цвета",
             "sunset": "Закат",
             "indigo": "Индиго"
+          },
+          "pt-BR": {
+            "field": "Cores originais",
+            "sunset": "Pôr do sol",
+            "indigo": "Índigo"
+          },
+          "zh-Hans": {
+            "field": "原版配色",
+            "sunset": "日落橙",
+            "indigo": "靛蓝"
+          },
+          "de": {
+            "field": "Originalfarben",
+            "sunset": "Sonnenuntergang",
+            "indigo": "Indigo"
+          },
+          "fr": {
+            "field": "Couleurs d'origine",
+            "sunset": "Coucher de soleil",
+            "indigo": "Indigo"
+          },
+          "it": {
+            "field": "Colori originali",
+            "sunset": "Tramonto",
+            "indigo": "Indaco"
+          },
+          "ja": {
+            "field": "オリジナルカラー",
+            "sunset": "サンセット",
+            "indigo": "インディゴ"
+          },
+          "tr": {
+            "field": "Orijinal renkler",
+            "sunset": "Gün batımı",
+            "indigo": "Çivit"
           }
         }
       },
@@ -468,18 +1294,39 @@
     "page": {
       "en": "https://openflight.design/print/#m=&activities=ring&paper=a4",
       "es": "https://openflight.design/es/print/#m=&activities=ring&paper=a4",
-      "ru": "https://openflight.design/ru/print/#m=&activities=ring&paper=a4"
+      "ru": "https://openflight.design/ru/print/#m=&activities=ring&paper=a4",
+      "pt-BR": "https://openflight.design/pt-br/print/#m=&activities=ring&paper=a4",
+      "zh-Hans": "https://openflight.design/zh-hans/print/#m=&activities=ring&paper=a4",
+      "de": "https://openflight.design/de/print/#m=&activities=ring&paper=a4",
+      "fr": "https://openflight.design/fr/print/#m=&activities=ring&paper=a4",
+      "it": "https://openflight.design/it/print/#m=&activities=ring&paper=a4",
+      "ja": "https://openflight.design/ja/print/#m=&activities=ring&paper=a4",
+      "tr": "https://openflight.design/tr/print/#m=&activities=ring&paper=a4"
     },
     "single": {
       "A4": {
         "en": "https://openflight.design/print/singles/F1-a4-en.pdf",
         "es": "https://openflight.design/print/singles/F1-a4-es.pdf",
-        "ru": "https://openflight.design/print/singles/F1-a4-ru.pdf"
+        "ru": "https://openflight.design/print/singles/F1-a4-ru.pdf",
+        "pt-BR": "https://openflight.design/downloads/pt-br/print/singles/F1-a4-pt-BR.pdf",
+        "zh-Hans": "https://openflight.design/downloads/zh-hans/print/singles/F1-a4-zh-Hans.pdf",
+        "de": "https://openflight.design/downloads/de/print/singles/F1-a4-de.pdf",
+        "fr": "https://openflight.design/downloads/fr/print/singles/F1-a4-fr.pdf",
+        "it": "https://openflight.design/downloads/it/print/singles/F1-a4-it.pdf",
+        "ja": "https://openflight.design/downloads/ja/print/singles/F1-a4-ja.pdf",
+        "tr": "https://openflight.design/downloads/tr/print/singles/F1-a4-tr.pdf"
       },
       "US_LETTER": {
         "en": "https://openflight.design/print/singles/F1-letter-en.pdf",
         "es": "https://openflight.design/print/singles/F1-letter-es.pdf",
-        "ru": "https://openflight.design/print/singles/F1-letter-ru.pdf"
+        "ru": "https://openflight.design/print/singles/F1-letter-ru.pdf",
+        "pt-BR": "https://openflight.design/downloads/pt-br/print/singles/F1-letter-pt-BR.pdf",
+        "zh-Hans": "https://openflight.design/downloads/zh-hans/print/singles/F1-letter-zh-Hans.pdf",
+        "de": "https://openflight.design/downloads/de/print/singles/F1-letter-de.pdf",
+        "fr": "https://openflight.design/downloads/fr/print/singles/F1-letter-fr.pdf",
+        "it": "https://openflight.design/downloads/it/print/singles/F1-letter-it.pdf",
+        "ja": "https://openflight.design/downloads/ja/print/singles/F1-letter-ja.pdf",
+        "tr": "https://openflight.design/downloads/tr/print/singles/F1-letter-tr.pdf"
       }
     }
   },
@@ -495,22 +1342,50 @@
     "scope": {
       "en": "The printable sheets and guides for models A1–A8, B1–B3 and F1–F3, their fold, cut and build drawings and steps, the model drawings and colour schemes, and the settings files the labs export.",
       "es": "Las hojas y guías imprimibles de los modelos A1–A8, B1–B3 y F1–F3, sus dibujos y pasos de plegado, corte y montaje, los dibujos de los modelos y sus combinaciones de colores, y los archivos de ajustes que exportan los laboratorios.",
-      "ru": "Листы и инструкции для печати моделей A1–A8, B1–B3 и F1–F3, их схемы и шаги сгибания, вырезания и сборки, рисунки моделей и их раскраски, а также файлы настроек, которые сохраняют лаборатории."
+      "ru": "Листы и инструкции для печати моделей A1–A8, B1–B3 и F1–F3, их схемы и шаги сгибания, вырезания и сборки, рисунки моделей и их раскраски, а также файлы настроек, которые сохраняют лаборатории.",
+      "pt-BR": "As folhas e guias para impressão dos modelos A1–A8, B1–B3 e F1–F3, seus desenhos e passos de dobra, corte e montagem, os desenhos dos modelos e esquemas de cores, e os arquivos de configuração exportados pelos laboratórios.",
+      "zh-Hans": "模型 A1–A8、B1–B3 和 F1–F3 的可打印图纸与指南，其折叠、裁剪和制作图纸与步骤，模型绘图与配色方案，以及实验室导出的设置文件。",
+      "de": "Die druckbaren Blätter und Anleitungen für die Modelle A1–A8, B1–B3 und F1–F3, ihre Falt-, Schnitt- und Bauzeichnungen sowie Schritte, die Modellzeichnungen und Farbschemata sowie die von den Laboren exportierten Einstellungsdateien.",
+      "fr": "Les feuilles et guides imprimables pour les modèles A1–A8, B1–B3 et F1–F3, leurs dessins et étapes de pliage, découpe et construction, les dessins et palettes de couleurs des modèles, et les fichiers de réglages exportés par les laboratoires.",
+      "it": "I fogli stampabili e le guide per i modelli A1–A8, B1–B3 e F1–F3, i loro disegni e passaggi di piegatura, taglio e costruzione, i disegni dei modelli e gli schemi di colori, e i file di impostazioni esportati dai laboratori.",
+      "ja": "モデルA1–A8、B1–B3、F1–F3の印刷用シートとガイド、折り・切り・組み立ての図面と手順、モデル図と配色、およびラボからエクスポートされる設定ファイル。",
+      "tr": "A1–A8, B1–B3 ve F1–F3 modelleri için yazdırılabilir sayfalar ve rehberler; katlama, kesme ve yapım çizimleri ile adımları; model çizimleri ve renk şemaları ile laboratuvarların dışa aktardığı ayar dosyaları."
     },
     "summary": {
       "en": "Print it, share it, adapt it or translate it for any non-commercial purpose, as long as you credit Open Flight. Selling it or using it commercially needs our permission.",
       "es": "Puedes imprimirlo, compartirlo, adaptarlo o traducirlo con cualquier fin no comercial, siempre que cites a Open Flight. Para venderlo o usarlo con fines comerciales, necesitas nuestro permiso.",
-      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение."
+      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение.",
+      "pt-BR": "Imprima, compartilhe, adapte ou traduza para qualquer finalidade não comercial, desde que dê crédito a Open Flight. Vender ou usar comercialmente requer nossa permissão.",
+      "zh-Hans": "你可以出于任何非商业目的打印、分享、改编或翻译它，只要注明 Open Flight 即可。销售或用于商业用途需经我们许可。",
+      "de": "Drucke, teile, passe an oder übersetze es für jeden nicht-kommerziellen Zweck, solange du Open Flight nennst. Für den Verkauf oder die kommerzielle Nutzung ist unsere Erlaubnis nötig.",
+      "fr": "Imprimez-le, partagez-le, adaptez-le ou traduisez-le pour tout usage non commercial, tant que vous créditez Open Flight. Le vendre ou l'utiliser à des fins commerciales nécessite notre autorisation.",
+      "it": "Stampalo, condividilo, adattalo o traducilo per qualsiasi scopo non commerciale, purché citi Open Flight. Venderlo o usarlo commercialmente richiede il nostro permesso.",
+      "ja": "Open Flightへのクレジットを表記すれば、あらゆる非営利目的で印刷、共有、改変、翻訳できます。販売や商業利用には許可が必要です。",
+      "tr": "Open Flight'a atıf yaptığın sürece ticari olmayan herhangi bir amaç için yazdır, paylaş, uyarla veya çevir. Satmak veya ticari olarak kullanmak için iznimiz gerekir."
     }
   },
   "creditHtml": {
     "en": "<a href=\"https://openflight.design/flying-objects/ring/\">Ring glider</a> (F1) by <a href=\"https://openflight.design/\">Open Flight</a>, after the ring glider activity by NASA/JPL Education · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
     "es": "<a href=\"https://openflight.design/es/flying-objects/ring/\">«Planeador de anillo»</a> (F1), de <a href=\"https://openflight.design/\">Open Flight</a>, basado en la actividad del planeador de anillo de NASA/JPL Education · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "ru": "<a href=\"https://openflight.design/ru/flying-objects/ring/\">«Кольцеплан»</a> (F1), <a href=\"https://openflight.design/\">Open Flight</a>, по мотивам занятия NASA/JPL Education о кольцевом планёре · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
+    "ru": "<a href=\"https://openflight.design/ru/flying-objects/ring/\">«Кольцеплан»</a> (F1), <a href=\"https://openflight.design/\">Open Flight</a>, по мотивам занятия NASA/JPL Education о кольцевом планёре · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "pt-BR": "<a href=\"https://openflight.design/flying-objects/ring/\">Ring glider</a> (F1) por <a href=\"https://openflight.design/\">Open Flight</a>, inspirado na atividade do planador em anel da NASA/JPL Education · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "zh-Hans": "<a href=\"https://openflight.design/flying-objects/ring/\">Ring glider</a>（F1），作者 <a href=\"https://openflight.design/\">Open Flight</a>，仿自 NASA/JPL 教育部的环翼滑翔机活动 · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "de": "<a href=\"https://openflight.design/flying-objects/ring/\">Ring glider</a> (F1) von <a href=\"https://openflight.design/\">Open Flight</a>, nach der Ringgleiter-Aktivität von NASA/JPL Education · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "fr": "<a href=\"https://openflight.design/flying-objects/ring/\">Ring glider</a> (F1) par <a href=\"https://openflight.design/\">Open Flight</a>, d’après l’activité planeur annulaire de NASA/JPL Education · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "it": "<a href=\"https://openflight.design/flying-objects/ring/\">Ring glider</a> (F1) di <a href=\"https://openflight.design/\">Open Flight</a>, da un'attività sull'aliante ad anello di NASA/JPL Education · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "ja": "<a href=\"https://openflight.design/flying-objects/ring/\">Ring glider</a> (F1) 作：<a href=\"https://openflight.design/\">Open Flight</a>（NASA/JPL Educationのリンググライダー教材をもとに設計） · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "tr": "<a href=\"https://openflight.design/flying-objects/ring/\">Ring glider</a> (F1) · Tasarım: <a href=\"https://openflight.design/\">Open Flight</a>, NASA/JPL Education'ın halka planör etkinliğinden uyarlanmıştır · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
   },
   "evidence": {
     "en": "No Open Flight design has a recorded test flight yet. Performance figures are model estimates. Build it, launch it and record what happens before you describe how it flies.",
     "es": "Ningún diseño de Open Flight tiene todavía un vuelo de prueba registrado. Las cifras de rendimiento son estimaciones del modelo. Constrúyelo, lánzalo y anota lo que pasa antes de describir cómo vuela.",
-    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает."
+    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает.",
+    "pt-BR": "Nenhum modelo Open Flight tem um voo de teste registrado ainda. Os números de desempenho são estimativas do modelo. Construa-o, lance-o e registre o que acontece antes de descrever como ele voa.",
+    "zh-Hans": "目前还没有 Open Flight 设计的试飞记录。性能数据为模型估算值。在描述它的飞行表现前，请先制作、投掷并记录实际飞行情况。",
+    "de": "Für noch kein Open Flight-Design gibt es einen aufgezeichneten Testflug. Die Leistungsdaten sind Modellschätzungen. Baue es, starte es und halte fest, was passiert, bevor du beschreibst, wie es fliegt.",
+    "fr": "Aucun modèle Open Flight n’a encore de vol d’essai enregistré. Les chiffres de performance sont des estimations. Construis-le, lance-le et note ce qui se passe avant de décrire comment il vole.",
+    "it": "Nessun progetto Open Flight ha ancora un volo di prova registrato. I dati sulle prestazioni sono stime del modello. Costruiscilo, lancialo e annota cosa succede prima di descrivere come vola.",
+    "ja": "Open Flightの機体には、まだ記録されたテスト飛行がありません。性能の数値はモデルの推定値です。飛び方を説明する前に、まず作って飛ばし、どう飛んだかを記録しましょう。",
+    "tr": "Henüz hiçbir Open Flight tasarımının kayıtlı bir deneme uçuşu yok. Performans değerleri model tahminleridir. Nasıl uçtuğunu tanımlamadan önce onu yapın, fırlatın ve ne olduğunu kaydedin."
   }
 }

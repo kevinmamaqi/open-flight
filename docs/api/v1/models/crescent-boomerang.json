@@ -6,32 +6,74 @@
   "name": {
     "en": "Homecoming",
     "es": "Regreso",
-    "ru": "Возвращение"
+    "ru": "Возвращение",
+    "pt-BR": "Homecoming",
+    "zh-Hans": "归巢",
+    "de": "Homecoming",
+    "fr": "Homecoming",
+    "it": "Ritorno a Casa",
+    "ja": "ホームカミング",
+    "tr": "Homecoming"
   },
   "summary": {
     "en": "A returning plane, after the Crescent Boomerang flown by Seunghoon Lee",
     "es": "Un avión que vuelve, basado en el Crescent Boomerang que lanzó Seunghoon Lee",
-    "ru": "Возвращающийся самолёт по мотивам Crescent Boomerang Сынхуна Ли"
+    "ru": "Возвращающийся самолёт по мотивам Crescent Boomerang Сынхуна Ли",
+    "pt-BR": "Um avião que retorna, inspirado no Crescent Boomerang pilotado por Seunghoon Lee",
+    "zh-Hans": "一款回旋纸飞机，灵感源自 Seunghoon Lee 放飞的“新月回旋镖”",
+    "de": "Ein Rückkehrflieger nach dem Crescent Boomerang von Seunghoon Lee",
+    "fr": "Un avion qui revient, inspiré du Crescent Boomerang piloté par Seunghoon Lee",
+    "it": "Un aereo che ritorna, ispirato al Crescent Boomerang volato da Seunghoon Lee",
+    "ja": "Seunghoon Leeが飛ばしたCrescent Boomerangをモデルにした、戻ってくる飛行機",
+    "tr": "Seunghoon Lee'nin uçurduğu Crescent Boomerang modelinden esinlenen geri dönen uçak"
   },
   "flight": {
     "en": "Boomerang · sideways throw",
     "es": "Bumerán · lanzamiento de lado",
-    "ru": "Бумеранг · бросок вбок"
+    "ru": "Бумеранг · бросок вбок",
+    "pt-BR": "Bumerangue · lançamento lateral",
+    "zh-Hans": "回旋机 · 侧向投掷",
+    "de": "Bumerang · seitlicher Wurf",
+    "fr": "Boomerang · lancer latéral",
+    "it": "Boomerang · lancio laterale",
+    "ja": "ブーメラン · 横向きに投げる",
+    "tr": "Bumerang · yana doğru atış"
   },
   "provenance": {
     "en": "Based on a record design",
     "es": "Basado en un diseño récord",
-    "ru": "По мотивам рекордной модели"
+    "ru": "По мотивам рекордной модели",
+    "pt-BR": "Baseado em um modelo recordista",
+    "zh-Hans": "基于破纪录设计",
+    "de": "Basierend auf einem Rekord-Design",
+    "fr": "Inspiré d’un modèle record",
+    "it": "Basato su un modello da record",
+    "ja": "記録機をベースにしたデザイン",
+    "tr": "Rekor kıran bir tasarıma dayalı"
   },
   "basedOn": {
     "en": "based on the Crescent Boomerang flown by Seunghoon Lee",
     "es": "basado en el Crescent Boomerang que lanzó Seunghoon Lee",
-    "ru": "по мотивам Crescent Boomerang, с которым выступал Сынхун Ли"
+    "ru": "по мотивам Crescent Boomerang, с которым выступал Сынхун Ли",
+    "pt-BR": "baseado no Crescent Boomerang voado por Seunghoon Lee",
+    "zh-Hans": "基于 Seunghoon Lee 放飞的 Crescent Boomerang",
+    "de": "basierend auf dem Crescent Boomerang, geflogen von Seunghoon Lee",
+    "fr": "d’après le Crescent Boomerang piloté par Seunghoon Lee",
+    "it": "basato sul Crescent Boomerang fatto volare da Seunghoon Lee",
+    "ja": "Seunghoon Leeが飛ばしたCrescent Boomerangをもとに設計",
+    "tr": "Seunghoon Lee tarafından uçurulan Crescent Boomerang tasarımına dayanmaktadır"
   },
   "page": {
     "en": "https://openflight.design/airplanes/crescent-boomerang/",
     "es": "https://openflight.design/es/airplanes/crescent-boomerang/",
-    "ru": "https://openflight.design/ru/airplanes/crescent-boomerang/"
+    "ru": "https://openflight.design/ru/airplanes/crescent-boomerang/",
+    "pt-BR": "https://openflight.design/pt-br/airplanes/crescent-boomerang/",
+    "zh-Hans": "https://openflight.design/zh-hans/airplanes/crescent-boomerang/",
+    "de": "https://openflight.design/de/airplanes/crescent-boomerang/",
+    "fr": "https://openflight.design/fr/airplanes/crescent-boomerang/",
+    "it": "https://openflight.design/it/airplanes/crescent-boomerang/",
+    "ja": "https://openflight.design/ja/airplanes/crescent-boomerang/",
+    "tr": "https://openflight.design/tr/airplanes/crescent-boomerang/"
   },
   "detail": "https://openflight.design/api/v1/models/crescent-boomerang.json",
   "image": "https://openflight.design/assets/viewer/crescent-boomerang-heritage.webp",
@@ -39,29 +81,64 @@
     "A4": {
       "en": "https://openflight.design/library/crescent-boomerang-A4-en.pdf",
       "es": "https://openflight.design/library/crescent-boomerang-A4-es.pdf",
-      "ru": "https://openflight.design/library/crescent-boomerang-A4-ru.pdf"
+      "ru": "https://openflight.design/library/crescent-boomerang-A4-ru.pdf",
+      "pt-BR": "https://openflight.design/downloads/pt-br/library/crescent-boomerang-A4-pt-BR.pdf",
+      "zh-Hans": "https://openflight.design/downloads/zh-hans/library/crescent-boomerang-A4-zh-Hans.pdf",
+      "de": "https://openflight.design/downloads/de/library/crescent-boomerang-A4-de.pdf",
+      "fr": "https://openflight.design/downloads/fr/library/crescent-boomerang-A4-fr.pdf",
+      "it": "https://openflight.design/downloads/it/library/crescent-boomerang-A4-it.pdf",
+      "ja": "https://openflight.design/downloads/ja/library/crescent-boomerang-A4-ja.pdf",
+      "tr": "https://openflight.design/downloads/tr/library/crescent-boomerang-A4-tr.pdf"
     },
     "US_LETTER": {
       "en": "https://openflight.design/library/crescent-boomerang-US_LETTER-en.pdf",
       "es": "https://openflight.design/library/crescent-boomerang-US_LETTER-es.pdf",
-      "ru": "https://openflight.design/library/crescent-boomerang-US_LETTER-ru.pdf"
+      "ru": "https://openflight.design/library/crescent-boomerang-US_LETTER-ru.pdf",
+      "pt-BR": "https://openflight.design/downloads/pt-br/library/crescent-boomerang-US_LETTER-pt-BR.pdf",
+      "zh-Hans": "https://openflight.design/downloads/zh-hans/library/crescent-boomerang-US_LETTER-zh-Hans.pdf",
+      "de": "https://openflight.design/downloads/de/library/crescent-boomerang-US_LETTER-de.pdf",
+      "fr": "https://openflight.design/downloads/fr/library/crescent-boomerang-US_LETTER-fr.pdf",
+      "it": "https://openflight.design/downloads/it/library/crescent-boomerang-US_LETTER-it.pdf",
+      "ja": "https://openflight.design/downloads/ja/library/crescent-boomerang-US_LETTER-ja.pdf",
+      "tr": "https://openflight.design/downloads/tr/library/crescent-boomerang-US_LETTER-tr.pdf"
     }
   },
   "lab": {
     "en": "https://openflight.design/planes.html?lang=en&model=crescent-boomerang",
     "es": "https://openflight.design/planes.html?lang=es&model=crescent-boomerang",
-    "ru": "https://openflight.design/planes.html?lang=ru&model=crescent-boomerang"
+    "ru": "https://openflight.design/planes.html?lang=ru&model=crescent-boomerang",
+    "pt-BR": "https://openflight.design/pt-br/planes.html?model=crescent-boomerang",
+    "zh-Hans": "https://openflight.design/zh-hans/planes.html?model=crescent-boomerang",
+    "de": "https://openflight.design/de/planes.html?model=crescent-boomerang",
+    "fr": "https://openflight.design/fr/planes.html?model=crescent-boomerang",
+    "it": "https://openflight.design/it/planes.html?model=crescent-boomerang",
+    "ja": "https://openflight.design/ja/planes.html?model=crescent-boomerang",
+    "tr": "https://openflight.design/tr/planes.html?model=crescent-boomerang"
   },
   "license": "CC-BY-NC-4.0",
   "credit": {
     "en": "Homecoming (A7) by Open Flight, based on the Crescent Boomerang flown by Seunghoon Lee. openflight.design/airplanes/crescent-boomerang/ · CC BY-NC 4.0",
     "es": "«Regreso» (A7), de Open Flight, basado en el Crescent Boomerang que lanzó Seunghoon Lee. openflight.design/es/airplanes/crescent-boomerang/ · CC BY-NC 4.0",
-    "ru": "«Возвращение» (A7), Open Flight, по мотивам Crescent Boomerang, с которым выступал Сынхун Ли. openflight.design/ru/airplanes/crescent-boomerang/ · CC BY-NC 4.0"
+    "ru": "«Возвращение» (A7), Open Flight, по мотивам Crescent Boomerang, с которым выступал Сынхун Ли. openflight.design/ru/airplanes/crescent-boomerang/ · CC BY-NC 4.0",
+    "pt-BR": "Homecoming (A7) por Open Flight, baseado no Crescent Boomerang voado por Seunghoon Lee. openflight.design/airplanes/crescent-boomerang/ · CC BY-NC 4.0",
+    "zh-Hans": "Homecoming (A7) 由 Open Flight 制作，基于 Seunghoon Lee 放飞的 Crescent Boomerang。openflight.design/airplanes/crescent-boomerang/ · CC BY-NC 4.0",
+    "de": "Homecoming (A7) von Open Flight, basierend auf dem Crescent Boomerang, geflogen von Seunghoon Lee. openflight.design/airplanes/crescent-boomerang/ · CC BY-NC 4.0",
+    "fr": "Homecoming (A7) par Open Flight, d'après le Crescent Boomerang piloté par Seunghoon Lee. openflight.design/airplanes/crescent-boomerang/ · CC BY-NC 4.0",
+    "it": "Homecoming (A7) di Open Flight, basato sul Crescent Boomerang volato da Seunghoon Lee. openflight.design/airplanes/crescent-boomerang/ · CC BY-NC 4.0",
+    "ja": "Homecoming (A7) by Open Flight, Seunghoon Leeが飛ばしたCrescent Boomerangに基づく。openflight.design/airplanes/crescent-boomerang/ · CC BY-NC 4.0",
+    "tr": "Homecoming (A7), Open Flight tarafından, Seunghoon Lee tarafından uçurulan Crescent Boomerang'a dayanmaktadır. openflight.design/airplanes/crescent-boomerang/ · CC BY-NC 4.0"
   },
   "materials": {
     "en": "One rectangular sheet and a ruler. You can start with plain paper.",
     "es": "Una hoja rectangular y una regla. Puedes usar papel sin imprimir.",
-    "ru": "Прямоугольный лист и линейка. Подойдёт обычная бумага без рисунка."
+    "ru": "Прямоугольный лист и линейка. Подойдёт обычная бумага без рисунка.",
+    "pt-BR": "Uma folha retangular e uma régua. Você pode começar com papel comum.",
+    "zh-Hans": "一张长方形纸和一把尺子。你可以先用普通白纸练习。",
+    "de": "Ein rechteckiges Blatt und ein Lineal. Du kannst mit normalem Papier anfangen.",
+    "fr": "Une feuille rectangulaire et une règle. Vous pouvez commencer avec du papier ordinaire.",
+    "it": "Un foglio rettangolare e un righello. Puoi iniziare con carta comune.",
+    "ja": "長方形の紙1枚と定規。最初は普通の紙から始められます。",
+    "tr": "Bir dikdörtgen kağıt ve bir cetvel. Düz kağıtla başlayabilirsiniz."
   },
   "steps": {
     "en": [
@@ -219,12 +296,383 @@
         "title": "Законцовки и хвост",
         "action": "Поднимите внешние 10 мм каждого крыла вверх по линейке. Отогните обе задние кромки вверх: чем сильнее изгиб, тем меньше круг."
       }
+    ],
+    "pt-BR": [
+      {
+        "step": 1,
+        "title": "Encontre o centro",
+        "action": "Recorte a folha ao longo da borda grossa. Lado impresso para cima, borda curta no topo. Dobre a folha ao meio no sentido do comprimento, para trás, e abra novamente."
+      },
+      {
+        "step": 2,
+        "title": "Cantos para dentro, faltando 1 mm",
+        "action": "Dobre cada canto superior para baixo de modo que sua borda superior pare 1 mm antes do vinco central. Fica uma parte reta de 2 mm no topo."
+      },
+      {
+        "step": 3,
+        "title": "Ponta para baixo até a marca",
+        "action": "Marque o vinco central a 50.5 mm da borda inferior. Dobre toda a parte superior para baixo para que a ponta pouse na marca."
+      },
+      {
+        "step": 4,
+        "title": "Novos cantos para dentro, depois abra",
+        "action": "Dobre os dois novos cantos superiores para dentro até 1 mm do centro, atravessando todas as camadas. Vinca bem e abra novamente."
+      },
+      {
+        "step": 5,
+        "title": "Bordas externas até os vincos",
+        "action": "Dobre cada borda externa longa para dentro até o vinco que você acabou de fazer, parando 1 mm antes dele. A parte inferior da folha continua reta."
+      },
+      {
+        "step": 6,
+        "title": "Dobre os cantos para dentro novamente",
+        "action": "Redobre nos vincos do passo 4, levando as tiras das bordas para dentro. As bordas dianteiras agora estão duplas."
+      },
+      {
+        "step": 7,
+        "title": "Trave as abas",
+        "action": "Dobre a pequena ponta que aparece abaixo das abas para cima o máximo que der e encaixe-a sob as bordas delas. As abas não abrem mais sozinhas."
+      },
+      {
+        "step": 8,
+        "title": "Feche o corpo",
+        "action": "Dobre a metade direita atrás da esquerda ao longo do vinco central. As abas ficam do lado de fora."
+      },
+      {
+        "step": 9,
+        "title": "Dobre uma asa e depois iguale a outra",
+        "action": "Marque 9.3 mm a partir da dobra central no nariz e 24 mm na cauda. Dobre a asa superior para baixo nessa linha contra uma régua. Vire e dobre a outra asa para igualar."
+      },
+      {
+        "step": 10,
+        "title": "Aletas e cauda",
+        "action": "Dobre os 10 mm externos de cada asa para cima formando uma aleta, contra uma régua. Dobre as duas bordas traseiras para cima para o profundor: quanto mais dobrado, mais fechado é o círculo."
+      }
+    ],
+    "zh-Hans": [
+      {
+        "step": 1,
+        "title": "找到中心线",
+        "action": "沿粗边框剪下纸张。印刷面朝上，短边朝上。沿长边向后对折，压出折痕后再展开。"
+      },
+      {
+        "step": 2,
+        "title": "顶角内折，留出 1 毫米",
+        "action": "将两个顶角向下折，使其顶边在距离中线折痕 1 毫米处停下。顶部留有一个 2 毫米的平边。"
+      },
+      {
+        "step": 3,
+        "title": "尖端折向标记处",
+        "action": "在距离底边 50.5 毫米处的中线折痕上做个标记。将整个顶部向下折，使尖端落在标记处。"
+      },
+      {
+        "step": 4,
+        "title": "新顶角内折，然后展开",
+        "action": "穿过所有纸层，将两个新的顶角向内折至距离中线 1 毫米处。用力压出折痕后再展开。"
+      },
+      {
+        "step": 5,
+        "title": "外侧边缘折向折痕",
+        "action": "将两条长外侧边缘向内折向刚才折出的折痕，在距离折痕 1 毫米处停下。纸张下半部分保持平直。"
+      },
+      {
+        "step": 6,
+        "title": "再次内折顶角",
+        "action": "沿着第 4 步的折痕重新折好，把刚才折进来的侧边纸条包在里面。现在前缘变成了双层。"
+      },
+      {
+        "step": 7,
+        "title": "锁定折角",
+        "action": "将折角下方露出的小尖端尽可能向上折，并塞进折角边缘下方。这样折角就不会再弹开了。"
+      },
+      {
+        "step": 8,
+        "title": "合拢机身",
+        "action": "沿中线折痕将右半部分向后折到左半部分后面。折角留在外侧。"
+      },
+      {
+        "step": 9,
+        "title": "先折一侧机翼，再对称折另一侧",
+        "action": "在机头处距离中线折痕 9.3 毫米、机尾处距离 24 毫米的位置做标记。借助尺子沿这条连线将上方机翼向下折。翻面，用同样的方法折出另一侧机翼。"
+      },
+      {
+        "step": 10,
+        "title": "翼梢小翼与尾翼",
+        "action": "借助尺子，将每侧机翼最外侧的 10 毫米向上折回成翼梢小翼。将两侧后缘向上弯折作为升降舵：弯折越多，盘旋越紧。"
+      }
+    ],
+    "de": [
+      {
+        "step": 1,
+        "title": "Die Mitte finden",
+        "action": "Schneide das Blatt entlang der dicken Linie aus. Druckseite oben, kurze Kante oben. Falte das Blatt längs nach hinten zur Hälfte und öffne es wieder."
+      },
+      {
+        "step": 2,
+        "title": "Ecken nach innen, 1 mm davor",
+        "action": "Falte jede obere Ecke nach unten, sodass ihre Oberkante 1 mm vor dem Mittelfalz endet. Oben bleibt eine 2 mm breite Abflachung."
+      },
+      {
+        "step": 3,
+        "title": "Spitze bis zur Markierung",
+        "action": "Markiere den Mittelfalz 50.5 mm von der Unterkante entfernt. Falte die ganze Oberseite nach unten, sodass die Spitze auf der Markierung landet."
+      },
+      {
+        "step": 4,
+        "title": "Neue Ecken nach innen, dann öffnen",
+        "action": "Falte die beiden neuen oberen Ecken durch alle Lagen bis 1 mm vor die Mitte. Fest falzen und wieder öffnen."
+      },
+      {
+        "step": 5,
+        "title": "Außenkanten an die Falzlinien",
+        "action": "Falte jede lange Außenkante nach innen bis zu dem gerade gemachten Falz, aber halte 1 mm davor an. Der untere Teil des Blatts bleibt flach."
+      },
+      {
+        "step": 6,
+        "title": "Ecken wieder nach innen falten",
+        "action": "Falte die Ecken auf den Falzlinien aus Schritt 4 wieder ein und nimm die Seitenstreifen dabei nach innen mit. Die Vorderkanten sind jetzt doppelt."
+      },
+      {
+        "step": 7,
+        "title": "Klappen verriegeln",
+        "action": "Falte die kleine Spitze, die unter den Klappen hervorschaut, so weit wie möglich nach oben und stecke sie unter deren Kanten. Die Klappen springen nicht mehr auf."
+      },
+      {
+        "step": 8,
+        "title": "Den Rumpf schließen",
+        "action": "Falte die rechte Hälfte entlang des Mittelfalzes hinter die linke. Die Klappen bleiben außen."
+      },
+      {
+        "step": 9,
+        "title": "Einen Flügel falten, dann den zweiten angleichen",
+        "action": "Markiere 9.3 mm vom Mittelfalz an der Nase und 24 mm am Heck. Falte den oberen Flügel entlang dieser Linie an einem Lineal nach unten. Wende das Modell und falte den anderen Flügel genauso."
+      },
+      {
+        "step": 10,
+        "title": "Winglets und Leitwerk",
+        "action": "Falte die äußeren 10 mm jedes Flügels an einem Lineal nach oben zu einem Winglet. Biege beide Hinterkanten als Höhenruder nach oben: je stärker gebogen, desto enger der Kreis."
+      }
+    ],
+    "fr": [
+      {
+        "step": 1,
+        "title": "Trouver le centre",
+        "action": "Découpe la feuille le long du trait épais. Face imprimée vers le haut, petit côté en haut. Plie la feuille en deux dans la longueur, vers l'arrière, puis rouvre-la."
+      },
+      {
+        "step": 2,
+        "title": "Coins vers l'intérieur, à 1 mm",
+        "action": "Plie chaque coin supérieur vers le bas pour que son bord supérieur s'arrête à 1 mm du pli central. Un plat de 2 mm reste en haut."
+      },
+      {
+        "step": 3,
+        "title": "Pointe jusqu'au repère",
+        "action": "Marque le pli central à 50.5 mm du bord inférieur. Plie tout le haut vers le bas pour que la pointe arrive sur le repère."
+      },
+      {
+        "step": 4,
+        "title": "Nouveaux coins vers l'intérieur, puis ouvre",
+        "action": "Plie les deux nouveaux coins supérieurs vers l'intérieur à 1 mm du centre, à travers toutes les couches. Marque bien le pli et rouvre-les."
+      },
+      {
+        "step": 5,
+        "title": "Bords extérieurs sur les plis",
+        "action": "Plie chaque long bord extérieur vers l'intérieur jusqu'au pli que tu viens de faire, en t'arrêtant à 1 mm avant celui-ci. Le bas de la feuille reste plat."
+      },
+      {
+        "step": 6,
+        "title": "Replie les coins vers l'intérieur",
+        "action": "Replie sur les plis de l'étape 4, en emmenant les bandes latérales à l'intérieur. Les bords d'attaque sont maintenant doublés."
+      },
+      {
+        "step": 7,
+        "title": "Verrouille les rabats",
+        "action": "Plie la petite pointe qui dépasse sous les rabats vers le haut aussi loin que possible et glisse-la sous leurs bords. Les rabats ne s'ouvrent plus."
+      },
+      {
+        "step": 8,
+        "title": "Fermer le fuselage",
+        "action": "Plie la moitié droite derrière la gauche le long du pli central. Les rabats restent à l'extérieur."
+      },
+      {
+        "step": 9,
+        "title": "Plier une aile, puis sa jumelle",
+        "action": "Marque 9.3 mm depuis le pli central au nez et 24 mm à la queue. Plie l'aile supérieure vers le bas sur cette ligne contre une règle. Retourne et plie l'autre aile à l'identique."
+      },
+      {
+        "step": 10,
+        "title": "Ailettes et queue",
+        "action": "Plie les 10 mm extérieurs de chaque aile vers le haut pour former une ailette, contre une règle. Courbe les deux bords arrière vers le haut pour la gouverne de profondeur : plus c'est courbé, plus le cercle est serré."
+      }
+    ],
+    "it": [
+      {
+        "step": 1,
+        "title": "Trova il centro",
+        "action": "Ritaglia il foglio lungo il bordo spesso. Lato stampato verso l'alto, lato corto in alto. Piega il foglio a metà per il lungo, dietro, e riaprilo."
+      },
+      {
+        "step": 2,
+        "title": "Angoli dentro, a 1 mm",
+        "action": "Piega ogni angolo superiore verso il basso in modo che il bordo superiore si fermi a 1 mm dalla piega centrale. Resta un tratto piatto di 2 mm in cima."
+      },
+      {
+        "step": 3,
+        "title": "Punta in giù fino al segno",
+        "action": "Segna la piega centrale a 50.5 mm dal bordo inferiore. Piega tutta la parte superiore verso il basso in modo che la punta arrivi sul segno."
+      },
+      {
+        "step": 4,
+        "title": "Nuovi angoli dentro, poi apri",
+        "action": "Piega i due nuovi angoli superiori verso l'interno fino a 1 mm dal centro, attraverso tutti gli strati. Piega bene e riaprili."
+      },
+      {
+        "step": 5,
+        "title": "Bordi esterni alle pieghe",
+        "action": "Piega ogni bordo esterno lungo verso la piega appena fatta, fermandoti a 1 mm da essa. La parte inferiore del foglio resta piatta."
+      },
+      {
+        "step": 6,
+        "title": "Piega di nuovo gli angoli dentro",
+        "action": "Ripiega sulle pieghe del passaggio 4, portando dentro le strisce dei bordi. I bordi d'attacco ora sono doppi."
+      },
+      {
+        "step": 7,
+        "title": "Blocca le alette",
+        "action": "Piega verso l'alto la piccola punta che spunta sotto le alette finché arriva e infilala sotto i loro bordi. Le alette non si aprono più."
+      },
+      {
+        "step": 8,
+        "title": "Chiudi il corpo",
+        "action": "Piega la metà destra dietro quella sinistra lungo la piega centrale. Le alette restano all'esterno."
+      },
+      {
+        "step": 9,
+        "title": "Piega un'ala, poi abbina la gemella",
+        "action": "Segna 9.3 mm dalla piega centrale al muso e 24 mm alla coda. Piega l'ala superiore verso il basso su quella linea appoggiandoti a un righello. Gira e piega l'altra ala allo stesso modo."
+      },
+      {
+        "step": 10,
+        "title": "Alette e coda",
+        "action": "Piega gli ultimi 10 mm esterni di ogni ala verso l'alto per formare un'aletta, appoggiandoti a un righello. Piega entrambi i bordi posteriori verso l'alto per l'equilibratore: più li pieghi, più il cerchio si stringe."
+      }
+    ],
+    "ja": [
+      {
+        "step": 1,
+        "title": "中心を見つける",
+        "action": "太い枠線に沿って紙を切り抜きます。印刷面を上、短い辺を上にします。縦半分に後ろへ折り、もう一度開きます。"
+      },
+      {
+        "step": 2,
+        "title": "角を内側に、1 mm手前まで",
+        "action": "上の両角を、上のふちが真ん中の折り目の1 mm手前で止まるように下に折ります。上に2 mmの平らな部分が残ります。"
+      },
+      {
+        "step": 3,
+        "title": "先端を印まで下げる",
+        "action": "真ん中の折り目の、下のふちから50.5 mmのところに印をつけます。先端が印に重なるように上全体を下に折ります。"
+      },
+      {
+        "step": 4,
+        "title": "新しい角を内側に折って開く",
+        "action": "新しくできた上の両角を、すべての層ごと中心から1 mmの位置まで内側に折ります。しっかり折り目をつけてからもう一度開きます。"
+      },
+      {
+        "step": 5,
+        "title": "外側のふちを折り目へ",
+        "action": "長い外側のふちを、いまつけた折り目の1 mm手前で止まるように内側に折ります。紙の下の部分は平らなままです。"
+      },
+      {
+        "step": 6,
+        "title": "角をもう一度内側に折る",
+        "action": "ふちの帯を内側に挟み込みながら、ステップ4の折り目で折り直します。これで前縁が二重になります。"
+      },
+      {
+        "step": 7,
+        "title": "フラップを固定する",
+        "action": "フラップの下から見えている小さな先端を、いっぱいのところまで上に折り上げ、フラップのふちの下に差し込みます。これでフラップが開かなくなります。"
+      },
+      {
+        "step": 8,
+        "title": "胴体を閉じる",
+        "action": "真ん中の折り目に沿って右半分を左半分の後ろに折ります。フラップは外側に残ります。"
+      },
+      {
+        "step": 9,
+        "title": "片方の翼を折り、もう片方を合わせる",
+        "action": "機首側で真ん中の折り目から9.3 mm、尾翼側で24 mmのところに印をつけます。その線に定規を当てて上のつばさを下に折ります。裏返して反対側のつばさも同じように折ります。"
+      },
+      {
+        "step": 10,
+        "title": "ウィングレットと尾翼",
+        "action": "それぞれのつばさの外側10 mmを、定規を当てて上に折り上げ、ウィングレットを作ります。昇降舵として後ろのふちを両方とも上に曲げます。曲げるほど小さく旋回します。"
+      }
+    ],
+    "tr": [
+      {
+        "step": 1,
+        "title": "Ortayı bulun",
+        "action": "Kağıdı kalın kenarlık boyunca kesin. Baskılı yüzü yukarıda, kısa kenarı üstte olacak şekilde tutun. Kağıdı boyuna arkaya doğru ikiye katlayın ve tekrar açın."
+      },
+      {
+        "step": 2,
+        "title": "Köşeler içeri, 1 mm kısa",
+        "action": "Her bir üst köşeyi, üst kenarı orta kat izinden 1 mm kısa kalacak şekilde aşağı katlayın. Üstte 2 mm'lik bir düzlük kalır."
+      },
+      {
+        "step": 3,
+        "title": "Ucu işarete kadar aşağı katlayın",
+        "action": "Orta kat izini alt kenardan 50.5 mm yukarıda işaretleyin. Uç işaretin üzerine gelecek şekilde tüm üst kısmı aşağı katlayın."
+      },
+      {
+        "step": 4,
+        "title": "Yeni köşeler içeri, sonra açın",
+        "action": "İki yeni üst köşeyi tüm katmanlardan geçirerek merkeze 1 mm kalacak şekilde içeri katlayın. İyice bastırıp tekrar açın."
+      },
+      {
+        "step": 5,
+        "title": "Dış kenarları kat izlerine",
+        "action": "Her uzun dış kenarı, az önce yaptığınız kat izine doğru, 1 mm kısa kalacak şekilde içeri katlayın. Kağıdın alt kısmı düz kalır."
+      },
+      {
+        "step": 6,
+        "title": "Köşeleri tekrar içeri katlayın",
+        "action": "Adım 4'daki kat izleri üzerinde kenar şeritlerini içeride taşıyarak yeniden katlayın. Hücum kenarları artık iki katlıdır."
+      },
+      {
+        "step": 7,
+        "title": "Kanatçıkları kilitleyin",
+        "action": "Kanatçıkların altında görünen küçük ucu gidebildiği kadar yukarı katlayın ve kenarlarının altına sıkıştırın. Kanatçıklar artık açılmaz."
+      },
+      {
+        "step": 8,
+        "title": "Gövdeyi kapatın",
+        "action": "Sağ yarıyı orta kat izi boyunca solun arkasına katlayın. Kanatçıklar dışarıda kalır."
+      },
+      {
+        "step": 9,
+        "title": "Bir kanadı katlayın, sonra eşini yapın",
+        "action": "Burunda orta katlamadan 9.3 mm ve kuyrukta 24 mm işaretleyin. Üst kanadı bir cetvele dayayarak bu çizgi boyunca aşağı katlayın. Çevirin ve diğer kanadı da aynı şekilde katlayın."
+      },
+      {
+        "step": 10,
+        "title": "Kanatçıklar ve kuyruk",
+        "action": "Her kanadın dıştaki 10 mm'lik kısmını bir cetvele dayayarak yukarı doğru bir kanatçık şeklinde katlayın. Yükseliş dümeni için her iki arka kenarı yukarı bükün: ne kadar çok bükerseniz o kadar dar daire çizer."
+      }
     ]
   },
   "launch": {
     "en": "Hold it with the wings vertical. Turn your body and release it sideways at chest height.",
     "es": "Sujétalo con las alas en vertical. Gira el cuerpo y suéltalo de lado a la altura del pecho.",
-    "ru": "Держите модель крыльями вертикально. Повернитесь и отпустите её вбок на уровне груди."
+    "ru": "Держите модель крыльями вертикально. Повернитесь и отпустите её вбок на уровне груди.",
+    "pt-BR": "Segure com as asas na vertical. Gire o corpo e solte de lado na altura do peito.",
+    "zh-Hans": "握住飞机，使机翼保持竖直。转动身体，在胸口高度向侧方轻柔掷出。",
+    "de": "Halte ihn mit senkrechten Flügeln. Drehe deinen Körper mit und lass ihn seitlich auf Brusthöhe los.",
+    "fr": "Tiens-le avec les ailes à la verticale. Pivote le corps et lâche-le sur le côté à hauteur de poitrine.",
+    "it": "Tienilo con le ali verticali. Ruota il busto e lascialo andare di lato all'altezza del petto.",
+    "ja": "つばさを垂直にして持ちます。体をひねって胸の高さから横向きに放します。",
+    "tr": "Kanatlar dikey olacak şekilde tutun. Vücudunuzu döndürün ve göğüs hizasında yana doğru bırakın."
   },
   "trim": {
     "en": {
@@ -277,6 +725,125 @@
         }
       ],
       "note": "Что попробовать. Эти советы основаны на поведении бумажных планёров. На этой модели их ещё не проверяли."
+    },
+    "pt-BR": {
+      "rows": [
+        {
+          "see": "Não volta",
+          "fix": "Dobre as duas bordas traseiras para cima. Mais dobra, círculo menor."
+        },
+        {
+          "see": "Mergulha direto no chão",
+          "fix": "Alinhe as asas para ficarem planas e depois dobre as bordas traseiras um pouco mais para cima."
+        },
+        {
+          "see": "Gira e cai em espiral",
+          "fix": "Levante cada ponta até cerca de 10 mm acima da dobra do corpo, ambas na mesma altura."
+        }
+      ],
+      "note": "O que tentar. Esses ajustes seguem como planadores de papel se comportam. Eles ainda não foram testados neste modelo."
+    },
+    "zh-Hans": {
+      "rows": [
+        {
+          "see": "飞不回来",
+          "fix": "将两侧后缘向上弯折。弯折越多，圆圈越小。"
+        },
+        {
+          "see": "一头扎向地面",
+          "fix": "先将机翼展平，然后再把后缘向上多弯折一点。"
+        },
+        {
+          "see": "翻转并螺旋下坠",
+          "fix": "将两侧翼尖抬高至距机身折痕约 10 毫米处，并保持两侧高度一致。"
+        }
+      ],
+      "note": "可尝试的调整。这些修正方法基于纸滑翔机的飞行规律，尚未在本款设计上经过实测。"
+    },
+    "de": {
+      "rows": [
+        {
+          "see": "Kommt nicht zurück",
+          "fix": "Biege beide Hinterkanten nach oben. Mehr Biegung, kleinerer Kreis."
+        },
+        {
+          "see": "In den Boden stürzt",
+          "fix": "Mache die Flügel flach und biege die Hinterkanten noch etwas weiter nach oben."
+        },
+        {
+          "see": "Wegkippt und spiralförmig fällt",
+          "fix": "Hebe jede Spitze auf etwa 10 mm über die Rumpffalte, beide gleich hoch."
+        }
+      ],
+      "note": "Was man ausprobieren kann. Diese Korrekturen folgen dem Verhalten von Papiergleitern. An diesem Modell wurden sie noch nicht getestet."
+    },
+    "fr": {
+      "rows": [
+        {
+          "see": "Ne revient pas",
+          "fix": "Courbe les deux bords arrière vers le haut. Plus de courbure, plus petit cercle."
+        },
+        {
+          "see": "Pique vers le sol",
+          "fix": "Aplatis les ailes, puis courbe un peu plus les bords arrière vers le haut."
+        },
+        {
+          "see": "Bascule et part en vrille",
+          "fix": "Soulevez chaque bout à environ 10 mm au-dessus du pli du fuselage, tous deux à la même hauteur."
+        }
+      ],
+      "note": "Que tenter. Ces réglages suivent le comportement habituel des planeurs en papier. Ils n'ont pas encore été testés sur ce modèle."
+    },
+    "it": {
+      "rows": [
+        {
+          "see": "Non torna indietro",
+          "fix": "Piega entrambi i bordi posteriori verso l'alto. Più piega, cerchio più piccolo."
+        },
+        {
+          "see": "Picchia verso il pavimento",
+          "fix": "Appiattisci le ali, poi piega un po' di più i bordi posteriori verso l'alto."
+        },
+        {
+          "see": "Si ribalta e scende a spirale",
+          "fix": "Solleva ciascuna punta a circa 10 mm sopra la piega del corpo, entrambe alla stessa altezza."
+        }
+      ],
+      "note": "Che cosa provare. Questi aggiustamenti seguono il comportamento degli alianti di carta. Non sono ancora stati testati su questo modello."
+    },
+    "ja": {
+      "rows": [
+        {
+          "see": "戻ってこない",
+          "fix": "後ろのふちを両方とも上に曲げます。曲げるほど、円が小さくなります。"
+        },
+        {
+          "see": "床に向かって急降下する",
+          "fix": "つばさを平らにしてから、後ろのふちをもう少し上に曲げます。"
+        },
+        {
+          "see": "裏返ってらせん状に落ちる",
+          "fix": "各翼端を胴体の折り目から約10 mm上まで持ち上げ、左右の高さを揃えます。"
+        }
+      ],
+      "note": "試すべきこと。これらの修正方法は紙のグライダーの一般的な性質に基づいています。このデザインではまだテストされていません。"
+    },
+    "tr": {
+      "rows": [
+        {
+          "see": "Geri dönmüyor",
+          "fix": "Her iki arka kenarı yukarı bükün. Daha fazla büküm, daha küçük daire."
+        },
+        {
+          "see": "Yere doğru dalıyorsa",
+          "fix": "Kanatları düzleştirin, ardından arka kenarları biraz daha yukarı bükün."
+        },
+        {
+          "see": "Yana yatıp spiral çizerek düşüyorsa",
+          "fix": "Her iki ucu da aynı yükseklikte olacak şekilde gövde katının yaklaşık 10 mm üzerine kaldırın."
+        }
+      ],
+      "note": "Ne denenmeli. Bu düzeltmeler kağıt planörlerin nasıl davrandığına dayanır. Bu tasarım üzerinde henüz test edilmemiştir."
     }
   },
   "howItFlies": {
@@ -314,6 +881,90 @@
       "grownUps": [
         "На боку вся подъёмная сила становится центростремительной силой: ½ρv²·S·CL = m·v²/r. Скорость сокращается, поэтому r = 2m / (ρ·S·CL). При 4,4 г бумаги и 164 см² крыла коэффициент подъёмной силы 0,6–1,0 даёт радиус около 0,45–0,75 м. Размер круга зависит от массы, площади крыла и того, насколько сильно работает крыло — это задаёт поднятый хвост, — а не от силы броска.",
         "Длина «Возвращения» 167 мм, размах 143 мм, удлинение 1,24. Точка равновесия (74 мм) лежит у переднего края расчётного диапазона центра подъёмной силы (68–104 мм), поэтому устойчивость по тангажу скромная; одна скрепка сдвигает равновесие примерно к 68 мм. Поднятый хвост делает два дела: не даёт носу опуститься и задаёт размер круга. Это оценки по геометрии сгибов."
+      ]
+    },
+    "pt-BR": {
+      "lead": "Jogue Homecoming de lado, com as asas em pé, e ele voa em círculo e volta na sua direção.",
+      "body": [
+        "As asas empurram o avião na direção para a qual apontam. Asas planas o empurram para cima. Vire as asas de lado e o empurrão aponta para o lado, para o centro de um círculo.",
+        "Dobrar as bordas traseiras para cima faz as asas trabalharem mais forte, e o círculo fica menor. É assim que você o ajusta: com as bordas traseiras, não com um lançamento mais forte.",
+        "As pequenas aletas na parte de trás mantêm o nariz apontado ao longo do círculo. Dobrado em A4, ele deve se equilibrar cerca de 74 mm atrás do nariz. Nossa versão não foi testada. Conte para nós o quão perto ele voltou."
+      ],
+      "grownUps": [
+        "Virado de lado, toda a sustentação vira a força para dentro de um círculo: ½ρv²·S·CL = m·v²/r. A velocidade se cancela, então r = 2m / (ρ·S·CL). Com 4.4 g de papel e 164 cm² de asa, um coeficiente de sustentação de 0.6–1.0 dá um raio de cerca de 0.45–0.75 m. O círculo depende da massa, da área da asa e do quanto a asa trabalha — o que é definido pela cauda dobrada para cima —, e não da força com que você joga.",
+        "Homecoming tem 167 mm de comprimento e 143 mm de largura, uma razão de aspecto de 1.24. Seu ponto de equilíbrio (74 mm) fica perto da frente da faixa estimada do centro de sustentação (68–104 mm), então sua estabilidade de arfagem é modesta; um clipe move o equilíbrio para cerca de 68 mm. A cauda dobrada para cima faz duas coisas: mantém o nariz erguido para o avião não mergulhar e define o tamanho do círculo. Esses valores são estimativas a partir da geometria das dobras."
+      ]
+    },
+    "zh-Hans": {
+      "lead": "让 Homecoming 侧立着、机翼竖直地投出，它就会绕着圆圈飞行并飞回到你身边。",
+      "body": [
+        "机翼会朝着它面对的方向推动飞机。平放的机翼向上推。把机翼侧立起来，推力就会指向侧面，指向圆圈的中心。",
+        "把后缘向上弯折会让机翼更用力地工作，圆圈也会变小。这就是你调整它的方法：通过后缘，而不是更用力地投掷。",
+        "后方的翼梢小翼能让机头始终沿着圆圈方向前进。用 A4 纸张折叠时，重心应在机头后方约 74 毫米处。我们的版本尚未经过实测，欢迎告诉我们它飞回来时离你有多近。"
+      ],
+      "grownUps": [
+        "侧立飞行时，所有的升力都变成了做圆周运动的向心力：½ρv²·S·CL = m·v²/r。速度相互抵消，因此 r = 2m / (ρ·S·CL)。对于 4.4 克重的纸和 164 平方厘米的机翼，升力系数为 0.6–1.0 时，盘旋半径约为 0.45–0.75 米。圆圈的大小取决于质量、机翼面积以及机翼的工作强度（由向上弯折的尾翼设定），而不取决于你投掷的力度。",
+        "Homecoming 长 167 毫米，翼展 143 毫米，展弦比为 1.24。它的重心（74 毫米）位于估算升力中心范围（68–104 毫米）的前端附近，因此俯仰稳定性适中；加一个回形针可将重心移至约 68 毫米。向上弯折的尾翼有两个作用：托住机头防止飞机俯冲，以及设定圆圈的大小。以上数据均根据折纸几何结构估算得出。"
+      ]
+    },
+    "de": {
+      "lead": "Wirf Homecoming seitlich, mit senkrecht stehenden Flügeln, dann fliegt er im Kreis und kommt zu dir zurück.",
+      "body": [
+        "Flügel drücken das Flugzeug in die Richtung, in die sie zeigen. Flache Flügel drücken es nach oben. Drehst du die Flügel auf die Seite, zeigt der Druck zur Seite – in die Mitte eines Kreises.",
+        "Wenn du die Hinterkanten nach oben biegst, arbeiten die Flügel stärker und der Kreis wird kleiner. So stellst du ihn ein: über die Hinterkanten, nicht durch einen härteren Wurf.",
+        "Die Winglets hinten halten die Nase auf der Kreisbahn. Aus A4 gefaltet sollte er etwa 74 mm hinter der Nase balancieren. Unsere Version ist ungetestet. Schreib uns, wie nah er zurückkam."
+      ],
+      "grownUps": [
+        "Auf die Seite gedreht wird der gesamte Auftrieb zur Zentripetalkraft eines Kreises: ½ρv²·S·CL = m·v²/r. Die Geschwindigkeit kürzt sich heraus, also r = 2m / (ρ·S·CL). Bei 4.4 g Papier und 164 cm² Flügelfläche ergibt ein Auftriebsbeiwert von 0.6–1.0 einen Radius von etwa 0.45–0.75 m. Der Kreis hängt von Masse, Flügelfläche und davon ab, wie stark der Flügel arbeitet – was die hochgebogene Hinterkante bestimmt –, nicht davon, wie hart du wirfst.",
+        "Homecoming ist 167 mm lang und 143 mm breit, ein Seitenverhältnis von 1.24. Sein Schwerpunkt (74 mm) liegt nahe am vorderen Ende des geschätzten Auftriebsbereichs (68–104 mm), die Längsstabilität ist also mäßig; eine Klammer verschiebt den Schwerpunkt auf etwa 68 mm. Das hochgebogene Leitwerk erfüllt zwei Aufgaben: Es hält die Nase oben, damit er nicht abstürzt, und es bestimmt die Größe des Kreises. Diese Werte sind Schätzungen aus der Faltgeometrie."
+      ]
+    },
+    "fr": {
+      "lead": "Lance Homecoming sur le côté, ailes à la verticale, et il décrit un cercle pour revenir vers toi.",
+      "body": [
+        "Les ailes poussent l'avion dans la direction où elles font face. À plat, elles le poussent vers le haut. Mets les ailes sur le côté et la poussée pointe sur le côté, vers le centre d'un cercle.",
+        "Replier les bords arrière vers le haut fait travailler les ailes davantage, et le cercle devient plus petit. C'est ainsi qu'on le règle : avec les bords arrière, pas en lançant plus fort.",
+        "Les ailettes à l'arrière gardent le nez orienté le long du cercle. Plié sur du A4, il devrait s'équilibrer à environ 74 mm derrière le nez. Notre version n'est pas encore testée. Dis-nous à quelle distance il est revenu."
+      ],
+      "grownUps": [
+        "Tourné sur le côté, toute la portance devient la force centripète d'un cercle : ½ρv²·S·CL = m·v²/r. La vitesse s'annule, donc r = 2m / (ρ·S·CL). Avec 4.4 g de papier et 164 cm² d'aile, un coefficient de portance de 0.6–1.0 donne un rayon d'environ 0.45–0.75 m. Le cercle dépend de la masse, de la surface d'aile et de l'effort de l'aile, que règle la queue courbée vers le haut, pas de la force du lancer.",
+        "Homecoming mesure 167 mm de long et 143 mm d'envergure, soit un allongement de 1.24. Son point d'équilibre (74 mm) se trouve près de l'avant de la zone de portance estimée (68–104 mm), donc sa stabilité en tangage est modeste ; un trombone déplace l'équilibre à environ 68 mm. La queue courbée vers le haut fait deux choses : elle maintient le nez relevé pour que l'avion ne pique pas, et elle fixe la taille du cercle. Ces chiffres sont des estimations issues de la géométrie du pli."
+      ]
+    },
+    "it": {
+      "lead": "Lancia Homecoming di lato, con le ali in verticale, e volerà in cerchio tornando verso di te.",
+      "body": [
+        "Le ali spingono l'aereo nella direzione verso cui sono rivolte. Ali piatte lo spingono in su. Gira le ali di lato e la spinta punta di lato, verso il centro di un cerchio.",
+        "Piegare i bordi posteriori verso l'alto fa lavorare di più le ali e il cerchio diventa più piccolo. È così che lo regoli: con i bordi posteriori, non lanciando più forte.",
+        "Le alette posteriori tengono il muso puntato lungo il cerchio. Piegato su A4, dovrebbe bilanciarsi a circa 74 mm dietro il muso. La nostra versione non è stata testata. Raccontaci quanto è tornato vicino."
+      ],
+      "grownUps": [
+        "Girato di lato, tutta la portanza diventa la forza verso l'interno di un cerchio: ½ρv²·S·CL = m·v²/r. La velocità si semplifica, quindi r = 2m / (ρ·S·CL). Con 4.4 g di carta e 164 cm² di ala, un coefficiente di portanza di 0.6–1.0 dà un raggio di circa 0.45–0.75 m. Il cerchio dipende dalla massa, dall'area dell'ala e da quanto lavora l'ala, cosa che regola la coda piegata in su, non da quanto lanci forte.",
+        "Homecoming è lungo 167 mm e largo 143 mm, un allungamento alare di 1.24. Il suo punto di equilibrio (74 mm) si trova vicino alla parte anteriore dell'intervallo stimato del centro di portanza (68–104 mm), quindi la sua stabilità longitudinale è modesta; una graffetta sposta l'equilibrio a circa 68 mm. La coda piegata in su fa due lavori: tiene su il muso così l'aereo non picchia e stabilisce la grandezza del cerchio. Questi dati sono stime ricavate dalla geometria delle pieghe."
+      ]
+    },
+    "ja": {
+      "lead": "Homecomingをつばさを立てた横向きにして投げると、ぐるっと円を描いてあなたのほうへ戻ってきます。",
+      "body": [
+        "つばさは、向いている方向へ飛行機を押します。平らなつばさは上に押します。つばさを横向きにすると、押す力も横向きになり、円の中心へ向かいます。",
+        "後ろのふちを上に曲げるとつばさがより強く働き、円が小さくなります。これが調整の方法です。強く投げるのではなく、後ろのふちで調整します。",
+        "後ろのウィングレットは、機首が円に沿って向くように保ちます。A4で折ると、機首から約74 mm後ろでつり合うはずです。このバージョンは未テストです。どれくらい近くに戻ってきたかぜひ教えてください。"
+      ],
+      "grownUps": [
+        "横向きにすると、すべての揚力が円を描く内向きの力になります：½ρv²·S·CL = m·v²/r。速さvが打ち消し合うため、r = 2m / (ρ·S·CL) となります。4.4 gの紙と164 cm²のつばさの場合、揚力係数0.6〜1.0で半径は約0.45〜0.75 mになります。円の大きさは質量、翼面積、そして上に曲げた尾翼が決めるつばさの働き具合によって決まり、投げる強さにはよらないのです。",
+        "Homecomingは全長167 mm、翼幅143 mm、アスペクト比1.24です。重心（74 mm）は推定される揚力の中心範囲（68〜104 mm）の前寄りにあり、ピッチ安定性はほどほどです。クリップ1個で重心は約68 mmに移動します。上に曲げた尾翼は2つの働きをします。機首を上げて急降下を防ぐこと、そして円の大きさを決めることです。これらの数値は折り方の幾何学からの推定値です。"
+      ]
+    },
+    "tr": {
+      "lead": "Homecoming'i yan yatırıp kanatları dik olacak şekilde fırlattığınızda daire çizerek uçar ve size geri döner.",
+      "body": [
+        "Kanatlar uçağı baktıkları yöne doğru iter. Düz kanatlar onu yukarı iter. Kanatları yan çevirdiğinizde itiş yana, bir dairenin ortasına doğru yönelir.",
+        "Arka kenarları yukarı bükmek kanatların daha çok çalışmasını sağlar ve daire küçülür. Onu böyle ayarlarsınız: daha sert bir atışla değil, arka kenarlarla.",
+        "Arkadaki kanatçıklar burnun daire boyunca işaret etmesini sağlar. A4 üzerinde katlandığında, burnun yaklaşık 74 mm arkasında dengelenmelidir. Bizim versiyonumuz test edilmemiştir. Ne kadar yakına geri döndüğünü bize bildirin."
+      ],
+      "grownUps": [
+        "Yan çevrildiğinde, tüm kaldırma kuvveti bir dairenin içe doğru kuvveti haline gelir: ½ρv²·S·CL = m·v²/r. Hız birbirini götürür, yani r = 2m / (ρ·S·CL). 4.4 g kağıt ve 164 cm² kanat ile 0.6–1.0'lük bir kaldırma katsayısı yaklaşık 0.45–0.75 m'lik bir yarıçap verir. Daire kütleye, kanat alanına ve yukarı bükülmüş kuyruğun belirlediği kanadın ne kadar çalıştığına bağlıdır; ne kadar sert attığınıza değil.",
+        "Homecoming, 167 mm uzunluğunda ve 143 mm genişliğindedir; açıklık oranı 1.24'dir. Denge noktası (74 mm), tahmini kaldırma merkezi aralığının (68–104 mm) ön kısmına yakın yer alır, bu nedenle yunuslama kararlılığı orta düzeydedir; bir ataş dengeyi yaklaşık 68 mm'ye taşır. Yukarı bükülmüş kuyruk iki iş yapar: uçağın dalmaması için burnu yukarıda tutar ve dairenin boyutunu belirler. Bu rakamlar katlama geometrisinden elde edilen tahminlerdir."
       ]
     }
   },
@@ -353,6 +1004,90 @@
         "Измерьте, насколько каждая отметка отстоит от места, где вы стояли."
       ],
       "lookFor": "Смотрите, приземляется ли модель ближе к вам с поднятым хвостом и не пикирует ли, если крылья не плоские."
+    },
+    "pt-BR": {
+      "question": "A cauda define o tamanho do círculo?",
+      "prediction": "Preveja primeiro: com as duas bordas traseiras dobradas para cima, o círculo vai ficar maior ou menor?",
+      "steps": [
+        "Dobre um Homecoming e fique em uma marca no chão.",
+        "Jogue-o de lado cinco vezes com as bordas traseiras retas. Marque cada pouso.",
+        "Dobre as duas bordas traseiras para cima ao longo de todo o comprimento.",
+        "Jogue mais cinco vezes do mesmo jeito e marque os pousos.",
+        "Meça a que distância cada marca ficou de onde você estava."
+      ],
+      "lookFor": "Observe pousos mais perto da sua marca com a cauda dobrada, e mergulhos se as asas não estiverem planas."
+    },
+    "zh-Hans": {
+      "question": "尾翼决定了圆圈的大小吗？",
+      "prediction": "先预测一下：将两侧后缘向上弯折后，圆圈会变大还是变小？",
+      "steps": [
+        "折一架 Homecoming，站在地面上的一个标记点。",
+        "在后缘平直的状态下，侧立着投掷五次。标记每次的落点。",
+        "沿整个长度将两侧后缘向上弯折。",
+        "用同样的方法再投五次，并标记落点。",
+        "测量每次落点距离你站立的位置有多远。"
+      ],
+      "lookFor": "观察弯折尾翼后落点是否更靠近你的标记点；如果机翼不够平，则可能会出现俯冲。"
+    },
+    "de": {
+      "question": "Bestimmt das Leitwerk die Größe des Kreises?",
+      "prediction": "Schätze zuerst: Wird der Kreis mit hochgebogenen Hinterkanten größer oder kleiner?",
+      "steps": [
+        "Falte ein Homecoming und stelle dich an eine Markierung auf dem Boden.",
+        "Wirf ihn fünfmal seitlich mit flachen Hinterkanten. Markiere jede Landung.",
+        "Biege beide Hinterkanten über ihre ganze Länge nach oben.",
+        "Wirf fünf weitere Male auf dieselbe Weise und markiere die Landungen.",
+        "Miss, wie weit jede Markierung von deinem Standpunkt entfernt ist."
+      ],
+      "lookFor": "Achte auf Landungen näher an deiner Markierung mit dem hochgebogenen Leitwerk – und auf Sturzflüge, falls die Flügel nicht flach sind."
+    },
+    "fr": {
+      "question": "La queue fixe-t-elle la taille du cercle ?",
+      "prediction": "Fais d'abord une prédiction : avec les deux bords arrière courbés vers le haut, le cercle sera-t-il plus grand ou plus petit ?",
+      "steps": [
+        "Plie un Homecoming et place-toi sur un repère au sol.",
+        "Lance-le sur le côté cinq fois avec les bords arrière plats. Marque chaque atterrissage.",
+        "Courbe les deux bords arrière vers le haut sur toute leur longueur.",
+        "Lance cinq autres fois de la même façon et marque les atterrissages.",
+        "Mesure à quelle distance de ton repère chaque marque se trouve."
+      ],
+      "lookFor": "Observe des atterrissages plus proches de ton repère avec la queue courbée, et des piqués si les ailes ne sont pas plates."
+    },
+    "it": {
+      "question": "La coda determina la grandezza del cerchio?",
+      "prediction": "Fai prima una previsione: con entrambi i bordi posteriori piegati in su, il cerchio diventerà più grande o più piccolo?",
+      "steps": [
+        "Piega un Homecoming e mettiti su un segno sul pavimento.",
+        "Lancialo di lato cinque volte con i bordi posteriori piatti. Segna ogni atterraggio.",
+        "Piega entrambi i bordi posteriori verso l'alto per tutta la loro lunghezza.",
+        "Lancia altre cinque volte allo stesso modo e segna gli atterraggi.",
+        "Misura quanto è distante ogni segno dal punto in cui ti trovavi."
+      ],
+      "lookFor": "Osserva atterraggi più vicini al tuo segno con la coda piegata, e picchiate se le ali non sono piatte."
+    },
+    "ja": {
+      "question": "尾翼が円の大きさを決める？",
+      "prediction": "まず予想しよう：後ろのふちを両方とも上に曲げると、円は大きくなるかな、それとも小さくなるかな？",
+      "steps": [
+        "Homecomingを1つ折り、床の印の上に立ちます。",
+        "後ろのふちが平らな状態で、横向きに5回投げます。それぞれの着地点に印をつけます。",
+        "後ろのふち全体を上に曲げます。",
+        "同じようにさらに5回投げ、着地点に印をつけます。",
+        "それぞれの印が立っていた場所からどれだけ離れているか測ります。"
+      ],
+      "lookFor": "尾翼を曲げたほうが自分の印の近くに着地するか、つばさが平らでないと急降下しないか観察しましょう。"
+    },
+    "tr": {
+      "question": "Dairenin boyutunu kuyruk mu belirler?",
+      "prediction": "Önce tahmin edin: her iki arka kenar yukarı büküldüğünde daire büyür mü yoksa küçülür mü?",
+      "steps": [
+        "Bir Homecoming katlayın ve zemindeki bir işaretin üzerinde durun.",
+        "Arka kenarları düzken yan yatırarak beş kez atın. Her inişi işaretleyin.",
+        "Her iki arka kenarı tüm uzunlukları boyunca yukarı bükün.",
+        "Aynı şekilde beş kez daha atın ve inişleri işaretleyin.",
+        "Her bir işaretin durduğunuz yerden ne kadar uzakta olduğunu ölçün."
+      ],
+      "lookFor": "Bükülmüş kuyrukla işaretinize daha yakın inişler ve kanatlar düz değilse dalışlar arayın."
     }
   },
   "why": {
@@ -379,6 +1114,62 @@
         "«Возвращение» — версия Open Flight. Порядок сгибов взят из этой модели; схемы, тексты и рисунки — наши, по геометрии сгибов. Из видео ничего не скопировано. Red Bull упомянут только как факт; это не означает одобрения."
       ],
       "borrows": "Модель берёт у Crescent Boomerang закреплённый двойной нос, наклонные основания крыльев и законцовки."
+    },
+    "pt-BR": {
+      "title": "De onde vem",
+      "body": [
+        "Seunghoon Lee, professor de ciências da Coreia do Sul, venceu a final de acrobacias do Red Bull Paper Wings em 14 de maio de 2022 com uma apresentação de um minuto, e esse bumerangue voltou para a mão dele. Não encontramos um projetista nomeado: o canal dele WePlay publicou a mesma dobra em 2018, e “Crescent Boomerang” parece ser o nome usado pelo Foldable Flight.",
+        "Homecoming é a versão da Open Flight para ele. A sequência de dobras é derivada desse projeto; os diagramas, o texto e a arte são nossos, desenhados a partir da geometria das dobras. Nada foi copiado dos vídeos. Red Bull aparece apenas como fato; não há endosso."
+      ],
+      "borrows": "Ele aproveita o nariz duplo travado, as raízes inclinadas das asas e as aletas do Crescent Boomerang."
+    },
+    "zh-Hans": {
+      "title": "设计由来",
+      "body": [
+        "来自韩国的科学老师 Seunghoon Lee 于 2022 年 14 月凭借一套一分钟的特技飞行表演赢得了 Red Bull Paper Wings 特技飞行项目决赛冠军，这架回旋纸飞机飞回到了他的手中。我们未找到明确的设计者署名：他的频道 WePlay 在 2018 年发布了相同的折法，而“Crescent Boomerang”似乎是 Foldable Flight 为它起的名字。",
+        "Homecoming 是 Open Flight 推出的改良版本。折叠步骤源自该设计；图表、文字和插画均为我们根据折纸几何结构独立绘制。未从视频中复制任何内容。文中提及 Red Bull 仅作事实陈述，不代表任何赞助或背书。"
+      ],
+      "borrows": "它借鉴了 Crescent Boomerang 的锁定双层机头、倾斜翼根和翼梢小翼。"
+    },
+    "de": {
+      "title": "Woher er kommt",
+      "body": [
+        "Seunghoon Lee, ein Naturwissenschaftslehrer aus Südkorea, gewann das Akrobatik-Finale von Red Bull Paper Wings am 14. Mai 2022 mit einer einminütigen Kür, bei der dieser Bumerang in seine Hand zurückkehrte. Wir fanden keinen namentlichen Designer: Sein Kanal WePlay veröffentlichte dieselbe Faltung bereits 2018, und „Crescent Boomerang“ scheint der Name von Foldable Flight dafür zu sein.",
+        "Homecoming ist die Version von Open Flight. Die Faltfolge ist von diesem Entwurf abgeleitet; die Diagramme, Texte und Grafiken sind unsere eigenen, gezeichnet aus der Faltgeometrie. Nichts wurde aus den Videos kopiert. Red Bull wird nur als Fakt genannt; es besteht keine Verbindung oder Unterstützung."
+      ],
+      "borrows": "Er übernimmt die verriegelte, doppelte Nase, die schrägen Flügelwurzeln und die Winglets des Crescent Boomerang."
+    },
+    "fr": {
+      "title": "D'où il vient",
+      "body": [
+        "Le Sud-Coréen Seunghoon Lee, professeur de sciences, a remporté la finale de voltige du Red Bull Paper Wings le 14 mai 2022 avec un programme d'une minute, et ce boomerang lui est revenu dans la main. Nous n'avons trouvé aucun créateur nommé : sa chaîne WePlay a publié le même pliage en 2018, et « Crescent Boomerang » semble être le nom donné par Foldable Flight.",
+        "Homecoming est la version de Open Flight. La séquence de pliage est dérivée de ce modèle ; les schémas, le texte et les illustrations sont les nôtres, tirés de la géométrie du pli. Rien n'est copié des vidéos. Red Bull n'apparaît qu'à titre de fait ; il n'y a aucun partenariat."
+      ],
+      "borrows": "Il reprend le nez doublé et verrouillé, les emplantures d'ailes inclinées et les ailettes du Crescent Boomerang."
+    },
+    "it": {
+      "title": "Da dove viene",
+      "body": [
+        "Seunghoon Lee, un insegnante di scienze della Corea del Sud, ha vinto la finale di acrobazia del Red Bull Paper Wings il 14 maggio 2022 con un'esibizione di un minuto, e questo boomerang gli è tornato in mano. Non abbiamo trovato un progettista indicato per nome: il suo canale WePlay ha pubblicato la stessa piegatura nel 2018, e “Crescent Boomerang” sembra essere il nome usato da Foldable Flight.",
+        "Homecoming è la versione di Open Flight. La sequenza di piegatura deriva da quel modello; i diagrammi, il testo e i disegni sono nostri, ricavati dalla geometria delle pieghe. Nulla è copiato dai video. Red Bull compare solo come dato di fatto; non c'è alcuna sponsorizzazione."
+      ],
+      "borrows": "Riprende il muso doppio bloccato, le radici delle ali inclinate e le alette del Crescent Boomerang."
+    },
+    "ja": {
+      "title": "デザインの由来",
+      "body": [
+        "韓国の理科教師であるSeunghoon Leeは、2022年14月のRed Bull Paper Wings曲技飛行部門決勝で1分間の演技を披露して優勝し、このブーメランは彼の手元に戻ってきました。デザイナーの名前は見つかりませんでした。彼のチャンネルWePlayが2018年に同じ折り方を公開しており、「Crescent Boomerang」はFoldable Flightがつけた名前のようです。",
+        "HomecomingはOpen Flightによるその機体のバージョンです。折り順はそのデザインをもとにしていますが、図や文章、イラストは折り方の幾何学から独自に作成したものです。動画からのコピーは一切ありません。Red Bullは事実として記載しているだけで、推奨や提携はありません。"
+      ],
+      "borrows": "Crescent Boomerangの固定された二重の機首、斜めのつばさの付け根、ウィングレットを取り入れています。"
+    },
+    "tr": {
+      "title": "Nereden geliyor",
+      "body": [
+        "Güney Koreli fen bilgisi öğretmeni Seunghoon Lee, 14 Mayıs 2022 tarihinde Red Bull Paper Wings akrobasi finalini bir dakikalık bir gösteriyle kazandı ve bu bumerang eline geri döndü. Adı geçen bir tasarımcı bulamadık: kendi kanalı WePlay aynı katlamayı 2018 yılında yayınlamıştı ve “Crescent Boomerang” Foldable Flight'ın ona verdiği isim gibi görünüyor.",
+        "Homecoming, bunun Open Flight versiyonudur. Katlama sırası o tasarımdan türetilmiştir; diyagramlar, metin ve çizimler katlama geometrisinden yola çıkılarak tarafımızca hazırlanmıştır. Videolardan hiçbir şey kopyalanmamıştır. Red Bull yalnızca olgu olarak yer almaktadır; herhangi bir destek veya onay yoktur."
+      ],
+      "borrows": "Crescent Boomerang'ın kilitli, iki katlı burnunu, eğimli kanat köklerini ve kanatçıklarını ödünç alır."
     }
   },
   "facts": {
@@ -477,6 +1268,230 @@
         "value": "Возвращается · бросок вбок · наша версия не испытана",
         "evidence": "estimate"
       }
+    ],
+    "pt-BR": [
+      {
+        "label": "Tempo de montagem",
+        "value": "15–20 min · 10 passos",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Você precisa de",
+        "value": "1 folha de A4 ou US Letter · uma régua",
+        "evidence": null
+      },
+      {
+        "label": "Ponto de equilíbrio",
+        "value": "74 mm atrás do nariz (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Círculo",
+        "value": "raio de cerca de 0.45–0.75 m",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Original",
+        "value": "Crescent Boomerang · acrobacia vencedora de Seunghoon Lee, Red Bull Paper Wings 2022",
+        "evidence": null
+      },
+      {
+        "label": "Voo esperado",
+        "value": "Retorna · lançamento lateral · nossa versão não testada",
+        "evidence": "estimate"
+      }
+    ],
+    "zh-Hans": [
+      {
+        "label": "制作时间",
+        "value": "15–20 分钟 · 10 步",
+        "evidence": "estimate"
+      },
+      {
+        "label": "所需材料",
+        "value": "1 张 A4 或 US Letter 纸 · 一把尺子",
+        "evidence": null
+      },
+      {
+        "label": "重心位置",
+        "value": "机头后方 74 毫米（A4）",
+        "evidence": "estimate"
+      },
+      {
+        "label": "盘旋",
+        "value": "半径约 0.45–0.75 米",
+        "evidence": "estimate"
+      },
+      {
+        "label": "原型参考",
+        "value": "Crescent Boomerang · Seunghoon Lee 在 Red Bull Paper Wings 2022 夺冠的特技飞行机型",
+        "evidence": null
+      },
+      {
+        "label": "预期飞行表现",
+        "value": "回旋机 · 侧向投掷 · 我们的版本未测试",
+        "evidence": "estimate"
+      }
+    ],
+    "de": [
+      {
+        "label": "Bauzeit",
+        "value": "15–20 Min. · 10 Schritte",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Du brauchst",
+        "value": "1 Blatt A4 oder US Letter · ein Lineal",
+        "evidence": null
+      },
+      {
+        "label": "Schwerpunkt",
+        "value": "74 mm hinter der Nase (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Kreis",
+        "value": "Radius etwa 0.45–0.75 m",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Original",
+        "value": "Crescent Boomerang · Seunghoon Lees Siegerkür in der Akrobatik, Red Bull Paper Wings 2022",
+        "evidence": null
+      },
+      {
+        "label": "Erwarteter Flug",
+        "value": "Kehrt zurück · seitlicher Wurf · unsere Version ungetestet",
+        "evidence": "estimate"
+      }
+    ],
+    "fr": [
+      {
+        "label": "Temps de montage",
+        "value": "15–20 min · 10 étapes",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Il vous faut",
+        "value": "1 feuille de A4 ou US Letter · une règle",
+        "evidence": null
+      },
+      {
+        "label": "Point d'équilibre",
+        "value": "74 mm derrière le nez (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Cercle",
+        "value": "rayon d'environ 0.45–0.75 m",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Original",
+        "value": "Crescent Boomerang · voltige gagnante de Seunghoon Lee, Red Bull Paper Wings 2022",
+        "evidence": null
+      },
+      {
+        "label": "Vol attendu",
+        "value": "Revient · lancer de côté · notre version non testée",
+        "evidence": "estimate"
+      }
+    ],
+    "it": [
+      {
+        "label": "Tempo di costruzione",
+        "value": "15–20 min · 10 passaggi",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Ti serve",
+        "value": "1 foglio di A4 o US Letter · un righello",
+        "evidence": null
+      },
+      {
+        "label": "Punto di equilibrio",
+        "value": "74 mm dietro il muso (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Cerchio",
+        "value": "raggio di circa 0.45–0.75 m",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Originale",
+        "value": "Crescent Boomerang · acrobazia vincente di Seunghoon Lee, Red Bull Paper Wings 2022",
+        "evidence": null
+      },
+      {
+        "label": "Volo previsto",
+        "value": "Ritorna · lancio laterale · nostra versione non testata",
+        "evidence": "estimate"
+      }
+    ],
+    "ja": [
+      {
+        "label": "製作時間",
+        "value": "15〜20分 · 10ステップ",
+        "evidence": "estimate"
+      },
+      {
+        "label": "必要なもの",
+        "value": "A4またはUS Letterの紙 1枚 · 定規",
+        "evidence": null
+      },
+      {
+        "label": "バランスポイント",
+        "value": "機首から74 mm後ろ (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "旋回",
+        "value": "半径 約0.45〜0.75 m",
+        "evidence": "estimate"
+      },
+      {
+        "label": "オリジナル",
+        "value": "Crescent Boomerang · Red Bull Paper Wings 2022で優勝したSeunghoon Leeの曲技飛行",
+        "evidence": null
+      },
+      {
+        "label": "予想される飛び方",
+        "value": "戻ってくる · 横向きに投げる · 当サイト版は未テスト",
+        "evidence": "estimate"
+      }
+    ],
+    "tr": [
+      {
+        "label": "Yapım süresi",
+        "value": "15–20 dk · 10 adım",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Gerekenler",
+        "value": "1 adet A4 veya US Letter kağıt · bir cetvel",
+        "evidence": null
+      },
+      {
+        "label": "Denge noktası",
+        "value": "Burnun 74 mm arkasında (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Daire",
+        "value": "yarıçap yaklaşık 0.45–0.75 m",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Orijinal",
+        "value": "Crescent Boomerang · Seunghoon Lee'nin kazanan akrobasisi, Red Bull Paper Wings 2022",
+        "evidence": null
+      },
+      {
+        "label": "Beklenen uçuş",
+        "value": "Geri döner · yan atış · bizim sürümümüz test edilmedi",
+        "evidence": "estimate"
+      }
     ]
   },
   "references": [
@@ -486,7 +1501,14 @@
       "note": {
         "en": "Weight, lift, drag and thrust.",
         "es": "Peso, sustentación, resistencia y empuje.",
-        "ru": "Вес, подъёмная сила, сопротивление и тяга."
+        "ru": "Вес, подъёмная сила, сопротивление и тяга.",
+        "pt-BR": "Peso, sustentação, arrasto e empuxo.",
+        "zh-Hans": "重力、升力、阻力和推力。",
+        "de": "Gewicht, Auftrieb, Luftwiderstand und Schub.",
+        "fr": "Poids, portance, traînée et poussée.",
+        "it": "Peso, portanza, resistenza e spinta.",
+        "ja": "重力、揚力、空気抵抗、推力。",
+        "tr": "Ağırlık, kaldırma, sürükleme ve itme."
       }
     },
     {
@@ -495,7 +1517,14 @@
       "note": {
         "en": "How a raised back edge pitches the nose up.",
         "es": "Cómo un borde trasero levantado sube el morro.",
-        "ru": "Как поднятая задняя кромка поднимает нос."
+        "ru": "Как поднятая задняя кромка поднимает нос.",
+        "pt-BR": "Como uma borda traseira levantada empina o nariz para cima.",
+        "zh-Hans": "翘起的后缘如何让机头仰起。",
+        "de": "Wie eine hochgebogene Hinterkante die Nase anhebt.",
+        "fr": "Comment un bord arrière relevé fait cabrer le nez.",
+        "it": "Come un bordo posteriore alzato fa cabrare il muso.",
+        "ja": "持ち上げたうしろのふちが、どうやって機首を上げるか。",
+        "tr": "Yukarı kaldırılmış bir arka kenarın burnu nasıl yukarı eğdiği."
       }
     },
     {
@@ -504,7 +1533,14 @@
       "note": {
         "en": "Pitch, roll and yaw.",
         "es": "Cabeceo, alabeo y guiñada.",
-        "ru": "Тангаж, крен и рыскание."
+        "ru": "Тангаж, крен и рыскание.",
+        "pt-BR": "Arfagem, rolagem e guinada.",
+        "zh-Hans": "俯仰、滚转和偏航。",
+        "de": "Nicken, Rollen und Gieren.",
+        "fr": "Tangage, roulis et lacet.",
+        "it": "Beccheggio, rollio e imbardata.",
+        "ja": "ピッチ、ロール、ヨー。",
+        "tr": "Yunuslama, yatış ve sapma."
       }
     },
     {
@@ -513,7 +1549,14 @@
       "note": {
         "en": "Seunghoon Lee first in aerobatics with 46 points.",
         "es": "Seunghoon Lee, primero en acrobacias con 46 puntos.",
-        "ru": "Сынхун Ли — первый в аэробатике с 46 баллами."
+        "ru": "Сынхун Ли — первый в аэробатике с 46 баллами.",
+        "pt-BR": "Seunghoon Lee em primeiro em acrobacias com 46 pontos.",
+        "zh-Hans": "Seunghoon Lee 在特技飞行中以 46 分获得第一名。",
+        "de": "Seunghoon Lee Erster im Kunstflug mit 46 Punkten.",
+        "fr": "Seunghoon Lee premier en voltige avec 46 points.",
+        "it": "Seunghoon Lee primo nell'acrobazia con 46 punti.",
+        "ja": "Seunghoon Lee が曲技飛行部門で 46 点を取り1位。",
+        "tr": "Seunghoon Lee akrobaside 46 puanla birinci oldu."
       }
     },
     {
@@ -522,7 +1565,14 @@
       "note": {
         "en": "The same fold, published four years before the final; no designer named.",
         "es": "El mismo plegado, publicado cuatro años antes de la final; sin autor.",
-        "ru": "Тот же сгиб, опубликованный за четыре года до финала; автор не указан."
+        "ru": "Тот же сгиб, опубликованный за четыре года до финала; автор не указан.",
+        "pt-BR": "A mesma dobra, publicada quatro anos antes da final; nenhum designer nomeado.",
+        "zh-Hans": "同一折法，在决赛前四年发表；未署名设计师。",
+        "de": "Dieselbe Faltung, vier Jahre vor dem Finale veröffentlicht; kein Designer genannt.",
+        "fr": "Le même pliage, publié quatre ans avant la finale ; aucun concepteur nommé.",
+        "it": "La stessa piega, pubblicata quattro anni prima della finale; nessun progettista indicato.",
+        "ja": "決勝の4年前に公開された同じ折り方；設計者名の記載なし。",
+        "tr": "Finalden dört yıl önce yayınlanan aynı katlama; tasarımcı belirtilmemiş."
       }
     },
     {
@@ -531,7 +1581,14 @@
       "note": {
         "en": "The fold sequence our diagrams are derived from.",
         "es": "La secuencia de dobleces de la que derivan nuestros esquemas.",
-        "ru": "Последовательность сгибов, по которой построены наши схемы."
+        "ru": "Последовательность сгибов, по которой построены наши схемы.",
+        "pt-BR": "A sequência de dobras da qual nossos diagramas derivam.",
+        "zh-Hans": "我们示意图所依据的折叠步骤。",
+        "de": "Die Faltfolge, aus der unsere Diagramme abgeleitet sind.",
+        "fr": "La séquence de pliage dont nos schémas sont dérivés.",
+        "it": "La sequenza di pieghe da cui derivano i nostri schemi.",
+        "ja": "私たちの図解のもとになった折り順。",
+        "tr": "Diyagramlarımızın türetildiği katlama sırası."
       }
     }
   ],
@@ -539,7 +1596,14 @@
     "urlTemplate": {
       "en": "https://openflight.design/airplanes/crescent-boomerang/{?colors,paper}",
       "es": "https://openflight.design/es/airplanes/crescent-boomerang/{?colors,paper}",
-      "ru": "https://openflight.design/ru/airplanes/crescent-boomerang/{?colors,paper}"
+      "ru": "https://openflight.design/ru/airplanes/crescent-boomerang/{?colors,paper}",
+      "pt-BR": "https://openflight.design/airplanes/crescent-boomerang/%7B?colors,paper}",
+      "zh-Hans": "https://openflight.design/airplanes/crescent-boomerang/%7B?colors,paper}",
+      "de": "https://openflight.design/airplanes/crescent-boomerang/%7B?colors,paper}",
+      "fr": "https://openflight.design/airplanes/crescent-boomerang/%7B?colors,paper}",
+      "it": "https://openflight.design/airplanes/crescent-boomerang/%7B?colors,paper}",
+      "ja": "https://openflight.design/airplanes/crescent-boomerang/%7B?colors,paper}",
+      "tr": "https://openflight.design/airplanes/crescent-boomerang/%7B?colors,paper}"
     },
     "parameters": [
       {
@@ -571,6 +1635,48 @@
             "festival": "Праздничные цвета",
             "pencil": "Графит",
             "airshow": "Авиашоу"
+          },
+          "pt-BR": {
+            "heritage": "Listras clássicas",
+            "festival": "Cores de festival",
+            "pencil": "Grafite",
+            "airshow": "Show aéreo"
+          },
+          "zh-Hans": {
+            "heritage": "经典条纹",
+            "festival": "节日色彩",
+            "pencil": "石墨灰",
+            "airshow": "航展涂装"
+          },
+          "de": {
+            "heritage": "Traditionsstreifen",
+            "festival": "Festivalfarben",
+            "pencil": "Graphit",
+            "airshow": "Flugshow"
+          },
+          "fr": {
+            "heritage": "Rayures classiques",
+            "festival": "Couleurs de festival",
+            "pencil": "Graphite",
+            "airshow": "Meeting aérien"
+          },
+          "it": {
+            "heritage": "Strisce classiche",
+            "festival": "Colori da festival",
+            "pencil": "Grafite",
+            "airshow": "Airshow"
+          },
+          "ja": {
+            "heritage": "ヘリテージ・ストライプ",
+            "festival": "フェスティバル・カラー",
+            "pencil": "グラファイト",
+            "airshow": "エアショー"
+          },
+          "tr": {
+            "heritage": "Miras şeritleri",
+            "festival": "Festival renkleri",
+            "pencil": "Grafit",
+            "airshow": "Hava gösterisi"
           }
         }
       },
@@ -596,7 +1702,14 @@
     "url": {
       "en": "https://openflight.design/planes.html?lang=en&model=crescent-boomerang",
       "es": "https://openflight.design/planes.html?lang=es&model=crescent-boomerang",
-      "ru": "https://openflight.design/planes.html?lang=ru&model=crescent-boomerang"
+      "ru": "https://openflight.design/planes.html?lang=ru&model=crescent-boomerang",
+      "pt-BR": "https://openflight.design/pt-br/planes.html?model=crescent-boomerang",
+      "zh-Hans": "https://openflight.design/zh-hans/planes.html?model=crescent-boomerang",
+      "de": "https://openflight.design/de/planes.html?model=crescent-boomerang",
+      "fr": "https://openflight.design/fr/planes.html?model=crescent-boomerang",
+      "it": "https://openflight.design/it/planes.html?model=crescent-boomerang",
+      "ja": "https://openflight.design/ja/planes.html?model=crescent-boomerang",
+      "tr": "https://openflight.design/tr/planes.html?model=crescent-boomerang"
     },
     "urlTemplate": "https://openflight.design/planes.html?model=crescent-boomerang{&lang,paper,edge,keel,tips,livery,view}",
     "parameters": [
@@ -678,6 +1791,48 @@
             "festival": "Праздничные цвета",
             "pencil": "Графит",
             "airshow": "Авиашоу"
+          },
+          "pt-BR": {
+            "heritage": "Listras clássicas",
+            "festival": "Cores de festival",
+            "pencil": "Grafite",
+            "airshow": "Show aéreo"
+          },
+          "zh-Hans": {
+            "heritage": "经典条纹",
+            "festival": "节日色彩",
+            "pencil": "石墨灰",
+            "airshow": "航展涂装"
+          },
+          "de": {
+            "heritage": "Traditionsstreifen",
+            "festival": "Festivalfarben",
+            "pencil": "Graphit",
+            "airshow": "Flugshow"
+          },
+          "fr": {
+            "heritage": "Rayures classiques",
+            "festival": "Couleurs de festival",
+            "pencil": "Graphite",
+            "airshow": "Meeting aérien"
+          },
+          "it": {
+            "heritage": "Strisce classiche",
+            "festival": "Colori da festival",
+            "pencil": "Grafite",
+            "airshow": "Airshow"
+          },
+          "ja": {
+            "heritage": "ヘリテージ・ストライプ",
+            "festival": "フェスティバル・カラー",
+            "pencil": "グラファイト",
+            "airshow": "エアショー"
+          },
+          "tr": {
+            "heritage": "Miras şeritleri",
+            "festival": "Festival renkleri",
+            "pencil": "Grafit",
+            "airshow": "Hava gösterisi"
           }
         }
       },
@@ -711,18 +1866,39 @@
     "page": {
       "en": "https://openflight.design/print/#m=crescent-boomerang&paper=a4",
       "es": "https://openflight.design/es/print/#m=crescent-boomerang&paper=a4",
-      "ru": "https://openflight.design/ru/print/#m=crescent-boomerang&paper=a4"
+      "ru": "https://openflight.design/ru/print/#m=crescent-boomerang&paper=a4",
+      "pt-BR": "https://openflight.design/pt-br/print/#m=crescent-boomerang&paper=a4",
+      "zh-Hans": "https://openflight.design/zh-hans/print/#m=crescent-boomerang&paper=a4",
+      "de": "https://openflight.design/de/print/#m=crescent-boomerang&paper=a4",
+      "fr": "https://openflight.design/fr/print/#m=crescent-boomerang&paper=a4",
+      "it": "https://openflight.design/it/print/#m=crescent-boomerang&paper=a4",
+      "ja": "https://openflight.design/ja/print/#m=crescent-boomerang&paper=a4",
+      "tr": "https://openflight.design/tr/print/#m=crescent-boomerang&paper=a4"
     },
     "single": {
       "A4": {
         "en": "https://openflight.design/print/singles/A7-a4-en.pdf",
         "es": "https://openflight.design/print/singles/A7-a4-es.pdf",
-        "ru": "https://openflight.design/print/singles/A7-a4-ru.pdf"
+        "ru": "https://openflight.design/print/singles/A7-a4-ru.pdf",
+        "pt-BR": "https://openflight.design/downloads/pt-br/print/singles/A7-a4-pt-BR.pdf",
+        "zh-Hans": "https://openflight.design/downloads/zh-hans/print/singles/A7-a4-zh-Hans.pdf",
+        "de": "https://openflight.design/downloads/de/print/singles/A7-a4-de.pdf",
+        "fr": "https://openflight.design/downloads/fr/print/singles/A7-a4-fr.pdf",
+        "it": "https://openflight.design/downloads/it/print/singles/A7-a4-it.pdf",
+        "ja": "https://openflight.design/downloads/ja/print/singles/A7-a4-ja.pdf",
+        "tr": "https://openflight.design/downloads/tr/print/singles/A7-a4-tr.pdf"
       },
       "US_LETTER": {
         "en": "https://openflight.design/print/singles/A7-letter-en.pdf",
         "es": "https://openflight.design/print/singles/A7-letter-es.pdf",
-        "ru": "https://openflight.design/print/singles/A7-letter-ru.pdf"
+        "ru": "https://openflight.design/print/singles/A7-letter-ru.pdf",
+        "pt-BR": "https://openflight.design/downloads/pt-br/print/singles/A7-letter-pt-BR.pdf",
+        "zh-Hans": "https://openflight.design/downloads/zh-hans/print/singles/A7-letter-zh-Hans.pdf",
+        "de": "https://openflight.design/downloads/de/print/singles/A7-letter-de.pdf",
+        "fr": "https://openflight.design/downloads/fr/print/singles/A7-letter-fr.pdf",
+        "it": "https://openflight.design/downloads/it/print/singles/A7-letter-it.pdf",
+        "ja": "https://openflight.design/downloads/ja/print/singles/A7-letter-ja.pdf",
+        "tr": "https://openflight.design/downloads/tr/print/singles/A7-letter-tr.pdf"
       }
     }
   },
@@ -738,22 +1914,50 @@
     "scope": {
       "en": "The printable sheets and guides for models A1–A8, B1–B3 and F1–F3, their fold, cut and build drawings and steps, the model drawings and colour schemes, and the settings files the labs export.",
       "es": "Las hojas y guías imprimibles de los modelos A1–A8, B1–B3 y F1–F3, sus dibujos y pasos de plegado, corte y montaje, los dibujos de los modelos y sus combinaciones de colores, y los archivos de ajustes que exportan los laboratorios.",
-      "ru": "Листы и инструкции для печати моделей A1–A8, B1–B3 и F1–F3, их схемы и шаги сгибания, вырезания и сборки, рисунки моделей и их раскраски, а также файлы настроек, которые сохраняют лаборатории."
+      "ru": "Листы и инструкции для печати моделей A1–A8, B1–B3 и F1–F3, их схемы и шаги сгибания, вырезания и сборки, рисунки моделей и их раскраски, а также файлы настроек, которые сохраняют лаборатории.",
+      "pt-BR": "As folhas e guias para impressão dos modelos A1–A8, B1–B3 e F1–F3, seus desenhos e passos de dobra, corte e montagem, os desenhos dos modelos e esquemas de cores, e os arquivos de configuração exportados pelos laboratórios.",
+      "zh-Hans": "模型 A1–A8、B1–B3 和 F1–F3 的可打印图纸与指南，其折叠、裁剪和制作图纸与步骤，模型绘图与配色方案，以及实验室导出的设置文件。",
+      "de": "Die druckbaren Blätter und Anleitungen für die Modelle A1–A8, B1–B3 und F1–F3, ihre Falt-, Schnitt- und Bauzeichnungen sowie Schritte, die Modellzeichnungen und Farbschemata sowie die von den Laboren exportierten Einstellungsdateien.",
+      "fr": "Les feuilles et guides imprimables pour les modèles A1–A8, B1–B3 et F1–F3, leurs dessins et étapes de pliage, découpe et construction, les dessins et palettes de couleurs des modèles, et les fichiers de réglages exportés par les laboratoires.",
+      "it": "I fogli stampabili e le guide per i modelli A1–A8, B1–B3 e F1–F3, i loro disegni e passaggi di piegatura, taglio e costruzione, i disegni dei modelli e gli schemi di colori, e i file di impostazioni esportati dai laboratori.",
+      "ja": "モデルA1–A8、B1–B3、F1–F3の印刷用シートとガイド、折り・切り・組み立ての図面と手順、モデル図と配色、およびラボからエクスポートされる設定ファイル。",
+      "tr": "A1–A8, B1–B3 ve F1–F3 modelleri için yazdırılabilir sayfalar ve rehberler; katlama, kesme ve yapım çizimleri ile adımları; model çizimleri ve renk şemaları ile laboratuvarların dışa aktardığı ayar dosyaları."
     },
     "summary": {
       "en": "Print it, share it, adapt it or translate it for any non-commercial purpose, as long as you credit Open Flight. Selling it or using it commercially needs our permission.",
       "es": "Puedes imprimirlo, compartirlo, adaptarlo o traducirlo con cualquier fin no comercial, siempre que cites a Open Flight. Para venderlo o usarlo con fines comerciales, necesitas nuestro permiso.",
-      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение."
+      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение.",
+      "pt-BR": "Imprima, compartilhe, adapte ou traduza para qualquer finalidade não comercial, desde que dê crédito a Open Flight. Vender ou usar comercialmente requer nossa permissão.",
+      "zh-Hans": "你可以出于任何非商业目的打印、分享、改编或翻译它，只要注明 Open Flight 即可。销售或用于商业用途需经我们许可。",
+      "de": "Drucke, teile, passe an oder übersetze es für jeden nicht-kommerziellen Zweck, solange du Open Flight nennst. Für den Verkauf oder die kommerzielle Nutzung ist unsere Erlaubnis nötig.",
+      "fr": "Imprimez-le, partagez-le, adaptez-le ou traduisez-le pour tout usage non commercial, tant que vous créditez Open Flight. Le vendre ou l'utiliser à des fins commerciales nécessite notre autorisation.",
+      "it": "Stampalo, condividilo, adattalo o traducilo per qualsiasi scopo non commerciale, purché citi Open Flight. Venderlo o usarlo commercialmente richiede il nostro permesso.",
+      "ja": "Open Flightへのクレジットを表記すれば、あらゆる非営利目的で印刷、共有、改変、翻訳できます。販売や商業利用には許可が必要です。",
+      "tr": "Open Flight'a atıf yaptığın sürece ticari olmayan herhangi bir amaç için yazdır, paylaş, uyarla veya çevir. Satmak veya ticari olarak kullanmak için iznimiz gerekir."
     }
   },
   "creditHtml": {
     "en": "<a href=\"https://openflight.design/airplanes/crescent-boomerang/\">Homecoming</a> (A7) by <a href=\"https://openflight.design/\">Open Flight</a>, based on the Crescent Boomerang flown by Seunghoon Lee · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
     "es": "<a href=\"https://openflight.design/es/airplanes/crescent-boomerang/\">«Regreso»</a> (A7), de <a href=\"https://openflight.design/\">Open Flight</a>, basado en el Crescent Boomerang que lanzó Seunghoon Lee · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "ru": "<a href=\"https://openflight.design/ru/airplanes/crescent-boomerang/\">«Возвращение»</a> (A7), <a href=\"https://openflight.design/\">Open Flight</a>, по мотивам Crescent Boomerang, с которым выступал Сынхун Ли · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
+    "ru": "<a href=\"https://openflight.design/ru/airplanes/crescent-boomerang/\">«Возвращение»</a> (A7), <a href=\"https://openflight.design/\">Open Flight</a>, по мотивам Crescent Boomerang, с которым выступал Сынхун Ли · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "pt-BR": "<a href=\"https://openflight.design/airplanes/crescent-boomerang/\">Homecoming</a> (A7) por <a href=\"https://openflight.design/\">Open Flight</a>, baseado no Crescent Boomerang voado por Seunghoon Lee · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "zh-Hans": "<a href=\"https://openflight.design/airplanes/crescent-boomerang/\">Homecoming</a>（A7），作者 <a href=\"https://openflight.design/\">Open Flight</a>，基于 Seunghoon Lee 放飞的 Crescent Boomerang · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "de": "<a href=\"https://openflight.design/airplanes/crescent-boomerang/\">Homecoming</a> (A7) von <a href=\"https://openflight.design/\">Open Flight</a>, basierend auf dem Crescent Boomerang, geflogen von Seunghoon Lee · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "fr": "<a href=\"https://openflight.design/airplanes/crescent-boomerang/\">Homecoming</a> (A7) par <a href=\"https://openflight.design/\">Open Flight</a>, d’après le Crescent Boomerang piloté par Seunghoon Lee · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "it": "<a href=\"https://openflight.design/airplanes/crescent-boomerang/\">Homecoming</a> (A7) di <a href=\"https://openflight.design/\">Open Flight</a>, basato sul Crescent Boomerang fatto volare da Seunghoon Lee · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "ja": "<a href=\"https://openflight.design/airplanes/crescent-boomerang/\">Homecoming</a> (A7) 作：<a href=\"https://openflight.design/\">Open Flight</a>（Seunghoon Leeが飛ばしたCrescent Boomerangをもとに設計） · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "tr": "<a href=\"https://openflight.design/airplanes/crescent-boomerang/\">Homecoming</a> (A7) · Tasarım: <a href=\"https://openflight.design/\">Open Flight</a>, Seunghoon Lee tarafından uçurulan Crescent Boomerang tasarımına dayanmaktadır · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
   },
   "evidence": {
     "en": "No Open Flight design has a recorded test flight yet. Performance figures are model estimates. Build it, launch it and record what happens before you describe how it flies.",
     "es": "Ningún diseño de Open Flight tiene todavía un vuelo de prueba registrado. Las cifras de rendimiento son estimaciones del modelo. Constrúyelo, lánzalo y anota lo que pasa antes de describir cómo vuela.",
-    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает."
+    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает.",
+    "pt-BR": "Nenhum modelo Open Flight tem um voo de teste registrado ainda. Os números de desempenho são estimativas do modelo. Construa-o, lance-o e registre o que acontece antes de descrever como ele voa.",
+    "zh-Hans": "目前还没有 Open Flight 设计的试飞记录。性能数据为模型估算值。在描述它的飞行表现前，请先制作、投掷并记录实际飞行情况。",
+    "de": "Für noch kein Open Flight-Design gibt es einen aufgezeichneten Testflug. Die Leistungsdaten sind Modellschätzungen. Baue es, starte es und halte fest, was passiert, bevor du beschreibst, wie es fliegt.",
+    "fr": "Aucun modèle Open Flight n’a encore de vol d’essai enregistré. Les chiffres de performance sont des estimations. Construis-le, lance-le et note ce qui se passe avant de décrire comment il vole.",
+    "it": "Nessun progetto Open Flight ha ancora un volo di prova registrato. I dati sulle prestazioni sono stime del modello. Costruiscilo, lancialo e annota cosa succede prima di descrivere come vola.",
+    "ja": "Open Flightの機体には、まだ記録されたテスト飛行がありません。性能の数値はモデルの推定値です。飛び方を説明する前に、まず作って飛ばし、どう飛んだかを記録しましょう。",
+    "tr": "Henüz hiçbir Open Flight tasarımının kayıtlı bir deneme uçuşu yok. Performans değerleri model tahminleridir. Nasıl uçtuğunu tanımlamadan önce onu yapın, fırlatın ve ne olduğunu kaydedin."
   }
 }

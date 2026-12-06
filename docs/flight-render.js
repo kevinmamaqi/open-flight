@@ -174,7 +174,7 @@ export function diagramRenderer(canvas) {
 }
 
 export async function spatialRenderer(canvas) {
-  const T = await import('./assets/viewer/three.js?v=f622ac1bf4f9')
+  const T = await import('./assets/viewer/three.js?v=ce7d156b2efd')
   const ctx = canvas.getContext('webgl2', { alpha: true, antialias: true, premultipliedAlpha: true })
   if (!ctx) throw Error('WebGL 2 unavailable')
   const renderer = new T.WebGLRenderer({ canvas, context: ctx, alpha: true, antialias: true })

@@ -25,6 +25,7 @@ import { applyStudioColors, studioForBookSheet } from "./model-studio.js";
 import { mountModelMap } from "./model-map.js";
 import { appearanceArtPath, appearanceChoices } from "./model-appearance.js";
 import { builderCopy } from "./book-ui-copy.js";
+import { localizedPrintURL, printDictionary, printLocale } from "./web-locale.js";
 import {
   sheetCatalog,
   sheetIdFor,
@@ -84,7 +85,7 @@ if (requestedActivity && flightObjects().activities.some(item => item.id === req
 }
 const studioChanges = applyStudioColors(draft, location.href);
 const preferences = { ...draft, ...studioChanges };
-const lang = locales.includes(preferences.lang)
+const lang = printLocale ? 'en' : locales.includes(preferences.lang)
   ? preferences.lang
   : currentLocale();
 const defaults = { lang, paper: localePaper(navigator.languages) };
@@ -306,8 +307,7 @@ function syncFlyer() {
       "aria-pressed",
       String(button.dataset.appearance === activeChoice),
     );
-  byId("model-map").closest("details").hidden = family === "object";
-  if (family !== "object") activeMap?.select(activeModel);
+  activeMap?.select(activeModel);
 }
 
 function selectFlyer(model) {
@@ -508,7 +508,7 @@ function renderLocale() {
   updateLabelHints();
   activeMap?.();
   activeMap = mountModelMap(byId("model-map"), {
-    model: objectIds.includes(activeModel) ? "monarch" : activeModel,
+    model: activeModel,
     lang: state.lang,
     onSelect: selectFlyer,
   });
@@ -751,7 +751,7 @@ function loadAsset(path) {
   let bytes = recentAssets.get(path);
   recentAssets.delete(path);
   if (!bytes) {
-    const url = new URL(path, import.meta.url);
+    const url = new URL(localizedPrintURL(new URL(path, import.meta.url).href), import.meta.url);
     if (path.startsWith("library/") || path.startsWith("assets/objects/")) url.search = sheetVersion;
     bytes = fetch(url).then(async (response) => {
       if (!response.ok) throw new Error("Unable to load " + path);
@@ -773,8 +773,15 @@ function readyPDF(book) {
     import("./book-engine.js"),
     import("./assets/planes/vendor/jspdf.js"),
   ]).then(async ([{ createBook }]) => {
-    const data = await createBook(book, { loadAsset });
-    return new File([data], bookFilename(book), { type: "application/pdf" });
+    const font = printLocale === 'ja' ? 'assets/fonts/NotoSansJP-Print.ttf'
+      : printLocale === 'zh-Hans' ? 'assets/fonts/NotoSansSC-Print.ttf' : undefined;
+    const localization = printDictionary ? {
+      locale: printLocale, copy: printDictionary, font,
+      bookPage: new URL(`/${printLocale.toLowerCase()}/book.html`, location.origin).href,
+    } : undefined;
+    const data = await createBook(book, { loadAsset, localization });
+    const name = printLocale && !book.pilot ? bookFilename(book).replace('flight-book-en-', `flight-book-${printLocale}-`) : bookFilename(book);
+    return new File([data], name, { type: "application/pdf" });
   });
   activePDF = { key, promise };
   promise.catch(() => {

@@ -4,7 +4,7 @@
     "title": "Open Flight design catalog",
     "version": "1",
     "summary": "Static JSON describing the Open Flight paper models. Read-only, no account or key.",
-    "description": "GET only. Every localized field is an object with en, es and ru. Designs are licensed CC BY-NC 4.0: credit Open Flight with each model's credit line and do not use them commercially without permission. For editing with revisions and durable export jobs, run the local API from the source repository.",
+    "description": "GET only. Localized fields are keyed by language tag. The index lists the built languages. Designs are licensed CC BY-NC 4.0: credit Open Flight with each model's credit line and do not use them commercially without permission. For editing with revisions and durable export jobs, run the local API from the source repository.",
     "license": {
       "name": "Creative Commons Attribution-NonCommercial 4.0 International",
       "identifier": "CC-BY-NC-4.0"
@@ -134,7 +134,14 @@
         "properties": {
           "en": {},
           "es": {},
-          "ru": {}
+          "ru": {},
+          "pt-BR": {},
+          "zh-Hans": {},
+          "de": {},
+          "fr": {},
+          "it": {},
+          "ja": {},
+          "tr": {}
         }
       },
       "Parameter": {
@@ -184,7 +191,14 @@
             "properties": {
               "en": {},
               "es": {},
-              "ru": {}
+              "ru": {},
+              "pt-BR": {},
+              "zh-Hans": {},
+              "de": {},
+              "fr": {},
+              "it": {},
+              "ja": {},
+              "tr": {}
             }
           }
         }
@@ -233,7 +247,14 @@
             "properties": {
               "en": {},
               "es": {},
-              "ru": {}
+              "ru": {},
+              "pt-BR": {},
+              "zh-Hans": {},
+              "de": {},
+              "fr": {},
+              "it": {},
+              "ja": {},
+              "tr": {}
             }
           },
           "summary": {
@@ -246,7 +267,14 @@
             "properties": {
               "en": {},
               "es": {},
-              "ru": {}
+              "ru": {},
+              "pt-BR": {},
+              "zh-Hans": {},
+              "de": {},
+              "fr": {},
+              "it": {},
+              "ja": {},
+              "tr": {}
             }
           },
           "flight": {
@@ -259,7 +287,14 @@
             "properties": {
               "en": {},
               "es": {},
-              "ru": {}
+              "ru": {},
+              "pt-BR": {},
+              "zh-Hans": {},
+              "de": {},
+              "fr": {},
+              "it": {},
+              "ja": {},
+              "tr": {}
             }
           },
           "provenance": {
@@ -272,7 +307,14 @@
             "properties": {
               "en": {},
               "es": {},
-              "ru": {}
+              "ru": {},
+              "pt-BR": {},
+              "zh-Hans": {},
+              "de": {},
+              "fr": {},
+              "it": {},
+              "ja": {},
+              "tr": {}
             }
           },
           "basedOn": {
@@ -290,7 +332,14 @@
                 "properties": {
                   "en": {},
                   "es": {},
-                  "ru": {}
+                  "ru": {},
+                  "pt-BR": {},
+                  "zh-Hans": {},
+                  "de": {},
+                  "fr": {},
+                  "it": {},
+                  "ja": {},
+                  "tr": {}
                 }
               }
             ]
@@ -305,7 +354,14 @@
             "properties": {
               "en": {},
               "es": {},
-              "ru": {}
+              "ru": {},
+              "pt-BR": {},
+              "zh-Hans": {},
+              "de": {},
+              "fr": {},
+              "it": {},
+              "ja": {},
+              "tr": {}
             }
           },
           "detail": {
@@ -333,7 +389,14 @@
                 "properties": {
                   "en": {},
                   "es": {},
-                  "ru": {}
+                  "ru": {},
+                  "pt-BR": {},
+                  "zh-Hans": {},
+                  "de": {},
+                  "fr": {},
+                  "it": {},
+                  "ja": {},
+                  "tr": {}
                 }
               },
               "US_LETTER": {
@@ -346,7 +409,14 @@
                 "properties": {
                   "en": {},
                   "es": {},
-                  "ru": {}
+                  "ru": {},
+                  "pt-BR": {},
+                  "zh-Hans": {},
+                  "de": {},
+                  "fr": {},
+                  "it": {},
+                  "ja": {},
+                  "tr": {}
                 }
               }
             }
@@ -366,7 +436,14 @@
                 "properties": {
                   "en": {},
                   "es": {},
-                  "ru": {}
+                  "ru": {},
+                  "pt-BR": {},
+                  "zh-Hans": {},
+                  "de": {},
+                  "fr": {},
+                  "it": {},
+                  "ja": {},
+                  "tr": {}
                 }
               }
             ]
@@ -384,7 +461,14 @@
             "properties": {
               "en": {},
               "es": {},
-              "ru": {}
+              "ru": {},
+              "pt-BR": {},
+              "zh-Hans": {},
+              "de": {},
+              "fr": {},
+              "it": {},
+              "ja": {},
+              "tr": {}
             }
           }
         }
@@ -409,7 +493,14 @@
             "properties": {
               "en": {},
               "es": {},
-              "ru": {}
+              "ru": {},
+              "pt-BR": {},
+              "zh-Hans": {},
+              "de": {},
+              "fr": {},
+              "it": {},
+              "ja": {},
+              "tr": {}
             }
           },
           "models": {
@@ -467,7 +558,14 @@
             "properties": {
               "en": {},
               "es": {},
-              "ru": {}
+              "ru": {},
+              "pt-BR": {},
+              "zh-Hans": {},
+              "de": {},
+              "fr": {},
+              "it": {},
+              "ja": {},
+              "tr": {}
             }
           },
           "steps": {
@@ -480,7 +578,14 @@
             "properties": {
               "en": {},
               "es": {},
-              "ru": {}
+              "ru": {},
+              "pt-BR": {},
+              "zh-Hans": {},
+              "de": {},
+              "fr": {},
+              "it": {},
+              "ja": {},
+              "tr": {}
             }
           },
           "materials": {
@@ -493,7 +598,14 @@
             "properties": {
               "en": {},
               "es": {},
-              "ru": {}
+              "ru": {},
+              "pt-BR": {},
+              "zh-Hans": {},
+              "de": {},
+              "fr": {},
+              "it": {},
+              "ja": {},
+              "tr": {}
             }
           },
           "launch": {
@@ -506,7 +618,14 @@
             "properties": {
               "en": {},
               "es": {},
-              "ru": {}
+              "ru": {},
+              "pt-BR": {},
+              "zh-Hans": {},
+              "de": {},
+              "fr": {},
+              "it": {},
+              "ja": {},
+              "tr": {}
             }
           },
           "trim": {
@@ -519,7 +638,14 @@
             "properties": {
               "en": {},
               "es": {},
-              "ru": {}
+              "ru": {},
+              "pt-BR": {},
+              "zh-Hans": {},
+              "de": {},
+              "fr": {},
+              "it": {},
+              "ja": {},
+              "tr": {}
             }
           },
           "pageParameters": {
@@ -571,7 +697,14 @@
             "properties": {
               "en": {},
               "es": {},
-              "ru": {}
+              "ru": {},
+              "pt-BR": {},
+              "zh-Hans": {},
+              "de": {},
+              "fr": {},
+              "it": {},
+              "ja": {},
+              "tr": {}
             }
           }
         }

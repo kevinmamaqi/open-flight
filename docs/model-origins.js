@@ -1,5 +1,6 @@
-import localizedCopy from "./assets/copy/model-origins.json?v=f622ac1bf4f9" with { type: "json" }
-import { aircraftHeritage } from './assets/planes/heritage.js?v=f622ac1bf4f9';
+import localizedCopy from "./assets/copy/model-origins.json?v=ce7d156b2efd" with { type: "json" }
+import flyingObjectCopy from './assets/copy/flying-object-map.json?v=ce7d156b2efd' with { type: 'json' };
+import { aircraftHeritage } from './assets/planes/heritage.js?v=ce7d156b2efd';
 
 const location = (id, kind, lat, lon, label, place, date) => ({
   id, kind, lat, lon, label, place, date,
@@ -284,6 +285,18 @@ const pilots = {
       url: 'https://commons.wikimedia.org/wiki/File:Vought_RF-8A_Crusader_of_VFP-62_in_flight_c1963.jpg',
     },
   },
+};
+
+for (const [id, key, placeId, lat, lon, kind, date, href] of [
+  ['ring', 'ring', 'nasa-jpl', 34.20, -118.17, 'lesson', undefined, 'https://www.jpl.nasa.gov/edu/resources/lesson-plan/the-ring-wing-glider/'],
+  ['samara', 'maple', 'nasa-glenn', 41.41, -81.86, 'lesson', undefined, 'https://www.grc.nasa.gov/www/k-12/TRC/Aeronautics/Maple_Seed.html'],
+  ['tandem', 'tandem', 'london-publisher', 51.51, -0.13, 'publication', '1918', 'https://chestofbooks.com/crafts/popular-mechanics/Things-To-Make/XXIV-Paper-Gliders.html'],
+]) origins[id] = {
+  kind: 'object', model: flyingObjectCopy[key + 'Name'],
+  date: date ? { en: date } : undefined,
+  story: flyingObjectCopy[key + 'Story'], discovery: flyingObjectCopy[key + 'Discovery'],
+  locations: [location(placeId, kind, lat, lon, flyingObjectCopy[kind], flyingObjectCopy[key + 'Place'])],
+  sources: [source(flyingObjectCopy[key + 'Source'], href)],
 };
 
 export const originModelIds = Object.freeze(Object.keys(origins));

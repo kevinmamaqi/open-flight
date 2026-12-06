@@ -6,32 +6,74 @@
   "name": {
     "en": "Needle",
     "es": "Aguja",
-    "ru": "Игла"
+    "ru": "Игла",
+    "pt-BR": "Needle",
+    "zh-Hans": "银针",
+    "de": "Needle",
+    "fr": "Needle",
+    "it": "Ago",
+    "ja": "ニードル",
+    "tr": "Needle"
   },
   "summary": {
     "en": "A wrapped distance dart, after the Red Dart by Lazar Krstić",
     "es": "Un dardo de distancia de núcleo envuelto, basado en el Red Dart de Lazar Krstić",
-    "ru": "Дротик на дальность с обёрнутой сердцевиной по мотивам Red Dart Лазара Крстича"
+    "ru": "Дротик на дальность с обёрнутой сердцевиной по мотивам Red Dart Лазара Крстича",
+    "pt-BR": "Um dardo de distância enrolado, inspirado no Red Dart de Lazar Krstić",
+    "zh-Hans": "一款卷折远距纸飞镖，灵感源自 Lazar Krstić 的“红镖”",
+    "de": "Ein gewickelter Weitflugpfeil nach dem Red Dart von Lazar Krstić",
+    "fr": "Une fléchette de distance enveloppée, inspirée du Red Dart de Lazar Krstić",
+    "it": "Una freccia avvolta da distanza, ispirata al Red Dart di Lazar Krstić",
+    "ja": "Lazar KrstićのRed Dartをモデルにした、巻き折りタイプの長距離やり飛行機",
+    "tr": "Lazar Krstić'in Red Dart modelinden esinlenen sarılı mesafe oku"
   },
   "flight": {
     "en": "Distance dart · hard, level throw",
     "es": "Dardo de distancia · lanzamiento fuerte y a nivel",
-    "ru": "Дротик на дальность · сильный ровный бросок"
+    "ru": "Дротик на дальность · сильный ровный бросок",
+    "pt-BR": "Dardo de distância · lançamento forte e nivelado",
+    "zh-Hans": "远距飞镖 · 用力水平投掷",
+    "de": "Weitflugpfeil · kräftiger, gerader Wurf",
+    "fr": "Fléchette de distance · lancer fort et horizontal",
+    "it": "Freccia da distanza · lancio forte e orizzontale",
+    "ja": "長距離やり飛行機 · 水平に強く投げる",
+    "tr": "Mesafe oku · sert, yatay atış"
   },
   "provenance": {
     "en": "Based on a record design",
     "es": "Basado en un diseño récord",
-    "ru": "По мотивам рекордной модели"
+    "ru": "По мотивам рекордной модели",
+    "pt-BR": "Baseado em um modelo recordista",
+    "zh-Hans": "基于破纪录设计",
+    "de": "Basierend auf einem Rekord-Design",
+    "fr": "Inspiré d’un modèle record",
+    "it": "Basato su un modello da record",
+    "ja": "記録機をベースにしたデザイン",
+    "tr": "Rekor kıran bir tasarıma dayalı"
   },
   "basedOn": {
     "en": "based on the Red Dart by Lazar Krstić",
     "es": "basado en el Red Dart de Lazar Krstić",
-    "ru": "по мотивам Red Dart Лазара Крстича"
+    "ru": "по мотивам Red Dart Лазара Крстича",
+    "pt-BR": "baseado no Red Dart de Lazar Krstić",
+    "zh-Hans": "基于 Lazar Krstić 的 Red Dart",
+    "de": "basierend auf dem Red Dart von Lazar Krstić",
+    "fr": "d’après le Red Dart de Lazar Krstić",
+    "it": "basato sul Red Dart di Lazar Krstić",
+    "ja": "Lazar KrstićのRed Dartをもとに設計",
+    "tr": "Lazar Krstić'in Red Dart tasarımına dayanmaktadır"
   },
   "page": {
     "en": "https://openflight.design/airplanes/red-dart/",
     "es": "https://openflight.design/es/airplanes/red-dart/",
-    "ru": "https://openflight.design/ru/airplanes/red-dart/"
+    "ru": "https://openflight.design/ru/airplanes/red-dart/",
+    "pt-BR": "https://openflight.design/pt-br/airplanes/red-dart/",
+    "zh-Hans": "https://openflight.design/zh-hans/airplanes/red-dart/",
+    "de": "https://openflight.design/de/airplanes/red-dart/",
+    "fr": "https://openflight.design/fr/airplanes/red-dart/",
+    "it": "https://openflight.design/it/airplanes/red-dart/",
+    "ja": "https://openflight.design/ja/airplanes/red-dart/",
+    "tr": "https://openflight.design/tr/airplanes/red-dart/"
   },
   "detail": "https://openflight.design/api/v1/models/red-dart.json",
   "image": "https://openflight.design/assets/viewer/red-dart-heritage.webp",
@@ -39,29 +81,64 @@
     "A4": {
       "en": "https://openflight.design/library/red-dart-A4-en.pdf",
       "es": "https://openflight.design/library/red-dart-A4-es.pdf",
-      "ru": "https://openflight.design/library/red-dart-A4-ru.pdf"
+      "ru": "https://openflight.design/library/red-dart-A4-ru.pdf",
+      "pt-BR": "https://openflight.design/downloads/pt-br/library/red-dart-A4-pt-BR.pdf",
+      "zh-Hans": "https://openflight.design/downloads/zh-hans/library/red-dart-A4-zh-Hans.pdf",
+      "de": "https://openflight.design/downloads/de/library/red-dart-A4-de.pdf",
+      "fr": "https://openflight.design/downloads/fr/library/red-dart-A4-fr.pdf",
+      "it": "https://openflight.design/downloads/it/library/red-dart-A4-it.pdf",
+      "ja": "https://openflight.design/downloads/ja/library/red-dart-A4-ja.pdf",
+      "tr": "https://openflight.design/downloads/tr/library/red-dart-A4-tr.pdf"
     },
     "US_LETTER": {
       "en": "https://openflight.design/library/red-dart-US_LETTER-en.pdf",
       "es": "https://openflight.design/library/red-dart-US_LETTER-es.pdf",
-      "ru": "https://openflight.design/library/red-dart-US_LETTER-ru.pdf"
+      "ru": "https://openflight.design/library/red-dart-US_LETTER-ru.pdf",
+      "pt-BR": "https://openflight.design/downloads/pt-br/library/red-dart-US_LETTER-pt-BR.pdf",
+      "zh-Hans": "https://openflight.design/downloads/zh-hans/library/red-dart-US_LETTER-zh-Hans.pdf",
+      "de": "https://openflight.design/downloads/de/library/red-dart-US_LETTER-de.pdf",
+      "fr": "https://openflight.design/downloads/fr/library/red-dart-US_LETTER-fr.pdf",
+      "it": "https://openflight.design/downloads/it/library/red-dart-US_LETTER-it.pdf",
+      "ja": "https://openflight.design/downloads/ja/library/red-dart-US_LETTER-ja.pdf",
+      "tr": "https://openflight.design/downloads/tr/library/red-dart-US_LETTER-tr.pdf"
     }
   },
   "lab": {
     "en": "https://openflight.design/planes.html?lang=en&model=red-dart",
     "es": "https://openflight.design/planes.html?lang=es&model=red-dart",
-    "ru": "https://openflight.design/planes.html?lang=ru&model=red-dart"
+    "ru": "https://openflight.design/planes.html?lang=ru&model=red-dart",
+    "pt-BR": "https://openflight.design/pt-br/planes.html?model=red-dart",
+    "zh-Hans": "https://openflight.design/zh-hans/planes.html?model=red-dart",
+    "de": "https://openflight.design/de/planes.html?model=red-dart",
+    "fr": "https://openflight.design/fr/planes.html?model=red-dart",
+    "it": "https://openflight.design/it/planes.html?model=red-dart",
+    "ja": "https://openflight.design/ja/planes.html?model=red-dart",
+    "tr": "https://openflight.design/tr/planes.html?model=red-dart"
   },
   "license": "CC-BY-NC-4.0",
   "credit": {
     "en": "Needle (A5) by Open Flight, based on the Red Dart by Lazar Krstić. openflight.design/airplanes/red-dart/ · CC BY-NC 4.0",
     "es": "«Aguja» (A5), de Open Flight, basado en el Red Dart de Lazar Krstić. openflight.design/es/airplanes/red-dart/ · CC BY-NC 4.0",
-    "ru": "«Игла» (A5), Open Flight, по мотивам Red Dart Лазара Крстича. openflight.design/ru/airplanes/red-dart/ · CC BY-NC 4.0"
+    "ru": "«Игла» (A5), Open Flight, по мотивам Red Dart Лазара Крстича. openflight.design/ru/airplanes/red-dart/ · CC BY-NC 4.0",
+    "pt-BR": "Needle (A5) por Open Flight, baseado no Red Dart de Lazar Krstić. openflight.design/airplanes/red-dart/ · CC BY-NC 4.0",
+    "zh-Hans": "银针 (A5) 作者 Open Flight，基于 Lazar Krstić 的“红镖”。openflight.design/airplanes/red-dart/ · CC BY-NC 4.0",
+    "de": "Needle (A5) von Open Flight, basierend auf dem Red Dart von Lazar Krstić. openflight.design/airplanes/red-dart/ · CC BY-NC 4.0",
+    "fr": "Needle (A5) par Open Flight, d'après le Red Dart de Lazar Krstić. openflight.design/airplanes/red-dart/ · CC BY-NC 4.0",
+    "it": "Ago (A5) di Open Flight, basato su Red Dart di Lazar Krstić. openflight.design/airplanes/red-dart/ · CC BY-NC 4.0",
+    "ja": "Needle (A5) by Open Flight, based on the Red Dart by Lazar Krstić. openflight.design/airplanes/red-dart/ · CC BY-NC 4.0",
+    "tr": "Needle (A5), Open Flight tarafından, Lazar Krstić'in Red Dart modelinden uyarlanmıştır. openflight.design/airplanes/red-dart/ · CC BY-NC 4.0"
   },
   "materials": {
     "en": "One rectangular sheet and a ruler. You can start with plain paper.",
     "es": "Una hoja rectangular y una regla. Puedes usar papel sin imprimir.",
-    "ru": "Прямоугольный лист и линейка. Подойдёт обычная бумага без рисунка."
+    "ru": "Прямоугольный лист и линейка. Подойдёт обычная бумага без рисунка.",
+    "pt-BR": "Uma folha retangular e uma régua. Você pode começar com papel comum.",
+    "zh-Hans": "一张长方形纸和一把尺子。你可以先用普通白纸练习。",
+    "de": "Ein rechteckiges Blatt und ein Lineal. Du kannst mit normalem Papier anfangen.",
+    "fr": "Une feuille rectangulaire et une règle. Vous pouvez commencer avec du papier ordinaire.",
+    "it": "Un foglio rettangolare e un righello. Puoi iniziare con carta comune.",
+    "ja": "長方形の紙1枚と定規。最初は普通の紙から始められます。",
+    "tr": "Bir dikdörtgen kağıt ve bir cetvel. Düz kağıtla başlayabilirsiniz."
   },
   "steps": {
     "en": [
@@ -234,12 +311,418 @@
         "title": "Закрепите корпус",
         "action": "Оберните свободный клапан вокруг корпуса, через средний сгиб и обратно через основание крыла, и прижмите. Ничего не должно болтаться: корпус твёрдый и гладкий. Раскройте крылья ровно, сзади видна тонкая буква Т."
       }
+    ],
+    "pt-BR": [
+      {
+        "step": 1,
+        "title": "Dobre a diagonal longa",
+        "action": "Recorte a folha ao longo da borda grossa. Lado impresso para cima, borda curta no topo. Dobre a borda superior para baixo sobre a borda direita. O vinco sai do canto superior direito. Pressione até achatar."
+      },
+      {
+        "step": 2,
+        "title": "Dobre até uma linha de lápis",
+        "action": "Marque a borda dobrada a 138.1 mm de sua extremidade inferior e a borda de baixo a 42.5 mm do canto esquerdo. Ligue as marcas com uma linha de lápis e dobre a parte inferior esquerda sobre ela. A primeira marca se torna o nariz."
+      },
+      {
+        "step": 3,
+        "title": "Dobre a borda sobre as camadas",
+        "action": "Gire na marca do nariz. Dobre a nova borda dobrada até que ela fique sobre a borda solta por baixo. Enrole as camadas o mais apertado que puder."
+      },
+      {
+        "step": 4,
+        "title": "Marque o núcleo",
+        "action": "Meça 188.6 mm a partir do nariz ao longo de ambas as bordas longas e ligue as marcas. Vinque a linha para os dois lados e depois abra. Esse triângulo estreito é o núcleo do avião."
+      },
+      {
+        "step": 5,
+        "title": "Dobre a traseira para dentro",
+        "action": "Dobre tudo o que sobrar além da linha traseira para dentro, sobre a linha."
+      },
+      {
+        "step": 6,
+        "title": "Primeira volta",
+        "action": "Dobre tudo o que estiver fora do núcleo sobre o lado longo direito dele, todas as camadas juntas. Dobre para dentro novamente qualquer coisa que cruzar a linha traseira."
+      },
+      {
+        "step": 7,
+        "title": "Segunda volta",
+        "action": "Agora dobre tudo o que estiver fora sobre o lado longo esquerdo, virando para o mesmo lado de antes. Dobre a traseira para dentro novamente."
+      },
+      {
+        "step": 8,
+        "title": "Continue enrolando",
+        "action": "Continue enrolando o papel restante em torno do núcleo, lado após lado, o mais apertado que puder. Pare quando o pequeno triângulo livre perto do nariz estiver coberto. Uma aba solta fica sobrando."
+      },
+      {
+        "step": 9,
+        "title": "Dobre o núcleo ao meio",
+        "action": "Vire o núcleo com o nariz para cima. Dobre-o ao meio ao longo do centro, a metade direita atrás da esquerda. A aba solta vai junto."
+      },
+      {
+        "step": 10,
+        "title": "Dobre uma asa e depois iguale a outra",
+        "action": "Dobre a asa superior para baixo em uma linha do nariz até um ponto a 12 mm da dobra central na cauda. Perto do nariz, enrole as camadas grossas até onde derem. Vire e dobre a outra asa igual."
+      },
+      {
+        "step": 11,
+        "title": "Trave o corpo",
+        "action": "Enrole a aba solta em torno do corpo, sobre a dobra central e de volta sobre a raiz da asa, e pressione até achatar. Nada deve ficar solto: o corpo é duro e liso. Abra as asas niveladas, um T fino por trás."
+      }
+    ],
+    "zh-Hans": [
+      {
+        "step": 1,
+        "title": "折出长对角线",
+        "action": "沿粗边框剪下纸张。印刷面朝上，短边在上方。将顶边向下折到右边上，折痕从右上角延伸而出。压平折痕。"
+      },
+      {
+        "step": 2,
+        "title": "折向铅笔线",
+        "action": "在折边距离下端 138.1 毫米处做标记，在底边距离左角 42.5 毫米处做标记。用铅笔将两点连成一条线，然后将左下角沿这条线折过来。第一个标记点将成为机头。"
+      },
+      {
+        "step": 3,
+        "title": "将折边折到纸层上",
+        "action": "以机头标记点为支点，将新的折边折过来，使其贴合在下方露出的纸边上。尽可能紧紧地卷折这些纸层。"
+      },
+      {
+        "step": 4,
+        "title": "标记核心区",
+        "action": "从机头沿两条长边各量取 188.6 毫米并连接两个标记点。正反两面压出折痕，然后展开。这个窄三角形就是飞机的核心区。"
+      },
+      {
+        "step": 5,
+        "title": "收折尾部",
+        "action": "将所有伸出后方标线的部分沿着标线向内折入。"
+      },
+      {
+        "step": 6,
+        "title": "第一次包裹",
+        "action": "将核心区外侧的所有部分（所有纸层一起）沿着核心区的右侧长边折过来。再次将所有超出后方标线的部分向内折入。"
+      },
+      {
+        "step": 7,
+        "title": "第二次包裹",
+        "action": "现在按与之前相同的方向，将外侧的所有部分沿着左侧长边折过来。再次收折尾部。"
+      },
+      {
+        "step": 8,
+        "title": "继续包裹",
+        "action": "继续将剩余的纸张一侧接一侧地紧紧裹在核心区周围。当机头附近那个小小的自由三角形被盖住时停止。此时会留下一片松散的折片。"
+      },
+      {
+        "step": 9,
+        "title": "将核心区对折",
+        "action": "将核心区机头朝上放置，沿中线对折，使右半部分折到左半部分后面。那片松散的折片也会随之折到后面。"
+      },
+      {
+        "step": 10,
+        "title": "先折一侧机翼，再对称折另一侧",
+        "action": "将上方的机翼向下折，折痕从机头连至机尾距离中心折痕 12 毫米处。在靠近机头的位置，尽量把厚纸层卷折到位。翻面，以同样方式折出另一侧机翼。"
+      },
+      {
+        "step": 11,
+        "title": "锁定机身",
+        "action": "将松散的折片绕过机身、越过中心折痕并折回翼根上方，然后压平。机身应当坚硬光滑，没有任何松动的部分。将机翼水平展开，从后方看呈一个细长的 T 形。"
+      }
+    ],
+    "de": [
+      {
+        "step": 1,
+        "title": "Lange Diagonale falten",
+        "action": "Schneide das Blatt entlang des dicken Rahmens aus. Druckseite nach oben, kurze Kante oben. Falte die Oberkante nach unten auf die rechte Kante. Der Falz verläuft von der oberen rechten Ecke. Drücke ihn flach."
+      },
+      {
+        "step": 2,
+        "title": "An eine Bleistiftlinie falten",
+        "action": "Markiere die gefaltete Kante 138.1 mm von ihrem unteren Ende und die Unterkante 42.5 mm von der linken Ecke. Verbinde die Markierungen mit einer Bleistiftlinie und falte den unteren linken Teil darüber. Die erste Markierung wird zur Nase."
+      },
+      {
+        "step": 3,
+        "title": "Kante auf die Lagen falten",
+        "action": "Drehe um die Nasenmarkierung. Falte die neue gefaltete Kante um, bis sie auf der offenen Kante darunter liegt. Wickle die Lagen so fest wie möglich."
+      },
+      {
+        "step": 4,
+        "title": "Kern markieren",
+        "action": "Miss 188.6 mm von der Nase entlang beider Längskanten und verbinde die Markierungen. Falze die Linie in beide Richtungen und öffne sie wieder. Dieses schmale Dreieck ist der Kern des Flugzeugs."
+      },
+      {
+        "step": 5,
+        "title": "Heck einschlagen",
+        "action": "Falte alles, was über die hintere Linie hinausragt, über die Linie nach innen."
+      },
+      {
+        "step": 6,
+        "title": "Erste Wicklung",
+        "action": "Falte alles außerhalb des Kerns über seine rechte Längsseite, alle Lagen zusammen. Schlage alles, was über die hintere Linie ragt, wieder nach innen."
+      },
+      {
+        "step": 7,
+        "title": "Zweite Wicklung",
+        "action": "Falte nun alles Äußere über die linke Längsseite, in dieselbe Richtung wie zuvor. Schlage das Heck wieder ein."
+      },
+      {
+        "step": 8,
+        "title": "Weiterwickeln",
+        "action": "Wickle das restliche Papier Seite für Seite so fest wie möglich um den Kern. Höre auf, wenn das kleine freie Dreieck nahe der Nase bedeckt ist. Eine lose Lasche bleibt übrig."
+      },
+      {
+        "step": 9,
+        "title": "Kern halbieren",
+        "action": "Drehe den Kern mit der Nase nach oben. Falte ihn entlang seiner Mitte zusammen, die rechte Hälfte hinter die linke. Die lose Lasche geht mit."
+      },
+      {
+        "step": 10,
+        "title": "Einen Flügel falten, dann den zweiten angleichen",
+        "action": "Falte den oberen Flügel auf einer Linie von der Nase zu einem Punkt 12 mm vom Mittelfalz am Heck nach unten. Rolle nahe der Nase die dicken Lagen so weit wie möglich. Drehe um und falte den anderen Flügel passend dazu."
+      },
+      {
+        "step": 11,
+        "title": "Rumpf verriegeln",
+        "action": "Wickle die lose Lasche um den Rumpf, über den Mittelfalz und zurück über die Flügelwurzel, und drücke sie flach. Nichts darf lose flattern: der Rumpf ist hart und glatt. Öffne die Flügel waagerecht, von hinten ein dünnes T."
+      }
+    ],
+    "fr": [
+      {
+        "step": 1,
+        "title": "Plier la grande diagonale",
+        "action": "Découpe la feuille le long du bord épais. Face imprimée vers le haut, petit côté en haut. Plie le bord supérieur vers le bas sur le bord droit. Le pli part du coin supérieur droit. Appuie pour aplatir."
+      },
+      {
+        "step": 2,
+        "title": "Plier sur un trait de crayon",
+        "action": "Marque le bord plié à 138.1 mm de son extrémité inférieure et le bord du bas à 42.5 mm du coin gauche. Relie les marques par un trait de crayon et plie la partie inférieure gauche par-dessus. La première marque devient le nez."
+      },
+      {
+        "step": 3,
+        "title": "Plier le bord sur les couches",
+        "action": "Pivote sur la marque du nez. Plie le nouveau bord plié jusqu’à ce qu’il repose sur le bord brut en dessous. Enroule les couches aussi serré que possible."
+      },
+      {
+        "step": 4,
+        "title": "Marquer le cœur",
+        "action": "Mesure 188.6 mm depuis le nez le long des deux longs bords et relie les marques. Marque le pli dans les deux sens, puis ouvre-le. Ce triangle étroit est le cœur de l’avion."
+      },
+      {
+        "step": 5,
+        "title": "Rentrer l’arrière",
+        "action": "Plie tout ce qui dépasse de la ligne arrière à l’intérieur, par-dessus la ligne."
+      },
+      {
+        "step": 6,
+        "title": "Premier enroulement",
+        "action": "Plie tout ce qui est à l’extérieur du cœur par-dessus son long côté droit, toutes couches ensemble. Rentre à nouveau à l’intérieur tout ce qui dépasse la ligne arrière."
+      },
+      {
+        "step": 7,
+        "title": "Deuxième enroulement",
+        "action": "Plie maintenant tout ce qui est à l’extérieur par-dessus le long côté gauche, en tournant dans le même sens qu’avant. Rentre encore l’arrière."
+      },
+      {
+        "step": 8,
+        "title": "Continuer d’enrouler",
+        "action": "Continue d’enrouler le reste du papier autour du cœur, côté après côté, aussi serré que possible. Arrête quand le petit triangle libre près du nez est recouvert. Il reste un rabat libre."
+      },
+      {
+        "step": 9,
+        "title": "Plier le cœur en deux",
+        "action": "Tourne le cœur nez vers le haut. Plie-le en deux le long de son milieu, la moitié droite derrière la gauche. Le rabat libre suit le mouvement."
+      },
+      {
+        "step": 10,
+        "title": "Plier une aile, puis sa jumelle",
+        "action": "Plie l’aile supérieure vers le bas sur une ligne allant du nez à un point à 12 mm du pli central à la queue. Près du nez, roule les couches épaisses aussi loin qu’elles vont. Retourne et plie l’autre aile à l’identique."
+      },
+      {
+        "step": 11,
+        "title": "Verrouiller le corps",
+        "action": "Enroule le rabat libre autour du corps, par-dessus le pli central et de nouveau sur l’emplanture de l’aile, puis appuie pour aplatir. Rien ne doit flotter : le corps est dur et lisse. Ouvre les ailes à l’horizontale, un T fin vu de derrière."
+      }
+    ],
+    "it": [
+      {
+        "step": 1,
+        "title": "Piega la diagonale lunga",
+        "action": "Ritaglia il foglio lungo il bordo spesso. Lato stampato in alto, bordo corto in cima. Piega il bordo superiore verso il basso sul bordo destro. La piega parte dall'angolo in alto a destra. Premila piatta."
+      },
+      {
+        "step": 2,
+        "title": "Piega fino a una linea a matita",
+        "action": "Segna il bordo piegato a 138.1 mm dalla sua estremità inferiore e il bordo inferiore a 42.5 mm dall'angolo sinistro. Unisci i segni con una linea a matita e piega la parte inferiore sinistra su di essa. Il primo segno diventa il muso."
+      },
+      {
+        "step": 3,
+        "title": "Piega il bordo sugli strati",
+        "action": "Fai perno sul segno del muso. Piega il nuovo bordo piegato finché non poggia sul bordo grezzo sottostante. Avvolgi gli strati il più stretto possibile."
+      },
+      {
+        "step": 4,
+        "title": "Segna il nucleo",
+        "action": "Misura 188.6 mm dal muso lungo entrambi i bordi lunghi e unisci i segni. Piega la linea in entrambi i sensi, poi aprila. Questo triangolo stretto è il nucleo dell'aereo."
+      },
+      {
+        "step": 5,
+        "title": "Ripiega il retro",
+        "action": "Piega tutto ciò che sporge oltre la linea posteriore verso l'interno, sopra la linea."
+      },
+      {
+        "step": 6,
+        "title": "Primo avvolgimento",
+        "action": "Piega tutto ciò che è fuori dal nucleo sopra il suo lato lungo destro, tutti gli strati insieme. Ripiega di nuovo all'interno tutto ciò che oltrepassa la linea posteriore."
+      },
+      {
+        "step": 7,
+        "title": "Secondo avvolgimento",
+        "action": "Ora piega tutto ciò che è fuori sopra il lato lungo sinistro, girando nello stesso modo di prima. Ripiega di nuovo il retro."
+      },
+      {
+        "step": 8,
+        "title": "Continua ad avvolgere",
+        "action": "Continua ad avvolgere la carta rimanente attorno al nucleo, lato dopo lato, il più stretto possibile. Fermati quando il piccolo triangolo libero vicino al muso è coperto. Rimane un lembo sciolto."
+      },
+      {
+        "step": 9,
+        "title": "Piega il nucleo a metà",
+        "action": "Gira il nucleo con il muso in alto. Piegalo a metà lungo il centro, la metà destra dietro la sinistra. Il lembo sciolto lo segue."
+      },
+      {
+        "step": 10,
+        "title": "Piega un'ala, poi abbina la gemella",
+        "action": "Piega l'ala superiore verso il basso su una linea dal muso a un punto a 12 mm dalla piega centrale in coda. Vicino al muso, arrotola gli strati spessi fin dove arrivano. Gira e piega l'altra ala allo stesso modo."
+      },
+      {
+        "step": 11,
+        "title": "Blocca il corpo",
+        "action": "Avvolgi il lembo sciolto attorno al corpo, sopra la piega centrale e di nuovo sopra la radice dell'ala, e premilo piatto. Nulla deve rimanere sciolto: il corpo è duro e liscio. Apri le ali in piano, formando una T sottile da dietro."
+      }
+    ],
+    "ja": [
+      {
+        "step": 1,
+        "title": "長い対角線を折る",
+        "action": "太い枠線に沿って紙を切り出します。印刷面を上、短い辺を上にして置きます。上のふちを右のふちにぴったり合わせて折ります。折り目は右上の角から斜めに走ります。平らにしっかり押さえます。"
+      },
+      {
+        "step": 2,
+        "title": "鉛筆の線に合わせて折る",
+        "action": "折ったふちの下端から138.1 mm、下のふちの左角から42.5 mmのところに印をつけます。2つの印を鉛筆の線で結び、左下の部分をその線に沿って折り返します。最初の印が機首になります。"
+      },
+      {
+        "step": 3,
+        "title": "ふちを重なった紙に合わせる",
+        "action": "機首の印を支点にして、新しくできた折ったふちを、その下にある元の紙のふちにぴったり重なるまで折り返します。紙の層をできるだけきつく巻き込みます。"
+      },
+      {
+        "step": 4,
+        "title": "芯（コア）の印をつける",
+        "action": "機首から両方の長いふちに沿って188.6 mm測り、印同士を線で結びます。その線に谷折り・山折りの両方の折り目をつけてから開きます。この細い三角形が機体の芯になります。"
+      },
+      {
+        "step": 5,
+        "title": "後ろを折り込む",
+        "action": "後ろの線からはみ出している部分をすべて、線に沿って内側に折り込みます。"
+      },
+      {
+        "step": 6,
+        "title": "1回目の巻き込み",
+        "action": "芯の外側にある部分をすべて、右の長い辺に沿って、すべての層をまとめて折り返します。後ろの線からはみ出た部分はもう一度内側に折り込みます。"
+      },
+      {
+        "step": 7,
+        "title": "2回目の巻き込み",
+        "action": "次は芯の外側にある部分をすべて、先ほどと同じ向きに回しながら左の長い辺に沿って折ります。はみ出た後ろの部分ももう一度折り込みます。"
+      },
+      {
+        "step": 8,
+        "title": "巻き込みを続ける",
+        "action": "残りの紙を、左右交互にできるだけきつく芯に巻きつけていきます。機首の近くにある小さな三角形が隠れたら止めます。ひらひらした端が1つ余ります。"
+      },
+      {
+        "step": 9,
+        "title": "芯を半分に折る",
+        "action": "芯の機首を上向きにします。右半分を左半分の後ろに回すようにして、中心線で半分に折ります。余った端も一緒に折ります。"
+      },
+      {
+        "step": 10,
+        "title": "片方の翼を折り、もう片方を合わせる",
+        "action": "上の翼を、機首から尾部の中心の折り目より12 mm離れた点までを結ぶ線に沿って折り下げます。機首の近くは厚い層をできるところまで丸く巻くように折ります。裏返して、もう片方の翼も同じように折ります。"
+      },
+      {
+        "step": 11,
+        "title": "胴体を固定する",
+        "action": "余っていた端を胴体に巻きつけ、中心の折り目を越えて翼の付け根の上に戻し、平らにしっかり押さえます。どこもパタパタしない、硬くてなめらかな胴体になります。翼を水平に開くと、後ろから見て細いTの字になります。"
+      }
+    ],
+    "tr": [
+      {
+        "step": 1,
+        "title": "Uzun köşegeni katlayın",
+        "action": "Sayfayı kalın kenarlık boyunca kesin. Baskılı yüzü yukarı, kısa kenar üstte. Üst kenarı sağ kenarın üzerine doğru aşağı katlayın. Kat izi sağ üst köşeden başlar. Düzleştirerek bastırın."
+      },
+      {
+        "step": 2,
+        "title": "Kurşun kalem çizgisine katlayın",
+        "action": "Katlanmış kenarı alt ucundan 138.1 mm ve alt kenarı sol köşeden 42.5 mm işaretleyin. İşaretleri bir kurşun kalem çizgisiyle birleştirin ve sol alt parçayı bunun üzerinden katlayın. İlk işaret burun olur."
+      },
+      {
+        "step": 3,
+        "title": "Kenarı katmanların üzerine katlayın",
+        "action": "Burun işaretinden döndürün. Yeni katlanmış kenarı alttaki ham kenarın üzerine gelene kadar katlayın. Katmanları olabildiğince sıkı sarın."
+      },
+      {
+        "step": 4,
+        "title": "Çekirdeği işaretleyin",
+        "action": "Her iki uzun kenar boyunca burundan 188.6 mm ölçün ve işaretleri birleştirin. Çizgiyi her iki yöne katlayıp açın. Bu dar üçgen uçağın çekirdeğidir."
+      },
+      {
+        "step": 5,
+        "title": "Arkayı içe kıvırın",
+        "action": "Arka çizgiyi aşan her şeyi çizginin üzerinden içe doğru katlayın."
+      },
+      {
+        "step": 6,
+        "title": "İlk sarma",
+        "action": "Çekirdeğin dışında kalan her şeyi, tüm katmanları birlikte sağ uzun kenarının üzerinden katlayın. Arka çizgiyi aşan her şeyi tekrar içe kıvırın."
+      },
+      {
+        "step": 7,
+        "title": "İkinci sarma",
+        "action": "Şimdi dışarıda kalan her şeyi öncekiyle aynı yönde çevirerek sol uzun kenarın üzerinden katlayın. Arkayı tekrar içe kıvırın."
+      },
+      {
+        "step": 8,
+        "title": "Sarmaya devam edin",
+        "action": "Kalan kağıdı çekirdeğin etrafına, bir o yandan bir bu yandan olabildiğince sıkı sarmaya devam edin. Burnun yakınındaki küçük serbest üçgen kapandığında durun. Geriye tek bir gevşek kanatçık kalır."
+      },
+      {
+        "step": 9,
+        "title": "Çekirdeği ikiye katlayın",
+        "action": "Çekirdeği burnu yukarı bakacak şekilde çevirin. Sağ yarıyı solun arkasına getirerek ortasından ikiye katlayın. Gevşek kanatçık da onunla birlikte gider."
+      },
+      {
+        "step": 10,
+        "title": "Bir kanadı katlayın, sonra eşini yapın",
+        "action": "Üst kanadı burundan kuyruktaki orta kattan 12 mm uzaklıktaki bir noktaya giden çizgi boyunca aşağı katlayın. Burnun yakınında kalın katmanları gidebildiği kadar yuvarlayın. Çevirin ve diğer kanadı da aynı şekilde katlayın."
+      },
+      {
+        "step": 11,
+        "title": "Gövdeyi kilitleyin",
+        "action": "Gevşek kanatçığı gövdenin etrafına, orta katın üzerinden ve kanat kökünün üzerinden geriye doğru sarıp düzleştirin. Hiçbir şey gevşek sallanmamalıdır: gövde sert ve pürüzsüzdür. Kanatları düz açın, arkadan ince bir T gibi görünür."
+      }
     ]
   },
   "launch": {
     "en": "Hold it near the back, a finger on the back edge. Throw hard and level, like a javelin, never towards anyone.",
     "es": "Sujétalo por detrás con un dedo en el borde trasero. Lánzalo fuerte y a nivel, como una jabalina, nunca hacia nadie.",
-    "ru": "Держите за хвост, палец на задней кромке. Бросайте сильно и ровно, как копьё, и никогда в людей."
+    "ru": "Держите за хвост, палец на задней кромке. Бросайте сильно и ровно, как копьё, и никогда в людей.",
+    "pt-BR": "Segure perto da parte de trás, com um dedo na borda traseira. Jogue forte e nivelado, como um dardo de atletismo, nunca na direção de ninguém.",
+    "zh-Hans": "捏住靠近机尾的位置，一根手指抵住后缘。像掷标枪一样水平用力掷出，切勿朝向任何人。",
+    "de": "Halte ihn weit hinten, mit einem Finger an der Hinterkante. Wirf kräftig und waagerecht wie einen Speer – niemals in Richtung anderer.",
+    "fr": "Tiens-le près de l'arrière, un doigt sur le bord arrière. Lance fort et à plat, comme un javelot, jamais vers quelqu'un.",
+    "it": "Tienilo vicino alla coda, con un dito sul bordo posteriore. Lancialo forte e dritto, come un giavellotto, mai verso qualcuno.",
+    "ja": "後ろのほうを持ち、後ろのふちに指を当てます。やり投げのように、だれにも向けず、水平に力強く投げます。",
+    "tr": "Arka kısmına yakın bir yerden, bir parmağınız arka kenarda olacak şekilde tutun. Cirit gibi sert ve düz bir şekilde atın, asla kimseye doğru atmayın."
   },
   "trim": {
     "en": {
@@ -292,6 +775,125 @@
         }
       ],
       "note": "Что попробовать. Эти советы основаны на поведении бумажных планёров. На этой модели их ещё не проверяли."
+    },
+    "pt-BR": {
+      "rows": [
+        {
+          "see": "Desvia para o lado",
+          "fix": "Deixe as duas asas finas iguais. Aperte qualquer dobra frouxa para achatar."
+        },
+        {
+          "see": "Mergulha direto no chão",
+          "fix": "Dobre para cima os 15 mm traseiros de cada asa, perto do corpo, até que o canto traseiro fique 1 mm acima da asa. Ainda mergulhando: dobre mais 1 mm."
+        },
+        {
+          "see": "Gira e cai em espiral",
+          "fix": "Levante cada ponta até cerca de 10 mm acima da dobra do corpo, ambas na mesma altura."
+        }
+      ],
+      "note": "O que tentar. Esses ajustes seguem como planadores de papel se comportam. Eles ainda não foram testados neste modelo."
+    },
+    "zh-Hans": {
+      "rows": [
+        {
+          "see": "向右或向左偏航",
+          "fix": "让两侧的窄机翼对称。把任何松散的卷边压平。"
+        },
+        {
+          "see": "一头扎向地面",
+          "fix": "将靠近机身处每侧机翼的后部 15 毫米向上弯折，直到后角高于机翼 1 毫米。如果仍然俯冲：再向上弯折 1 毫米。"
+        },
+        {
+          "see": "翻转并螺旋下坠",
+          "fix": "将两侧翼尖抬高至距机身折痕约 10 毫米处，并保持两侧高度一致。"
+        }
+      ],
+      "note": "可尝试的调整。这些修正方法基于纸滑翔机的飞行规律，尚未在本款设计上经过实测。"
+    },
+    "de": {
+      "rows": [
+        {
+          "see": "Zieht zur Seite",
+          "fix": "Gleiche die beiden schmalen Flügel aneinander an. Drücke jede lockere Lage flach."
+        },
+        {
+          "see": "In den Boden stürzt",
+          "fix": "Biege die hinteren 15 mm jedes Flügels neben dem Rumpf hoch, bis die hintere Ecke 1 mm über dem Flügel steht. Stürzt er weiter: noch 1 mm mehr."
+        },
+        {
+          "see": "Wegkippt und spiralförmig fällt",
+          "fix": "Hebe jede Spitze auf etwa 10 mm über die Rumpffalte, beide gleich hoch."
+        }
+      ],
+      "note": "Was man ausprobieren kann. Diese Korrekturen folgen dem Verhalten von Papiergleitern. An diesem Modell wurden sie noch nicht getestet."
+    },
+    "fr": {
+      "rows": [
+        {
+          "see": "Part sur le côté",
+          "fix": "Fais correspondre les deux ailes fines. Aplatis bien les plis qui bâillent."
+        },
+        {
+          "see": "Pique vers le sol",
+          "fix": "Relevez les 15 mm arrière de chaque aile, près du fuselage, jusqu'à ce que le coin arrière soit 1 mm au-dessus de l'aile. S'il pique encore : relevez de 1 mm de plus."
+        },
+        {
+          "see": "Bascule et part en vrille",
+          "fix": "Soulevez chaque bout à environ 10 mm au-dessus du pli du fuselage, tous deux à la même hauteur."
+        }
+      ],
+      "note": "Que tenter. Ces réglages suivent le comportement habituel des planeurs en papier. Ils n'ont pas encore été testés sur ce modèle."
+    },
+    "it": {
+      "rows": [
+        {
+          "see": "Curva di lato",
+          "fix": "Fai combaciare le due ali sottili. Schiaccia bene eventuali strati allentati."
+        },
+        {
+          "see": "Picchia verso il pavimento",
+          "fix": "Piega verso l'alto gli ultimi 15 mm di ciascuna ala, vicino al corpo, finché l'angolo posteriore sta a 1 mm sopra l'ala. Picchia ancora: piega di altri 1 mm."
+        },
+        {
+          "see": "Si ribalta e scende a spirale",
+          "fix": "Solleva ciascuna punta a circa 10 mm sopra la piega del corpo, entrambe alla stessa altezza."
+        }
+      ],
+      "note": "Che cosa provare. Questi aggiustamenti seguono il comportamento degli alianti di carta. Non sono ancora stati testati su questo modello."
+    },
+    "ja": {
+      "rows": [
+        {
+          "see": "横に曲がってしまう",
+          "fix": "細い左右のつばさを同じ形にそろえます。ゆるく巻かれた部分は平らに押さえます。"
+        },
+        {
+          "see": "床に向かって急降下する",
+          "fix": "胴体の横にある各翼の後ろ15 mmを、後ろの角が翼より1 mm高くなるまで上に曲げます。まだ急降下する場合は、さらに1 mm曲げます。"
+        },
+        {
+          "see": "裏返ってらせん状に落ちる",
+          "fix": "各翼端を胴体の折り目から約10 mm上まで持ち上げ、左右の高さを揃えます。"
+        }
+      ],
+      "note": "試すべきこと。これらの修正方法は紙のグライダーの一般的な性質に基づいています。このデザインではまだテストされていません。"
+    },
+    "tr": {
+      "rows": [
+        {
+          "see": "Uzağa doğru kıvrılıyor",
+          "fix": "İki ince kanadı eşitleyin. Gevşek katları düzleştirin."
+        },
+        {
+          "see": "Yere doğru dalıyorsa",
+          "fix": "Gövdenin hemen yanındaki her kanadın arka 15 mm’lik kısmını, arka köşe kanadın 1 mm üzerinde durana kadar yukarı bükün. Hâlâ dalıyorsa: 1 mm daha bükün."
+        },
+        {
+          "see": "Yana yatıp spiral çizerek düşüyorsa",
+          "fix": "Her iki ucu da aynı yükseklikte olacak şekilde gövde katının yaklaşık 10 mm üzerine kaldırın."
+        }
+      ],
+      "note": "Ne denenmeli. Bu düzeltmeler kağıt planörlerin nasıl davrandığına dayanır. Bu tasarım üzerinde henüz test edilmemiştir."
     }
   },
   "howItFlies": {
@@ -329,6 +931,90 @@
       "grownUps": [
         "«Игла» длиной 187 мм и размахом всего 23 мм: удлинение 0,24. На 21 см² крыла приходится 4,4 г бумаги — около 2,1 кг на квадратный метр, в семь раз больше, чем у планёров этой главы. При коэффициенте подъёмной силы 0,6 ей нужно 7–8 м/с, чтобы просто держаться в воздухе, так что она летит за счёт скорости броска, а не крыльев. Точка равновесия (98 мм) лежит примерно на 20 % средней ширины крыла впереди расчётного центра подъёмной силы (122–125 мм): очень устойчиво — именно это нужно дротику на дальность. Это оценки по геометрии сгибов.",
         "Бросок на дальность — в основном баллистический полёт: рука отдаёт энергию за доли секунды, а сопротивление воздуха её тратит. Планёр с большими крыльями взмыл бы, потерял скорость и поплыл; дротик скорость сохраняет. Правила соревнований на дальность требуют один стандартный лист A4 без разрезов, поэтому тренируйтесь с версией из целого листа."
+      ]
+    },
+    "pt-BR": {
+      "lead": "O Needle quase não plana. Seu braço dá a ele toda a velocidade, e ele mantém essa velocidade pelo máximo de tempo que puder, como um dardo lançado.",
+      "body": [
+        "Quase toda a folha é enrolada em torno de um triângulo estreito. Isso cria um corpo duro e fino com asas minúsculas. Há muito pouco para atritar contra o ar, então ele desacelera devagar.",
+        "As voltas empilham papel na frente. Dobrado em A4, o Needle deve equilibrar cerca de 98 mm atrás do nariz, bem à frente de suas pequenas asas. Um dardo equilibrado tão à frente se aponta ao longo de sua trajetória, como uma flecha.",
+        "Ele precisa de uma sala longa ou de um dia calmo ao ar livre, e de um lançamento firme e nivelado. Nunca o lance em direção a ninguém: o nariz é afiado. Nossa versão não foi testada. Conte-nos quão longe ele foi."
+      ],
+      "grownUps": [
+        "Needle tem 187 mm de comprimento e apenas 23 mm de envergadura, uma razão de aspecto de 0.24. Seus 21 cm² de asa carregam 4.4 g de papel, cerca de 2.1 kg por metro quadrado: sete vezes a carga dos planadores deste capítulo. Com um coeficiente de sustentação de 0.6, isso significa 7–8 m/s apenas para se manter no ar, então ele voa pela velocidade do lançamento, não pelas asas. O ponto de equilíbrio (98 mm) fica cerca de 20 % da profundidade média da asa à frente do centro de sustentação estimado (122–125 mm): muito estável, que é o que um dardo de distância precisa. Esses valores são estimativas a partir da geometria das dobras.",
+        "Um lançamento de distância é, na maior parte, um voo balístico: o braço dá a energia em uma fração de segundo e o arrasto a consome. Um planador com asas grandes subiria, perderia velocidade e flutuaria; um dardo mantém a velocidade. As regras de competição de distância pedem uma folha padrão A4, dobrada sem cortes, então pratique com a montagem da folha inteira."
+      ]
+    },
+    "zh-Hans": {
+      "lead": "Needle 几乎不怎么滑翔。它的全部速度都来自你的手臂，然后像投掷出去的标枪一样，尽可能久地保持这个速度。",
+      "body": [
+        "几乎整张纸都紧紧包裹在一个窄三角形周围。这造就了一个又硬又细的机身和极小的机翼。与空气摩擦的表面积很小，所以它减速很慢。",
+        "层层包裹让纸张集中堆叠在前端。使用 A4 纸张折叠时，Needle 的平衡点应位于机头后方约 98 毫米处，远远领先于它的小机翼。平衡点如此靠前的飞镖机，会像箭一样始终沿着飞行路径指向前方。",
+        "它需要一个长房间或无风的户外场地，以及稳健、水平的用力投掷。千万不要朝人投掷：它的机头很尖。我们的版本尚未经过实测，欢迎告诉我们它飞了多远。"
+      ],
+      "grownUps": [
+        "Needle 长 187 毫米，翼展仅 23 毫米，展弦比为 0.24。它 21 平方厘米的机翼承受着 4.4 克重的纸，约合每平方米 2.1 千克：是本章中滑翔机翼载荷的七倍。在升力系数为 0.6 时，需要 7–8 米/秒的速度才能维持飞行，因此它靠投掷的初速度飞行，而不是靠机翼滑翔。重心（98 毫米）位于估算升力中心（122–125 毫米）前方约机翼平均弦长的 20% 处：非常稳定，这正是掷远飞镖所需要的。以上数据均根据折纸几何结构估算得出。",
+        "掷远飞行主要是弹道飞行：手臂在极短时间内赋予能量，随后阻力将其消耗。大机翼的滑翔机可能会爬升、减速并飘浮；而飞镖则能保持速度。掷远比赛规则要求使用一张标准的 A4 纸张，不经裁剪完成折叠，因此请用整张纸的折法进行练习。"
+      ]
+    },
+    "de": {
+      "lead": "Needle gleitet kaum. Dein Arm gibt ihm seine gesamte Geschwindigkeit, und er behält sie so lange wie möglich, wie ein geworfener Speer.",
+      "body": [
+        "Fast das ganze Blatt wird um ein schmales Dreieck gewickelt. Das ergibt einen harten, dünnen Rumpf mit winzigen Flügeln. Es gibt kaum etwas, das an der Luft reibt, daher wird er nur langsam langsamer.",
+        "Die Wicklungen stapeln Papier vorn. Auf A4 gefaltet sollte der Schwerpunkt von Needle etwa 98 mm hinter der Nase liegen, deutlich vor seinen kleinen Flügeln. Ein so weit vorn ausbalancierter Pfeil richtet sich selbst entlang seiner Flugbahn aus, wie ein Pfeil.",
+        "Er braucht einen langen Raum oder einen windstillen Tag draußen und einen kräftigen, waagerechten Wurf. Wirf ihn niemals auf jemanden zu: die Nase ist spitz. Unsere Version ist ungetestet. Schreib uns, wie weit er geflogen ist."
+      ],
+      "grownUps": [
+        "Needle ist 187 mm lang und nur 23 mm breit, ein Seitenverhältnis von 0.24. Seine 21 cm² Flügelfläche tragen 4.4 g Papier, etwa 2.1 kg pro Quadratmeter: das Siebenfache der Flächenbelastung der Gleiter in diesem Kapitel. Bei einem Auftriebsbeiwert von 0.6 bedeutet das 7–8 m/s, um überhaupt oben zu bleiben – er fliegt also durch die Wurfgeschwindigkeit, nicht durch seine Flügel. Der Schwerpunkt (98 mm) liegt etwa 20 % der mittleren Flügeltiefe vor dem geschätzten Auftriebspunkt (122–125 mm): sehr stabil, genau wie es ein Weitenpfeil braucht. Diese Werte sind Schätzungen aus der Faltgeometrie.",
+        "Ein Weitenwurf ist hauptsächlich ein ballistischer Flug: Der Arm gibt die Energie in einem Sekundenbruchteil mit, und der Luftwiderstand verbraucht sie. Ein Gleiter mit großen Flügeln würde steigen, abbremsen und schweben; ein Pfeil behält sein Tempo. Wettbewerbsregeln für Weite verlangen ein Standardblatt A4, gefaltet ohne Schnitte – übe also mit dem ganzen Blatt."
+      ]
+    },
+    "fr": {
+      "lead": "Needle ne plane presque pas. Ton bras lui donne toute sa vitesse, et il garde cette vitesse aussi longtemps qu’il le peut, comme un javelot lancé.",
+      "body": [
+        "Presque toute la feuille est enroulée autour d’un triangle étroit. Cela fait un corps dur et fin avec de toutes petites ailes. Il y a très peu de surface qui frotte contre l’air, donc il ralentit lentement.",
+        "Les enroulements empilent du papier à l’avant. Plié sur A4, Needle devrait s’équilibrer à environ 98 mm derrière le nez, bien en avant de ses petites ailes. Une fléchette équilibrée aussi loin devant s’oriente d’elle-même le long de sa trajectoire, comme une flèche.",
+        "Il lui faut une grande salle ou un jour calme dehors, et un lancer ferme et horizontal. Ne le lance jamais vers quelqu’un : le nez est pointu. Notre version n’est pas encore testée. Dis-nous jusqu’où il est allé."
+      ],
+      "grownUps": [
+        "Needle mesure 187 mm de long pour seulement 23 mm d'envergure, soit un allongement de 0.24. Ses 21 cm² d'aile portent 4.4 g de papier, environ 2.1 kg par mètre carré : sept fois la charge des planeurs de ce chapitre. À un coefficient de portance de 0.6, il lui faut 7–8 m/s rien que pour rester en l'air ; il vole donc grâce à la vitesse du lancer, pas grâce à ses ailes. Le point d'équilibre (98 mm) se situe environ 20 % de la profondeur moyenne de l'aile en avant du centre de portance estimé (122–125 mm) : très stable, ce qu'il faut pour une fléchette de distance. Ces chiffres sont des estimations issues de la géométrie du pli.",
+        "Un lancer de distance est surtout un vol balistique : le bras donne l'énergie en une fraction de seconde et la traînée la consomme. Un planeur à grandes ailes monterait, ralentirait et flotterait ; une fléchette garde sa vitesse. Les règles de concours de distance demandent une feuille A4 standard, pliée sans découpe, alors entraîne-toi avec la version feuille entière."
+      ]
+    },
+    "it": {
+      "lead": "Needle non plana quasi per niente. Il tuo braccio gli dà tutta la sua velocità, e lui la mantiene il più a lungo possibile, come un giavellotto lanciato.",
+      "body": [
+        "Quasi tutto il foglio è avvolto attorno a uno stretto triangolo. Questo crea un corpo duro e sottile con ali minuscole. C'è pochissimo che strofini contro l'aria, quindi rallenta lentamente.",
+        "Gli avvolgimenti accumulano carta davanti. Piegato su A4, Needle dovrebbe bilanciarsi a circa 98 mm dietro la punta, ben davanti alle sue piccole ali. Un dardo bilanciato così avanti si orienta lungo la sua traiettoria, come una freccia.",
+        "Ha bisogno di una stanza lunga o di una giornata calma all'aperto, e di un lancio deciso e dritto. Non lanciarlo mai verso qualcuno: la punta è affilata. La nostra versione non è stata testata. Raccontaci quanto è andato lontano."
+      ],
+      "grownUps": [
+        "Needle è lungo 187 mm e largo solo 23 mm tra le ali, un allungamento alare di 0.24. I suoi 21 cm² di ala portano 4.4 g di carta, circa 2.1 kg per metro quadrato: sette volte il carico degli alianti di questo capitolo. Con un coefficiente di portanza di 0.6 significa 7–8 m/s solo per restare in aria, quindi vola grazie alla velocità del lancio, non alle ali. Il punto di equilibrio (98 mm) si trova circa al 20 % della profondità media dell'ala davanti al centro di portanza stimato (122–125 mm): molto stabile, proprio quello che serve a una freccetta da distanza. Questi dati sono stime ricavate dalla geometria delle pieghe.",
+        "Un lancio di distanza è soprattutto un volo balistico: il braccio fornisce l'energia in una frazione di secondo e la resistenza la consuma. Un aliante con grandi ali salirebbe, rallenterebbe e planerebbe; una freccetta mantiene la velocità. Le regole di gara per la distanza richiedono un foglio standard A4, piegato senza tagli, quindi esercitati con il modello a foglio intero."
+      ]
+    },
+    "ja": {
+      "lead": "Needleはほとんど滑空しません。腕で投げたときの勢いがすべてであり、投げられたやり（ジャベリン）のように、そのスピードをできるだけ長く保って飛びます。",
+      "body": [
+        "紙のほぼ全体が1つの細い三角形に巻き込まれています。これにより硬くて細い胴体と小さな翼ができ、空気にこすれる部分が非常に少ないため、スピードが落ちにくくなります。",
+        "巻き込みによって紙が前方に集まります。A4で折った場合、Needleの重心は機首から約98 mm後ろになり、小さな翼よりずっと前に位置します。これほど前方に重心があるダーツは、矢のように進行方向へまっすぐ向き続けます。",
+        "広い体育館か風の穏やかな屋外で、水平にしっかり投げる必要があります。機首がとがっているため、絶対に人に向けて投げないでください。私たちのバージョンはまだテストされていません。どれくらい飛んだかぜひ教えてください。"
+      ],
+      "grownUps": [
+        "Needleは全長187 mm、翼幅はわずか23 mmで、アスペクト比は0.24です。21 cm²のつばさで4.4 gの紙を支えており、1平方メートルあたり約2.1 kgになります。これはこの章のグライダーの7倍の重さです。揚力係数0.6では、浮かんでいるだけでも7〜8 m/sの速さが必要になるため、つばさではなく投げる速さで飛びます。重心（98 mm）は、推定される揚力の中心（122〜125 mm）よりつばさの平均奥行きの約20 %前にあり、飛距離用のダーツに求められる非常に高い安定性を持っています。これらの数値は折り方の幾何学からの推定値です。",
+        "飛距離を競う投げ方は、ほとんどが弾道飛行です。腕が一瞬でエネルギーを与え、空気抵抗がそれを消費します。大きなつばさのグライダーは上昇して減速し、ふわりと浮かびますが、ダーツは速さを保ちます。飛距離部門の公式ルールでは標準のA4用紙1枚を切り込みなしで折ることが求められるため、1枚の紙そのままで練習しましょう。"
+      ]
+    },
+    "tr": {
+      "lead": "Needle neredeyse hiç süzülmez. Tüm hızını kolunuz verir ve fırlatılan bir cirit gibi o hızı olabildiğince uzun süre korur.",
+      "body": [
+        "Neredeyse tüm sayfa tek bir dar üçgenin etrafına sarılır. Bu, minik kanatlı sert ve ince bir gövde oluşturur. Havaya sürtünecek çok az yüzey vardır, bu yüzden yavaşça hız kaybeder.",
+        "Sarmalar kağıdı önde üst üste yığar. A4 üzerinde katlandığında Needle, küçük kanatlarının oldukça önünde, burnun yaklaşık 98 mm arkasında dengelenmelidir. Bu kadar önde dengelenen bir ok uçak, bir ok gibi kendi yoluna doğru yönelir.",
+        "Uzun bir odaya veya dışarıda sakin bir güne ve sert, düz bir fırlatışa ihtiyaç duyar. Asla kimseye doğru fırlatmayın: burnu sivridir. Bizim versiyonumuz test edilmemiştir. Ne kadar uzağa gittiğini bize bildirin."
+      ],
+      "grownUps": [
+        "Needle, 187 mm uzunluğunda ve kanatları boyunca yalnızca 23 mm genişliğindedir; açıklık oranı 0.24'dir. 21 cm²'lik kanadı 4.4 g kağıt taşır, yani metrekare başına yaklaşık 2.1 kg: bu bölümdeki planörlerin yükünün yedi katı. 0.6 kaldırma katsayısında bu, sadece havada kalmak için 7–8 m/s hız anlamına gelir; yani kanatlarıyla değil, atışın hızıyla uçar. Denge noktası (98 mm), tahmini kaldırma merkezinin (122–125 mm) yaklaşık ortalama kanat derinliğinin %20'u kadar önündedir: çok dengelidir, ki bir mesafe okunun istediği de budur. Bu rakamlar katlama geometrisinden elde edilen tahminlerdir.",
+        "Mesafe atışı çoğunlukla balistik bir uçuştur: kol saniyenin çok küçük bir bölümünde enerjiyi verir ve sürtünme bunu harcar. Büyük kanatlı bir planör yükselir, yavaşlar ve süzülür; bir ok ise hızını korur. Mesafe yarışması kuralları kesiksiz katlanmış tek bir standart A4 kağıdı ister, bu yüzden tam kağıt yapımıyla pratik yapın."
       ]
     }
   },
@@ -368,6 +1054,90 @@
         "Измерьте, насколько каждая отметка отстоит от линии."
       ],
       "lookFor": "Смотрите, не уходит ли рыхлая копия широкой дугой: отставший в полёте слой работает как маленький руль."
+    },
+    "pt-BR": {
+      "question": "Dobras bem apertadas voam mais reto?",
+      "prediction": "Preveja primeiro: qual cópia pousa mais perto de uma linha reta, a frouxa ou a apertada?",
+      "steps": [
+        "Dobre dois Needles com o mesmo papel: enrole um de forma frouxa e o outro o mais apertado que puder.",
+        "Marque uma linha reta no chão a partir de onde você está.",
+        "Jogue cada cópia cinco vezes ao longo da linha com o mesmo impulso forte e nivelado.",
+        "Marque onde cada uma toca o chão pela primeira vez.",
+        "Meça a que distância cada marca ficou da linha."
+      ],
+      "lookFor": "Observe curvas largas na cópia frouxa: uma camada que levanta no voo funciona como um pequeno leme."
+    },
+    "zh-Hans": {
+      "question": "卷得越紧，飞得越直吗？",
+      "prediction": "先预测一下：哪一架会落得更靠近直线，卷得松的那架还是卷得紧的那架？",
+      "steps": [
+        "用同样的纸折两架 Needle：一架卷得松一些，另一架尽可能卷紧。",
+        "从你站立的位置在地上标出一条直线。",
+        "用同样有力的水平推力，沿着直线把每架飞机各掷五次。",
+        "标记每次飞机最先触地的位置。",
+        "测量每次落点距离直线有多远。"
+      ],
+      "lookFor": "观察卷得松的那架是否会大幅偏航：在飞行中翘起的纸层会像一个小方向舵一样起作用。"
+    },
+    "de": {
+      "question": "Fliegen eng gewickelte Lagen gerader?",
+      "prediction": "Schätze zuerst: Welches Modell landet näher an einer geraden Linie – das lockere oder das eng gewickelte?",
+      "steps": [
+        "Falte zwei Needles aus demselben Papier: Wickle eines locker und eines so eng wie möglich.",
+        "Markiere eine gerade Linie auf dem Boden ab deinem Standpunkt.",
+        "Wirf jedes Modell fünfmal entlang der Linie mit demselben kräftigen, waagerechten Stoß.",
+        "Markiere, wo jedes zum ersten Mal den Boden berührt.",
+        "Miss, wie weit jeder Landepunkt von der Linie entfernt ist."
+      ],
+      "lookFor": "Achte auf weite Kurven beim lockeren Modell: Eine Lage, die sich im Flug anhebt, wirkt wie ein kleines Seitenruder."
+    },
+    "fr": {
+      "question": "Les enroulements serrés volent-ils plus droit ?",
+      "prediction": "Fais d'abord une prédiction : quel exemplaire atterrit le plus près d'une ligne droite, le lâche ou le serré ?",
+      "steps": [
+        "Plie deux Needle dans le même papier : enroule l'un de façon lâche et l'autre aussi serré que possible.",
+        "Trace une ligne droite au sol à partir de l'endroit où tu te tiens.",
+        "Lance chaque exemplaire cinq fois le long de la ligne avec la même poussée forte et à plat.",
+        "Marque l’endroit où chacun touche le sol en premier.",
+        "Mesure à quelle distance de la ligne chaque atterrissage se trouve."
+      ],
+      "lookFor": "Observe les larges courbes de l'exemplaire lâche : une couche qui se soulève en vol agit comme un petit gouvernail."
+    },
+    "it": {
+      "question": "Gli avvolgimenti stretti volano più dritti?",
+      "prediction": "Fai prima una previsione: quale copia atterra più vicina a una linea retta, quella larga o quella stretta?",
+      "steps": [
+        "Piega due Needle dallo stesso foglio: avvolgine uno in modo largo e uno più stretto che puoi.",
+        "Segna una linea retta sul pavimento dal punto in cui ti trovi.",
+        "Lancia ogni copia cinque volte lungo la linea con la stessa spinta forte e dritta.",
+        "Segna dove ognuna tocca il pavimento per la prima volta.",
+        "Misura quanto è distante ogni punto di atterraggio dalla linea."
+      ],
+      "lookFor": "Osserva le curve ampie della copia larga: uno strato che si solleva in volo funziona come un piccolo timone."
+    },
+    "ja": {
+      "question": "きつく巻くほどまっすぐ飛ぶ？",
+      "prediction": "まず予想しよう：ゆるく巻いた機体ときつく巻いた機体では、どちらが直線に近く着地するかな？",
+      "steps": [
+        "同じ紙でNeedleを2つ折ります。1つはゆるく、もう1つはできるだけきつく巻きます。",
+        "立っている場所から床にまっすぐな線を引きます。",
+        "それぞれ5回ずつ、同じように水平に力強く線に沿って投げます。",
+        "最初に床に触れた場所に印をつけます。",
+        "それぞれの着地点が線からどれだけ離れているか測ります。"
+      ],
+      "lookFor": "ゆるく巻いた機体が大きく曲がるか見てみましょう。飛行中に浮き上がった層が小さな方向舵のように働きます。"
+    },
+    "tr": {
+      "question": "Sıkı katlar daha düz mü uçar?",
+      "prediction": "Önce tahmin edin: hangisi düz bir çizgiye daha yakın iner, gevşek olan mı yoksa sıkı olan mı?",
+      "steps": [
+        "Aynı kağıttan iki Needle katlayın: birini gevşek, diğerini olabildiğince sıkı sarın.",
+        "Durduğunuz yerden zemine düz bir çizgi işaretleyin.",
+        "Her bir kopyayı çizgi boyunca aynı sert ve düz itişle beşer kez atın.",
+        "Her birinin yere ilk değdiği yeri işaretleyin.",
+        "Her bir işaretin çizgiden ne kadar uzakta olduğunu ölçün."
+      ],
+      "lookFor": "Gevşek kopyada geniş kavisler arayın: uçuş sırasında havalanan bir katman küçük bir dümen gibi çalışır."
     }
   },
   "why": {
@@ -394,6 +1164,62 @@
         "«Игла» — версия Open Flight. Порядок сгибов взят из модели Крстича; схемы, тексты и рисунки — наши, по геометрии сгибов. Из видео ничего не скопировано. Red Bull и Guinness упомянуты только как факты; это не означает их одобрения."
       ],
       "borrows": "Модель берёт весь сгиб Red Dart: каждый сгиб после первого проходит через одну точку, которая становится носом."
+    },
+    "pt-BR": {
+      "title": "De onde vem",
+      "body": [
+        "Lazar Krstić, da Sérvia, venceu a final de distância do Red Bull Paper Wings no Hangar-7 em Salzburgo, em 14 de maio de 2022, com um lançamento de 61.11 m. O Guinness registra esse como o lançamento mais longo daquele campeonato; o recorde geral de distância pertence a outros modelos. O Foldable Flight ensina o avião dele como “Red Dart”.",
+        "Needle é a versão da Open Flight para ele. A sequência de dobras é derivada do projeto de Krstić; os diagramas, o texto e a arte são nossos, desenhados a partir da geometria das dobras. Nada foi copiado dos vídeos. Red Bull e Guinness aparecem apenas como fatos; não há endosso."
+      ],
+      "borrows": "Ele aproveita toda a dobra do Red Dart: cada vinco após o primeiro gira em torno de um ponto, que se torna o nariz."
+    },
+    "zh-Hans": {
+      "title": "设计由来",
+      "body": [
+        "来自塞尔维亚的 Lazar Krstić 于 2022 年 14 月在萨尔茨堡 Hangar-7 举办的 Red Bull Paper Wings 纸飞机大赛掷远项目决赛中，以 61.11 米的成绩夺冠。吉尼斯世界纪录将其列为该届锦标赛的最远投掷纪录；而总掷远世界纪录则属于其他机型。Foldable Flight 将他的这架飞机称为“Red Dart”进行教学。",
+        "Needle 是 Open Flight 推出的改良版本。折叠步骤源自 Krstić 的设计；图表、文字和插画均为我们根据折纸几何结构独立绘制。未从视频中复制任何内容。文中提及 Red Bull 和 Guinness 仅作事实陈述，不代表任何赞助或背书。"
+      ],
+      "borrows": "它沿用了 Red Dart 的整套折法：第一道折痕之后的每一道折痕都围绕同一个点旋转，这个点最终成为机头。"
+    },
+    "de": {
+      "title": "Woher er kommt",
+      "body": [
+        "Lazar Krstić aus Serbien gewann das Distanz-Finale von Red Bull Paper Wings im Hangar-7 in Salzburg am 14. Mai 2022 mit einem Wurf von 61.11 m. Guinness führt ihn als den weitesten Wurf bei dieser Meisterschaft; der Gesamtdistanzrekord gehört anderen Modellen. Foldable Flight lehrt sein Flugzeug als „Red Dart“.",
+        "Needle ist die Version von Open Flight. Die Faltfolge ist von Krstićs Entwurf abgeleitet; die Diagramme, Texte und Grafiken sind unsere eigenen, gezeichnet aus der Faltgeometrie. Nichts wurde aus den Videos kopiert. Red Bull und Guinness werden nur als Fakten genannt; es besteht keine Verbindung oder Unterstützung."
+      ],
+      "borrows": "Er übernimmt die gesamte Faltung des Red Dart: Jeder Knick nach dem ersten dreht sich um einen einzigen Punkt, der zur Nase wird."
+    },
+    "fr": {
+      "title": "D'où il vient",
+      "body": [
+        "Le Serbe Lazar Krstić a remporté la finale de distance du Red Bull Paper Wings au Hangar-7 à Salzbourg le 14 mai 2022 avec un lancer de 61.11 m. Le Guinness l'enregistre comme le lancer le plus long de ce championnat ; le record absolu de distance appartient à d'autres modèles. Foldable Flight enseigne son avion sous le nom de « Red Dart ».",
+        "Needle est la version de Open Flight. La séquence de pliage est dérivée du modèle de Krstić ; les schémas, le texte et les illustrations sont les nôtres, tirés de la géométrie du pli. Rien n'est copié des vidéos. Red Bull et Guinness n'apparaissent qu'à titre de faits ; il n'y a aucun partenariat."
+      ],
+      "borrows": "Il reprend tout le pliage du Red Dart : chaque pli après le premier pivote sur un même point, qui devient le nez."
+    },
+    "it": {
+      "title": "Da dove viene",
+      "body": [
+        "Lazar Krstić dalla Serbia ha vinto la finale di distanza del Red Bull Paper Wings all'Hangar-7 di Salisburgo il 14 maggio 2022 con un lancio di 61.11 m. Il Guinness lo registra come il lancio più lungo in quel campionato; il record assoluto di distanza appartiene ad altri modelli. Foldable Flight insegna il suo aereo come “Red Dart”.",
+        "Needle è la versione di Open Flight. La sequenza di piegatura deriva dal modello di Krstić; i diagrammi, il testo e i disegni sono nostri, ricavati dalla geometria delle pieghe. Nulla è copiato dai video. Red Bull e Guinness compaiono solo come dati di fatto; non c'è alcuna sponsorizzazione."
+      ],
+      "borrows": "Riprende l'intera piegatura del Red Dart: ogni piega dopo la prima ruota su un unico punto, che diventa il muso."
+    },
+    "ja": {
+      "title": "デザインの由来",
+      "body": [
+        "セルビアのLazar Krstićは、2022年14月にザルツブルクのHangar-7で行われたRed Bull Paper Wingsの飛距離部門決勝で、61.11 mを記録して優勝しました。ギネス世界記録ではその大会の最長記録として登録されていますが、全体の飛距離記録は別の機体によるものです。Foldable Flightでは、彼の飛行機を「Red Dart」として紹介しています。",
+        "NeedleはOpen Flightによるその機体のバージョンです。折り順はKrstićのデザインをもとにしていますが、図や文章、イラストは折り方の幾何学から独自に作成したものです。動画からのコピーは一切ありません。Red BullとGuinnessは事実として記載しているだけで、推奨や提携はありません。"
+      ],
+      "borrows": "Red Dartの折り方をそのまま取り入れています。最初の折り目のあとのすべての折り目が1つの点を軸にしており、そこが機首になります。"
+    },
+    "tr": {
+      "title": "Nereden geliyor",
+      "body": [
+        "Sırbistan'dan Lazar Krstić, 14 Mayıs 2022 tarihinde Salzburg'daki Hangar-7'da düzenlenen Red Bull Paper Wings mesafe finalini 61.11 m'lik atışıyla kazandı. Guinness bunu o şampiyonadaki en uzun atış olarak listeliyor; genel mesafe rekoru ise başka tasarımlara ait. Foldable Flight onun uçağını “Red Dart” olarak öğretiyor.",
+        "Needle, bunun Open Flight versiyonudur. Katlama sırası Krstić'in tasarımından türetilmiştir; diyagramlar, metin ve çizimler katlama geometrisinden yola çıkılarak tarafımızca hazırlanmıştır. Videolardan hiçbir şey kopyalanmamıştır. Red Bull ve Guinness yalnızca olgu olarak yer almaktadır; herhangi bir destek veya onay yoktur."
+      ],
+      "borrows": "Red Dart'ın tüm katlama yöntemini ödünç alır: ilk katlamadan sonraki her kat izi, burun olacak tek bir nokta etrafında döner."
     }
   },
   "facts": {
@@ -492,6 +1318,230 @@
         "value": "Дротик · сильный ровный бросок · наша версия не испытана",
         "evidence": "estimate"
       }
+    ],
+    "pt-BR": [
+      {
+        "label": "Tempo de montagem",
+        "value": "20–30 min · 11 passos",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Você precisa de",
+        "value": "1 folha de A4 · uma régua · um lápis",
+        "evidence": null
+      },
+      {
+        "label": "Ponto de equilíbrio",
+        "value": "98 mm atrás do nariz (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Envergadura",
+        "value": "23 mm em um corpo de 187 mm (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Original",
+        "value": "Red Dart por Lazar Krstić · 61.11 m, Red Bull Paper Wings 2022",
+        "evidence": null
+      },
+      {
+        "label": "Voo esperado",
+        "value": "Dardo · lançamento forte e nivelado · nossa versão não testada",
+        "evidence": "estimate"
+      }
+    ],
+    "zh-Hans": [
+      {
+        "label": "制作时间",
+        "value": "20–30 分钟 · 11 个步骤",
+        "evidence": "estimate"
+      },
+      {
+        "label": "所需材料",
+        "value": "1 张 A4 纸 · 一把尺子 · 一支铅笔",
+        "evidence": null
+      },
+      {
+        "label": "重心位置",
+        "value": "机头后方 98 毫米 (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "翼展",
+        "value": "机身上 187 毫米，翼展 23 毫米 (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "原型参考",
+        "value": "Lazar Krstić 的 Red Dart · 61.11 米，Red Bull Paper Wings 2022",
+        "evidence": null
+      },
+      {
+        "label": "预期飞行表现",
+        "value": "飞镖机 · 用力水平投掷 · 我们的版本未测试",
+        "evidence": "estimate"
+      }
+    ],
+    "de": [
+      {
+        "label": "Bauzeit",
+        "value": "20–30 Min. · 11 Schritte",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Du brauchst",
+        "value": "1 Blatt A4 · ein Lineal · ein Bleistift",
+        "evidence": null
+      },
+      {
+        "label": "Schwerpunkt",
+        "value": "98 mm hinter der Nase (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Spannweite",
+        "value": "23 mm bei einem 187 mm langen Rumpf (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Original",
+        "value": "Red Dart von Lazar Krstić · 61.11 m, Red Bull Paper Wings 2022",
+        "evidence": null
+      },
+      {
+        "label": "Erwarteter Flug",
+        "value": "Pfeilflieger · kräftiger, waagerechter Wurf · unsere Version ungetestet",
+        "evidence": "estimate"
+      }
+    ],
+    "fr": [
+      {
+        "label": "Temps de montage",
+        "value": "20–30 min · 11 étapes",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Il vous faut",
+        "value": "1 feuille de A4 · une règle · un crayon",
+        "evidence": null
+      },
+      {
+        "label": "Point d'équilibre",
+        "value": "98 mm derrière le nez (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Envergure",
+        "value": "23 mm sur un corps de 187 mm (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Original",
+        "value": "Red Dart par Lazar Krstić · 61.11 m, Red Bull Paper Wings 2022",
+        "evidence": null
+      },
+      {
+        "label": "Vol attendu",
+        "value": "Fléchette · lancer fort et à plat · notre version non testée",
+        "evidence": "estimate"
+      }
+    ],
+    "it": [
+      {
+        "label": "Tempo di costruzione",
+        "value": "20–30 min · 11 passaggi",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Ti serve",
+        "value": "1 foglio di A4 · un righello · una matita",
+        "evidence": null
+      },
+      {
+        "label": "Punto di equilibrio",
+        "value": "98 mm dietro la punta (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Apertura alare",
+        "value": "23 mm su un corpo di 187 mm (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Originale",
+        "value": "Red Dart di Lazar Krstić · 61.11 m, Red Bull Paper Wings 2022",
+        "evidence": null
+      },
+      {
+        "label": "Volo previsto",
+        "value": "Dardo · lancio forte e in piano · nostra versione non testata",
+        "evidence": "estimate"
+      }
+    ],
+    "ja": [
+      {
+        "label": "製作時間",
+        "value": "20〜30 分 · 11 ステップ",
+        "evidence": "estimate"
+      },
+      {
+        "label": "必要なもの",
+        "value": "A4 の紙 1枚 · 定規 · 鉛筆",
+        "evidence": null
+      },
+      {
+        "label": "バランスポイント",
+        "value": "機首から 98 mm 後ろ（A4）",
+        "evidence": "estimate"
+      },
+      {
+        "label": "翼幅",
+        "value": "胴体長 187 mm に対して 23 mm（A4）",
+        "evidence": "estimate"
+      },
+      {
+        "label": "オリジナル",
+        "value": "Red Dart（Lazar Krstić氏） · 61.11 m、Red Bull Paper Wings 2022",
+        "evidence": null
+      },
+      {
+        "label": "予想される飛び方",
+        "value": "ダート機 · 強く水平に投げる · 当サイト版は未テスト",
+        "evidence": "estimate"
+      }
+    ],
+    "tr": [
+      {
+        "label": "Yapım süresi",
+        "value": "20–30 dk · 11 adım",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Gerekenler",
+        "value": "1 sayfa A4 · bir cetvel · bir kurşun kalem",
+        "evidence": null
+      },
+      {
+        "label": "Denge noktası",
+        "value": "Burnun 98 mm arkasında (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Kanat açıklığı",
+        "value": "187 mm gövde üzerinde 23 mm (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Orijinal",
+        "value": "Lazar Krstić'ten Red Dart · 61.11 m, Red Bull Paper Wings 2022",
+        "evidence": null
+      },
+      {
+        "label": "Beklenen uçuş",
+        "value": "Ok uçak · sert, düz atış · bizim sürümümüz test edilmedi",
+        "evidence": "estimate"
+      }
     ]
   },
   "references": [
@@ -501,7 +1551,14 @@
       "note": {
         "en": "Weight, lift, drag and thrust.",
         "es": "Peso, sustentación, resistencia y empuje.",
-        "ru": "Вес, подъёмная сила, сопротивление и тяга."
+        "ru": "Вес, подъёмная сила, сопротивление и тяга.",
+        "pt-BR": "Peso, sustentação, arrasto e empuxo.",
+        "zh-Hans": "重力、升力、阻力和推力。",
+        "de": "Gewicht, Auftrieb, Luftwiderstand und Schub.",
+        "fr": "Poids, portance, traînée et poussée.",
+        "it": "Peso, portanza, resistenza e spinta.",
+        "ja": "重力、揚力、空気抵抗、推力。",
+        "tr": "Ağırlık, kaldırma, sürükleme ve itme."
       }
     },
     {
@@ -510,7 +1567,14 @@
       "note": {
         "en": "Where the weight acts, and how to find it.",
         "es": "Dónde actúa el peso y cómo encontrarlo.",
-        "ru": "Где действует вес и как его найти."
+        "ru": "Где действует вес и как его найти.",
+        "pt-BR": "Onde o peso atua e como encontrá-lo.",
+        "zh-Hans": "重力的作用点在哪里，以及如何找到它。",
+        "de": "Wo das Gewicht angreift und wie man es findet.",
+        "fr": "Où le poids agit, et comment le trouver.",
+        "it": "Dove agisce il peso e come trovarlo.",
+        "ja": "重さがどこに働くか、そしてその見つけ方。",
+        "tr": "Ağırlığın nereye etki ettiği ve nasıl bulunacağı."
       }
     },
     {
@@ -519,7 +1583,14 @@
       "note": {
         "en": "Flight with no engine: weight against drag.",
         "es": "Vuelo sin motor: el peso contra la resistencia.",
-        "ru": "Полёт без двигателя: вес против сопротивления."
+        "ru": "Полёт без двигателя: вес против сопротивления.",
+        "pt-BR": "Voo sem motor: peso contra arrasto.",
+        "zh-Hans": "无动力飞行：重力对抗阻力。",
+        "de": "Fliegen ohne Motor: Gewicht gegen Luftwiderstand.",
+        "fr": "Vol sans moteur : le poids contre la traînée.",
+        "it": "Volo senza motore: peso contro resistenza.",
+        "ja": "エンジンのない飛行：重力と空気抵抗のつり合い。",
+        "tr": "Motorsuz uçuş: sürüklemeye karşı ağırlık."
       }
     },
     {
@@ -528,7 +1599,14 @@
       "note": {
         "en": "The distance podium and Krstić’s two throws.",
         "es": "El podio de distancia y los dos lanzamientos de Krstić.",
-        "ru": "Пьедестал в дисциплине на дальность и два броска Крстича."
+        "ru": "Пьедестал в дисциплине на дальность и два броска Крстича.",
+        "pt-BR": "O pódio de distância e os dois lançamentos de Krstić.",
+        "zh-Hans": "距离领奖台与 Krstić 的两次投掷。",
+        "de": "Das Weiten-Podest und Krstićs zwei Würfe.",
+        "fr": "Le podium de distance et les deux lancers de Krstić.",
+        "it": "Il podio della distanza e i due lanci di Krstić.",
+        "ja": "飛距離の表彰台と Krstić の2回の投てき。",
+        "tr": "Mesafe podyumu ve Krstić'in iki atışı."
       }
     },
     {
@@ -537,7 +1615,14 @@
       "note": {
         "en": "61.11 m, 14 May 2022.",
         "es": "61,11 m, 14 de mayo de 2022.",
-        "ru": "61,11 м, 14 мая 2022 года."
+        "ru": "61,11 м, 14 мая 2022 года.",
+        "pt-BR": "61.11 m, 14 de maio de 2022.",
+        "zh-Hans": "61.11 米，2022年14月。",
+        "de": "61.11 m, 14. Mai 2022.",
+        "fr": "61.11 m, 14 mai 2022.",
+        "it": "61.11 m, 14 maggio 2022.",
+        "ja": "61.11 m、2022 年5月 14 日。",
+        "tr": "61.11 m, 14 Mayıs 2022."
       }
     },
     {
@@ -546,7 +1631,14 @@
       "note": {
         "en": "The fold sequence our diagrams are derived from.",
         "es": "La secuencia de dobleces de la que derivan nuestros esquemas.",
-        "ru": "Последовательность сгибов, по которой построены наши схемы."
+        "ru": "Последовательность сгибов, по которой построены наши схемы.",
+        "pt-BR": "A sequência de dobras da qual nossos diagramas derivam.",
+        "zh-Hans": "我们示意图所依据的折叠步骤。",
+        "de": "Die Faltfolge, aus der unsere Diagramme abgeleitet sind.",
+        "fr": "La séquence de pliage dont nos schémas sont dérivés.",
+        "it": "La sequenza di pieghe da cui derivano i nostri schemi.",
+        "ja": "私たちの図解のもとになった折り順。",
+        "tr": "Diyagramlarımızın türetildiği katlama sırası."
       }
     }
   ],
@@ -554,7 +1646,14 @@
     "urlTemplate": {
       "en": "https://openflight.design/airplanes/red-dart/{?colors,paper}",
       "es": "https://openflight.design/es/airplanes/red-dart/{?colors,paper}",
-      "ru": "https://openflight.design/ru/airplanes/red-dart/{?colors,paper}"
+      "ru": "https://openflight.design/ru/airplanes/red-dart/{?colors,paper}",
+      "pt-BR": "https://openflight.design/airplanes/red-dart/%7B?colors,paper}",
+      "zh-Hans": "https://openflight.design/airplanes/red-dart/%7B?colors,paper}",
+      "de": "https://openflight.design/airplanes/red-dart/%7B?colors,paper}",
+      "fr": "https://openflight.design/airplanes/red-dart/%7B?colors,paper}",
+      "it": "https://openflight.design/airplanes/red-dart/%7B?colors,paper}",
+      "ja": "https://openflight.design/airplanes/red-dart/%7B?colors,paper}",
+      "tr": "https://openflight.design/airplanes/red-dart/%7B?colors,paper}"
     },
     "parameters": [
       {
@@ -586,6 +1685,48 @@
             "festival": "Праздничные цвета",
             "pencil": "Графит",
             "airshow": "Авиашоу"
+          },
+          "pt-BR": {
+            "heritage": "Listras clássicas",
+            "festival": "Cores de festival",
+            "pencil": "Grafite",
+            "airshow": "Show aéreo"
+          },
+          "zh-Hans": {
+            "heritage": "经典条纹",
+            "festival": "节日色彩",
+            "pencil": "石墨灰",
+            "airshow": "航展涂装"
+          },
+          "de": {
+            "heritage": "Traditionsstreifen",
+            "festival": "Festivalfarben",
+            "pencil": "Graphit",
+            "airshow": "Flugshow"
+          },
+          "fr": {
+            "heritage": "Rayures classiques",
+            "festival": "Couleurs de festival",
+            "pencil": "Graphite",
+            "airshow": "Meeting aérien"
+          },
+          "it": {
+            "heritage": "Strisce classiche",
+            "festival": "Colori da festival",
+            "pencil": "Grafite",
+            "airshow": "Airshow"
+          },
+          "ja": {
+            "heritage": "ヘリテージ・ストライプ",
+            "festival": "フェスティバル・カラー",
+            "pencil": "グラファイト",
+            "airshow": "エアショー"
+          },
+          "tr": {
+            "heritage": "Miras şeritleri",
+            "festival": "Festival renkleri",
+            "pencil": "Grafit",
+            "airshow": "Hava gösterisi"
           }
         }
       },
@@ -611,7 +1752,14 @@
     "url": {
       "en": "https://openflight.design/planes.html?lang=en&model=red-dart",
       "es": "https://openflight.design/planes.html?lang=es&model=red-dart",
-      "ru": "https://openflight.design/planes.html?lang=ru&model=red-dart"
+      "ru": "https://openflight.design/planes.html?lang=ru&model=red-dart",
+      "pt-BR": "https://openflight.design/pt-br/planes.html?model=red-dart",
+      "zh-Hans": "https://openflight.design/zh-hans/planes.html?model=red-dart",
+      "de": "https://openflight.design/de/planes.html?model=red-dart",
+      "fr": "https://openflight.design/fr/planes.html?model=red-dart",
+      "it": "https://openflight.design/it/planes.html?model=red-dart",
+      "ja": "https://openflight.design/ja/planes.html?model=red-dart",
+      "tr": "https://openflight.design/tr/planes.html?model=red-dart"
     },
     "urlTemplate": "https://openflight.design/planes.html?model=red-dart{&lang,paper,edge,keel,tips,livery,view}",
     "parameters": [
@@ -693,6 +1841,48 @@
             "festival": "Праздничные цвета",
             "pencil": "Графит",
             "airshow": "Авиашоу"
+          },
+          "pt-BR": {
+            "heritage": "Listras clássicas",
+            "festival": "Cores de festival",
+            "pencil": "Grafite",
+            "airshow": "Show aéreo"
+          },
+          "zh-Hans": {
+            "heritage": "经典条纹",
+            "festival": "节日色彩",
+            "pencil": "石墨灰",
+            "airshow": "航展涂装"
+          },
+          "de": {
+            "heritage": "Traditionsstreifen",
+            "festival": "Festivalfarben",
+            "pencil": "Graphit",
+            "airshow": "Flugshow"
+          },
+          "fr": {
+            "heritage": "Rayures classiques",
+            "festival": "Couleurs de festival",
+            "pencil": "Graphite",
+            "airshow": "Meeting aérien"
+          },
+          "it": {
+            "heritage": "Strisce classiche",
+            "festival": "Colori da festival",
+            "pencil": "Grafite",
+            "airshow": "Airshow"
+          },
+          "ja": {
+            "heritage": "ヘリテージ・ストライプ",
+            "festival": "フェスティバル・カラー",
+            "pencil": "グラファイト",
+            "airshow": "エアショー"
+          },
+          "tr": {
+            "heritage": "Miras şeritleri",
+            "festival": "Festival renkleri",
+            "pencil": "Grafit",
+            "airshow": "Hava gösterisi"
           }
         }
       },
@@ -726,18 +1916,39 @@
     "page": {
       "en": "https://openflight.design/print/#m=red-dart&paper=a4",
       "es": "https://openflight.design/es/print/#m=red-dart&paper=a4",
-      "ru": "https://openflight.design/ru/print/#m=red-dart&paper=a4"
+      "ru": "https://openflight.design/ru/print/#m=red-dart&paper=a4",
+      "pt-BR": "https://openflight.design/pt-br/print/#m=red-dart&paper=a4",
+      "zh-Hans": "https://openflight.design/zh-hans/print/#m=red-dart&paper=a4",
+      "de": "https://openflight.design/de/print/#m=red-dart&paper=a4",
+      "fr": "https://openflight.design/fr/print/#m=red-dart&paper=a4",
+      "it": "https://openflight.design/it/print/#m=red-dart&paper=a4",
+      "ja": "https://openflight.design/ja/print/#m=red-dart&paper=a4",
+      "tr": "https://openflight.design/tr/print/#m=red-dart&paper=a4"
     },
     "single": {
       "A4": {
         "en": "https://openflight.design/print/singles/A5-a4-en.pdf",
         "es": "https://openflight.design/print/singles/A5-a4-es.pdf",
-        "ru": "https://openflight.design/print/singles/A5-a4-ru.pdf"
+        "ru": "https://openflight.design/print/singles/A5-a4-ru.pdf",
+        "pt-BR": "https://openflight.design/downloads/pt-br/print/singles/A5-a4-pt-BR.pdf",
+        "zh-Hans": "https://openflight.design/downloads/zh-hans/print/singles/A5-a4-zh-Hans.pdf",
+        "de": "https://openflight.design/downloads/de/print/singles/A5-a4-de.pdf",
+        "fr": "https://openflight.design/downloads/fr/print/singles/A5-a4-fr.pdf",
+        "it": "https://openflight.design/downloads/it/print/singles/A5-a4-it.pdf",
+        "ja": "https://openflight.design/downloads/ja/print/singles/A5-a4-ja.pdf",
+        "tr": "https://openflight.design/downloads/tr/print/singles/A5-a4-tr.pdf"
       },
       "US_LETTER": {
         "en": "https://openflight.design/print/singles/A5-letter-en.pdf",
         "es": "https://openflight.design/print/singles/A5-letter-es.pdf",
-        "ru": "https://openflight.design/print/singles/A5-letter-ru.pdf"
+        "ru": "https://openflight.design/print/singles/A5-letter-ru.pdf",
+        "pt-BR": "https://openflight.design/downloads/pt-br/print/singles/A5-letter-pt-BR.pdf",
+        "zh-Hans": "https://openflight.design/downloads/zh-hans/print/singles/A5-letter-zh-Hans.pdf",
+        "de": "https://openflight.design/downloads/de/print/singles/A5-letter-de.pdf",
+        "fr": "https://openflight.design/downloads/fr/print/singles/A5-letter-fr.pdf",
+        "it": "https://openflight.design/downloads/it/print/singles/A5-letter-it.pdf",
+        "ja": "https://openflight.design/downloads/ja/print/singles/A5-letter-ja.pdf",
+        "tr": "https://openflight.design/downloads/tr/print/singles/A5-letter-tr.pdf"
       }
     }
   },
@@ -753,22 +1964,50 @@
     "scope": {
       "en": "The printable sheets and guides for models A1–A8, B1–B3 and F1–F3, their fold, cut and build drawings and steps, the model drawings and colour schemes, and the settings files the labs export.",
       "es": "Las hojas y guías imprimibles de los modelos A1–A8, B1–B3 y F1–F3, sus dibujos y pasos de plegado, corte y montaje, los dibujos de los modelos y sus combinaciones de colores, y los archivos de ajustes que exportan los laboratorios.",
-      "ru": "Листы и инструкции для печати моделей A1–A8, B1–B3 и F1–F3, их схемы и шаги сгибания, вырезания и сборки, рисунки моделей и их раскраски, а также файлы настроек, которые сохраняют лаборатории."
+      "ru": "Листы и инструкции для печати моделей A1–A8, B1–B3 и F1–F3, их схемы и шаги сгибания, вырезания и сборки, рисунки моделей и их раскраски, а также файлы настроек, которые сохраняют лаборатории.",
+      "pt-BR": "As folhas e guias para impressão dos modelos A1–A8, B1–B3 e F1–F3, seus desenhos e passos de dobra, corte e montagem, os desenhos dos modelos e esquemas de cores, e os arquivos de configuração exportados pelos laboratórios.",
+      "zh-Hans": "模型 A1–A8、B1–B3 和 F1–F3 的可打印图纸与指南，其折叠、裁剪和制作图纸与步骤，模型绘图与配色方案，以及实验室导出的设置文件。",
+      "de": "Die druckbaren Blätter und Anleitungen für die Modelle A1–A8, B1–B3 und F1–F3, ihre Falt-, Schnitt- und Bauzeichnungen sowie Schritte, die Modellzeichnungen und Farbschemata sowie die von den Laboren exportierten Einstellungsdateien.",
+      "fr": "Les feuilles et guides imprimables pour les modèles A1–A8, B1–B3 et F1–F3, leurs dessins et étapes de pliage, découpe et construction, les dessins et palettes de couleurs des modèles, et les fichiers de réglages exportés par les laboratoires.",
+      "it": "I fogli stampabili e le guide per i modelli A1–A8, B1–B3 e F1–F3, i loro disegni e passaggi di piegatura, taglio e costruzione, i disegni dei modelli e gli schemi di colori, e i file di impostazioni esportati dai laboratori.",
+      "ja": "モデルA1–A8、B1–B3、F1–F3の印刷用シートとガイド、折り・切り・組み立ての図面と手順、モデル図と配色、およびラボからエクスポートされる設定ファイル。",
+      "tr": "A1–A8, B1–B3 ve F1–F3 modelleri için yazdırılabilir sayfalar ve rehberler; katlama, kesme ve yapım çizimleri ile adımları; model çizimleri ve renk şemaları ile laboratuvarların dışa aktardığı ayar dosyaları."
     },
     "summary": {
       "en": "Print it, share it, adapt it or translate it for any non-commercial purpose, as long as you credit Open Flight. Selling it or using it commercially needs our permission.",
       "es": "Puedes imprimirlo, compartirlo, adaptarlo o traducirlo con cualquier fin no comercial, siempre que cites a Open Flight. Para venderlo o usarlo con fines comerciales, necesitas nuestro permiso.",
-      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение."
+      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение.",
+      "pt-BR": "Imprima, compartilhe, adapte ou traduza para qualquer finalidade não comercial, desde que dê crédito a Open Flight. Vender ou usar comercialmente requer nossa permissão.",
+      "zh-Hans": "你可以出于任何非商业目的打印、分享、改编或翻译它，只要注明 Open Flight 即可。销售或用于商业用途需经我们许可。",
+      "de": "Drucke, teile, passe an oder übersetze es für jeden nicht-kommerziellen Zweck, solange du Open Flight nennst. Für den Verkauf oder die kommerzielle Nutzung ist unsere Erlaubnis nötig.",
+      "fr": "Imprimez-le, partagez-le, adaptez-le ou traduisez-le pour tout usage non commercial, tant que vous créditez Open Flight. Le vendre ou l'utiliser à des fins commerciales nécessite notre autorisation.",
+      "it": "Stampalo, condividilo, adattalo o traducilo per qualsiasi scopo non commerciale, purché citi Open Flight. Venderlo o usarlo commercialmente richiede il nostro permesso.",
+      "ja": "Open Flightへのクレジットを表記すれば、あらゆる非営利目的で印刷、共有、改変、翻訳できます。販売や商業利用には許可が必要です。",
+      "tr": "Open Flight'a atıf yaptığın sürece ticari olmayan herhangi bir amaç için yazdır, paylaş, uyarla veya çevir. Satmak veya ticari olarak kullanmak için iznimiz gerekir."
     }
   },
   "creditHtml": {
     "en": "<a href=\"https://openflight.design/airplanes/red-dart/\">Needle</a> (A5) by <a href=\"https://openflight.design/\">Open Flight</a>, based on the Red Dart by Lazar Krstić · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
     "es": "<a href=\"https://openflight.design/es/airplanes/red-dart/\">«Aguja»</a> (A5), de <a href=\"https://openflight.design/\">Open Flight</a>, basado en el Red Dart de Lazar Krstić · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "ru": "<a href=\"https://openflight.design/ru/airplanes/red-dart/\">«Игла»</a> (A5), <a href=\"https://openflight.design/\">Open Flight</a>, по мотивам Red Dart Лазара Крстича · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
+    "ru": "<a href=\"https://openflight.design/ru/airplanes/red-dart/\">«Игла»</a> (A5), <a href=\"https://openflight.design/\">Open Flight</a>, по мотивам Red Dart Лазара Крстича · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "pt-BR": "<a href=\"https://openflight.design/airplanes/red-dart/\">Needle</a> (A5) por <a href=\"https://openflight.design/\">Open Flight</a>, baseado no Red Dart de Lazar Krstić · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "zh-Hans": "<a href=\"https://openflight.design/airplanes/red-dart/\">Needle</a>（A5），作者 <a href=\"https://openflight.design/\">Open Flight</a>，基于 Lazar Krstić 的 Red Dart · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "de": "<a href=\"https://openflight.design/airplanes/red-dart/\">Needle</a> (A5) von <a href=\"https://openflight.design/\">Open Flight</a>, basierend auf dem Red Dart von Lazar Krstić · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "fr": "<a href=\"https://openflight.design/airplanes/red-dart/\">Needle</a> (A5) par <a href=\"https://openflight.design/\">Open Flight</a>, d’après le Red Dart de Lazar Krstić · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "it": "<a href=\"https://openflight.design/airplanes/red-dart/\">Needle</a> (A5) di <a href=\"https://openflight.design/\">Open Flight</a>, basato sul Red Dart di Lazar Krstić · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "ja": "<a href=\"https://openflight.design/airplanes/red-dart/\">Needle</a> (A5) 作：<a href=\"https://openflight.design/\">Open Flight</a>（Lazar KrstićのRed Dartをもとに設計） · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "tr": "<a href=\"https://openflight.design/airplanes/red-dart/\">Needle</a> (A5) · Tasarım: <a href=\"https://openflight.design/\">Open Flight</a>, Lazar Krstić'in Red Dart tasarımına dayanmaktadır · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
   },
   "evidence": {
     "en": "No Open Flight design has a recorded test flight yet. Performance figures are model estimates. Build it, launch it and record what happens before you describe how it flies.",
     "es": "Ningún diseño de Open Flight tiene todavía un vuelo de prueba registrado. Las cifras de rendimiento son estimaciones del modelo. Constrúyelo, lánzalo y anota lo que pasa antes de describir cómo vuela.",
-    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает."
+    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает.",
+    "pt-BR": "Nenhum modelo Open Flight tem um voo de teste registrado ainda. Os números de desempenho são estimativas do modelo. Construa-o, lance-o e registre o que acontece antes de descrever como ele voa.",
+    "zh-Hans": "目前还没有 Open Flight 设计的试飞记录。性能数据为模型估算值。在描述它的飞行表现前，请先制作、投掷并记录实际飞行情况。",
+    "de": "Für noch kein Open Flight-Design gibt es einen aufgezeichneten Testflug. Die Leistungsdaten sind Modellschätzungen. Baue es, starte es und halte fest, was passiert, bevor du beschreibst, wie es fliegt.",
+    "fr": "Aucun modèle Open Flight n’a encore de vol d’essai enregistré. Les chiffres de performance sont des estimations. Construis-le, lance-le et note ce qui se passe avant de décrire comment il vole.",
+    "it": "Nessun progetto Open Flight ha ancora un volo di prova registrato. I dati sulle prestazioni sono stime del modello. Costruiscilo, lancialo e annota cosa succede prima di descrivere come vola.",
+    "ja": "Open Flightの機体には、まだ記録されたテスト飛行がありません。性能の数値はモデルの推定値です。飛び方を説明する前に、まず作って飛ばし、どう飛んだかを記録しましょう。",
+    "tr": "Henüz hiçbir Open Flight tasarımının kayıtlı bir deneme uçuşu yok. Performans değerleri model tahminleridir. Nasıl uçtuğunu tanımlamadan önce onu yapın, fırlatın ve ne olduğunu kaydedin."
   }
 }

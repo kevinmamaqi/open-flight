@@ -1,4 +1,4 @@
-import localizedCopy from "../../assets/copy/book/chapters/space.json?v=f622ac1bf4f9" with { type: "json" }
+import localizedCopy from "../../assets/copy/book/chapters/space.json?v=ce7d156b2efd" with { type: "json" }
 // Chapter 8 · Beyond the sky. One source for the chapter page and the book.
 // Same contract as how-it-flies.js, plus `meta` (fallback title, standfirst and number until
 // catalog.js lists the chapter) and `photo` (a photo slot id the lead supplies).

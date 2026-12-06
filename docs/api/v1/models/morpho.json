@@ -6,28 +6,63 @@
   "name": {
     "en": "Blue morpho",
     "es": "Morfo azul",
-    "ru": "Голубой морфо"
+    "ru": "Голубой морфо",
+    "pt-BR": "Morfo-azul",
+    "zh-Hans": "大蓝闪蝶",
+    "de": "Blauer Morphofalter",
+    "fr": "Morpho bleu",
+    "it": "Farfalla morfo blu",
+    "ja": "モルフォチョウ",
+    "tr": "Mavi morfo"
   },
   "summary": {
     "en": "A paper glider with a blue morpho’s wings",
     "es": "Planeador de papel con alas de morfo azul",
-    "ru": "Бумажный планёр с крыльями голубой морфо"
+    "ru": "Бумажный планёр с крыльями голубой морфо",
+    "pt-BR": "Um planador de papel com asas de borboleta morfo-azul",
+    "zh-Hans": "一架拥有大蓝闪蝶翅膀的纸滑翔机",
+    "de": "Ein Papiergleiter mit den Flügeln eines Blauen Morphofalters",
+    "fr": "Un planeur en papier avec les ailes d'un morpho bleu",
+    "it": "Un aliante di carta con le ali di una farfalla morfo blu",
+    "ja": "モルフォチョウの羽を持つ紙グライダー",
+    "tr": "Mavi morfo kanatlı bir kâğıt planör"
   },
   "flight": {
     "en": "Glider · smooth push",
     "es": "Planeador · empuje suave",
-    "ru": "Планёр · плавный толчок"
+    "ru": "Планёр · плавный толчок",
+    "pt-BR": "Planador · empurrão suave",
+    "zh-Hans": "滑翔机 · 平稳推出",
+    "de": "Gleiter · sanfter Schub",
+    "fr": "Planeur · poussée fluide",
+    "it": "Aliante · spinta fluida",
+    "ja": "グライダー · なめらかに押し出す",
+    "tr": "Planör · yumuşak itiş"
   },
   "provenance": {
     "en": "Paper glider",
     "es": "Planeador de papel",
-    "ru": "Бумажный планёр"
+    "ru": "Бумажный планёр",
+    "pt-BR": "Planador de papel",
+    "zh-Hans": "纸滑翔机",
+    "de": "Papiergleiter",
+    "fr": "Planeur en papier",
+    "it": "Aliante di carta",
+    "ja": "紙グライダー",
+    "tr": "Kâğıt planör"
   },
   "basedOn": null,
   "page": {
     "en": "https://openflight.design/butterflies/morpho/",
     "es": "https://openflight.design/es/butterflies/morpho/",
-    "ru": "https://openflight.design/ru/butterflies/morpho/"
+    "ru": "https://openflight.design/ru/butterflies/morpho/",
+    "pt-BR": "https://openflight.design/pt-br/butterflies/morpho/",
+    "zh-Hans": "https://openflight.design/zh-hans/butterflies/morpho/",
+    "de": "https://openflight.design/de/butterflies/morpho/",
+    "fr": "https://openflight.design/fr/butterflies/morpho/",
+    "it": "https://openflight.design/it/butterflies/morpho/",
+    "ja": "https://openflight.design/ja/butterflies/morpho/",
+    "tr": "https://openflight.design/tr/butterflies/morpho/"
   },
   "detail": "https://openflight.design/api/v1/models/morpho.json",
   "image": "https://openflight.design/assets/atlas/morpho-k3-natural.svg",
@@ -35,29 +70,64 @@
     "A4": {
       "en": "https://openflight.design/library/morpho-k3-A4-en.pdf",
       "es": "https://openflight.design/library/morpho-k3-A4-es.pdf",
-      "ru": "https://openflight.design/library/morpho-k3-A4-ru.pdf"
+      "ru": "https://openflight.design/library/morpho-k3-A4-ru.pdf",
+      "pt-BR": "https://openflight.design/downloads/pt-br/library/morpho-k3-A4-pt-BR.pdf",
+      "zh-Hans": "https://openflight.design/downloads/zh-hans/library/morpho-k3-A4-zh-Hans.pdf",
+      "de": "https://openflight.design/downloads/de/library/morpho-k3-A4-de.pdf",
+      "fr": "https://openflight.design/downloads/fr/library/morpho-k3-A4-fr.pdf",
+      "it": "https://openflight.design/downloads/it/library/morpho-k3-A4-it.pdf",
+      "ja": "https://openflight.design/downloads/ja/library/morpho-k3-A4-ja.pdf",
+      "tr": "https://openflight.design/downloads/tr/library/morpho-k3-A4-tr.pdf"
     },
     "US_LETTER": {
       "en": "https://openflight.design/library/morpho-k3-US_LETTER-en.pdf",
       "es": "https://openflight.design/library/morpho-k3-US_LETTER-es.pdf",
-      "ru": "https://openflight.design/library/morpho-k3-US_LETTER-ru.pdf"
+      "ru": "https://openflight.design/library/morpho-k3-US_LETTER-ru.pdf",
+      "pt-BR": "https://openflight.design/downloads/pt-br/library/morpho-k3-US_LETTER-pt-BR.pdf",
+      "zh-Hans": "https://openflight.design/downloads/zh-hans/library/morpho-k3-US_LETTER-zh-Hans.pdf",
+      "de": "https://openflight.design/downloads/de/library/morpho-k3-US_LETTER-de.pdf",
+      "fr": "https://openflight.design/downloads/fr/library/morpho-k3-US_LETTER-fr.pdf",
+      "it": "https://openflight.design/downloads/it/library/morpho-k3-US_LETTER-it.pdf",
+      "ja": "https://openflight.design/downloads/ja/library/morpho-k3-US_LETTER-ja.pdf",
+      "tr": "https://openflight.design/downloads/tr/library/morpho-k3-US_LETTER-tr.pdf"
     }
   },
   "lab": {
     "en": "https://openflight.design/costa.html?lang=en&species=morpho",
     "es": "https://openflight.design/costa.html?lang=es&species=morpho",
-    "ru": "https://openflight.design/costa.html?lang=ru&species=morpho"
+    "ru": "https://openflight.design/costa.html?lang=ru&species=morpho",
+    "pt-BR": "https://openflight.design/pt-br/costa.html?species=morpho",
+    "zh-Hans": "https://openflight.design/zh-hans/costa.html?species=morpho",
+    "de": "https://openflight.design/de/costa.html?species=morpho",
+    "fr": "https://openflight.design/fr/costa.html?species=morpho",
+    "it": "https://openflight.design/it/costa.html?species=morpho",
+    "ja": "https://openflight.design/ja/costa.html?species=morpho",
+    "tr": "https://openflight.design/tr/costa.html?species=morpho"
   },
   "license": "CC-BY-NC-4.0",
   "credit": {
     "en": "Blue morpho (B2) by Open Flight. openflight.design/butterflies/morpho/ · CC BY-NC 4.0",
     "es": "«Morfo azul» (B2), de Open Flight. openflight.design/es/butterflies/morpho/ · CC BY-NC 4.0",
-    "ru": "«Голубой морфо» (B2), Open Flight. openflight.design/ru/butterflies/morpho/ · CC BY-NC 4.0"
+    "ru": "«Голубой морфо» (B2), Open Flight. openflight.design/ru/butterflies/morpho/ · CC BY-NC 4.0",
+    "pt-BR": "Morfo-azul (B2) por Open Flight. openflight.design/butterflies/morpho/ · CC BY-NC 4.0",
+    "zh-Hans": "大蓝闪蝶 (B2)，作者 Open Flight。openflight.design/butterflies/morpho/ · CC BY-NC 4.0",
+    "de": "Blauer Morphofalter (B2) von Open Flight. openflight.design/butterflies/morpho/ · CC BY-NC 4.0",
+    "fr": "Morpho bleu (B2) par Open Flight. openflight.design/butterflies/morpho/ · CC BY-NC 4.0",
+    "it": "Morfo blu (B2) di Open Flight. openflight.design/butterflies/morpho/ · CC BY-NC 4.0",
+    "ja": "Blue morpho (B2) by Open Flight. openflight.design/butterflies/morpho/ · CC BY-NC 4.0",
+    "tr": "Mavi morfo (B2), Open Flight tarafından. openflight.design/butterflies/morpho/ · CC BY-NC 4.0"
   },
   "materials": {
     "en": "120 g/m² paper, scissors, ruler, one 33 mm clip and a spare, and a glue stick",
     "es": "Papel de 120 g/m², tijeras, regla, un clip de 33 mm y otro de repuesto, y pegamento de barra",
-    "ru": "Бумага 120 г/м², ножницы, линейка, скрепка 33 мм и запасная, клей-карандаш"
+    "ru": "Бумага 120 г/м², ножницы, линейка, скрепка 33 мм и запасная, клей-карандаш",
+    "pt-BR": "Papel de 120 g/m², tesoura, régua, um clipe de 33 mm e um reserva, e cola em bastão",
+    "zh-Hans": "120 g/m² 纸张、剪刀、直尺、一个 33 mm 回形针及备用回形针，以及固体胶棒",
+    "de": "120 g/m² Papier, Schere, Lineal, eine 33 mm Büroklammer und eine als Ersatz sowie ein Klebestift",
+    "fr": "Papier 120 g/m², ciseaux, règle, un trombone de 33 mm et un de rechange, et un bâton de colle",
+    "it": "Carta da 120 g/m², forbici, righello, una graffetta da 33 mm e una di riserva, e una colla stick",
+    "ja": "120 g/m²の紙、はさみ、定規、33 mmのクリップ1個と予備1個、スティックのり",
+    "tr": "120 g/m² kâğıt, makas, cetvel, bir 33 mm ataş ve bir yedek, ve bir stick yapıştırıcı"
   },
   "steps": {
     "en": [
@@ -209,12 +279,369 @@
         "action": "Плавно толкни её вперёд, нос ровно, примерно со скоростью лёгкого бега. Пикирует — подними оба задних язычка на 1–2 мм. Взмывает и зависает — выпрями их.",
         "check": "Поворачивает влево — чуть подними правый язычок (если смотреть с хвоста). Вправо — левый."
       }
+    ],
+    "pt-BR": [
+      {
+        "step": 1,
+        "title": "Cortar",
+        "action": "Corte o contorno contínuo. Corte o V entre cada antena e a aba escura do nariz, e os quatro cortes curtos na parte de trás das asas traseiras.",
+        "check": "Uma peça só. A aba do nariz fica solta das duas antenas."
+      },
+      {
+        "step": 2,
+        "title": "Vincar",
+        "action": "Apoie uma régua em cada linha tracejada e passe uma caneta esferográfica sem tinta por cima.",
+        "check": "Cada linha de dobra mostra um sulco."
+      },
+      {
+        "step": 3,
+        "title": "Dobrar as bordas dianteiras",
+        "action": "Dobre cada tira bege (3) para baixo da asa dianteira na linha traço-ponto. Um pouco de cola em bastão sob a tira deixa a asa mais firme.",
+        "check": "A borda dianteira vai reta da cabeça até a ponta da asa, dobrada em duas camadas."
+      },
+      {
+        "step": 4,
+        "title": "Esconder a aba do nariz",
+        "action": "Dobre a aba escura do nariz (4) para baixo, atrás da cabeça, na linha traço-ponto. Aperte bem.",
+        "check": "A aba fica reta atrás da cabeça. Os olhos ficam virados para baixo."
+      },
+      {
+        "step": 5,
+        "title": "Dobrar o corpo",
+        "action": "Dobre ao meio na linha central tracejada (5), com as cores para dentro. A aba do nariz envolve a frente do corpo.",
+        "check": "Agora os olhos aparecem nos dois lados da cabeça."
+      },
+      {
+        "step": 6,
+        "title": "Abrir as asas",
+        "action": "Dobre cada asa para fora na linha traço-ponto da raiz (6). Ajuste um V raso com a tira de altura das pontas.",
+        "check": "O corpo é fundo na cabeça e raso na cauda. As duas pontas das asas ficam na mesma altura."
+      },
+      {
+        "step": 7,
+        "title": "Prender o clipe e equilibrar",
+        "action": "Deslize um clipe reto por fora da quilha, na frente, sob as asas e sobre a aba do nariz. Nada na cabeça nem nas asas. Apoie as asas em dois dedos sob os pontos verdes.",
+        "check": "Ela fica nivelada. A cauda cai: empurre o clipe até o fim. Ainda cai, ou empina no voo: deslize um segundo clipe sobre o primeiro. O nariz cai: deslize o clipe 2 mm para trás."
+      },
+      {
+        "step": 8,
+        "title": "Lançar e ajustar",
+        "action": "Empurre suavemente para a frente, com o nariz nivelado, na velocidade de um trote. Mergulha: dobre as duas abas das asas traseiras para cima 1–2 mm. Sobe e estola: achate-as.",
+        "check": "Vira para a esquerda: levante um pouco a aba direita (olhando da cauda). Vira para a direita: a aba esquerda."
+      }
+    ],
+    "zh-Hans": [
+      {
+        "step": 1,
+        "title": "裁剪",
+        "action": "沿实线轮廓剪下。剪开每根触角与深色鼻端折片之间的 V 形缺口，以及后翅后缘的四道短切口。",
+        "check": "保持为一整张。鼻端折片与两根触角完全分开。"
+      },
+      {
+        "step": 2,
+        "title": "压痕",
+        "action": "将直尺对齐每条虚线，用没水的圆珠笔沿尺边压出折痕。",
+        "check": "每条折线上都出现一道压痕。"
+      },
+      {
+        "step": 3,
+        "title": "折出前缘",
+        "action": "沿点划线将两条浅褐色长条（3）折到前翅下方。在长条下涂一点固体胶能让翅膀更挺括。",
+        "check": "前缘从头部到翼尖呈笔直的双层边。"
+      },
+      {
+        "step": 4,
+        "title": "折入鼻端折片",
+        "action": "沿点划线将深色鼻端折片（4）向后下方折到头部背面。用力压实。",
+        "check": "折片平贴在头部背面，眼睛朝下。"
+      },
+      {
+        "step": 5,
+        "title": "折出机身",
+        "action": "沿中心虚线（5）对折，图案朝内。鼻端折片包住机身前端。",
+        "check": "此时头部两侧都能看到眼睛。"
+      },
+      {
+        "step": 6,
+        "title": "展开翅膀",
+        "action": "沿翅膀根部的点划线（6）将两侧翅膀向外折开。用翼尖高度量条调出浅 V 形。",
+        "check": "机身头部深、尾部浅。两侧翼尖高度相同。"
+      },
+      {
+        "step": 7,
+        "title": "夹回形针并调平衡",
+        "action": "将一个回形针平推到龙骨前部外侧，位于翅膀下方、压住鼻端折片。头部和翅膀上不要夹东西。用两根指尖托在绿色圆点下方试平衡。",
+        "check": "它保持水平。尾部下沉：把回形针推到底。仍然下沉，或飞行中向上翻：在第一个回形针上再套一个回形针。鼻端下沉：把回形针向后移 2 mm。"
+      },
+      {
+        "step": 8,
+        "title": "投掷与微调",
+        "action": "保持鼻端水平，以大约慢跑的速度平稳向前推出。俯冲：将两侧后翅小片向上折 1–2 mm。爬升并失速：将它们压平。",
+        "check": "向左偏转：把右侧小片略微抬起（从尾部往前看）。向右偏转：抬起左侧小片。"
+      }
+    ],
+    "de": [
+      {
+        "step": 1,
+        "title": "Schneiden",
+        "action": "Schneide die durchgezogene Außenlinie aus. Schneide das V zwischen jedem Fühler und der dunklen Nasenklappe sowie die vier kurzen Schlitze hinten an den Hinterflügeln ein.",
+        "check": "Ein Stück. Die Nasenklappe ist von beiden Fühlern frei."
+      },
+      {
+        "step": 2,
+        "title": "Rillen",
+        "action": "Lege ein Lineal auf jede gestrichelte Linie und fahre mit einem leeren Kugelschreiber fest darüber.",
+        "check": "Jede Falzlinie zeigt eine Rille."
+      },
+      {
+        "step": 3,
+        "title": "Vorderkanten falten",
+        "action": "Falte jeden hellbraunen Streifen (3) an der Strichpunktlinie unter seinen Vorderflügel. Etwas Klebestift unter dem Streifen macht den Flügel steifer.",
+        "check": "Die Vorderkante verläuft gerade vom Kopf bis zur Flügelspitze, doppelt gelegt."
+      },
+      {
+        "step": 4,
+        "title": "Nasenklappe einschlagen",
+        "action": "Falte die dunkle Nasenklappe (4) an ihrer Strichpunktlinie nach unten, hinter den Kopf. Fest andrücken.",
+        "check": "Die Klappe liegt flach hinter dem Kopf. Ihre Augen zeigen nach unten."
+      },
+      {
+        "step": 5,
+        "title": "Rumpf falten",
+        "action": "Falte ihn an der gestrichelten Mittellinie (5) zur Hälfte, Farben innen. Die Nasenklappe legt sich um die Vorderseite des Rumpfes.",
+        "check": "Die Augen sind jetzt auf beiden Seiten des Kopfes zu sehen."
+      },
+      {
+        "step": 6,
+        "title": "Flügel öffnen",
+        "action": "Falte jeden Flügel an seiner Strichpunkt-Wurzellinie (6) wieder nach außen. Stelle mit dem Spitzenhöhen-Streifen ein flaches V ein.",
+        "check": "Der Rumpf ist am Kopf tief und am Schwanz flach. Beide Flügelspitzen sind gleich hoch."
+      },
+      {
+        "step": 7,
+        "title": "Klammer und Gleichgewicht",
+        "action": "Schiebe eine Büroklammer flach auf die Außenseite des Kiels ganz vorne, unter den Flügeln, über die Nasenklappe. Nichts auf den Kopf oder die Flügel. Lege die Flügel auf zwei Fingerspitzen unter den grünen Punkten.",
+        "check": "Er bleibt waagerecht. Heck sinkt: schiebe die Klammer ganz auf. Sinkt immer noch oder kippt im Flug hoch: schiebe eine zweite Klammer über die erste. Nase sinkt: schiebe die Klammer 2 mm zurück."
+      },
+      {
+        "step": 8,
+        "title": "Starten und trimmen",
+        "action": "Schiebe ihn ruhig nach vorn, Nase waagerecht, etwa so schnell wie beim Joggen. Taucht ab: biege beide Hinterflügel-Klappen 1–2 mm nach oben. Steigt und reißt ab: mache sie flach.",
+        "check": "Dreht nach links: hebe die rechte Klappe ein wenig an (von hinten gesehen). Dreht nach rechts: die linke Klappe."
+      }
+    ],
+    "fr": [
+      {
+        "step": 1,
+        "title": "Découper",
+        "action": "Découpe le contour plein. Découpe le V entre chaque antenne et le rabat de nez foncé, ainsi que les quatre petites fentes à l'arrière des ailes arrière.",
+        "check": "Une seule pièce. Le rabat de nez est détaché des deux antennes."
+      },
+      {
+        "step": 2,
+        "title": "Marquer les plis",
+        "action": "Pose une règle sur chaque ligne en pointillés et appuie le long avec un stylo à bille vide.",
+        "check": "Chaque ligne de pliage montre un sillon."
+      },
+      {
+        "step": 3,
+        "title": "Plier les bords avant",
+        "action": "Plie chaque bande beige (3) sous son aile avant sur la ligne mixte. Un peu de colle en bâton sous la bande rend l'aile plus rigide.",
+        "check": "Le bord avant va tout droit de la tête au bout de l'aile, doublé."
+      },
+      {
+        "step": 4,
+        "title": "Rentrer le rabat de nez",
+        "action": "Plie le rabat de nez foncé (4) en dessous, derrière la tête, sur sa ligne mixte. Appuie fort.",
+        "check": "Le rabat est à plat derrière la tête. Ses yeux regardent vers le bas."
+      },
+      {
+        "step": 5,
+        "title": "Plier le corps",
+        "action": "Plie en deux sur la ligne centrale en pointillés (5), couleurs à l'intérieur. Le rabat de nez enveloppe l'avant du corps.",
+        "check": "Les yeux apparaissent maintenant des deux côtés de la tête."
+      },
+      {
+        "step": 6,
+        "title": "Ouvrir les ailes",
+        "action": "Replie chaque aile vers l'extérieur sur sa ligne de base mixte (6). Règle un léger V avec la bande de hauteur des pointes.",
+        "check": "Le corps est haut à la tête et bas à la queue. Les deux pointes d'ailes sont à la même hauteur."
+      },
+      {
+        "step": 7,
+        "title": "Trombone et équilibre",
+        "action": "Glisse un trombone à plat sur l'extérieur de la quille à l'avant, sous les ailes, par-dessus le rabat de nez. Rien sur la tête ni sur les ailes. Pose les ailes sur deux bouts de doigts sous les points verts.",
+        "check": "Il reste à plat. La queue tombe : enfonce le trombone à fond. Elle tombe encore, ou se cabre en vol : glisse un deuxième trombone par-dessus le premier. Le nez tombe : recule le trombone de 2 mm."
+      },
+      {
+        "step": 8,
+        "title": "Lancer et régler",
+        "action": "Pousse-le doucement vers l'avant, nez à l'horizontale, à peu près à la vitesse d'un petit footing. Il pique : relève les deux languettes des ailes arrière de 1–2 mm. Il monte et décroche : aplatis-les.",
+        "check": "Il tourne à gauche : relève un peu la languette droite (vue de la queue). Il tourne à droite : la languette gauche."
+      }
+    ],
+    "it": [
+      {
+        "step": 1,
+        "title": "Taglia",
+        "action": "Taglia il contorno continuo. Taglia la V tra ciascuna antenna e la linguetta scura del naso, e i quattro taglietti sul retro delle ali posteriori.",
+        "check": "Un pezzo unico. La linguetta del naso è separata da entrambe le antenne."
+      },
+      {
+        "step": 2,
+        "title": "Incidi",
+        "action": "Appoggia un righello su ogni linea tratteggiata e premi lungo la linea con una penna a sfera scarica.",
+        "check": "Ogni linea di piega mostra un solco."
+      },
+      {
+        "step": 3,
+        "title": "Piega i bordi anteriori",
+        "action": "Piega ogni striscia marrone chiaro (3) sotto la sua ala anteriore lungo la linea tratto-punto. Un po' di colla stick sotto la striscia rende l'ala più rigida.",
+        "check": "Il bordo anteriore corre dritto dalla testa alla punta dell'ala, raddoppiato."
+      },
+      {
+        "step": 4,
+        "title": "Ripiega la linguetta del naso",
+        "action": "Piega la linguetta scura del naso (4) verso il basso, dietro la testa, lungo la sua linea tratto-punto. Premi forte.",
+        "check": "La linguetta giace piatta dietro la testa. I suoi occhi guardano in basso."
+      },
+      {
+        "step": 5,
+        "title": "Piega il corpo",
+        "action": "Piega a metà lungo la linea centrale tratteggiata (5), con i colori all'interno. La linguetta del naso avvolge la parte anteriore del corpo.",
+        "check": "Ora gli occhi si vedono su entrambi i lati della testa."
+      },
+      {
+        "step": 6,
+        "title": "Apri le ali",
+        "action": "Piega ogni ala verso l'esterno lungo la sua linea di base tratto-punto (6). Imposta una V poco profonda con la striscia per l'altezza delle punte.",
+        "check": "Il corpo è alto alla testa e basso alla coda. Entrambe le punte delle ali sono alla stessa altezza."
+      },
+      {
+        "step": 7,
+        "title": "Graffetta ed equilibrio",
+        "action": "Infila una graffetta piatta all'esterno della chiglia sulla parte anteriore, sotto le ali, sopra la linguetta del naso. Niente sulla testa o sulle ali. Appoggia le ali su due polpastrelli sotto i punti verdi.",
+        "check": "Rimane dritta. La coda scende: spingi la graffetta fino in fondo. Scende ancora, o si impenna in volo: infila una seconda graffetta sopra la prima. Il naso scende: sposta la graffetta indietro di 2 mm."
+      },
+      {
+        "step": 8,
+        "title": "Lancio e regolazione",
+        "action": "Spingila dolcemente in avanti, con il naso dritto, veloce circa come una corsetta. Picchia: piega entrambe le alette delle ali posteriori verso l'alto di 1–2 mm. Sale e stalla: appiattiscile.",
+        "check": "Gira a sinistra: alza un po' l'aletta destra (vista dalla coda). Gira a destra: l'aletta sinistra."
+      }
+    ],
+    "ja": [
+      {
+        "step": 1,
+        "title": "切る",
+        "action": "実線の輪郭を切り抜きます。各触角と濃い色の鼻フラップの間のV字部分、および後翅の後ろにある4本の短い切り込みを切ります。",
+        "check": "1つのパーツになります。鼻フラップは両方の触角から切り離されています。"
+      },
+      {
+        "step": 2,
+        "title": "折り筋をつける",
+        "action": "すべての破線に定規を当て、インクの出ないボールペンでなぞって筋をつけます。",
+        "check": "各折り線に溝ができます。"
+      },
+      {
+        "step": 3,
+        "title": "前縁を折る",
+        "action": "各黄褐色の帯（3）を一点鎖線に沿って前翅の下側へ折ります。帯の下にスティックのりを塗ると翼が丈夫になります。",
+        "check": "前縁が頭から翼端まで一直線に二重になります。"
+      },
+      {
+        "step": 4,
+        "title": "鼻フラップを折り込む",
+        "action": "濃い色の鼻フラップ（4）を、頭の後ろの一点鎖線に沿って下側へ折ります。しっかり押さえます。",
+        "check": "フラップが頭の後ろで平らになります。目は下を向きます。"
+      },
+      {
+        "step": 5,
+        "title": "胴体を折る",
+        "action": "中央の破線（5）で色のある面を内側にして半分に折ります。鼻フラップが胴体の前側を包み込みます。",
+        "check": "頭の両側に目が見えるようになります。"
+      },
+      {
+        "step": 6,
+        "title": "翼を広げる",
+        "action": "各翼を付け根の一点鎖線（6）で外側へ折り戻します。翼端高さゲージを使って浅いV字にします。",
+        "check": "胴体は頭側が深く、尾側が浅くなります。左右の翼端は同じ高さです。"
+      },
+      {
+        "step": 7,
+        "title": "クリップを付けてつり合いを取る",
+        "action": "翼の下、鼻フラップの上にあるキール前端の外側に、クリップ1個を平らに差し込みます。頭や翼には何も付けません。緑の点の下に2本の指先を当てて翼を乗せます。",
+        "check": "水平を保ちます。尾が下がる場合：クリップを奥までしっかり差し込みます。それでも下がる、または飛行中に上へひっくり返る場合：2個目のクリップを1個目の上に重ねます。鼻先が下がる場合：クリップを2 mm後ろへずらします。"
+      },
+      {
+        "step": 8,
+        "title": "飛ばして調整する",
+        "action": "鼻先を水平にし、ジョギングくらいの速さで前へ滑らかに押し出します。急降下する場合：両方の後翅タブを1〜2 mm上に曲げます。急上昇して失速する場合：平らに戻します。",
+        "check": "左へ曲がる場合：（尾から見て）右のタブを少し上げます。右へ曲がる場合：左のタブを上げます。"
+      }
+    ],
+    "tr": [
+      {
+        "step": 1,
+        "title": "Kes",
+        "action": "Düz dış çizgiyi kes. Her anten ile koyu renkli burun kapağı arasındaki V şeklini ve arka kanatların arkasındaki dört kısa yarığı kes.",
+        "check": "Tek parça. Burun kapağı her iki antenden de ayrılmış durumda."
+      },
+      {
+        "step": 2,
+        "title": "İz aç",
+        "action": "Her kesikli çizginin üzerine bir cetvel koy ve boş bir tükenmez kalemle üzerinden bastırarak geç.",
+        "check": "Her kat çizgisinde bir oluk görünür."
+      },
+      {
+        "step": 3,
+        "title": "Ön kenarları katla",
+        "action": "Her açık kahverengi şeridi (3) noktalı-kesikli çizgiden ön kanadının altına katla. Şeridin altına stick yapıştırıcı sürmek kanadı daha sert yapar.",
+        "check": "Ön kenar baştan kanat ucuna kadar düz uzanır ve iki katlıdır."
+      },
+      {
+        "step": 4,
+        "title": "Burun kapağını kıvır",
+        "action": "Koyu renkli burun kapağını (4) noktalı-kesikli çizgisinden başın arkasına, alta doğru katla. İyice bastır.",
+        "check": "Kapak başın arkasında düz durur. Gözleri aşağı bakar."
+      },
+      {
+        "step": 5,
+        "title": "Gövdeyi katla",
+        "action": "Kesikli orta çizgiden (5) renkler içte kalacak şekilde ikiye katla. Burun kapağı gövdenin önünü sarar.",
+        "check": "Gözler artık başın her iki yanında da görünür."
+      },
+      {
+        "step": 6,
+        "title": "Kanatları aç",
+        "action": "Her kanadı noktalı-kesikli kök çizgisinden (6) dışa doğru geri katla. Uç yüksekliği şeridiyle sığ bir V şekli ver.",
+        "check": "Gövde başta derin, kuyrukta sığdır. Her iki kanat ucu da aynı yüksekliktedir."
+      },
+      {
+        "step": 7,
+        "title": "Ataş tak ve dengele",
+        "action": "Bir ataşı kanatların altından, burun kapağının üzerinden omurganın ön kısmının dışına düz bir şekilde geçir. Başta veya kanatlarda hiçbir şey olmasın. Kanatları yeşil noktaların altından iki parmak ucuna yerleştir.",
+        "check": "Düz durur. Kuyruk düşüyorsa: ataşı sonuna kadar it. Hâlâ düşüyorsa veya uçuşta yukarı kalkıyorsa: ilkinin üzerine ikinci bir ataş tak. Burun düşüyorsa: ataşı 2 mm geriye kaydır."
+      },
+      {
+        "step": 8,
+        "title": "Fırlat ve ayarla",
+        "action": "Burnu yatay tutarak, hafif koşu hızında ileri doğru yumuşakça it. Dalış yapıyorsa: her iki arka kanat kulakçığını 1–2 mm yukarı bük. Yükselip tutunmayı kaybediyorsa: onları düzleştir.",
+        "check": "Sola dönüyorsa: sağ kulakçığı biraz yukarı kaldır (kuyruktan bakıldığında). Sağa dönüyorsa: sol kulakçığı."
+      }
     ]
   },
   "launch": {
     "en": "Hold the body under the wings between finger and thumb, nose level. Stand still in a room without draughts. Push forward smoothly, about as fast as a jog, and let go. Do not throw it upward. Mark where it first touches the floor.",
     "es": "Sujeta el cuerpo por debajo de las alas entre el índice y el pulgar, con el morro recto. Quédate quieto en una sala sin corrientes. Empújala hacia delante con suavidad, a la velocidad de un trote, y suéltala. No la lances hacia arriba. Marca dónde toca el suelo por primera vez.",
-    "ru": "Держите корпус под крыльями большим и указательным пальцами, нос горизонтально. Встаньте неподвижно в комнате без сквозняков. Плавно толкните модель вперёд, примерно со скоростью лёгкого бега, и отпустите. Не бросайте вверх. Отметьте место первого касания пола."
+    "ru": "Держите корпус под крыльями большим и указательным пальцами, нос горизонтально. Встаньте неподвижно в комнате без сквозняков. Плавно толкните модель вперёд, примерно со скоростью лёгкого бега, и отпустите. Не бросайте вверх. Отметьте место первого касания пола.",
+    "pt-BR": "Segure o corpo sob as asas entre o indicador e o polegar, com o nariz nivelado. Fique parado em um local sem vento. Empurre suavemente para a frente, na velocidade de um trote, e solte. Não jogue para cima. Marque onde ela toca o chão primeiro.",
+    "zh-Hans": "用拇指和食指捏住翅膀下方的机身，保持鼻端水平。站在无穿堂风的房间里，身体站稳。以大约慢跑的速度平稳向前推出并松手。不要向上抛。记下它第一次触地的位置。",
+    "de": "Halte den Rumpf unter den Flügeln zwischen Daumen und Zeigefinger, Nase waagerecht. Stehe still in einem Raum ohne Zugluft. Schiebe ihn ruhig nach vorn, etwa so schnell wie beim Joggen, und lass los. Wirf ihn nicht nach oben. Markiere, wo er zuerst den Boden berührt.",
+    "fr": "Tiens le corps sous les ailes entre le pouce et l'index, nez à l'horizontale. Tiens-toi immobile dans une pièce sans courants d'air. Pousse doucement vers l'avant, à peu près à la vitesse d'un petit footing, et lâche. Ne le lance pas vers le haut. Marque l'endroit où il touche le sol en premier.",
+    "it": "Tieni il corpo sotto le ali tra pollice e indice, con il naso dritto. Resta fermo in una stanza senza correnti d'aria. Spingi in avanti dolcemente, veloce circa come una corsetta, e lascia andare. Non lanciarla verso l'alto. Segna dove tocca terra per la prima volta.",
+    "ja": "翼の下の胴体を指と親指で持ち、鼻先を水平にします。風のない部屋で立ち止まります。ジョギングくらいの速さで前へ滑らかに押し出して離します。上向きに投げないでください。最初に床に触れた場所に印をつけます。",
+    "tr": "Gövdeyi kanatların altından başparmak ve işaret parmağınla tut, burun yatay olsun. Hava akımı olmayan bir odada sabit dur. Hafif koşu hızında ileri doğru yumuşakça it ve bırak. Yukarı doğru fırlatma. Yere ilk değdiği yeri işaretle."
   },
   "trim": {
     "en": {
@@ -303,6 +730,209 @@
         }
       ],
       "note": "Что попробовать. Эти советы основаны на поведении бумажных планёров. На этой модели их ещё не проверяли."
+    },
+    "pt-BR": {
+      "rows": [
+        {
+          "see": "Mergulha direto no chão",
+          "fix": "Dobre as duas abas para cima 1–2 mm. Ainda mergulhando: deslize um clipe um pouco para trás. Ela ainda deve se equilibrar nos pontos."
+        },
+        {
+          "see": "Sobe rápido, desacelera e cai",
+          "fix": "Achate as duas abas. Confira se ela se equilibra nos pontos."
+        },
+        {
+          "see": "Vira para um lado",
+          "fix": "Dobre um pouco para cima a aba do lado de fora da curva: a aba direita para curva à esquerda, a aba esquerda para curva à direita."
+        },
+        {
+          "see": "Cai logo após o lançamento",
+          "fix": "Empurre um pouco mais rápido. Depois confira as abas."
+        },
+        {
+          "see": "Gira ou entra em espiral",
+          "fix": "Confira as duas pontas na tira: mesma altura. Depois levante um pouco as duas."
+        },
+        {
+          "see": "As asas batem ou caem",
+          "fix": "Cole as tiras beges dianteiras sob as asas. Use papel de 120 g/m² com as asas ao longo do lado comprido. Tente uma envergadura menor."
+        }
+      ],
+      "note": "O que tentar. Esses ajustes seguem como planadores de papel se comportam. Eles ainda não foram testados neste modelo."
+    },
+    "zh-Hans": {
+      "rows": [
+        {
+          "see": "一头扎向地面",
+          "fix": "将两侧小片向上折 1–2 mm。仍俯冲：将一个回形针略微向后移。移动后仍需在圆点处保持平衡。"
+        },
+        {
+          "see": "向上猛冲、减速，随后下坠",
+          "fix": "将两侧小片压平。检查是否在圆点处平衡。"
+        },
+        {
+          "see": "向一侧偏转",
+          "fix": "将转向外侧的小片略微向上折：左转折右侧小片，右转折左侧小片。"
+        },
+        {
+          "see": "出手后直接下坠",
+          "fix": "推得稍微快一点，然后再检查尾翼小片。"
+        },
+        {
+          "see": "翻滚或螺旋下坠",
+          "fix": "用量条检查两侧翼尖：保持同一高度，然后将两侧略微抬高一点。"
+        },
+        {
+          "see": "翅膀扑动或下垂",
+          "fix": "把浅褐色前缘长条粘在翅膀下方。改用 120 g/m² 纸张，并让翅膀沿纸张长边方向排版。也可以试试更小的翼展。"
+        }
+      ],
+      "note": "可尝试的调整。这些修正方法基于纸滑翔机的飞行规律，尚未在本款设计上经过实测。"
+    },
+    "de": {
+      "rows": [
+        {
+          "see": "In den Boden stürzt",
+          "fix": "Biege beide Klappen 1–2 mm nach oben. Taucht immer noch ab: schiebe eine Klammer ein wenig zurück. Er muss noch auf den Punkten balancieren."
+        },
+        {
+          "see": "Bäumt sich auf, wird langsamer und fällt dann",
+          "fix": "Mache beide Klappen flach. Prüfe, ob er auf den Punkten balanciert."
+        },
+        {
+          "see": "Dreht zu einer Seite",
+          "fix": "Biege die Klappe auf der Außenseite der Kurve ein wenig nach oben: die rechte Klappe bei einer Linkskurve, die linke Klappe bei einer Rechtskurve."
+        },
+        {
+          "see": "Fällt direkt nach dem Start",
+          "fix": "Schiebe etwas schneller. Prüfe dann die Klappen."
+        },
+        {
+          "see": "Rollt sich um oder fliegt Spiralen",
+          "fix": "Prüfe beide Spitzen am Streifen: gleiche Höhe. Hebe dann beide ein wenig an."
+        },
+        {
+          "see": "Die Flügel flattern oder hängen durch",
+          "fix": "Klebe die hellbraunen Vorderstreifen unter die Flügel. Verwende 120 g/m² Papier mit den Flügeln entlang der langen Seite. Probiere eine kleinere Spannweite."
+        }
+      ],
+      "note": "Was man ausprobieren kann. Diese Korrekturen folgen dem Verhalten von Papiergleitern. An diesem Modell wurden sie noch nicht getestet."
+    },
+    "fr": {
+      "rows": [
+        {
+          "see": "Pique vers le sol",
+          "fix": "Relève les deux languettes de 1–2 mm. Il pique encore : recule un peu le trombone. Il doit toujours s'équilibrer sur les points."
+        },
+        {
+          "see": "Il monte en flèche, ralentit, puis tombe",
+          "fix": "Aplatis les deux languettes. Vérifie qu'il s'équilibre sur les points."
+        },
+        {
+          "see": "Il tourne d'un côté",
+          "fix": "Relève un peu la languette à l'extérieur du virage : la languette droite pour un virage à gauche, la gauche pour un virage à droite."
+        },
+        {
+          "see": "Il tombe tout droit juste après le lancer",
+          "fix": "Pousse un peu plus vite. Puis vérifie les languettes."
+        },
+        {
+          "see": "Il fait un tonneau ou part en spirale",
+          "fix": "Vérifie les deux pointes sur la bande : même hauteur. Puis relève les deux un peu."
+        },
+        {
+          "see": "Les ailes battent ou pendent",
+          "fix": "Colle les bandes avant beiges sous les ailes. Utilise du papier de 120 g/m² avec les ailes dans le sens de la longueur. Essaie une envergure plus petite."
+        }
+      ],
+      "note": "Que tenter. Ces réglages suivent le comportement habituel des planeurs en papier. Ils n'ont pas encore été testés sur ce modèle."
+    },
+    "it": {
+      "rows": [
+        {
+          "see": "Picchia verso il pavimento",
+          "fix": "Piega entrambe le alette verso l'alto di 1–2 mm. Picchia ancora: sposta leggermente indietro una graffetta. Deve comunque rimanere in equilibrio sui punti."
+        },
+        {
+          "see": "Si impenna, rallenta, poi cade",
+          "fix": "Appiattisci entrambe le alette. Controlla che stia in equilibrio sui punti."
+        },
+        {
+          "see": "Gira da un lato",
+          "fix": "Piega leggermente verso l'alto l'aletta sul lato esterno della virata: l'aletta destra per una virata a sinistra, l'aletta sinistra per una virata a destra."
+        },
+        {
+          "see": "Cade subito dopo il lancio",
+          "fix": "Spingi un po' più forte. Poi controlla le alette."
+        },
+        {
+          "see": "Si capovolge o scende a spirale",
+          "fix": "Controlla entrambe le punte sulla striscia: stessa altezza. Poi alzale entrambe un po'."
+        },
+        {
+          "see": "Le ali sbattono o si afflosciano",
+          "fix": "Incolla le strisce anteriori marrone chiaro sotto le ali. Usa carta da 120 g/m² con le ali lungo il lato lungo. Prova un'apertura alare minore."
+        }
+      ],
+      "note": "Che cosa provare. Questi aggiustamenti seguono il comportamento degli alianti di carta. Non sono ancora stati testati su questo modello."
+    },
+    "ja": {
+      "rows": [
+        {
+          "see": "床に向かって急降下する",
+          "fix": "両方のタブを1〜2 mm上に曲げます。まだ急降下する場合：クリップ1個を少し後ろへずらします。それでも点の上でつり合う必要があります。"
+        },
+        {
+          "see": "急上昇し、減速してから落ちる",
+          "fix": "両方のタブを平らにします。点の上でつり合っているか確認します。"
+        },
+        {
+          "see": "片側へ曲がる",
+          "fix": "曲がる側の外側のタブを少し上に曲げます。左へ曲がるなら右タブ、右へ曲がるなら左タブです。"
+        },
+        {
+          "see": "飛ばした直後に落ちる",
+          "fix": "もう少し速く押し出します。その後、タブを確認します。"
+        },
+        {
+          "see": "横転する、またはらせん状に落ちる",
+          "fix": "ゲージで両翼端が同じ高さか確認します。その後、両方を少し上げます。"
+        },
+        {
+          "see": "翼がパタパタする、または垂れ下がる",
+          "fix": "黄褐色の前縁の帯を翼の下にのり付けします。翼が長い辺に沿うように120 g/m²の紙を使います。少し小さいサイズも試してみてください。"
+        }
+      ],
+      "note": "試すべきこと。これらの修正方法は紙のグライダーの一般的な性質に基づいています。このデザインではまだテストされていません。"
+    },
+    "tr": {
+      "rows": [
+        {
+          "see": "Yere doğru dalıyorsa",
+          "fix": "Her iki kulakçığı 1–2 mm yukarı bük. Hâlâ dalıyorsa: bir ataşı biraz geriye kaydır. Yine de noktalar üzerinde dengede kalmalıdır."
+        },
+        {
+          "see": "Yukarı şahlanır, yavaşlar, sonra düşer",
+          "fix": "Her iki kulakçığı düzleştir. Noktalar üzerinde dengede durduğunu kontrol et."
+        },
+        {
+          "see": "Bir tarafa döner",
+          "fix": "Dönüşün dış tarafındaki kulakçığı biraz yukarı bük: sola dönüş için sağ kulakçık, sağa dönüş için sol kulakçık."
+        },
+        {
+          "see": "Fırlatmadan hemen sonra düşer",
+          "fix": "Biraz daha hızlı it. Sonra kulakçıkları kontrol et."
+        },
+        {
+          "see": "Takla atar veya spiral çizer",
+          "fix": "Şerit üzerinde her iki ucu kontrol et: aynı yükseklikte olmalı. Sonra ikisini de biraz yükselt."
+        },
+        {
+          "see": "Kanatlar çırpınır veya sarkar",
+          "fix": "Açık kahverengi ön şeritleri kanatların altına yapıştır. Kanatlar uzun kenar boyunca olacak şekilde 120 g/m² kâğıt kullan. Daha küçük bir kanat açıklığı dene."
+        }
+      ],
+      "note": "Ne denenmeli. Bu düzeltmeler kağıt planörlerin nasıl davrandığına dayanır. Bu tasarım üzerinde henüz test edilmemiştir."
     }
   },
   "howItFlies": {
@@ -347,6 +977,104 @@
         "Одной устойчивости мало. Совершенно плоское крыло с равновесием впереди нейтральной точки может уравновеситься только там, где не даёт подъёмной силы, и модель пикирует. Если чуть отогнуть вверх язычки сзади — инженеры называют это реверсом профиля, — воздух прижмёт хвост вниз, и крыло будет планировать с поднятым носом и создавать подъёмную силу. Бесхвостые самолёты решают ту же задачу отогнутыми вверх задними кромками, стреловидными и закрученными крыльями. В первые годы авиации Иго Этрих и Франц Вельс построили бесхвостый планёр по образцу крылатого семени лианы Alsomitra macrocarpa, которую тогда называли Zanonia.",
         "Каждый квадратный метр крыла держит около 2,1 ньютона веса (2,1 Н/м²). При коэффициенте подъёмной силы 0,6 — это мера того, насколько усердно работает крыло, — получается скорость планирования около 2,4 м/с, как у лёгкого бега; поэтому модель запускают плавным толчком со скоростью бега, а не шага. Бумага гнётся: при волокнах вдоль размаха модель даёт прогиб кончиков около 11 мм в ровном планировании (1 g) на бумаге 120 г/м² и около 29 мм на 80 г/м². Все числа здесь — оценки модели, а не измерения."
       ]
+    },
+    "pt-BR": {
+      "lead": "Sua borboleta é um planador sem cauda. As asas precisam mantê-la no ar e estável, por isso o lugar onde ela se equilibra importa mais do que tudo.",
+      "body": [
+        "Dois pontos importam. O ponto de equilíbrio é onde ela se equilibra na ponta dos seus dedos. O ponto de sustentação é onde o ar empurra as asas para cima, em média. Nesta borboleta, nosso modelo coloca o alvo de equilíbrio a 44 mm atrás da cabeça e o ponto de sustentação a 47 mm atrás dela: 3 mm de distância, com o equilíbrio na frente. Quando o ponto de equilíbrio fica um pouco à frente do ponto de sustentação, a borboleta plana com firmeza. Quando fica atrás, o nariz sobe, a borboleta desacelera e cai.",
+        "As asas são enflechadas para trás como um dardo de papel, cerca de 37° na borda dianteira. Isso move o ponto de sustentação para trás, atrás da cabeça, para que o clipe na frente da quilha possa ficar à frente dele. As asas dianteiras se sobrepõem às traseiras, do jeito que uma borboleta planando as mantém.",
+        "As abas atrás definem o ângulo. Dobradas um pouco para cima, fazem o ar empurrar a cauda para baixo, então o nariz sobe e as asas geram sustentação. O formato em V das asas ajuda a voltar ao nível.",
+        "Esta é a nossa quarta dobra. As anteriores não voaram bem nas tentativas informais do fundador; foram observações, não testes registrados. Esta ganha equilíbrio pelas asas enflechadas em vez de uma cabeça longa. Monte e conte para nós como ela voa."
+      ],
+      "grownUps": [
+        "Um planador sem cauda voa estável quando seu ponto de equilíbrio está à frente do ponto neutro, o lugar onde a sustentação extra atua quando o nariz sobe. Em uma asa plana, esse ponto fica cerca de um quarto para trás a partir da borda dianteira, na média da área da asa. A distância entre os dois pontos, como fração da profundidade média da asa, chama-se margem estática. Nosso modelo de asa plana dá à primeira dobra (K1) uma margem de -13% em 80 g/m² com um clipe: não é estável. Ele dá a esta versão em dardo (K3) +5% com um clipe de 33 mm em papel de 120 g/m². Quase tudo isso vem do enflechamento; o nariz dobrado e o corpo fundo ajudam um pouco, e as bordas dianteiras dobradas servem para deixar as asas enflechadas mais firmes.",
+        "Ser estável não basta. Uma asa totalmente plana equilibrada à frente do ponto neutro só consegue se estabilizar onde não gera sustentação, então ela mergulha. Dobrar as abas traseiras um pouco para cima — o que engenheiros chamam de reflexo — faz o ar empurrar a cauda para baixo, para que a asa plane com o nariz para cima e gere sustentação. Aeronaves sem cauda resolvem o mesmo problema com bordas traseiras dobradas para cima, asas enflechadas e asas torcidas. No início da aviação, Igo Etrich e Franz Wels construíram um planador sem cauda inspirado na semente alada da trepadeira Alsomitra macrocarpa, então chamada Zanonia.",
+        "Cada metro quadrado de asa sustenta cerca de 2.1 newtons de peso (2.1 N/m²). Com um coeficiente de sustentação de 0.6, uma medida do quanto a asa trabalha, isso prevê um planeio perto de 2.4 m/s, cerca de um trote — por isso o lançamento é um empurrão suave na velocidade de trote, não uma caminhada. O papel dobra: com a fibra ao longo da envergadura, o modelo prevê que as pontas dobrem cerca de 11 mm em planeio estável (1 g) em 120 g/m² e cerca de 29 mm em 80 g/m². Todo número aqui é uma estimativa do modelo, não uma medição."
+      ]
+    },
+    "zh-Hans": {
+      "lead": "你的蝴蝶是一架无尾滑翔机。它的翅膀必须提供升力并保持稳定，因此平衡点的位置比什么都重要。",
+      "body": [
+        "有两个点很关键。平衡点是它能稳稳停在你指尖上的位置。升力点是空气平均向上托举翅膀的位置。在这只蝴蝶上，我们的模型将平衡目标定在头部后方 44 mm，升力点在其后 47 mm：两者相距 3 mm，平衡点在前。当平衡点略微在升力点前方时，蝴蝶就能平稳滑翔。当它在升力点后方时，鼻端就会上仰，蝴蝶会减速并下坠。",
+        "翅膀像纸飞镖一样向后掠，前缘约呈 37°。这会把升力点向后移到头部之后，这样龙骨前部的回形针就能落在它前面。前翅叠在后翅上方，就像滑翔中的真实蝴蝶一样。",
+        "后方的尾翼小片用来调节迎角。向上略微弯折一点，气流就会向下压尾部，从而抬起鼻端，让翅膀产生升力。翅膀呈 V 形有助于它滚转回水平姿态。",
+        "这是我们的第四版折法。之前的几版在创办者的非正式试飞中飞得不够好；那些只是观察，不是正式记录的试飞试验。这一版靠后掠翼而不是长头部来获得平衡。动手折一只，告诉我们它飞得怎么样。"
+      ],
+      "grownUps": [
+        "对于无尾滑翔机，当平衡点位于中性点（鼻端上仰时额外升力作用的位置）前方时，飞行才会稳定。在平板机翼上，该点大约位于前缘向后四分之一弦长处（按机翼面积平均）。这两点之间的距离占机翼平均深度的比例，称为静稳定裕度。我们的平板机翼模型显示，第一版折法（K1）在 80 g/m² 纸张上夹一个回形针时裕度为 -13%：不稳定。而这一版飞镖式折法（K3）在 120 g/m² 纸张上夹一个 33 mm 回形针时为 +5%。这几乎完全来自后掠角；折入的鼻端和较深的机身也有一点贡献，双层前缘则用于增强后掠翼的刚度。",
+        "光有稳定性还不够。平衡点在中性点前方的纯平板机翼，只能在完全不产生升力的角度下稳定，因此会一路俯冲。把后缘小片略微向上折（工程师称之为“上反尾缘”或“反弯”），气流就会向下压尾部，使机翼保持微仰角滑翔并产生升力。无尾飞机也是用上翘的后缘、后掠翼和扭转机翼来解决同样的问题。航空史早期，Igo Etrich 和 Franz Wels 就曾仿照当时被称为 Zanonia 的翅葫芦（Alsomitra macrocarpa）带翅种子，建造过一架无尾滑翔机。",
+        "每平方米机翼大约承受 2.1 牛顿的重量（2.1 N/m²）。在升力系数为 0.6（衡量机翼出力程度的指标）时，模型预测滑翔速度接近 2.4 m/s，大约相当于慢跑速度——这也是为什么投掷时要以慢跑速度平稳推出，而不是步行速度。纸张会弯曲：当纸纹沿翼展方向时，模型预测在平稳滑翔（1 g）状态下，120 g/m² 纸张的翼尖弯曲约 11 mm，80 g/m² 纸张约 29 mm。这里的所有数字均为模型估算，并非实测。"
+      ]
+    },
+    "de": {
+      "lead": "Dein Schmetterling ist ein Gleiter ohne Schwanz. Seine Flügel müssen ihn tragen und stabil halten, daher ist es am wichtigsten, wo er balanciert.",
+      "body": [
+        "Zwei Punkte sind wichtig. Der Schwerpunkt ist dort, wo er auf deinen Fingerspitzen balanciert. Der Auftriebspunkt ist dort, wo die Luft im Durchschnitt von unten gegen die Flügel drückt. Bei diesem Schmetterling setzt unser Modell das Gleichgewichtsziel 44 mm hinter den Kopf und den Auftriebspunkt 47 mm dahinter: 3 mm Abstand, Schwerpunkt zuerst. Liegt der Schwerpunkt etwas vor dem Auftriebspunkt, gleitet der Schmetterling stabil. Liegt er dahinter, hebt sich die Nase, der Schmetterling wird langsamer und fällt.",
+        "Die Flügel sind wie bei einem Papierpfeil nach hinten gepfeilt, etwa 37° an der Vorderkante. Das verschiebt den Auftriebspunkt nach hinten, hinter den Kopf, sodass die Büroklammer vorne am Kiel davor sitzen kann. Die Vorderflügel überlappen die Hinterflügel, so wie ein gleitender Schmetterling sie hält.",
+        "Die Klappen hinten bestimmen den Winkel. Etwas nach oben gebogen sorgen sie dafür, dass die Luft das Heck nach unten drückt, sodass sich die Nase hebt und die Flügel Auftrieb erzeugen können. Die V-Form der Flügel hilft ihm, sich wieder gerade zu rollen.",
+        "Das ist unsere vierte Faltung. Die früheren flogen bei den informellen Versuchen des Gründers nicht gut; das waren Beobachtungen, keine aufgezeichneten Versuche. Dieser hier bekommt sein Gleichgewicht durch gepfeilte Flügel statt durch einen langen Kopf. Bau ihn und erzähl uns, wie er fliegt."
+      ],
+      "grownUps": [
+        "Ein Gleiter ohne Schwanz fliegt stabil, wenn sein Schwerpunkt vor seinem Neutralpunkt liegt, der Stelle, an der zusätzlicher Auftrieb wirkt, wenn sich die Nase hebt. Bei einem flachen Flügel liegt diese Stelle etwa ein Viertel hinter der Vorderkante, gemittelt über die Flügelfläche. Der Abstand zwischen beiden Punkten als Anteil der mittleren Flügeltiefe heißt statische Reserve. Unser Flachflügel-Modell gibt der ersten Faltung (K1) eine Reserve von -13% auf 80 g/m² mit einer Klammer: nicht stabil. Dieser Pfeil-Version (K3) gibt es +5% mit einer 33 mm Klammer auf 120 g/m² Papier. Fast alles davon kommt von der Pfeilung; die gefaltete Nase und der tiefe Rumpf tragen ein wenig bei, und die doppelten Vorderkanten versteifen die gepfeilten Flügel.",
+        "Stabil zu sein reicht nicht. Ein völlig flacher Flügel, der vor seinem Neutralpunkt balanciert, kann sich nur dort einpendeln, wo er keinen Auftrieb erzeugt, also stürzt er ab. Biegt man die Klappen hinten ein wenig nach oben – Fachleute nennen das S-Schlag –, drückt die Luft das Heck nach unten, sodass der Flügel mit erhobener Nase gleitet und Auftrieb erzeugt. Schwanzlose Flugzeuge lösen dasselbe Problem mit hochgebogenen Hinterkanten, gepfeilten Flügeln und geschränkten Flügeln. Früh in der Luftfahrt bauten Igo Etrich und Franz Wels einen schwanzlosen Gleiter nach dem Vorbild des geflügelten Samens der Kletterpflanze Alsomitra macrocarpa, damals Zanonia genannt.",
+        "Jeder Quadratmeter Flügel trägt etwa 2.1 Newton Gewicht (2.1 N/m²). Bei einem Auftriebsbeiwert von 0.6, einem Maß dafür, wie stark der Flügel arbeitet, ergibt das einen Gleitflug nahe 2.4 m/s, etwa Joggingtempo – deshalb ist der Start ein ruhiger Schub im Joggingtempo, kein Gehen. Papier biegt sich: Mit der Laufrichtung entlang der Spannweite sagt das Modell voraus, dass sich die Spitzen im ruhigen Gleitflug (1 g) auf 120 g/m² etwa 11 mm biegen und auf 80 g/m² etwa 29 mm. Jede Zahl hier ist eine Modellschätzung, keine Messung."
+      ]
+    },
+    "fr": {
+      "lead": "Ton papillon est un planeur sans queue. Ses ailes doivent le soutenir et le garder stable, donc l'endroit où il s'équilibre compte plus que tout.",
+      "body": [
+        "Deux points comptent. Le point d'équilibre est l'endroit où il tient en équilibre sur le bout de tes doigts. Le point de portance est l'endroit où l'air pousse en moyenne vers le haut sur les ailes. Sur ce papillon, notre modèle place la cible d'équilibre à 44 mm derrière la tête et le point de portance à 47 mm derrière elle : 3 mm d'écart, l'équilibre d'abord. Quand le point d'équilibre est un peu devant le point de portance, le papillon plane de façon stable. Quand il est derrière, le nez se lève, le papillon ralentit et chute.",
+        "Les ailes sont en flèche vers l'arrière comme une fléchette en papier, à environ 37° au bord d'attaque. Cela recule le point de portance derrière la tête, pour que le trombone à l'avant de la quille puisse se placer devant lui. Les ailes avant chevauchent les ailes arrière, comme les tient un papillon qui plane.",
+        "Les languettes à l'arrière règlent l'angle. Un peu relevées, elles font pousser la queue vers le bas par l'air, donc le nez se lève et les ailes peuvent créer de la portance. La forme en V des ailes l'aide à revenir à plat.",
+        "C'est notre quatrième pliage. Les précédents ne volaient pas bien lors des essais informels du fondateur ; c'étaient des observations, pas des essais enregistrés. Celui-ci tire son équilibre d'ailes en flèche plutôt que d'une longue tête. Construis-le et dis-nous comment il vole."
+      ],
+      "grownUps": [
+        "Un planeur sans queue vole de façon stable quand son point d'équilibre est devant son point neutre, l'endroit où s'exerce la portance supplémentaire quand le nez se lève. Sur une aile plate, ce point se situe environ au quart arrière depuis le bord d'attaque, en moyenne sur la surface de l'aile. L'écart entre les deux points, rapporté à la profondeur moyenne de l'aile, s'appelle la marge statique. Notre modèle d'aile plate donne au premier pliage (K1) une marge de -13 % sur 80 g/m² avec un trombone : pas stable. Il donne à cette version fléchette (K3) +5 % avec un trombone de 33 mm sur du papier de 120 g/m². Presque tout vient de la flèche ; le nez plié et le corps profond ajoutent un peu, et les bords avant doublés sont là pour rigidifier les ailes en flèche.",
+        "Être stable ne suffit pas. Une aile parfaitement plate équilibrée devant son point neutre ne peut se stabiliser que là où elle ne produit aucune portance, donc elle pique. Relever un peu les languettes à l'arrière, ce que les ingénieurs appellent du réflexe, fait pousser la queue vers le bas par l'air, donc l'aile plane nez relevé et produit de la portance. Les avions sans queue résolvent le même problème avec des bords de fuite relevés, des ailes en flèche et des ailes vrillées. Au début de l'aviation, Igo Etrich et Franz Wels ont construit un planeur sans queue inspiré de la graine ailée de la liane Alsomitra macrocarpa, alors appelée Zanonia.",
+        "Chaque mètre carré d'aile soutient environ 2.1 newtons de poids (2.1 N/m²). À un coefficient de portance de 0.6, une mesure de l'effort de l'aile, cela prédit un vol plané autour de 2.4 m/s, soit un petit footing, c'est pourquoi le lancer est une poussée douce à la vitesse d'un footing, pas d'une marche. Le papier plie : avec le grain le long de l'envergure, le modèle prédit que les pointes plient d'environ 11 mm en vol plané stable (1 g) sur 120 g/m² et d'environ 29 mm sur 80 g/m². Chaque chiffre ici est une estimation du modèle, pas une mesure."
+      ]
+    },
+    "it": {
+      "lead": "La tua farfalla è un aliante senza coda. Le sue ali devono sostenerla e mantenerla stabile, quindi il punto in cui si bilancia conta più di ogni altra cosa.",
+      "body": [
+        "Contano due punti. Il punto di equilibrio è dove sta in equilibrio sulla punta delle dita. Il punto di portanza è dove l'aria spinge verso l'alto sulle ali, in media. Su questa farfalla il nostro modello colloca l'obiettivo di equilibrio a 44 mm dietro la testa e il punto di portanza a 47 mm dietro di essa: 3 mm di distanza, prima l'equilibrio. Quando il punto di equilibrio è un po' davanti al punto di portanza, la farfalla plana in modo stabile. Quando è dietro, il naso si alza, la farfalla rallenta e cade.",
+        "Le ali sono inclinate all'indietro come un dardo di carta, circa 37° sul bordo anteriore. Questo sposta il punto di portanza indietro, dietro la testa, così la graffetta sulla parte anteriore della chiglia può stare davanti ad esso. Le ali anteriori si sovrappongono a quelle posteriori, come le tiene una farfalla in planata.",
+        "Le alette sul retro regolano l'angolo. Piegate leggermente verso l'alto, fanno sì che l'aria spinga la coda verso il basso, così il naso si alza e le ali possono creare portanza. La forma a V delle ali la aiuta a raddrizzarsi.",
+        "Questa è la nostra quarta piega. Le precedenti non volavano bene nelle prove informali del fondatore; quelle erano osservazioni, non prove registrate. Questa ottiene il suo equilibrio dalle ali a freccia invece che da una testa lunga. Costruiscila e dicci come vola."
+      ],
+      "grownUps": [
+        "Un aliante senza coda vola in modo stabile quando il suo punto di equilibrio è davanti al suo punto neutro, il punto in cui agisce la portanza extra quando il naso si alza. Su un'ala piatta quel punto si trova circa a un quarto dal bordo anteriore, in media sull'area dell'ala. La distanza tra i due punti, come quota della profondità media dell'ala, si chiama margine statico. Il nostro modello ad ala piatta dà alla prima piega (K1) un margine del -13% su 80 g/m² con una graffetta: non stabile. Dà a questa versione a dardo (K3) il +5% con una graffetta da 33 mm su carta da 120 g/m². Quasi tutto deriva dalla freccia; il naso piegato e il corpo alto aggiungono un po', e i bordi anteriori raddoppiati servono a irrigidire le ali a freccia.",
+        "Essere stabili non basta. Un'ala perfettamente piatta bilanciata davanti al suo punto neutro può assestarsi solo dove non crea portanza, quindi picchia. Piegare leggermente verso l'alto le alette sul retro, ciò che gli ingegneri chiamano riflesso, fa sì che l'aria spinga la coda verso il basso, così l'ala plana con il naso in su e crea portanza. Gli aerei senza coda risolvono lo stesso problema con bordi posteriori piegati verso l'alto, ali a freccia e ali svergolate. Agli albori dell'aviazione, Igo Etrich e Franz Wels costruirono un aliante senza coda modellato sul seme alato della liana Alsomitra macrocarpa, allora chiamata Zanonia.",
+        "Ogni metro quadrato di ala sostiene circa 2.1 newton di peso (2.1 N/m²). A un coefficiente di portanza di 0.6, una misura di quanto lavora l'ala, ciò prevede una planata vicina a 2.4 m/s, circa una corsetta, motivo per cui il lancio è una spinta dolce a velocità di corsetta, non una camminata. La carta si piega: con la fibra lungo l'apertura alare, il modello prevede che le punte si pieghino di circa 11 mm in una planata stabile (1 g) su 120 g/m² e di circa 29 mm su 80 g/m². Ogni numero qui è una stima del modello, non una misurazione."
+      ]
+    },
+    "ja": {
+      "lead": "あなたのチョウは尾翼のないグライダーです。翼だけで体を支えて安定を保つ必要があるため、どこでつり合うかが何よりも重要です。",
+      "body": [
+        "大切な点は2つあります。つり合い点は、指先で支えて水平につり合う場所です。揚力点は、空気が翼を押し上げる力の平均的な位置です。このチョウでは、モデル上のつり合い目標は頭から44 mm後ろ、揚力点は47 mm後ろで、3 mm離れており、つり合い点が前にあります。つり合い点が揚力点より少し前にあると、チョウは安定して滑空します。後ろにあると、鼻先が上がって減速し、落ちてしまいます。",
+        "翼は紙飛行機のように後ろへ流れており、前縁の角度は約37°です。これにより揚力点が頭より後ろへ下がり、キール前端のクリップをその前に配置できます。前翅が後翅に重なる形は、滑空するチョウの姿勢と同じです。",
+        "後ろのタブが角度を決めます。少し上に曲げると空気が尾部を下に押し下げるため、鼻先が上がって翼が揚力を生み出せます。翼のV字形は、傾いたときに水平へ戻るのを助けます。",
+        "これは4番目の折り方です。以前のものは創設者の非公式な試し飛ばしではうまく飛びませんでした。それらは観察であり、記録された試行ではありません。今回は長い頭ではなく、後退した翼でつり合いを取ります。ぜひ作って、どんなふうに飛ぶか教えてください。"
+      ],
+      "grownUps": [
+        "尾翼のないグライダーは、つり合い点が中立点（鼻先が上がったときに余分な揚力が働く点）より前にあるときに安定して飛びます。平らな翼では、その点は翼の面積全体で平均して前縁から約4分の1後ろにあります。2つの点の間の距離を翼の平均奥行きで割った割合を「静安定余裕」と呼びます。私たちの平翼モデルでは、最初の折り方（K1）は80 g/m²の紙にクリップ1個で静安定余裕-13%となり、安定しません。このダート版（K3）では、120 g/m²の紙に33 mmのクリップ1個で+5%になります。そのほとんどは翼の後退角によるもので、折った鼻先と深い胴体が少し助け、二重にした前縁は後退した翼を丈夫にするためにあります。",
+        "安定しているだけでは十分ではありません。完全に平らな翼が中立点より前でつり合っていると、揚力が生まれない角度でしか落ち着けないため急降下してしまいます。後ろのタブを少し上に曲げる（エンジニアはこれを「リフレックス」と呼びます）と、空気が尾部を下に押し下げ、翼は鼻先を上げて滑空し、揚力を生み出せるようになります。無尾翼機も同じ問題を、上に曲げた後縁や後退翼、ねじり下げ翼で解決しています。航空の黎明期には、イゴ・エトリッヒとフランツ・ヴェルスが、当時はザノニアと呼ばれていたツル性植物アルソミトラ・マクロカルパの翼のある種子をモデルにした無尾翼グライダーを作りました。",
+        "翼1平方メートルあたり約2.1ニュートンの重さ（2.1 N/m²）を支えます。翼がどれだけ働いているかを示す揚力係数0.6では、滑空速度はジョギングくらいの約2.4 m/sと予測されます。そのため、歩く速さではなくジョギングの速さで滑らかに押し出して飛ばします。紙はたわみます。紙の目を翼幅方向に合わせると、安定した滑空（1 g）で翼端は120 g/m²の紙では約11 mm、80 g/m²の紙では約29 mmたわむとモデルは予測します。ここの数値はすべてモデルの推定値であり、実測値ではありません。"
+      ]
+    },
+    "tr": {
+      "lead": "Kelebeğin kuyruksuz bir planördür. Kanatları onu havada tutmalı ve dengede bırakmalıdır; bu yüzden nerede dengelendiği her şeyden daha önemlidir.",
+      "body": [
+        "İki nokta önemlidir. Denge noktası, parmak uçlarında dengede durduğu yerdir. Kaldırma noktası ise havanın kanatları ortalama olarak yukarı ittiği yerdir. Bu kelebekte modelimiz denge hedefini başın 44 mm gerisine, kaldırma noktasını ise 47 mm gerisine koyar: aralarında 3 mm vardır, denge öndedir. Denge noktası kaldırma noktasının biraz önünde olduğunda kelebek kararlı bir şekilde süzülür. Gerisinde olduğunda burun yükselir, kelebek yavaşlar ve düşer.",
+        "Kanatlar bir kâğıt ok gibi geriye doğru eğimlidir, ön kenarda yaklaşık 37°. Bu, kaldırma noktasını başın gerisine taşır; böylece omurganın önündeki ataş onun önünde durabilir. Ön kanatlar, süzülen bir kelebeğin tuttuğu gibi arka kanatların üzerine biner.",
+        "Arkadaki kulakçıklar açıyı ayarlar. Biraz yukarı büküldüklerinde havanın kuyruğu aşağı itmesini sağlarlar; böylece burun kalkar ve kanatlar kaldırma kuvveti üretebilir. Kanatların V şekli, yana yattığında tekrar düzleşmesine yardımcı olur.",
+        "Bu bizim dördüncü katlamamız. Öncekiler kurucunun gayriresmi denemelerinde iyi uçmadı; bunlar kayıtlı denemeler değil, gözlemlerdi. Bu model dengesini uzun bir baş yerine geriye eğimli kanatlardan alır. Onu yap ve bize nasıl uçtuğunu anlat."
+      ],
+      "grownUps": [
+        "Kuyruksuz bir planör, denge noktası nötr noktasının (burun yukarı kalktığında ek kaldırma kuvvetinin etki ettiği yer) önünde olduğunda kararlı uçar. Düz bir kanatta bu nokta, kanat alanı üzerinden ortalandığında ön kenardan yaklaşık dörtte bir geride yer alır. İki nokta arasındaki boşluğun kanadın ortalama derinliğine oranına statik marj denir. Düz kanat modelimiz, tek ataşlı 80 g/m² kâğıtta ilk katlamaya (K1) %-13 marj verir: kararlı değil. Bu ok versiyonuna (K3) ise 120 g/m² kâğıtta tek 33 mm ataşla %+5 verir. Bunun neredeyse tamamı geriye eğimden gelir; katlanmış burun ve derin gövde biraz katkı sağlar ve iki katlı ön kenarlar geriye eğimli kanatları sertleştirmek içindir.",
+        "Kararlı olmak yeterli değildir. Nötr noktasının önünde dengelenmiş tamamen düz bir kanat, yalnızca kaldırma kuvveti üretmediği bir açıda durabilir, bu yüzden dalar. Mühendislerin refleks adını verdiği şekilde arkadaki kulakçıkları biraz yukarı bükmek, havanın kuyruğu aşağı itmesini sağlar; böylece kanat burnu yukarıda süzülür ve kaldırma kuvveti üretir. Kuyruksuz uçaklar aynı sorunu yukarı bükülmüş arka kenarlar, geriye eğimli kanatlar ve burulmuş kanatlarla çözer. Havacılığın ilk dönemlerinde Igo Etrich ve Franz Wels, o zamanlar Zanonia olarak adlandırılan Alsomitra macrocarpa sarmaşığının kanatlı tohumunu model alan kuyruksuz bir planör inşa etmişlerdir.",
+        "Kanadın her metrekaresi yaklaşık 2.1 newton ağırlık taşır (2.1 N/m²). Kanadın ne kadar sıkı çalıştığının bir ölçüsü olan 0.6 kaldırma katsayısında bu, yürüyüş değil hafif koşu hızına yakın olan yaklaşık 2.4 m/s'lik bir süzülme öngörür; fırlatmanın hafif koşu hızında yumuşak bir itiş olmasının nedeni budur. Kâğıt bükülür: lif yönü kanat açıklığı boyunca olduğunda model, kararlı bir süzülmede (1 g) uçların 120 g/m² kâğıtta yaklaşık 11 mm ve 80 g/m² kâğıtta yaklaşık 29 mm büküldüğünü öngörür. Buradaki her sayı bir ölçüm değil, model tahminidir."
+      ]
     }
   },
   "tryThis": {
@@ -382,6 +1110,83 @@
         "Ещё пять запусков с тем же наклоном."
       ],
       "lookFor": "Выравнивается ли модель в каждом полёте или продолжает поворачивать, и в какую сторону."
+    },
+    "pt-BR": {
+      "question": "O V ajuda a voltar ao nível?",
+      "prediction": "Qual ajuste volta ao nível após um lançamento inclinado: asas retas ou o V completo? Nosso palpite é o V.",
+      "steps": [
+        "Deixe as asas retas: pontas niveladas com o corpo.",
+        "Segure com a asa esquerda 10 mm mais baixa que a direita e lance suavemente. Faça isso cinco vezes.",
+        "Ajuste o V completo: pontas 23 mm acima do corpo, conferindo com a tira.",
+        "Lance mais cinco vezes com a mesma inclinação."
+      ],
+      "lookFor": "Se cada lançamento se nivela ou continua virando, e para que lado vira."
+    },
+    "zh-Hans": {
+      "question": "V 形翅膀能帮它滚转回水平吗？",
+      "prediction": "倾斜投掷后，哪种设置能自动滚转回水平：平展翅膀，还是全 V 形？我们猜是 V 形。",
+      "steps": [
+        "将翅膀调平：翼尖与机身齐平。",
+        "拿着它，让左翼比右翼低 10 mm，轻轻推出。重复五次。",
+        "调出全 V 形：用量条确认翼尖高于机身 23 mm。",
+        "以同样的倾斜角度再投掷五次。"
+      ],
+      "lookFor": "每次投掷后是自动改平，还是一直偏向一边，以及偏向哪一边。"
+    },
+    "de": {
+      "question": "Hilft das V ihm, sich wieder gerade zu rollen?",
+      "prediction": "Welche Einstellung rollt sich nach einem schrägen Start wieder gerade: flache Flügel oder das volle V? Unsere Vermutung ist das V.",
+      "steps": [
+        "Stelle die Flügel flach ein: Spitzen auf Höhe des Rumpfes.",
+        "Halte ihn so, dass der linke Flügel 10 mm tiefer ist als der rechte, und starte sanft. Mache das fünfmal.",
+        "Stelle das volle V ein: Spitzen 23 mm über dem Rumpf, mit dem Streifen geprüft.",
+        "Starte fünf weitere Male mit derselben Schräglage."
+      ],
+      "lookFor": "Ob sich jeder Start wieder aufrichtet oder weiterdreht und in welche Richtung er dreht."
+    },
+    "fr": {
+      "question": "Le V l'aide-t-il à revenir à plat ?",
+      "prediction": "Quel réglage revient à plat après un lancer incliné : les ailes à plat, ou le grand V ? Notre pari est le V.",
+      "steps": [
+        "Mets les ailes à plat : pointes au même niveau que le corps.",
+        "Tiens-le avec l'aile gauche 10 mm plus basse que la droite et lance doucement. Fais cela cinq fois.",
+        "Règle le grand V : pointes à 23 mm au-dessus du corps, vérifié avec la bande.",
+        "Lance cinq fois de plus avec la même inclinaison."
+      ],
+      "lookFor": "Si chaque lancer se remet à plat ou continue de tourner, et dans quel sens il tourne."
+    },
+    "it": {
+      "question": "La V la aiuta a raddrizzarsi?",
+      "prediction": "Quale impostazione si raddrizza dopo un lancio inclinato: ali piatte o V completa? La nostra ipotesi è la V.",
+      "steps": [
+        "Imposta le ali piatte: punte allo stesso livello del corpo.",
+        "Tienila con l'ala sinistra 10 mm più bassa della destra e lancia dolcemente. Fallo cinque volte.",
+        "Imposta la V completa: punte 23 mm sopra il corpo, controllate con la striscia.",
+        "Lancia altre cinque volte con la stessa inclinazione."
+      ],
+      "lookFor": "Se ogni lancio si livella o continua a girare, e da che parte gira."
+    },
+    "ja": {
+      "question": "V字は水平に戻るのを助ける？",
+      "prediction": "傾けて飛ばしたあと、水平に戻りやすいのは平らな翼と深いV字のどちらでしょうか？私たちの予想はV字です。",
+      "steps": [
+        "翼を平らにします（翼端を胴体と同じ高さに）。",
+        "左翼を右翼より10 mm低く持って、そっと飛ばします。これを5回行います。",
+        "深いV字にします（ゲージで確認して、翼端を胴体より23 mm高くします）。",
+        "同じ傾きでさらに5回飛ばします。"
+      ],
+      "lookFor": "毎回、水平に戻るか、それとも曲がり続けるか、そしてどちら向きに曲がるかを記録します。"
+    },
+    "tr": {
+      "question": "V şekli tekrar düzleşmesine yardımcı olur mu?",
+      "prediction": "Eğik bir fırlatmadan sonra hangi ayar tekrar düzleşir: düz kanatlar mı yoksa tam V mi? Tahminimiz V.",
+      "steps": [
+        "Kanatları düz ayarla: uçlar gövdeyle aynı hizada olsun.",
+        "Sol kanat sağdan 10 mm daha alçakta olacak şekilde tut ve nazikçe fırlat. Bunu beş kez yap.",
+        "Tam V'yi ayarla: uçlar gövdenin 23 mm yukarısında olsun, şeritle kontrol et.",
+        "Aynı eğimle beş kez daha fırlat."
+      ],
+      "lookFor": "Her fırlatmanın düzleşip düzleşmediğini veya dönmeye devam edip etmediğini ve hangi yöne döndüğünü gözlemle."
     }
   },
   "why": {
@@ -408,6 +1213,62 @@
         "Учёные, снимавшие бабочек Morpho, выяснили, что виды из верхнего яруса леса планируют экономнее, а виды у самой земли машут крыльями сильнее и летают быстро и вёртко. Взрослые морфо питаются упавшими плодами."
       ],
       "borrows": "У нашей бумажной морфо самые широкие крылья из трёх и самая крутая V."
+    },
+    "pt-BR": {
+      "title": "Um azul que não é tinta",
+      "body": [
+        "O azul de uma morfo não é pigmento. Cristas minúsculas em cada escama da asa refletem a luz azul, por isso as asas brilham quando giram. Por baixo, as asas são marrons com ocelos, então uma morfo parada quase desaparece.",
+        "Cientistas que filmaram borboletas Morpho descobriram que espécies que vivem no alto da copa da floresta planam com mais eficiência, enquanto espécies perto do chão da floresta batem as asas com mais força e voam rápido e fazendo curvas. Morfos adultas se alimentam de frutas caídas."
+      ],
+      "borrows": "Nossa morfo de papel tem as asas mais largas das três e o V mais inclinado."
+    },
+    "zh-Hans": {
+      "title": "不是颜料的蓝色",
+      "body": [
+        "大蓝闪蝶的蓝色并非色素。每片翅鳞上的微小脊线会反射蓝光，因此翅膀在转动时会闪烁。翅膀背面呈褐色并带有眼斑，静止时几乎隐身。",
+        "拍摄过闪蝶的科学家发现，生活在森林冠层高处的种类滑翔效率更高，而靠近林地底层的种类拍翅更用力，飞行快速且多曲折。成年闪蝶以落果为食。"
+      ],
+      "borrows": "我们的纸制大蓝闪蝶在三者中翅膀最宽，V 形角度也最陡。"
+    },
+    "de": {
+      "title": "Ein Blau, das keine Farbe ist",
+      "body": [
+        "Das Blau eines Morphofalters ist kein Farbstoff. Winzige Rippen auf jeder Flügelschuppe spiegeln blaues Licht zurück, sodass die Flügel beim Drehen aufblitzen. Unten sind die Flügel braun mit Augenflecken, sodass ein ruhender Morpho fast verschwindet.",
+        "Forschende, die Morpho-Falter filmten, fanden heraus, dass Arten hoch im Kronendach des Waldes effizienter gleiten, während Arten nahe am Waldboden stärker schlagen und schnell und wendig fliegen. Erwachsene Morphos fressen Fallobst."
+      ],
+      "borrows": "Unser Papier-Morpho hat die breitesten Flügel der drei und das steilste V."
+    },
+    "fr": {
+      "title": "Un bleu qui n'est pas de la peinture",
+      "body": [
+        "Le bleu d'un morpho n'est pas un pigment. De minuscules crêtes sur chaque écaille d'aile reflètent la lumière bleue, donc les ailes scintillent quand elles tournent. Dessous, les ailes sont brunes avec des ocelles, si bien qu'un morpho au repos disparaît presque.",
+        "Les scientifiques qui ont filmé des papillons Morpho ont découvert que les espèces vivant haut dans la canopée planent plus efficacement, tandis que celles près du sol de la forêt battent plus fort des ailes et volent vite en zigzaguant. Les morphos adultes se nourrissent de fruits tombés."
+      ],
+      "borrows": "Notre morpho en papier a les ailes les plus larges des trois et le V le plus prononcé."
+    },
+    "it": {
+      "title": "Un blu che non è vernice",
+      "body": [
+        "Il blu di una morfo non è un pigmento. Minuscoli rilievi su ogni scaglia dell'ala riflettono la luce blu, così le ali brillano mentre girano. Sotto, le ali sono marroni con macchie a occhio, così una morfo a riposo quasi scompare.",
+        "Gli scienziati che hanno filmato le farfalle Morpho hanno scoperto che le specie che vivono in alto nella chioma della foresta planano in modo più efficiente, mentre le specie vicine al suolo della foresta battono le ali più forte e volano veloci e a zig-zag. Le morfo adulte si nutrono di frutta caduta."
+      ],
+      "borrows": "La nostra morfo di carta ha le ali più larghe delle tre e la V più ripida."
+    },
+    "ja": {
+      "title": "絵の具ではない青色",
+      "body": [
+        "モルフォチョウの青色は色素ではありません。翼の鱗粉にある小さな溝が青い光を反射するため、向きが変わると翼がきらめきます。裏側は目玉模様のある茶色なので、止まっているときはほとんど目立ちません。",
+        "モルフォチョウを撮影した科学者たちは、森の樹冠高くに住む種は効率よく滑空し、林床近くに住む種はより強く羽ばたいて速く曲がりくねって飛ぶことを発見しました。成虫のモルフォチョウは落ちた果実を食べます。"
+      ],
+      "borrows": "私たちの紙のモルフォチョウは、3種類の中で最も幅広の翼と最も深いV字を持っています。"
+    },
+    "tr": {
+      "title": "Boya olmayan bir mavi",
+      "body": [
+        "Morfodaki mavi pigment değildir. Her kanat pulundaki minik çıkıntılar mavi ışığı yansıtır, bu yüzden kanatlar döndükçe parlar. Alt tarafta kanatlar göz lekeli kahverengidir, bu yüzden dinlenen bir morfo neredeyse kaybolur.",
+        "Morpho kelebeklerini filme alan bilim insanları, orman örtüsünün yükseklerinde yaşayan türlerin daha verimli süzüldüğünü, orman tabanına yakın türlerin ise daha sert kanat çırptığını ve hızlı, kıvrak uçtuğunu bulmuşlardır. Yetişkin morfolar yere düşen meyvelerle beslenir."
+      ],
+      "borrows": "Kâğıt morfomuz üçü arasında en geniş kanatlara ve en dik V şekline sahiptir."
     }
   },
   "facts": {
@@ -506,6 +1367,230 @@
         "value": "Пока нет",
         "evidence": "not-yet-measured"
       }
+    ],
+    "pt-BR": [
+      {
+        "label": "Papel",
+        "value": "120 g/m², asas ao longo do lado comprido",
+        "evidence": null
+      },
+      {
+        "label": "Clipe",
+        "value": "Um clipe de metal de 33 mm e um reserva para ajuste, cola em bastão",
+        "evidence": null
+      },
+      {
+        "label": "Envergadura",
+        "value": "176 mm",
+        "evidence": null
+      },
+      {
+        "label": "Ponto de equilíbrio",
+        "value": "44 mm atrás da cabeça",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Velocidade de planagem",
+        "value": "cerca de 2.4 m/s",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Voos registrados",
+        "value": "Nenhum ainda",
+        "evidence": "not-yet-measured"
+      }
+    ],
+    "zh-Hans": [
+      {
+        "label": "原色纸张",
+        "value": "120 克/平方米，机翼沿长边排列",
+        "evidence": null
+      },
+      {
+        "label": "回形针",
+        "value": "一个 33 毫米金属回形针和一个备用配重回形针，一支固体胶",
+        "evidence": null
+      },
+      {
+        "label": "翼展",
+        "value": "176 mm",
+        "evidence": null
+      },
+      {
+        "label": "重心位置",
+        "value": "头部后方 44 mm",
+        "evidence": "estimate"
+      },
+      {
+        "label": "滑翔速度",
+        "value": "约 2.4 m/s",
+        "evidence": "estimate"
+      },
+      {
+        "label": "记录在案的飞行",
+        "value": "暂无",
+        "evidence": "not-yet-measured"
+      }
+    ],
+    "de": [
+      {
+        "label": "Papier",
+        "value": "120 g/m², Flügel entlang der langen Seite",
+        "evidence": null
+      },
+      {
+        "label": "Klammer",
+        "value": "Eine 33-mm-Metallklammer und eine zweite zum Trimmen, ein Klebestift",
+        "evidence": null
+      },
+      {
+        "label": "Spannweite",
+        "value": "176 mm",
+        "evidence": null
+      },
+      {
+        "label": "Schwerpunkt",
+        "value": "44 mm hinter dem Kopf",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Gleitgeschwindigkeit",
+        "value": "etwa 2.4 m/s",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Aufgezeichnete Flüge",
+        "value": "Noch keine",
+        "evidence": "not-yet-measured"
+      }
+    ],
+    "fr": [
+      {
+        "label": "Papier",
+        "value": "120 g/m², ailes le long du grand côté",
+        "evidence": null
+      },
+      {
+        "label": "Trombone",
+        "value": "Un trombone métallique de 33 mm et un de rechange pour le réglage, un bâton de colle",
+        "evidence": null
+      },
+      {
+        "label": "Envergure",
+        "value": "176 mm",
+        "evidence": null
+      },
+      {
+        "label": "Point d'équilibre",
+        "value": "44 mm derrière la tête",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Vitesse de vol plané",
+        "value": "environ 2.4 m/s",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Vols enregistrés",
+        "value": "Aucun pour l’instant",
+        "evidence": "not-yet-measured"
+      }
+    ],
+    "it": [
+      {
+        "label": "Carta",
+        "value": "120 g/m², ali lungo il lato lungo",
+        "evidence": null
+      },
+      {
+        "label": "Graffetta",
+        "value": "Una graffetta metallica da 33 mm e una di scorta per la regolazione, una colla stick",
+        "evidence": null
+      },
+      {
+        "label": "Apertura alare",
+        "value": "176 mm",
+        "evidence": null
+      },
+      {
+        "label": "Punto di equilibrio",
+        "value": "44 mm dietro la testa",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Velocità di planata",
+        "value": "circa 2.4 m/s",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Voli registrati",
+        "value": "Nessuno ancora",
+        "evidence": "not-yet-measured"
+      }
+    ],
+    "ja": [
+      {
+        "label": "紙",
+        "value": "120 g/m²、長い辺に沿ってつばさを配置",
+        "evidence": null
+      },
+      {
+        "label": "クリップ",
+        "value": "33 mmの金属製クリップ1個と調整用の予備、のり",
+        "evidence": null
+      },
+      {
+        "label": "翼幅",
+        "value": "176 mm",
+        "evidence": null
+      },
+      {
+        "label": "バランスポイント",
+        "value": "頭から44 mm後ろ",
+        "evidence": "estimate"
+      },
+      {
+        "label": "滑空速度",
+        "value": "約 2.4 m/s",
+        "evidence": "estimate"
+      },
+      {
+        "label": "記録された飛行",
+        "value": "まだありません",
+        "evidence": "not-yet-measured"
+      }
+    ],
+    "tr": [
+      {
+        "label": "Kağıt",
+        "value": "120 g/m², kanatlar uzun kenar boyunca",
+        "evidence": null
+      },
+      {
+        "label": "Ataş",
+        "value": "Bir adet 33 mm metal ataş ve ayar için bir yedek, bir yapıştırıcı çubuk",
+        "evidence": null
+      },
+      {
+        "label": "Kanat açıklığı",
+        "value": "176 mm",
+        "evidence": null
+      },
+      {
+        "label": "Denge noktası",
+        "value": "başın 44 mm gerisinde",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Süzülme hızı",
+        "value": "yaklaşık 2.4 m/s",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Kaydedilen uçuşlar",
+        "value": "Henüz yok",
+        "evidence": "not-yet-measured"
+      }
     ]
   },
   "references": [
@@ -515,7 +1600,14 @@
       "note": {
         "en": "Structural colour and the brown underside. Linked and paraphrased.",
         "es": "Color estructural y la cara inferior marrón. Enlazado y parafraseado.",
-        "ru": "Структурная окраска и коричневая нижняя сторона. Ссылка и пересказ."
+        "ru": "Структурная окраска и коричневая нижняя сторона. Ссылка и пересказ.",
+        "pt-BR": "Cor estrutural e a parte inferior marrom. Com link e parafraseado.",
+        "zh-Hans": "结构色与棕色底面。已链接并改写。",
+        "de": "Strukturfarbe und die braune Unterseite. Verlinkt und zusammengefasst.",
+        "fr": "Couleur structurelle et face inférieure brune. Lien et paraphrase.",
+        "it": "Colore strutturale e la parte inferiore marrone. Collegati e parafrasati.",
+        "ja": "構造色と茶色の裏面。リンクおよび要約。",
+        "tr": "Yapısal renk ve kahverengi alt taraf. Bağlantı verildi ve özetlendi."
       }
     },
     {
@@ -524,7 +1616,14 @@
       "note": {
         "en": "Habitat and food. Linked and paraphrased.",
         "es": "Hábitat y alimento. Enlazado y parafraseado.",
-        "ru": "Места обитания и питание. Ссылка и пересказ."
+        "ru": "Места обитания и питание. Ссылка и пересказ.",
+        "pt-BR": "Habitat e alimentação. Com link e parafraseado.",
+        "zh-Hans": "栖息地与食物。已链接并改写。",
+        "de": "Lebensraum und Nahrung. Verlinkt und zusammengefasst.",
+        "fr": "Habitat et nourriture. Lien et paraphrase.",
+        "it": "Habitat e cibo. Collegati e parafrasati.",
+        "ja": "生息地と食べ物。リンクおよび要約。",
+        "tr": "Yaşam alanı ve besin. Bağlantı verildi ve özetlendi."
       }
     },
     {
@@ -533,7 +1632,14 @@
       "note": {
         "en": "Canopy species glide more efficiently; understory species flap harder. Cited only.",
         "es": "Las especies del dosel planean mejor; las del sotobosque aletean más. Solo citado.",
-        "ru": "Виды верхнего яруса планируют экономнее, нижнего — машут сильнее. Только цитата."
+        "ru": "Виды верхнего яруса планируют экономнее, нижнего — машут сильнее. Только цитата.",
+        "pt-BR": "Espécies de dossel planam com mais eficiência; espécies de sub-bosque batem mais as asas. Apenas citado.",
+        "zh-Hans": "树冠层物种滑翔效率更高；林下层物种拍翅更用力。仅引用。",
+        "de": "Arten im Kronendach gleiten effizienter; Arten im Unterholz schlagen kräftiger mit den Flügeln. Nur zitiert.",
+        "fr": "Les espèces de la canopée planent plus efficacement ; les espèces du sous-bois battent des ailes plus fort. Cité uniquement.",
+        "it": "Le specie della volta planano in modo più efficiente; le specie del sottobosco battono le ali più forte. Solo citato.",
+        "ja": "林冠の種はより効率よく滑空し、下層植生の種はより強く羽ばたく。引用のみ。",
+        "tr": "Tepe tacı türleri daha verimli süzülür; alt tabaka türleri daha sert kanat çırpar. Yalnızca atıf yapıldı."
       }
     },
     {
@@ -542,7 +1648,14 @@
       "note": {
         "en": "Our current fold, its estimates and limits.",
         "es": "Nuestro pliegue actual, sus estimaciones y límites.",
-        "ru": "Наш текущий вариант, его оценки и ограничения."
+        "ru": "Наш текущий вариант, его оценки и ограничения.",
+        "pt-BR": "Nossa dobra atual, suas estimativas e limites.",
+        "zh-Hans": "我们当前的折法、估算值与局限性。",
+        "de": "Unsere aktuelle Faltung, ihre Schätzungen und Grenzen.",
+        "fr": "Notre pliage actuel, ses estimations et ses limites.",
+        "it": "La nostra piega attuale, le sue stime e i suoi limiti.",
+        "ja": "現在の折り方、その推定値と限界。",
+        "tr": "Mevcut katlamamız, tahminleri ve sınırları."
       }
     },
     {
@@ -551,7 +1664,14 @@
       "note": {
         "en": "Our model and its limits.",
         "es": "Nuestro modelo y sus límites.",
-        "ru": "Наша модель и её ограничения."
+        "ru": "Наша модель и её ограничения.",
+        "pt-BR": "Nosso modelo e seus limites.",
+        "zh-Hans": "我们的模型及其局限性。",
+        "de": "Unser Modell und seine Grenzen.",
+        "fr": "Notre modèle et ses limites.",
+        "it": "Il nostro modello e i suoi limiti.",
+        "ja": "私たちのモデルとその限界。",
+        "tr": "Modelimiz ve sınırları."
       }
     },
     {
@@ -560,7 +1680,14 @@
       "note": {
         "en": "Lift, balance and stability. US government text: paraphrased, linked.",
         "es": "Sustentación, equilibrio y estabilidad. Texto del gobierno de EE. UU.: parafraseado y enlazado.",
-        "ru": "Подъёмная сила, равновесие, устойчивость. Текст правительства США: пересказ со ссылкой."
+        "ru": "Подъёмная сила, равновесие, устойчивость. Текст правительства США: пересказ со ссылкой.",
+        "pt-BR": "Sustentação, equilíbrio e estabilidade. Texto do governo dos EUA: parafraseado, com link.",
+        "zh-Hans": "升力、平衡与稳定性。美国政府文本：已改写，已链接。",
+        "de": "Auftrieb, Gleichgewicht und Stabilität. Text der US-Regierung: zusammengefasst, verlinkt.",
+        "fr": "Portance, équilibre et stabilité. Texte du gouvernement américain : paraphrasé, lien.",
+        "it": "Portanza, equilibrio e stabilità. Testo del governo USA: parafrasato, collegato.",
+        "ja": "揚力、バランス、安定性。米国政府の文章：要約、リンクあり。",
+        "tr": "Kaldırma, denge ve kararlılık. ABD hükümeti metni: özetlendi, bağlantı verildi."
       }
     },
     {
@@ -569,7 +1696,14 @@
       "note": {
         "en": "Moving the balance point turns a glide into a dive or a tumble. CC BY 4.0.",
         "es": "Mover el equilibrio convierte un planeo en picado o en volteretas. CC BY 4.0.",
-        "ru": "Сдвиг центра тяжести превращает планирование в пике или кувырки. CC BY 4.0."
+        "ru": "Сдвиг центра тяжести превращает планирование в пике или кувырки. CC BY 4.0.",
+        "pt-BR": "Mover o ponto de equilíbrio transforma um planeio em um mergulho ou um tombo. CC BY 4.0.",
+        "zh-Hans": "移动重心位置会让滑翔变成俯冲或翻滚。CC BY 4.0。",
+        "de": "Das Verschieben des Schwerpunkts macht aus einem Gleitflug einen Sturzflug oder ein Taumeln. CC BY 4.0.",
+        "fr": "Déplacer le point d'équilibre transforme un vol plané en piqué ou en culbute. CC BY 4.0.",
+        "it": "Spostare il punto di equilibrio trasforma una planata in una picchiata o in una capriola. CC BY 4.0.",
+        "ja": "バランス点を動かすと、滑空が急降下や宙返りに変わる。CC BY 4.0。",
+        "tr": "Denge noktasını kaydırmak bir süzülüşü dalışa veya taklaya dönüştürür. CC BY 4.0."
       }
     }
   ],
@@ -577,7 +1711,14 @@
     "urlTemplate": {
       "en": "https://openflight.design/butterflies/morpho/{?colors,paper}",
       "es": "https://openflight.design/es/butterflies/morpho/{?colors,paper}",
-      "ru": "https://openflight.design/ru/butterflies/morpho/{?colors,paper}"
+      "ru": "https://openflight.design/ru/butterflies/morpho/{?colors,paper}",
+      "pt-BR": "https://openflight.design/butterflies/morpho/%7B?colors,paper}",
+      "zh-Hans": "https://openflight.design/butterflies/morpho/%7B?colors,paper}",
+      "de": "https://openflight.design/butterflies/morpho/%7B?colors,paper}",
+      "fr": "https://openflight.design/butterflies/morpho/%7B?colors,paper}",
+      "it": "https://openflight.design/butterflies/morpho/%7B?colors,paper}",
+      "ja": "https://openflight.design/butterflies/morpho/%7B?colors,paper}",
+      "tr": "https://openflight.design/butterflies/morpho/%7B?colors,paper}"
     },
     "parameters": [
       {
@@ -613,6 +1754,55 @@
             "twilight": "Сумерки",
             "coloring": "Раскрась сам",
             "modernista": "Барселона"
+          },
+          "pt-BR": {
+            "natural": "Cores de campo",
+            "carnival": "Carnaval",
+            "twilight": "Crepúsculo",
+            "coloring": "Pinte o seu",
+            "modernista": "Barcelona"
+          },
+          "zh-Hans": {
+            "natural": "原野色彩",
+            "carnival": "狂欢节",
+            "twilight": "暮光",
+            "coloring": "自己涂色",
+            "modernista": "巴塞罗那"
+          },
+          "de": {
+            "natural": "Naturfarben",
+            "carnival": "Karneval",
+            "twilight": "Dämmerung",
+            "coloring": "Zum Ausmalen",
+            "modernista": "Barcelona"
+          },
+          "fr": {
+            "natural": "Couleurs nature",
+            "carnival": "Carnaval",
+            "twilight": "Crépuscule",
+            "coloring": "À colorier",
+            "modernista": "Barcelone"
+          },
+          "it": {
+            "natural": "Colori naturali",
+            "carnival": "Carnevale",
+            "twilight": "Crepuscolo",
+            "coloring": "Colora tu",
+            "modernista": "Barcellona"
+          },
+          "ja": {
+            "natural": "自然の色",
+            "carnival": "カーニバル",
+            "twilight": "トワイライト",
+            "coloring": "ぬりえ",
+            "modernista": "バルセロナ"
+          },
+          "tr": {
+            "natural": "Doğa renkleri",
+            "carnival": "Karnaval",
+            "twilight": "Alacakaranlık",
+            "coloring": "Kendin boya",
+            "modernista": "Barselona"
           }
         }
       },
@@ -638,7 +1828,14 @@
     "url": {
       "en": "https://openflight.design/costa.html?lang=en&species=morpho",
       "es": "https://openflight.design/costa.html?lang=es&species=morpho",
-      "ru": "https://openflight.design/costa.html?lang=ru&species=morpho"
+      "ru": "https://openflight.design/costa.html?lang=ru&species=morpho",
+      "pt-BR": "https://openflight.design/pt-br/costa.html?species=morpho",
+      "zh-Hans": "https://openflight.design/zh-hans/costa.html?species=morpho",
+      "de": "https://openflight.design/de/costa.html?species=morpho",
+      "fr": "https://openflight.design/fr/costa.html?species=morpho",
+      "it": "https://openflight.design/it/costa.html?species=morpho",
+      "ja": "https://openflight.design/ja/costa.html?species=morpho",
+      "tr": "https://openflight.design/tr/costa.html?species=morpho"
     },
     "urlTemplate": "https://openflight.design/costa.html?species=morpho{&lang,span,colors,paper}",
     "parameters": [
@@ -696,6 +1893,55 @@
             "twilight": "Сумерки",
             "coloring": "Раскрась сам",
             "modernista": "Барселона"
+          },
+          "pt-BR": {
+            "natural": "Cores de campo",
+            "carnival": "Carnaval",
+            "twilight": "Crepúsculo",
+            "coloring": "Pinte o seu",
+            "modernista": "Barcelona"
+          },
+          "zh-Hans": {
+            "natural": "原野色彩",
+            "carnival": "狂欢节",
+            "twilight": "暮光",
+            "coloring": "自己涂色",
+            "modernista": "巴塞罗那"
+          },
+          "de": {
+            "natural": "Naturfarben",
+            "carnival": "Karneval",
+            "twilight": "Dämmerung",
+            "coloring": "Zum Ausmalen",
+            "modernista": "Barcelona"
+          },
+          "fr": {
+            "natural": "Couleurs nature",
+            "carnival": "Carnaval",
+            "twilight": "Crépuscule",
+            "coloring": "À colorier",
+            "modernista": "Barcelone"
+          },
+          "it": {
+            "natural": "Colori naturali",
+            "carnival": "Carnevale",
+            "twilight": "Crepuscolo",
+            "coloring": "Colora tu",
+            "modernista": "Barcellona"
+          },
+          "ja": {
+            "natural": "自然の色",
+            "carnival": "カーニバル",
+            "twilight": "トワイライト",
+            "coloring": "ぬりえ",
+            "modernista": "バルセロナ"
+          },
+          "tr": {
+            "natural": "Doğa renkleri",
+            "carnival": "Karnaval",
+            "twilight": "Alacakaranlık",
+            "coloring": "Kendin boya",
+            "modernista": "Barselona"
           }
         }
       },
@@ -723,18 +1969,39 @@
     "page": {
       "en": "https://openflight.design/print/#m=morpho-k3&paper=a4",
       "es": "https://openflight.design/es/print/#m=morpho-k3&paper=a4",
-      "ru": "https://openflight.design/ru/print/#m=morpho-k3&paper=a4"
+      "ru": "https://openflight.design/ru/print/#m=morpho-k3&paper=a4",
+      "pt-BR": "https://openflight.design/pt-br/print/#m=morpho-k3&paper=a4",
+      "zh-Hans": "https://openflight.design/zh-hans/print/#m=morpho-k3&paper=a4",
+      "de": "https://openflight.design/de/print/#m=morpho-k3&paper=a4",
+      "fr": "https://openflight.design/fr/print/#m=morpho-k3&paper=a4",
+      "it": "https://openflight.design/it/print/#m=morpho-k3&paper=a4",
+      "ja": "https://openflight.design/ja/print/#m=morpho-k3&paper=a4",
+      "tr": "https://openflight.design/tr/print/#m=morpho-k3&paper=a4"
     },
     "single": {
       "A4": {
         "en": "https://openflight.design/print/singles/B2-a4-en.pdf",
         "es": "https://openflight.design/print/singles/B2-a4-es.pdf",
-        "ru": "https://openflight.design/print/singles/B2-a4-ru.pdf"
+        "ru": "https://openflight.design/print/singles/B2-a4-ru.pdf",
+        "pt-BR": "https://openflight.design/downloads/pt-br/print/singles/B2-a4-pt-BR.pdf",
+        "zh-Hans": "https://openflight.design/downloads/zh-hans/print/singles/B2-a4-zh-Hans.pdf",
+        "de": "https://openflight.design/downloads/de/print/singles/B2-a4-de.pdf",
+        "fr": "https://openflight.design/downloads/fr/print/singles/B2-a4-fr.pdf",
+        "it": "https://openflight.design/downloads/it/print/singles/B2-a4-it.pdf",
+        "ja": "https://openflight.design/downloads/ja/print/singles/B2-a4-ja.pdf",
+        "tr": "https://openflight.design/downloads/tr/print/singles/B2-a4-tr.pdf"
       },
       "US_LETTER": {
         "en": "https://openflight.design/print/singles/B2-letter-en.pdf",
         "es": "https://openflight.design/print/singles/B2-letter-es.pdf",
-        "ru": "https://openflight.design/print/singles/B2-letter-ru.pdf"
+        "ru": "https://openflight.design/print/singles/B2-letter-ru.pdf",
+        "pt-BR": "https://openflight.design/downloads/pt-br/print/singles/B2-letter-pt-BR.pdf",
+        "zh-Hans": "https://openflight.design/downloads/zh-hans/print/singles/B2-letter-zh-Hans.pdf",
+        "de": "https://openflight.design/downloads/de/print/singles/B2-letter-de.pdf",
+        "fr": "https://openflight.design/downloads/fr/print/singles/B2-letter-fr.pdf",
+        "it": "https://openflight.design/downloads/it/print/singles/B2-letter-it.pdf",
+        "ja": "https://openflight.design/downloads/ja/print/singles/B2-letter-ja.pdf",
+        "tr": "https://openflight.design/downloads/tr/print/singles/B2-letter-tr.pdf"
       }
     }
   },
@@ -750,22 +2017,50 @@
     "scope": {
       "en": "The printable sheets and guides for models A1–A8, B1–B3 and F1–F3, their fold, cut and build drawings and steps, the model drawings and colour schemes, and the settings files the labs export.",
       "es": "Las hojas y guías imprimibles de los modelos A1–A8, B1–B3 y F1–F3, sus dibujos y pasos de plegado, corte y montaje, los dibujos de los modelos y sus combinaciones de colores, y los archivos de ajustes que exportan los laboratorios.",
-      "ru": "Листы и инструкции для печати моделей A1–A8, B1–B3 и F1–F3, их схемы и шаги сгибания, вырезания и сборки, рисунки моделей и их раскраски, а также файлы настроек, которые сохраняют лаборатории."
+      "ru": "Листы и инструкции для печати моделей A1–A8, B1–B3 и F1–F3, их схемы и шаги сгибания, вырезания и сборки, рисунки моделей и их раскраски, а также файлы настроек, которые сохраняют лаборатории.",
+      "pt-BR": "As folhas e guias para impressão dos modelos A1–A8, B1–B3 e F1–F3, seus desenhos e passos de dobra, corte e montagem, os desenhos dos modelos e esquemas de cores, e os arquivos de configuração exportados pelos laboratórios.",
+      "zh-Hans": "模型 A1–A8、B1–B3 和 F1–F3 的可打印图纸与指南，其折叠、裁剪和制作图纸与步骤，模型绘图与配色方案，以及实验室导出的设置文件。",
+      "de": "Die druckbaren Blätter und Anleitungen für die Modelle A1–A8, B1–B3 und F1–F3, ihre Falt-, Schnitt- und Bauzeichnungen sowie Schritte, die Modellzeichnungen und Farbschemata sowie die von den Laboren exportierten Einstellungsdateien.",
+      "fr": "Les feuilles et guides imprimables pour les modèles A1–A8, B1–B3 et F1–F3, leurs dessins et étapes de pliage, découpe et construction, les dessins et palettes de couleurs des modèles, et les fichiers de réglages exportés par les laboratoires.",
+      "it": "I fogli stampabili e le guide per i modelli A1–A8, B1–B3 e F1–F3, i loro disegni e passaggi di piegatura, taglio e costruzione, i disegni dei modelli e gli schemi di colori, e i file di impostazioni esportati dai laboratori.",
+      "ja": "モデルA1–A8、B1–B3、F1–F3の印刷用シートとガイド、折り・切り・組み立ての図面と手順、モデル図と配色、およびラボからエクスポートされる設定ファイル。",
+      "tr": "A1–A8, B1–B3 ve F1–F3 modelleri için yazdırılabilir sayfalar ve rehberler; katlama, kesme ve yapım çizimleri ile adımları; model çizimleri ve renk şemaları ile laboratuvarların dışa aktardığı ayar dosyaları."
     },
     "summary": {
       "en": "Print it, share it, adapt it or translate it for any non-commercial purpose, as long as you credit Open Flight. Selling it or using it commercially needs our permission.",
       "es": "Puedes imprimirlo, compartirlo, adaptarlo o traducirlo con cualquier fin no comercial, siempre que cites a Open Flight. Para venderlo o usarlo con fines comerciales, necesitas nuestro permiso.",
-      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение."
+      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение.",
+      "pt-BR": "Imprima, compartilhe, adapte ou traduza para qualquer finalidade não comercial, desde que dê crédito a Open Flight. Vender ou usar comercialmente requer nossa permissão.",
+      "zh-Hans": "你可以出于任何非商业目的打印、分享、改编或翻译它，只要注明 Open Flight 即可。销售或用于商业用途需经我们许可。",
+      "de": "Drucke, teile, passe an oder übersetze es für jeden nicht-kommerziellen Zweck, solange du Open Flight nennst. Für den Verkauf oder die kommerzielle Nutzung ist unsere Erlaubnis nötig.",
+      "fr": "Imprimez-le, partagez-le, adaptez-le ou traduisez-le pour tout usage non commercial, tant que vous créditez Open Flight. Le vendre ou l'utiliser à des fins commerciales nécessite notre autorisation.",
+      "it": "Stampalo, condividilo, adattalo o traducilo per qualsiasi scopo non commerciale, purché citi Open Flight. Venderlo o usarlo commercialmente richiede il nostro permesso.",
+      "ja": "Open Flightへのクレジットを表記すれば、あらゆる非営利目的で印刷、共有、改変、翻訳できます。販売や商業利用には許可が必要です。",
+      "tr": "Open Flight'a atıf yaptığın sürece ticari olmayan herhangi bir amaç için yazdır, paylaş, uyarla veya çevir. Satmak veya ticari olarak kullanmak için iznimiz gerekir."
     }
   },
   "creditHtml": {
     "en": "<a href=\"https://openflight.design/butterflies/morpho/\">Blue morpho</a> (B2) by <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
     "es": "<a href=\"https://openflight.design/es/butterflies/morpho/\">«Morfo azul»</a> (B2), de <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "ru": "<a href=\"https://openflight.design/ru/butterflies/morpho/\">«Голубой морфо»</a> (B2), <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
+    "ru": "<a href=\"https://openflight.design/ru/butterflies/morpho/\">«Голубой морфо»</a> (B2), <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "pt-BR": "<a href=\"https://openflight.design/butterflies/morpho/\">Blue morpho</a> (B2) por <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "zh-Hans": "<a href=\"https://openflight.design/butterflies/morpho/\">Blue morpho</a>（B2），作者 <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "de": "<a href=\"https://openflight.design/butterflies/morpho/\">Blue morpho</a> (B2) von <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "fr": "<a href=\"https://openflight.design/butterflies/morpho/\">Blue morpho</a> (B2) par <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "it": "<a href=\"https://openflight.design/butterflies/morpho/\">Blue morpho</a> (B2) di <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "ja": "<a href=\"https://openflight.design/butterflies/morpho/\">Blue morpho</a> (B2) 作：<a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "tr": "<a href=\"https://openflight.design/butterflies/morpho/\">Blue morpho</a> (B2) · Tasarım: <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
   },
   "evidence": {
     "en": "No Open Flight design has a recorded test flight yet. Performance figures are model estimates. Build it, launch it and record what happens before you describe how it flies.",
     "es": "Ningún diseño de Open Flight tiene todavía un vuelo de prueba registrado. Las cifras de rendimiento son estimaciones del modelo. Constrúyelo, lánzalo y anota lo que pasa antes de describir cómo vuela.",
-    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает."
+    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает.",
+    "pt-BR": "Nenhum modelo Open Flight tem um voo de teste registrado ainda. Os números de desempenho são estimativas do modelo. Construa-o, lance-o e registre o que acontece antes de descrever como ele voa.",
+    "zh-Hans": "目前还没有 Open Flight 设计的试飞记录。性能数据为模型估算值。在描述它的飞行表现前，请先制作、投掷并记录实际飞行情况。",
+    "de": "Für noch kein Open Flight-Design gibt es einen aufgezeichneten Testflug. Die Leistungsdaten sind Modellschätzungen. Baue es, starte es und halte fest, was passiert, bevor du beschreibst, wie es fliegt.",
+    "fr": "Aucun modèle Open Flight n’a encore de vol d’essai enregistré. Les chiffres de performance sont des estimations. Construis-le, lance-le et note ce qui se passe avant de décrire comment il vole.",
+    "it": "Nessun progetto Open Flight ha ancora un volo di prova registrato. I dati sulle prestazioni sono stime del modello. Costruiscilo, lancialo e annota cosa succede prima di descrivere come vola.",
+    "ja": "Open Flightの機体には、まだ記録されたテスト飛行がありません。性能の数値はモデルの推定値です。飛び方を説明する前に、まず作って飛ばし、どう飛んだかを記録しましょう。",
+    "tr": "Henüz hiçbir Open Flight tasarımının kayıtlı bir deneme uçuşu yok. Performans değerleri model tahminleridir. Nasıl uçtuğunu tanımlamadan önce onu yapın, fırlatın ve ne olduğunu kaydedin."
   }
 }

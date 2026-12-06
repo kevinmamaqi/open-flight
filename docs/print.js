@@ -1,15 +1,15 @@
 // /print/: choose one to three designs, then get one PDF.
 // One design, and the three ready sets, are static files from the build. Two or three designs
 // are those singles joined here with pdf-lib, which loads only when a second design is chosen.
-import { breadcrumbs, navHref, siteHeader, siteLabels, siteLocales } from './site-navigation.js?v=f622ac1bf4f9'
-import { printFooterHtml, printPageHtml } from './print-page.js?v=f622ac1bf4f9'
-import { counted, printCopy, printName } from './print-copy.js?v=f622ac1bf4f9'
-import { designName } from './print-guide-content.js?v=f622ac1bf4f9'
-import { webCount, webLocale, webText } from './web-locale.js?v=f622ac1bf4f9'
+import { breadcrumbs, navHref, siteHeader, siteLabels, siteLocales } from './site-navigation.js?v=ce7d156b2efd'
+import { printFooterHtml, printPageHtml } from './print-page.js?v=ce7d156b2efd'
+import { counted, printCopy, printName } from './print-copy.js?v=ce7d156b2efd'
+import { designName } from './print-guide-content.js?v=ce7d156b2efd'
+import { localizedPrintSize, localizedPrintURL, printLocale, webCount, webLocale, webText } from './web-locale.js?v=ce7d156b2efd'
 import {
   bookletLink, defaultPaper, formatBytes, maxDesigns, pageCount, printFilename, readSelection,
   readySetById, readySetFor, resolvePlate, selectionHash, setPath, singlePath, staticPath, toggleDesign,
-} from './print-and-play.js?v=f622ac1bf4f9'
+} from './print-and-play.js?v=ce7d156b2efd'
 
 const storageKey = 'open-flight-print'
 const $ = (id) => document.getElementById(id)
@@ -75,7 +75,10 @@ const selection = () => ({ plates: [...state.plates], paper: state.paper, edge: 
 let manifest = null
 const merged = new Map()
 const key = () => state.plates.join('-') + '|' + state.paper + '|' + state.edge
-const manifestRow = (path) => manifest?.files?.[path.replace(/^print\//, '')] ?? null
+const manifestRow = (path) => {
+  const bytes = localizedPrintSize(base + path)
+  return bytes ? { bytes } : manifest?.files?.[path.replace(/^print\//, '')] ?? null
+}
 
 function sizeInfo() {
   if (!state.plates.length) return null
@@ -132,7 +135,7 @@ function changed(message = '') {
 // ---- Joining singles in the browser -----------------------------------------------------------
 let engine = null
 async function fetchBytes(path) {
-  const response = await fetch(base + path)
+  const response = await fetch(localizedPrintURL(base + path))
   if (!response.ok) throw new Error('Could not load ' + path)
   return new Uint8Array(await response.arrayBuffer())
 }
@@ -141,10 +144,10 @@ async function prepareMerge() {
   if (merged.has(snapshot)) return merged.get(snapshot)
   const ids = [...state.plates], { paper } = state
   const [library, ...singles] = await Promise.all([
-    engine ??= import('./print-merge-engine.js?v=f622ac1bf4f9'),
+    engine ??= import('./print-merge-engine.js?v=ce7d156b2efd'),
     ...ids.map((id) => fetchBytes(singlePath(id, paper, lang))),
   ])
-  const bytes = await library.mergePdfs(singles, { title: library.setTitle(ids), lang })
+  const bytes = await library.mergePdfs(singles, { title: webText(library.setTitle(ids)), lang: printLocale || lang })
   merged.set(ids.join('-') + '|' + paper + '|cut', bytes)
   if (key() === snapshot) render()
   return bytes
@@ -177,7 +180,8 @@ $('paper').addEventListener('change', (event) => {
 $('get').addEventListener('click', async () => {
   if (!state.plates.length) return
   const status = $('status'), button = $('get')
-  const name = printFilename(selection())
+  const baseName = printFilename(selection())
+  const name = printLocale ? baseName.replace(/-[^-]+\.pdf$/, '-' + printLocale + '.pdf') : baseName
   status.textContent = t('busy')
   button.setAttribute('aria-busy', 'true')
   try {

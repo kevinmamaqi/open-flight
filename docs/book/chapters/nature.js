@@ -1,4 +1,4 @@
-import localizedCopy from "../../assets/copy/book/chapters/nature.json?v=f622ac1bf4f9" with { type: "json" }
+import localizedCopy from "../../assets/copy/book/chapters/nature.json?v=ce7d156b2efd" with { type: "json" }
 // Chapter 3 · Nature's flyers. One source for the chapter page and the book.
 // Same contract as how-it-flies.js: `text[lang]` in en, es and ru with the same keys;
 // `[[id]]` is a numbered note to `references`; `{{state}}` is an evidence chip.

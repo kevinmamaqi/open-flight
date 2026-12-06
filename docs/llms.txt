@@ -1,13 +1,13 @@
 # Open Flight
 
-> The Shape of Flight (Collection 01): fourteen paper models that fly, each from one sheet, with build steps, launch and trim notes and an experiment for each. Free to read and print in English, Spanish (/es/) and Russian (/ru/). The designs are licensed CC BY-NC 4.0: use, adapt and translate them for non-commercial purposes and credit Open Flight with the model's credit line. Selling them or other commercial use needs permission.
+> The Shape of Flight (Collection 01): fourteen paper models that fly, each from one sheet, with build steps, launch and trim notes and an experiment for each. Read and print in [en](https://openflight.design/), [es](https://openflight.design/es), [ru](https://openflight.design/ru), [pt-BR](https://openflight.design/pt-br/), [zh-Hans](https://openflight.design/zh-hans/), [de](https://openflight.design/de/), [fr](https://openflight.design/fr/), [it](https://openflight.design/it/), [ja](https://openflight.design/ja/), [tr](https://openflight.design/tr/). The designs are licensed CC BY-NC 4.0: use, adapt and translate them for non-commercial purposes and credit Open Flight with the model's credit line. Selling them or other commercial use needs permission.
 
 Model pages and chapters are plain HTML that reads without JavaScript; the labs need it. Every design is also available as JSON, and the labs can be driven by URL or by browser tools.
 
 ## Start here
 
 - [Design catalog index](https://openflight.design/api/v1/index.json): models, labs, browser tools, licence and how to credit.
-- [All fourteen designs](https://openflight.design/api/v1/models.json): names, pages, printable PDFs, labs and credit lines in en, es and ru.
+- [All fourteen designs](https://openflight.design/api/v1/models.json): names, pages, printable PDFs, labs and credit lines by language tag.
 - [OpenAPI for the catalog](https://openflight.design/api/v1/openapi.json): read-only static JSON, no account or key, CORS open.
 - [Whole catalog as text](https://openflight.design/llms-full.txt): every design's steps, launch, trim and lab settings in English.
 - [Use our designs](https://openflight.design/use/): what you may do, what needs permission, how to credit.
@@ -39,7 +39,7 @@ Model pages and chapters are plain HTML that reads without JavaScript; the labs 
 
 Also: [The Art of Floating](https://openflight.design/flying-objects/paper-balloons/), a paper balloon lesson with folding guides.
 
-Classroom workshops (plain HTML, printable, en/es/ru): [Spin Detectives](https://openflight.design/teachers/spin-detectives/) (45 min, Maple Spinner), [Comet Lane](https://openflight.design/teachers/comet-lane/) (45 min, Delta Comet), [Can a Ring Fly?](https://openflight.design/teachers/ring-lane/) (30 min, Ring glider), [Can a Butterfly Turn?](https://openflight.design/teachers/butterfly-turn/) (60 min, Monarch). Each has a timed plan, materials, a team log and a follow-up question. [All workshops](https://openflight.design/teachers/).
+Classroom workshops (plain HTML and printable): [Spin Detectives](https://openflight.design/teachers/spin-detectives/) (45 min, Maple Spinner), [Comet Lane](https://openflight.design/teachers/comet-lane/) (45 min, Delta Comet), [Can a Ring Fly?](https://openflight.design/teachers/ring-lane/) (30 min, Ring glider), [Can a Butterfly Turn?](https://openflight.design/teachers/butterfly-turn/) (60 min, Monarch). Each has a timed plan, materials, a team log and a follow-up question. [All workshops](https://openflight.design/teachers/).
 
 ## Change a design
 

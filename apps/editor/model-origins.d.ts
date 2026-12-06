@@ -1,6 +1,6 @@
 export interface OriginLocation {
   id: string;
-  kind: 'first-flight' | 'design' | 'habitat' | 'wintering' | 'training' | 'spaceflight' | 'takeoff' | 'landing' | 'record';
+  kind: 'first-flight' | 'design' | 'habitat' | 'wintering' | 'training' | 'spaceflight' | 'takeoff' | 'landing' | 'record' | 'lesson' | 'publication';
   lat: number;
   lon: number;
   label: string;
@@ -19,7 +19,7 @@ interface OriginStory {
   id: string;
   model: string;
   place: string;
-  date: string;
+  date?: string;
   story: string;
   discovery: string;
   locations: OriginLocation[];
@@ -30,7 +30,7 @@ interface OriginStory {
 }
 
 export interface ModelOrigin extends OriginStory {
-  kind: 'airplane' | 'butterfly';
+  kind: 'airplane' | 'butterfly' | 'object';
   scientificName?: string;
   specimen?: string;
   firstFlight?: string;

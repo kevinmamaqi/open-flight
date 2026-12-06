@@ -31,7 +31,7 @@ const levels = Object.freeze({
 export const modelOrder = Object.freeze([...Object.keys(levels), ...objects.map(item => item.id)])
 export const starterModels = Object.freeze(['monarch', 'boeing-747', 'morpho'])
 export const defaultSheets = Object.freeze(Object.keys(levels).map(model => sheetIdFor(model)))
-const textPattern = /^[\p{Script=Latin}\p{Script=Cyrillic}\p{M}\d .,!?'’“”«»()&+\-–#№:]*$/u
+const textPattern = /^[\p{Script=Latin}\p{Script=Cyrillic}\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{M}\d .,!?'’“”«»()&+\-–#№:・ー「」]*$/u
 function label(value, limit, field) {
   if (typeof value !== 'string') throw new TypeError('Invalid ' + field + '.')
   const clean = value.trim().normalize('NFC')

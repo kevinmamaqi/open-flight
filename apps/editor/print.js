@@ -5,7 +5,7 @@ import { breadcrumbs, navHref, siteHeader, siteLabels, siteLocales } from './sit
 import { printFooterHtml, printPageHtml } from './print-page.js'
 import { counted, printCopy, printName } from './print-copy.js'
 import { designName } from './print-guide-content.js'
-import { webCount, webLocale, webText } from './web-locale.js'
+import { localizedPrintSize, localizedPrintURL, printLocale, webCount, webLocale, webText } from './web-locale.js'
 import {
   bookletLink, defaultPaper, formatBytes, maxDesigns, pageCount, printFilename, readSelection,
   readySetById, readySetFor, resolvePlate, selectionHash, setPath, singlePath, staticPath, toggleDesign,
@@ -75,7 +75,10 @@ const selection = () => ({ plates: [...state.plates], paper: state.paper, edge: 
 let manifest = null
 const merged = new Map()
 const key = () => state.plates.join('-') + '|' + state.paper + '|' + state.edge
-const manifestRow = (path) => manifest?.files?.[path.replace(/^print\//, '')] ?? null
+const manifestRow = (path) => {
+  const bytes = localizedPrintSize(base + path)
+  return bytes ? { bytes } : manifest?.files?.[path.replace(/^print\//, '')] ?? null
+}
 
 function sizeInfo() {
   if (!state.plates.length) return null
@@ -132,7 +135,7 @@ function changed(message = '') {
 // ---- Joining singles in the browser -----------------------------------------------------------
 let engine = null
 async function fetchBytes(path) {
-  const response = await fetch(base + path)
+  const response = await fetch(localizedPrintURL(base + path))
   if (!response.ok) throw new Error('Could not load ' + path)
   return new Uint8Array(await response.arrayBuffer())
 }
@@ -144,7 +147,7 @@ async function prepareMerge() {
     engine ??= import('./print-merge-engine.js'),
     ...ids.map((id) => fetchBytes(singlePath(id, paper, lang))),
   ])
-  const bytes = await library.mergePdfs(singles, { title: library.setTitle(ids), lang })
+  const bytes = await library.mergePdfs(singles, { title: webText(library.setTitle(ids)), lang: printLocale || lang })
   merged.set(ids.join('-') + '|' + paper + '|cut', bytes)
   if (key() === snapshot) render()
   return bytes
@@ -177,7 +180,8 @@ $('paper').addEventListener('change', (event) => {
 $('get').addEventListener('click', async () => {
   if (!state.plates.length) return
   const status = $('status'), button = $('get')
-  const name = printFilename(selection())
+  const baseName = printFilename(selection())
+  const name = printLocale ? baseName.replace(/-[^-]+\.pdf$/, '-' + printLocale + '.pdf') : baseName
   status.textContent = t('busy')
   button.setAttribute('aria-busy', 'true')
   try {

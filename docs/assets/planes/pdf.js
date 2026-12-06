@@ -1,8 +1,8 @@
-import { aircraftPortrait } from './field-portraits.js?v=f622ac1bf4f9'
-import { backScene, pageSize, sheetScene, specimenScene } from './drawing.js?v=f622ac1bf4f9'
-import { foldScene } from './guide.js?v=f622ac1bf4f9'
-import { planeCredits, creditText, creditLinks } from './credits.js?v=f622ac1bf4f9'
-import { atLeastLine, atLeastText, fontNotice as printFontNotice, ink, muted, registerFonts, textMm, useFont } from '../brand/print.js?v=f622ac1bf4f9'
+import { aircraftPortrait } from './field-portraits.js?v=ce7d156b2efd'
+import { backScene, pageSize, sheetScene, specimenScene } from './drawing.js?v=ce7d156b2efd'
+import { foldScene } from './guide.js?v=ce7d156b2efd'
+import { planeCredits, creditText, creditLinks } from './credits.js?v=ce7d156b2efd'
+import { atLeastLine, atLeastText, fontNotice as printFontNotice, ink, muted, registerFonts, textMm, useFont } from '../brand/print.js?v=ce7d156b2efd'
 
 // Shared with the one-page quick guide (packages/print-export/quick-guide.js).
 export function draw(doc, parts, offset = [0, 0], scale = 1) {

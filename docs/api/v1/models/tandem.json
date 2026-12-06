@@ -6,32 +6,74 @@
   "name": {
     "en": "Williams tandem glider",
     "es": "Planeador tándem de Williams",
-    "ru": "Планёр-тандем Уильямса"
+    "ru": "Планёр-тандем Уильямса",
+    "pt-BR": "Planador tandem de Williams",
+    "zh-Hans": "威廉姆斯串联滑翔机",
+    "de": "Williams-Tandemgleiter",
+    "fr": "Planeur tandem Williams",
+    "it": "Aliante tandem di Williams",
+    "ja": "ウィリアムズ・タンデムグライダー",
+    "tr": "Williams tandem planörü"
   },
   "summary": {
     "en": "A two-winged glider from a 1918 book",
     "es": "Un planeador de dos alas de un libro de 1918",
-    "ru": "Двукрылый планёр из книги 1918 года"
+    "ru": "Двукрылый планёр из книги 1918 года",
+    "pt-BR": "Um planador de duas asas de um livro de 1918",
+    "zh-Hans": "一款出自 1918 书中的双翼滑翔机",
+    "de": "Ein zweiflügeliger Gleiter aus einem Buch von 1918",
+    "fr": "Un planeur à deux ailes tiré d'un livre de 1918",
+    "it": "Un aliante a due ali tratto da un libro del 1918",
+    "ja": "1918の本に掲載された2枚翼のグライダー",
+    "tr": "Bir 1918 kitabından iki kanatlı bir planör"
   },
   "flight": {
     "en": "Tandem glider · gentle push",
     "es": "Planeador tándem · empuje suave",
-    "ru": "Тандемный планёр · мягкий толчок"
+    "ru": "Тандемный планёр · мягкий толчок",
+    "pt-BR": "Planador tandem · empurrão suave",
+    "zh-Hans": "串联滑翔机 · 轻柔推出",
+    "de": "Tandemgleiter · sanfter Schub",
+    "fr": "Planeur tandem · poussée douce",
+    "it": "Aliante tandem · spinta leggera",
+    "ja": "タンデムグライダー · そっと押し出す",
+    "tr": "Tandem planör · hafif itiş"
   },
   "provenance": {
     "en": "From a 1918 book",
     "es": "De un libro de 1918",
-    "ru": "Из книги 1918 года"
+    "ru": "Из книги 1918 года",
+    "pt-BR": "De um livro de 1918",
+    "zh-Hans": "出自一本 1918 书",
+    "de": "Aus einem 1918-Buch",
+    "fr": "Tiré d’un livre 1918",
+    "it": "Da un libro 1918",
+    "ja": "1918の本より",
+    "tr": "Bir 1918 kitabından"
   },
   "basedOn": {
     "en": "after Model B in Archibald Williams’s Things To Make (1918)",
     "es": "basado en el modelo B de «Things To Make», de Archibald Williams (1918)",
-    "ru": "по мотивам модели B из книги Арчибальда Уильямса «Things To Make» (1918)"
+    "ru": "по мотивам модели B из книги Арчибальда Уильямса «Things To Make» (1918)",
+    "pt-BR": "inspirado no Modelo B em Things To Make de Archibald Williams (1918)",
+    "zh-Hans": "仿自 Archibald Williams 所著《Things To Make》（1918）中的 Model B",
+    "de": "nach Modell B in Archibald Williams’ Things To Make (1918)",
+    "fr": "d’après le Modèle B dans Things To Make d’Archibald Williams (1918)",
+    "it": "dal Modello B in Things To Make di Archibald Williams (1918)",
+    "ja": "Archibald Williams『Things To Make』（1918年）のModel Bをもとに設計",
+    "tr": "Archibald Williams'ın Things To Make (1918) kitabındaki Model B'den uyarlanmıştır"
   },
   "page": {
     "en": "https://openflight.design/flying-objects/tandem/",
     "es": "https://openflight.design/es/flying-objects/tandem/",
-    "ru": "https://openflight.design/ru/flying-objects/tandem/"
+    "ru": "https://openflight.design/ru/flying-objects/tandem/",
+    "pt-BR": "https://openflight.design/pt-br/flying-objects/tandem/",
+    "zh-Hans": "https://openflight.design/zh-hans/flying-objects/tandem/",
+    "de": "https://openflight.design/de/flying-objects/tandem/",
+    "fr": "https://openflight.design/fr/flying-objects/tandem/",
+    "it": "https://openflight.design/it/flying-objects/tandem/",
+    "ja": "https://openflight.design/ja/flying-objects/tandem/",
+    "tr": "https://openflight.design/tr/flying-objects/tandem/"
   },
   "detail": "https://openflight.design/api/v1/models/tandem.json",
   "image": "https://openflight.design/assets/viewer/tandem-field.webp",
@@ -39,12 +81,26 @@
     "A4": {
       "en": "https://openflight.design/assets/objects/flight-lab-A4-en.pdf#page=3",
       "es": "https://openflight.design/assets/objects/flight-lab-A4-es.pdf#page=3",
-      "ru": "https://openflight.design/assets/objects/flight-lab-A4-ru.pdf#page=3"
+      "ru": "https://openflight.design/assets/objects/flight-lab-A4-ru.pdf#page=3",
+      "pt-BR": "https://openflight.design/downloads/pt-br/assets/objects/flight-lab-A4-pt-BR.pdf#page=3",
+      "zh-Hans": "https://openflight.design/downloads/zh-hans/assets/objects/flight-lab-A4-zh-Hans.pdf#page=3",
+      "de": "https://openflight.design/downloads/de/assets/objects/flight-lab-A4-de.pdf#page=3",
+      "fr": "https://openflight.design/downloads/fr/assets/objects/flight-lab-A4-fr.pdf#page=3",
+      "it": "https://openflight.design/downloads/it/assets/objects/flight-lab-A4-it.pdf#page=3",
+      "ja": "https://openflight.design/downloads/ja/assets/objects/flight-lab-A4-ja.pdf#page=3",
+      "tr": "https://openflight.design/downloads/tr/assets/objects/flight-lab-A4-tr.pdf#page=3"
     },
     "US_LETTER": {
       "en": "https://openflight.design/assets/objects/flight-lab-US_LETTER-en.pdf#page=3",
       "es": "https://openflight.design/assets/objects/flight-lab-US_LETTER-es.pdf#page=3",
-      "ru": "https://openflight.design/assets/objects/flight-lab-US_LETTER-ru.pdf#page=3"
+      "ru": "https://openflight.design/assets/objects/flight-lab-US_LETTER-ru.pdf#page=3",
+      "pt-BR": "https://openflight.design/downloads/pt-br/assets/objects/flight-lab-US_LETTER-pt-BR.pdf#page=3",
+      "zh-Hans": "https://openflight.design/downloads/zh-hans/assets/objects/flight-lab-US_LETTER-zh-Hans.pdf#page=3",
+      "de": "https://openflight.design/downloads/de/assets/objects/flight-lab-US_LETTER-de.pdf#page=3",
+      "fr": "https://openflight.design/downloads/fr/assets/objects/flight-lab-US_LETTER-fr.pdf#page=3",
+      "it": "https://openflight.design/downloads/it/assets/objects/flight-lab-US_LETTER-it.pdf#page=3",
+      "ja": "https://openflight.design/downloads/ja/assets/objects/flight-lab-US_LETTER-ja.pdf#page=3",
+      "tr": "https://openflight.design/downloads/tr/assets/objects/flight-lab-US_LETTER-tr.pdf#page=3"
     }
   },
   "lab": null,
@@ -52,12 +108,26 @@
   "credit": {
     "en": "Williams tandem glider (F3) by Open Flight, after Model B in Archibald Williams’s Things To Make (1918). openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
     "es": "«Planeador tándem de Williams» (F3), de Open Flight, basado en el modelo B de «Things To Make», de Archibald Williams (1918). openflight.design/es/flying-objects/tandem/ · CC BY-NC 4.0",
-    "ru": "«Планёр-тандем Уильямса» (F3), Open Flight, по мотивам модели B из книги Арчибальда Уильямса «Things To Make» (1918). openflight.design/ru/flying-objects/tandem/ · CC BY-NC 4.0"
+    "ru": "«Планёр-тандем Уильямса» (F3), Open Flight, по мотивам модели B из книги Арчибальда Уильямса «Things To Make» (1918). openflight.design/ru/flying-objects/tandem/ · CC BY-NC 4.0",
+    "pt-BR": "Planador tandem Williams (F3) por Open Flight, inspirado no Model B em Things To Make de Archibald Williams (1918). openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
+    "zh-Hans": "威廉姆斯串列翼滑翔机（F3），作者 Open Flight，改编自 Archibald Williams 的《Things To Make》（1918）中的 Model B。openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
+    "de": "Williams-Tandemgleiter (F3) von Open Flight, nach Model B in Archibald Williams’ Things To Make (1918). openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
+    "fr": "Planeur tandem de Williams (F3) par Open Flight, d’après le Modèle B dans Things To Make d’Archibald Williams (1918). openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
+    "it": "Aliante tandem di Williams (F3) di Open Flight, ispirato al Model B in Things To Make di Archibald Williams (1918). openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
+    "ja": "ウィリアムズのタンデムグライダー (F3) 作成: Open Flight（Archibald Williams『Things To Make』(1918) の Model B に基づく）。openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
+    "tr": "Williams tandem planör (F3), Open Flight tarafından, Archibald Williams'ın Things To Make (1918) kitabındaki Model B'den esinlenerek. openflight.design/flying-objects/tandem/ · CC BY-NC 4.0"
   },
   "materials": {
     "en": "One printed sheet of ordinary paper, scissors, a ruler and one small paper clip. Cutting is easier with a helper.",
     "es": "Una hoja de papel normal impresa, tijeras, una regla y un clip pequeño. Recortar es más fácil con alguien que ayude.",
-    "ru": "Один распечатанный лист обычной бумаги, ножницы, линейка и одна маленькая скрепка. Вырезать удобнее вдвоём."
+    "ru": "Один распечатанный лист обычной бумаги, ножницы, линейка и одна маленькая скрепка. Вырезать удобнее вдвоём.",
+    "pt-BR": "Uma folha impressa de papel comum, tesoura, uma régua e um clipe de papel pequeno. Recortar é mais fácil com um ajudante.",
+    "zh-Hans": "一张打印好的普通纸、剪刀、一把直尺和一枚小号回形针。有助手帮忙会更容易剪。",
+    "de": "Ein bedrucktes Blatt normales Papier, eine Schere, ein Lineal und eine kleine Büroklammer. Mit einem Helfer geht das Schneiden leichter.",
+    "fr": "Une feuille imprimée de papier ordinaire, des ciseaux, une règle et un petit trombone. Le découpage est plus facile avec un accompagnateur.",
+    "it": "Un foglio stampato di carta comune, forbici, un righello e una piccola graffetta. Ritagliare è più facile con un aiutante.",
+    "ja": "印刷した普通紙1枚、はさみ、定規、小さなゼムクリップ1個。切る作業は大人に手伝ってもらうと簡単です。",
+    "tr": "Bir adet yazdırılmış sıradan kâğıt, makas, cetvel ve bir küçük ataş. Kesme işlemi bir yardımcıyla daha kolaydır."
   },
   "steps": {
     "en": [
@@ -113,12 +183,145 @@
         "step": 4,
         "action": "Наденьте скрепку на киль сразу за носом. Посмотрите сзади: задние крылья должны стоять точно за передними, левые и правые на одной высоте."
       }
+    ],
+    "pt-BR": [
+      {
+        "step": 1,
+        "action": "Imprima em 100% e recorte ao redor do contorno contínuo."
+      },
+      {
+        "step": 2,
+        "action": "Com o lado impresso para cima, encontre as quatro linhas pontilhadas à esquerda. Dobre o nariz para dentro em cada linha, começando pela ponta."
+      },
+      {
+        "step": 3,
+        "action": "Dobre a linha central tracejada longa de modo que os lados impressos se encontrem. Vire a borda dobrada para baixo. Abra todas as quatro asas ao longo das linhas traço-ponto até ficarem niveladas."
+      },
+      {
+        "step": 4,
+        "action": "Deslize o clipe na quilha logo atrás do nariz. Olhe por trás: as asas traseiras devem alinhar com as dianteiras, esquerda e direita na mesma altura."
+      }
+    ],
+    "zh-Hans": [
+      {
+        "step": 1,
+        "action": "按 100% 比例打印，并沿外侧实线剪下。"
+      },
+      {
+        "step": 2,
+        "action": "打印面朝上，找到左侧的四条虚线。从末端开始，沿每条虚线将机头向内折叠。"
+      },
+      {
+        "step": 3,
+        "action": "沿中间的长虚线对折，使打印面相对。将折边朝下。沿点划线展开全部四片机翼，直到它们保持水平。"
+      },
+      {
+        "step": 4,
+        "action": "将回形针滑套在机头正后方的龙骨上。从后方观察：后翼必须与前翼对齐，左右两侧高度一致。"
+      }
+    ],
+    "de": [
+      {
+        "step": 1,
+        "action": "Bei 100 % ausdrucken und entlang der durchgezogenen Außenlinie ausschneiden."
+      },
+      {
+        "step": 2,
+        "action": "Mit der bedruckten Seite nach oben die vier gepunkteten Linien links suchen. Die Nase an jeder Linie nach innen falten, am Ende beginnend."
+      },
+      {
+        "step": 3,
+        "action": "Die lange gestrichelte Mittellinie so falten, dass die bedruckten Seiten aufeinanderliegen. Die gefaltete Kante nach unten drehen. Alle vier Flügel entlang der Strich-Punkt-Linien aufklappen, bis sie waagerecht stehen."
+      },
+      {
+        "step": 4,
+        "action": "Die Klammer direkt hinter der Nase auf den Kiel schieben. Von hinten schauen: Die hinteren Flügel müssen mit den vorderen Flügeln auf einer Linie liegen, links und rechts gleich hoch."
+      }
+    ],
+    "fr": [
+      {
+        "step": 1,
+        "action": "Imprime à 100 % et découpe le long du contour plein."
+      },
+      {
+        "step": 2,
+        "action": "Face imprimée vers le haut, repère les quatre lignes en pointillés à gauche. Plie le nez vers l’intérieur sur chaque ligne, en commençant par le bout."
+      },
+      {
+        "step": 3,
+        "action": "Plie la longue ligne centrale en tirets pour que les faces imprimées se touchent. Tourne le bord plié vers le bas. Ouvre les quatre ailes le long des lignes mixtes jusqu’à ce qu’elles soient à plat."
+      },
+      {
+        "step": 4,
+        "action": "Glisse le trombone sur la quille juste derrière le nez. Regarde par derrière : les ailes arrière doivent être alignées avec les ailes avant, à gauche et à droite à la même hauteur."
+      }
+    ],
+    "it": [
+      {
+        "step": 1,
+        "action": "Stampa al 100% e ritaglia lungo il contorno continuo."
+      },
+      {
+        "step": 2,
+        "action": "Con il lato stampato verso l'alto, trova le quattro linee tratteggiate a sinistra. Piega il muso verso l'interno su ogni linea, iniziando dall'estremità."
+      },
+      {
+        "step": 3,
+        "action": "Piega la lunga linea centrale tratteggiata in modo che i lati stampati si incontrino. Gira il bordo piegato verso il basso. Apri tutte e quattro le ali lungo le linee tratto-punto finché non sono in piano."
+      },
+      {
+        "step": 4,
+        "action": "Fai scorrere la graffetta sulla chiglia subito dietro il muso. Guarda da dietro: le ali posteriori devono allinearsi con quelle anteriori, sinistra e destra alla stessa altezza."
+      }
+    ],
+    "ja": [
+      {
+        "step": 1,
+        "action": "100% の倍率で印刷し、外側の実線に沿って切り抜きます。"
+      },
+      {
+        "step": 2,
+        "action": "印刷面を上にして、左側の4本の点線を見つけます。端から順番に、各線で機首を内側に折り込みます。"
+      },
+      {
+        "step": 3,
+        "action": "長い破線の中央線で、印刷面が内側になるように折ります。折った辺を下に向けます。一点鎖線に沿って4枚の翼をすべて水平になるように開きます。"
+      },
+      {
+        "step": 4,
+        "action": "機首のすぐ後ろのキールにクリップを差し込みます。後ろから見て、後ろ翼が前翼と一直線に並び、左右が同じ高さになっているか確認します。"
+      }
+    ],
+    "tr": [
+      {
+        "step": 1,
+        "action": "%100 ölçeğinde yazdır ve düz dış hat boyunca kes."
+      },
+      {
+        "step": 2,
+        "action": "Yazdırılan yüzü yukarı bakacak şekilde, soldaki dört noktalı çizgiyi bul. Uçtan başlayarak her çizgiden burnu içe doğru katla."
+      },
+      {
+        "step": 3,
+        "action": "Uzun kesikli merkez çizgisini yazdırılan yüzler buluşacak şekilde katla. Katlanan kenarı aşağı çevir. Dört kanadın tamamını noktalı-kesikli çizgiler boyunca düz durana kadar aç."
+      },
+      {
+        "step": 4,
+        "action": "Ataşı burnun hemen arkasındaki omurgaya geçir. Arkadan bak: arka kanatlar ön kanatlarla aynı hizada olmalı, sol ve sağ aynı yükseklikte durmalıdır."
+      }
     ]
   },
   "launch": {
     "en": "Hold the keel at its middle between finger and thumb. Point the nose a little down. Push it gently forward and let go.",
     "es": "Sujeta la quilla por el centro entre el índice y el pulgar. Apunta el morro un poco hacia abajo. Empújalo suavemente hacia delante y suéltalo.",
-    "ru": "Возьмите киль посередине большим и указательным пальцами. Чуть опустите нос. Мягко толкните модель вперёд и отпустите."
+    "ru": "Возьмите киль посередине большим и указательным пальцами. Чуть опустите нос. Мягко толкните модель вперёд и отпустите.",
+    "pt-BR": "Segure a quilha no meio entre o dedo e o polegar. Aponte o nariz um pouco para baixo. Empurre suavemente para a frente e solte.",
+    "zh-Hans": "用手指和拇指捏住龙骨中部。机头略微朝下。轻轻向前推出并松手。",
+    "de": "Den Kiel in der Mitte zwischen Daumen und Zeigefinger halten. Die Nase leicht nach unten richten. Sanft nach vorn schieben und loslassen.",
+    "fr": "Tiens la quille au milieu entre le pouce et l’index. Pointe le nez un peu vers le bas. Pousse-le doucement vers l’avant et lâche.",
+    "it": "Tieni la chiglia al centro tra pollice e indice. Punta il muso leggermente verso il basso. Spingi dolcemente in avanti e lascia andare.",
+    "ja": "キールの中央を指と親指でつまみます。機首を少し下に向け、そっと前に押し出して手を離します。",
+    "tr": "Omurgayı ortasından başparmak ve işaret parmağınla tut. Burnu biraz aşağı çevir. Hafifçe ileri it ve bırak."
   },
   "trim": {
     "en": {
@@ -207,6 +410,209 @@
         }
       ],
       "note": "Что попробовать. Эти советы основаны на поведении бумажных планёров. На этой модели их ещё не проверяли."
+    },
+    "pt-BR": {
+      "rows": [
+        {
+          "see": "Afunda quase plano ou cai para trás",
+          "fix": "Está pesado de cauda. Deslize um clipe de papel pequeno na quilha logo atrás do nariz e mova-o para a frente até planar."
+        },
+        {
+          "see": "Mergulha de nariz",
+          "fix": "Está pesado de nariz. Mova o clipe para trás, ou desenrole uma dobra do nariz."
+        },
+        {
+          "see": "Faz curva",
+          "fix": "Olhe por trás. As asas traseiras devem alinhar com as dianteiras, esquerda e direita na mesma altura."
+        },
+        {
+          "see": "Ainda mergulha com o clipe bem atrás",
+          "fix": "Dobre a borda traseira das asas traseiras para cima cerca de 1 mm."
+        },
+        {
+          "see": "Rola e entra em espiral",
+          "fix": "Levante um pouco todas as quatro pontas."
+        },
+        {
+          "see": "Plana, mas curto",
+          "fix": "Dobre a borda dianteira das asas dianteiras muito levemente para baixo. Williams descobriu que isso pode ajudar."
+        }
+      ],
+      "note": "O que tentar. Esses ajustes seguem como planadores de papel se comportam. Eles ainda não foram testados neste modelo."
+    },
+    "zh-Hans": {
+      "rows": [
+        {
+          "see": "几乎平着下沉或向后倒飞",
+          "fix": "这是机尾偏重。在机头正后方的龙骨上夹一枚小号回形针，并向前移动，直到它能顺畅滑翔。"
+        },
+        {
+          "see": "机头朝下扎下去",
+          "fix": "这是机头偏重。把回形针往后移，或展开一层机头折痕。"
+        },
+        {
+          "see": "偏转",
+          "fix": "从后方观察。后翼必须与前翼对齐，左右两侧高度一致。"
+        },
+        {
+          "see": "回形针已经很靠后了，但还是俯冲",
+          "fix": "将后翼的后缘向上折起约 1 毫米。"
+        },
+        {
+          "see": "滚转并螺旋下坠",
+          "fix": "把四个翼尖都稍微向上翘起。"
+        },
+        {
+          "see": "能滑翔，但距离很短",
+          "fix": "把前翼的前缘非常轻微地向下折一点。威廉姆斯发现这样做会有帮助。"
+        }
+      ],
+      "note": "可尝试的调整。这些修正方法基于纸滑翔机的飞行规律，尚未在本款设计上经过实测。"
+    },
+    "de": {
+      "rows": [
+        {
+          "see": "Sinkt fast flach oder fällt rückwärts",
+          "fix": "Er ist hecklastig. Schiebe eine kleine Büroklammer direkt hinter der Nase auf den Kiel und bewege sie nach vorn, bis er gleitet."
+        },
+        {
+          "see": "Stürzt kopfüber ab",
+          "fix": "Er ist kopflastig. Schiebe die Klammer nach hinten oder rolle eine Nasenfalte wieder auf."
+        },
+        {
+          "see": "Dreht ab",
+          "fix": "Schau von hinten. Die hinteren Flügel müssen mit den vorderen Flügeln auf einer Linie liegen, links und rechts gleich hoch."
+        },
+        {
+          "see": "Taucht selbst mit der Klammer weit hinten noch ab",
+          "fix": "Biege die Hinterkante der hinteren Flügel etwa 1 mm nach oben."
+        },
+        {
+          "see": "Rollt und dreht sich",
+          "fix": "Biege alle vier Spitzen ein wenig nach oben."
+        },
+        {
+          "see": "Gleitet, aber kurz",
+          "fix": "Biege die Vorderkante der vorderen Flügel ganz leicht nach unten. Williams fand heraus, dass das helfen kann."
+        }
+      ],
+      "note": "Was man ausprobieren kann. Diese Korrekturen folgen dem Verhalten von Papiergleitern. An diesem Modell wurden sie noch nicht getestet."
+    },
+    "fr": {
+      "rows": [
+        {
+          "see": "S’enfonce presque à plat ou tombe en arrière",
+          "fix": "Il est lourd de la queue. Glisse un petit trombone sur la quille juste derrière le nez, et avance-le jusqu’à ce qu’il plane."
+        },
+        {
+          "see": "Plonge nez le premier",
+          "fix": "Il est lourd du nez. Recule le trombone, ou déplie un pli du nez."
+        },
+        {
+          "see": "Tourne",
+          "fix": "Regarde par derrière. Les ailes arrière doivent être alignées avec les ailes avant, à gauche et à droite à la même hauteur."
+        },
+        {
+          "see": "Pique encore avec le trombone bien reculé",
+          "fix": "Relève le bord arrière des ailes arrière d’environ 1 mm."
+        },
+        {
+          "see": "Roule et part en spirale",
+          "fix": "Relève un peu les quatre bouts."
+        },
+        {
+          "see": "Plane, mais court",
+          "fix": "Courbe très légèrement vers le bas le bord avant des ailes avant. Williams a trouvé que cela peut aider."
+        }
+      ],
+      "note": "Que tenter. Ces réglages suivent le comportement habituel des planeurs en papier. Ils n'ont pas encore été testés sur ce modèle."
+    },
+    "it": {
+      "rows": [
+        {
+          "see": "Scende quasi piatto o cade all'indietro",
+          "fix": "È pesante in coda. Fai scorrere una piccola graffetta sulla chiglia subito dietro il muso e spostala in avanti finché non plana."
+        },
+        {
+          "see": "Picchia di muso",
+          "fix": "È pesante sul muso. Sposta la graffetta indietro, oppure srotola una piega del muso."
+        },
+        {
+          "see": "Vira",
+          "fix": "Guarda da dietro. Le ali posteriori devono allinearsi con quelle anteriori, sinistra e destra alla stessa altezza."
+        },
+        {
+          "see": "Picchia ancora con la graffetta molto indietro",
+          "fix": "Piega verso l'alto il bordo posteriore delle ali posteriori di circa 1 mm."
+        },
+        {
+          "see": "Rolla e scende a spirale",
+          "fix": "Solleva leggermente tutte e quattro le punte."
+        },
+        {
+          "see": "Plana, ma poco",
+          "fix": "Piega leggermente verso il basso il bordo anteriore delle ali anteriori. Williams scoprì che questo può aiutare."
+        }
+      ],
+      "note": "Che cosa provare. Questi aggiustamenti seguono il comportamento degli alianti di carta. Non sono ancora stati testati su questo modello."
+    },
+    "ja": {
+      "rows": [
+        {
+          "see": "ほぼ水平のまま沈む、または後ろ向きに落ちる",
+          "fix": "後ろが重すぎます。機首のすぐ後ろのキールに小さなゼムクリップを差し込み、うまく滑空するまで前にずらします。"
+        },
+        {
+          "see": "機首から突っ込む",
+          "fix": "前が重すぎます。クリップを後ろにずらすか、機首の巻き折りを1つ戻します。"
+        },
+        {
+          "see": "曲がってしまう",
+          "fix": "後ろから見て、後ろ翼が前翼と一直線に並び、左右が同じ高さになっているか確認します。"
+        },
+        {
+          "see": "クリップをかなり後ろに下げても急降下する",
+          "fix": "後ろ翼の後ろの縁を約 1 mm 上に曲げます。"
+        },
+        {
+          "see": "傾いてらせん状に落ちる",
+          "fix": "4つの翼端をすべて少し上に持ち上げます。"
+        },
+        {
+          "see": "滑空するが、距離が短い",
+          "fix": "前翼の前の縁をほんの少し下に曲げます。ウィリアムズはこれが効果的だと記しています。"
+        }
+      ],
+      "note": "試すべきこと。これらの修正方法は紙のグライダーの一般的な性質に基づいています。このデザインではまだテストされていません。"
+    },
+    "tr": {
+      "rows": [
+        {
+          "see": "Neredeyse düz çöker veya geriye düşer",
+          "fix": "Kuyruk ağırdır. Burnun hemen arkasındaki omurgaya küçük bir ataş geçir ve süzülene kadar öne kaydır."
+        },
+        {
+          "see": "Burun üstü dalar",
+          "fix": "Burun ağırdır. Ataşı geriye kaydır veya bir burun katlamasını aç."
+        },
+        {
+          "see": "Döner",
+          "fix": "Arkadan bak. Arka kanatlar ön kanatlarla aynı hizada olmalı, sol ve sağ aynı yükseklikte durmalıdır."
+        },
+        {
+          "see": "Ataş iyice gerideyken bile dalıyor",
+          "fix": "Arka kanatların arka kenarını yaklaşık 1 mm yukarı bük."
+        },
+        {
+          "see": "Yuvarlanır ve spiral çizer",
+          "fix": "Dört ucu da biraz yukarı kaldır."
+        },
+        {
+          "see": "Süzülür, ama kısa",
+          "fix": "Ön kanatların ön kenarını çok hafifçe aşağı bük. Williams bunun yardımcı olabileceğini buldu."
+        }
+      ],
+      "note": "Ne denenmeli. Bu düzeltmeler kağıt planörlerin nasıl davrandığına dayanır. Bu tasarım üzerinde henüz test edilmemiştir."
     }
   },
   "howItFlies": {
@@ -241,6 +647,83 @@
       "grownUps": [
         "Когда два крыла стоят одно за другим, оба помогают планёру держаться устойчиво, поэтому нейтральная точка — место, где действует добавочная подъёмная сила, когда нос приподнимается, — лежит между ними. Если считать от края печатной заготовки, расчёт с учётом площади крыльев ставит её примерно в 72 мм. Переднее крыло отбрасывает воздух вниз на заднее, и это сдвигает точку вперёд, примерно до 63 мм. При равновесии впереди этой точки планёр летит с подъёмной силой, только если переднее крыло приподнято чуть больше заднего. Инженеры называют это декаляжем, или продольным V. О своей модели C Уильямс писал: «the front planes are given a somewhat steeper angle than the others» (передним плоскостям дают несколько больший угол, чем остальным).",
         "По нашей оценке для этой выкройки на бумаге 80 г/м² равновесие без скрепки примерно в 79 мм от края заготовки, позади нейтральной точки: хвост тяжёлый. Около 0,1–0,38 г скрепки у носа сдвинули бы равновесие впереди нейтральной точки с запасом 10 %. Это оценка по печатной форме, а не измерение, но она совпадает с советом Уильямса двигать металлическую скрепку по килю, пока планёр не полетит хорошо."
+      ]
+    },
+    "pt-BR": {
+      "lead": "Este planador tem dois pares de asas, um atrás do outro, em uma quilha dobrada. Ambos os pares geram sustentação, e as asas traseiras funcionam como uma cauda.",
+      "body": [
+        "As asas traseiras só funcionam como cauda se o planador equilibrar mais perto das asas dianteiras. É por isso que você enrola o nariz e adiciona um clipe pequeno: eles movem o ponto de equilíbrio para a frente.",
+        "As asas dianteiras empurram ar para baixo ao gerar sustentação, e as asas traseiras voam nesse ar. Levantar um pouco as quatro pontas forma um V que ajuda o planador a rolar de volta ao nível."
+      ],
+      "grownUps": [
+        "Com duas asas, uma atrás da outra, ambas ajudam a manter o planador estável, então o ponto neutro, o ponto onde a sustentação extra atua quando o nariz sobe, fica entre elas. Medido a partir da ponta do molde impresso, uma soma ponderada pela área das asas o coloca cerca de 72 mm atrás. A asa dianteira empurra ar para baixo sobre a asa traseira, e isso move o ponto para a frente, para aproximadamente 63 mm. Equilibrado à frente desse ponto, o planador só consegue voar gerando sustentação se a asa dianteira estiver um pouco mais inclinada para cima do que a traseira. Engenheiros chamam isso de decalagem, ou diedro longitudinal. Para seu Model C, Williams escreveu que “os planos dianteiros recebem um ângulo um pouco mais acentuado que os outros”.",
+        "Nossa estimativa para esta folha impressa em 80 g/m² coloca o ponto de equilíbrio apenas do papel cerca de 79 mm da ponta do molde, atrás do ponto neutro: pesado de cauda. Cerca de 0.1–0.38 g de clipe perto do nariz moveriam o ponto de equilíbrio para a frente do ponto neutro, com margem de 10%. Essa é uma estimativa a partir da forma impressa, não uma medição, mas combina com o conselho de Williams de deslizar “um clipe de metal ao longo da quilha até obter um bom resultado”."
+      ]
+    },
+    "zh-Hans": {
+      "lead": "这架滑翔机有前后两对机翼，安装在折叠的龙骨上。两对机翼都产生升力，后翼起到尾翼的作用。",
+      "body": [
+        "只有当滑翔机的重心更靠近前翼时，后翼才能起到尾翼的作用。这就是为什么你要把机头卷起来并加上一枚小回形针：它们能把重心往前移。",
+        "前翼产生升力时会把空气向下推，后翼就在这股气流中飞行。把四个翼尖稍微向上翘起，形成一个 V 形，有助于滑翔机滚转回正至水平。"
+      ],
+      "grownUps": [
+        "由于前后两对机翼共同维持滑翔机稳定，中性点——即机头上仰时额外升力作用的位置——位于两者之间。从打印空白纸端测量，按翼面积加权计算，中性点大约在后方 72 毫米处。前翼将空气向下推向后翼，这会使中性点前移至大约 63 毫米处。当重心位于该点前方时，滑翔机只有在主翼（前翼）比后翼上仰角度略大一些的情况下，才能在产生升力的同时稳定飞行。工程师称之为纵向上反角（或翼差角）。对于他的 C 型机，威廉姆斯写道：“前翼被赋予了比其他机翼略陡一些的角度。”",
+        "我们对 80 克/平方米打印纸张的估算表明，仅用纸张时的重心距空白端约 79 毫米，位于中性点之后：属于机尾偏重。在机头附近加上约 0.1–0.38 克的回形针，可将重心移到中性点前方，留出 10% 的余量。这是根据打印形状进行的估算，而非实测值，但它与威廉姆斯的建议相符：沿着龙骨滑动“一枚金属夹，直到获得良好效果”。"
+      ]
+    },
+    "de": {
+      "lead": "Dieser Gleiter hat zwei Flügelpaare hintereinander an einem gefalteten Kiel. Beide Paare erzeugen Auftrieb, und die hinteren Flügel wirken wie ein Leitwerk.",
+      "body": [
+        "Die hinteren Flügel wirken nur dann wie ein Leitwerk, wenn der Gleiter näher an den vorderen Flügeln ausbalanciert ist. Deshalb rollst du die Nase auf und steckst eine kleine Büroklammer an: So wandert der Schwerpunkt nach vorn.",
+        "Die vorderen Flügel drücken beim Auftrieb Luft nach unten, und die hinteren Flügel fliegen in dieser Luft. Wenn du alle vier Spitzen ein wenig hochbiegst, entsteht ein V, das den Gleiter zurück in die Waagerechte rollen lässt."
+      ],
+      "grownUps": [
+        "Bei zwei Flügeln hintereinander helfen beide, den Gleiter stabil zu halten. Der Neutralpunkt – die Stelle, an der zusätzlicher Auftrieb wirkt, wenn die Nase sich hebt – liegt daher zwischen ihnen. Vom Ende des gedruckten Bogens gemessen, ergibt eine nach Flügelfläche gewichtete Summe etwa 72 mm Abstand. Der vordere Flügel drückt Luft nach unten auf den hinteren Flügel, was den Punkt nach vorn verschiebt, auf ungefähr 63 mm. Vor diesem Punkt ausbalanciert, kann der Gleiter nur dann mit Auftrieb fliegen, wenn der vordere Flügel etwas steiler nach oben angestellt ist als der hintere. Ingenieure nennen das Schränkung oder Längs-V-Stellung. Für sein Model C schrieb Williams, dass „die vorderen Flächen einen etwas steileren Winkel erhalten als die anderen“.",
+        "Unsere Schätzung für diesen Druckbogen auf 80 g/m² Papier setzt den Schwerpunkt nur aus Papier etwa 79 mm vom Bogenende entfernt, hinter dem Neutralpunkt: hecklastig. Etwa 0.1–0.38 g Büroklammer nahe der Nase würden den Schwerpunkt vor den Neutralpunkt verlagern, mit 10 % Reserve. Das ist eine Schätzung aus der gedruckten Form, keine Messung, passt aber zu Williams’ Rat, „eine Metallklammer am Kiel entlang zu verschieben, bis ein gutes Ergebnis erzielt wird“."
+      ]
+    },
+    "fr": {
+      "lead": "Ce planeur a deux paires d’ailes, l’une derrière l’autre, sur une quille pliée. Les deux paires portent, et les ailes arrière fonctionnent comme une queue.",
+      "body": [
+        "Les ailes arrière ne fonctionnent comme une queue que si le planeur s’équilibre plus près des ailes avant. C’est pourquoi on roule le nez et on ajoute un petit trombone : ils déplacent le point d’équilibre vers l’avant.",
+        "Les ailes avant poussent l’air vers le bas en portant, et les ailes arrière volent dans cet air. Relever un peu les quatre bouts forme un V qui aide le planeur à revenir à l’horizontale en roulis."
+      ],
+      "grownUps": [
+        "Avec deux ailes l’une derrière l’autre, les deux contribuent à garder le planeur stable, donc le point neutre, l’endroit où agit la portance supplémentaire quand le nez se lève, se trouve entre elles. Mesuré depuis l’extrémité du patron imprimé, une somme pondérée par la surface des ailes le place à environ 72 mm en arrière. L’aile avant pousse l’air vers le bas sur l’aile arrière, ce qui avance le point à environ 63 mm. Équilibré devant ce point, le planeur ne peut voler en produisant de la portance que si l’aile avant est un peu plus cabrée que l’aile arrière. Les ingénieurs appellent cela le décalage, ou dièdre longitudinal. Pour son Modèle C, Williams écrivait que « les plans avant reçoivent un angle un peu plus prononcé que les autres ».",
+        "Notre estimation pour cette feuille imprimée sur du 80 g/m² place le point d’équilibre du papier seul à environ 79 mm du bout du patron, derrière le point neutre : lourd de la queue. Environ 0.1–0.38 g de trombone près du nez déplaceraient le point d’équilibre devant le point neutre, avec une marge de 10 %. C’est une estimation d’après la forme imprimée, pas une mesure, mais cela correspond au conseil de Williams de faire glisser « une attache métallique le long de la quille jusqu’à obtenir un bon résultat »."
+      ]
+    },
+    "it": {
+      "lead": "Questo aliante ha due coppie di ali, una dietro l'altra, su una chiglia piegata. Entrambe le coppie generano portanza e le ali posteriori funzionano come una coda.",
+      "body": [
+        "Le ali posteriori funzionano come una coda solo se l'aliante è bilanciato più vicino alle ali anteriori. Ecco perché si arrotola il muso e si aggiunge una piccola graffetta: spostano in avanti il punto di equilibrio.",
+        "Le ali anteriori spingono l'aria verso il basso mentre generano portanza, e le ali posteriori volano in quell'aria. Sollevare leggermente le quattro punte forma una V che aiuta l'aliante a tornare in piano."
+      ],
+      "grownUps": [
+        "Con due ali, una dietro l'altra, entrambe aiutano a mantenere stabile l'aliante, quindi il punto neutro, il punto in cui agisce la portanza extra quando il muso si alza, si trova tra di esse. Misurando dall'estremità del foglio stampato, una somma ponderata per l'area alare lo colloca a circa 72 mm indietro. L'ala anteriore spinge l'aria verso il basso sull'ala posteriore, e questo sposta il punto in avanti, a circa 63 mm. Bilanciato davanti a quel punto, l'aliante può volare generando portanza solo se l'ala anteriore è inclinata verso l'alto leggermente più di quella posteriore. Gli ingegneri chiamano questo decalaggio, o diedro longitudinale. Per il suo Model C, Williams scrisse che “i piani anteriori hanno un angolo leggermente più ripido degli altri”.",
+        "La nostra stima per questo foglio stampato su 80 g/m² colloca il punto di equilibrio solo carta a circa 79 mm dall'estremità del foglio, dietro il punto neutro: pesante in coda. Circa 0.1–0.38 g di graffetta vicino al muso sposterebbero il punto di equilibrio davanti al punto neutro, con un margine del 10%. È una stima ricavata dalla forma stampata, non una misurazione, ma concorda con il consiglio di Williams di far scorrere “una graffetta metallica lungo la chiglia finché non si ottiene un buon risultato”."
+      ]
+    },
+    "ja": {
+      "lead": "このグライダーには、折ったキールの上に前後に並んだ2組の翼があります。両方の翼が揚力を生み、後ろ翼が尾翼のように働きます。",
+      "body": [
+        "後ろ翼が尾翼のように働くのは、重心が前翼の近くにあるときだけです。機首を丸めて小さなクリップを付けるのは、重心を前に移すためです。",
+        "前翼は揚力を生むときに空気を下に押し下げ、後ろ翼はその空気の中を飛びます。4つの翼端を少し持ち上げてV字にすると、グライダーが水平に戻りやすくなります。"
+      ],
+      "grownUps": [
+        "前後に2枚の翼がある場合、両方が機体の安定に寄与するため、機首が上がったときに追加の揚力が働く点（中立点）はその間に位置します。印刷された用紙の端から測ると、翼面積で重み付けした合計では約 72 mm 後ろになります。前翼が後ろ翼に空気を押し下げるため、その点は前に移動し、およそ 63 mm になります。その点より前に重心がある場合、前翼が後ろ翼より少しだけ上向きに傾いていないと揚力を出しながら飛ぶことができません。技術者はこれを「デカラージュ（縦の上反角）」と呼びます。ウィリアムズはモデルCについて「前翼には他の翼よりやや急な角度をつける」と書いています。",
+        "80 g/m² の紙に印刷したこのシートでの推定では、紙のみの重心は用紙の端から約 79 mm で、中立点より後ろ（後ろ重）になります。機首付近に約 0.1–0.38 g のクリップを付けると、重心は中立点より前に移り、10% の余裕が生まれます。これは印刷された形状からの推定であり実測値ではありませんが、「良い結果が得られるまで金属クリップをキールに沿ってずらす」というウィリアムズの助言と一致しています。"
+      ]
+    },
+    "tr": {
+      "lead": "Bu planörde katlanmış bir omurga üzerinde birbiri ardına iki çift kanat bulunur. Her iki çift de kaldırma sağlar ve arka kanatlar kuyruk gibi çalışır.",
+      "body": [
+        "Arka kanatlar yalnızca planör ön kanatlara daha yakın dengelendiğinde kuyruk gibi çalışır. Burnu kıvırmanın ve küçük bir ataş eklemenin nedeni budur: denge noktasını öne taşırlar.",
+        "Ön kanatlar kaldırma sağlarken havayı aşağı iter ve arka kanatlar bu havanın içinde uçar. Dört ucu biraz yukarı kaldırmak, planörün tekrar düz konuma yuvarlanmasına yardımcı olan bir V şekli oluşturur."
+      ],
+      "grownUps": [
+        "Biri diğerinin arkasında iki kanatla, her ikisi de planörü kararlı tutmaya yardımcı olur, bu nedenle burun yukarı kalktığında ekstra kaldırmanın etki ettiği nokta olan tarafsız nokta ikisinin arasında yer alır. Yazdırılan taslağın ucundan ölçüldüğünde, kanat alanına göre ağırlıklı bir toplam onu yaklaşık 72 mm geriye koyar. Ön kanat havayı arka kanadın üzerine doğru aşağı iter ve bu da noktayı öne, kabaca 63 mm'ye taşır. Bu noktanın önünde dengelendiğinde, planör yalnızca ön kanat arka kanattan biraz daha fazla yukarı eğikse kaldırma üreterek uçabilir. Mühendisler buna dekalaj veya boylamsal dihedral der. Williams, Model C'si için “ön düzlemlere diğerlerinden biraz daha dik bir açı verilir” diye yazmıştır.",
+        "80 g/m² üzerindeki bu yazdırılan sayfa için tahminimiz, yalnızca kâğıt denge noktasını taslak ucundan yaklaşık 79 mm uzağa, tarafsız noktanın gerisine koyar: kuyruk ağır. Burun yakınındaki yaklaşık 0.1–0.38 g'lık bir ataş, denge noktasını %10'lik bir payla tarafsız noktanın önüne taşır. Bu bir ölçüm değil, yazdırılan şekilden yapılan bir tahmindir, ancak Williams'ın “iyi bir sonuç elde edilene kadar omurga boyunca metal bir ataş kaydırma” tavsiyesiyle örtüşür."
       ]
     }
   },
@@ -277,6 +760,83 @@
         "Отмечайте каждое первое касание и насколько модель ушла вбок."
       ],
       "lookFor": "Какая группа отметок ближе к прямой линии."
+    },
+    "pt-BR": {
+      "question": "Pontas levantadas ajudam a voar reto?",
+      "prediction": "Qual desvia menos para os lados: asas niveladas ou todas as quatro pontas levantadas cerca de 6 mm? Williams levantou as pontas, então nosso palpite são as pontas levantadas.",
+      "steps": [
+        "Primeiro faça planar: adicione o clipe logo atrás do nariz e deslize até o planeio ficar suave.",
+        "Voe cinco vezes com todas as quatro asas niveladas.",
+        "Levante todas as quatro pontas cerca de 6 mm e voe mais cinco vezes.",
+        "Marque cada primeiro toque no chão e o quanto desviou para o lado."
+      ],
+      "lookFor": "Qual conjunto de marcas fica mais perto de uma linha reta."
+    },
+    "zh-Hans": {
+      "question": "上翘的翼尖能让它飞得更直吗？",
+      "prediction": "哪种飞法向侧面偏航更少：机翼保持水平，还是四个翼尖都向上翘起约 6 毫米？威廉姆斯把翼尖翘了起来，所以我们猜是上翘翼尖。",
+      "steps": [
+        "先让它能滑翔：在机头正后方加上回形针并滑动调整，直到滑翔平稳。",
+        "四片机翼保持水平，试飞五次。",
+        "将四个翼尖都向上翘起约 6 毫米，再试飞五次。",
+        "标记每次首次触地的位置，以及它向侧面偏航了多远。"
+      ],
+      "lookFor": "哪一组标记更接近一条直线。"
+    },
+    "de": {
+      "question": "Helfen hochgebogene Spitzen beim Geradeausflug?",
+      "prediction": "Was driftet weniger zur Seite: waagerechte Flügel oder alle vier Spitzen etwa 6 mm hochgebogen? Williams bog die Spitzen hoch, also tippen wir auf die hochgebogenen Spitzen.",
+      "steps": [
+        "Bringe ihn zuerst zum Gleiten: Stecke die Klammer direkt hinter der Nase an und verschiebe sie, bis der Gleitflug ruhig ist.",
+        "Fliege fünfmal mit allen vier Flügeln waagerecht.",
+        "Biege alle vier Spitzen etwa 6 mm hoch und fliege noch fünfmal.",
+        "Markiere jeden ersten Bodenkontakt und miss, wie weit er zur Seite gedriftet ist."
+      ],
+      "lookFor": "Welche Reihe von Markierungen bleibt näher an einer geraden Linie."
+    },
+    "fr": {
+      "question": "Les bouts relevés l’aident-ils à voler droit ?",
+      "prediction": "Qu’est-ce qui dérive le moins sur le côté : des ailes à plat ou les quatre bouts relevés d’environ 6 mm ? Williams relevait les bouts, donc notre hypothèse est les bouts relevés.",
+      "steps": [
+        "Fais-le d’abord planer : ajoute le trombone juste derrière le nez et fais-le glisser jusqu’à obtenir un vol plané régulier.",
+        "Fais cinq vols avec les quatre ailes à plat.",
+        "Relève les quatre bouts d’environ 6 mm et fais cinq autres vols.",
+        "Marque chaque premier point de contact et de combien il a dérivé sur le côté."
+      ],
+      "lookFor": "Quelle série de marques reste la plus proche d’une ligne droite."
+    },
+    "it": {
+      "question": "Le punte sollevate aiutano a volare dritto?",
+      "prediction": "Quale deriva meno di lato: ali in piano o tutte e quattro le punte sollevate di circa 6 mm? Williams sollevava le punte, quindi la nostra ipotesi è con le punte sollevate.",
+      "steps": [
+        "Prima fallo planare: aggiungi la graffetta subito dietro il muso e falla scorrere finché la planata non è fluida.",
+        "Fai cinque lanci con tutte e quattro le ali in piano.",
+        "Solleva tutte e quattro le punte di circa 6 mm e fai altri cinque lanci.",
+        "Segna ogni primo punto di atterraggio e quanto ha deviato di lato."
+      ],
+      "lookFor": "Quale serie di segni resta più vicina a una linea retta."
+    },
+    "ja": {
+      "question": "翼端を上げるとまっすぐ飛ぶようになる？",
+      "prediction": "横に流されにくいのはどちらでしょうか？水平な翼でしょうか、それとも4つの翼端をすべて約 6 mm 上げた状態でしょうか？ウィリアムズは翼端を上げていたので、私たちの予想は「翼端を上げた状態」です。",
+      "steps": [
+        "まず滑空するようにします。機首のすぐ後ろにクリップを付け、なめらかに滑空する位置までずらします。",
+        "4枚の翼をすべて水平にして5回飛ばします。",
+        "4つの翼端をすべて約 6 mm 上げて、さらに5回飛ばします。",
+        "毎回、最初に着地した場所と、横にどれだけ流されたかを記録します。"
+      ],
+      "lookFor": "どちらの印の集まりが、より一直線に近いかを比べます。"
+    },
+    "tr": {
+      "question": "Yukarı kaldırılmış uçlar düz uçmasına yardımcı olur mu?",
+      "prediction": "Hangisi yana daha az sapar: düz kanatlar mı yoksa dört ucu da yaklaşık 6 mm yukarı kaldırılmış kanatlar mı? Williams uçları yukarı kaldırmıştır, bu yüzden tahminimiz yukarı kaldırılmış uçlar.",
+      "steps": [
+        "Önce süzülmesini sağla: ataşı burnun hemen arkasına ekle ve süzülme pürüzsüz olana kadar kaydır.",
+        "Dört kanadın tamamı düzken beş kez uçur.",
+        "Dört ucu da yaklaşık 6 mm yukarı kaldır ve beş kez daha uçur.",
+        "İlk yere değdiği her noktayı ve yana ne kadar saptığını işaretle."
+      ],
+      "lookFor": "Hangi işaret kümesi düz bir çizgiye daha yakın kalır."
     }
   },
   "why": {
@@ -303,6 +863,62 @@
         "6 мая 1896 года беспилотный «Аэродром № 5» Сэмюэла Лэнгли с паровым двигателем пролетел около 1000 м над рекой Потомак на двух парах крыльев, расположенных тандемом, как у этого планёра."
       ],
       "borrows": "В нашей перерисовке сохранены две пары крыльев и сложенный нос Уильямса, а размеры зафиксированы для печати."
+    },
+    "pt-BR": {
+      "title": "Um planador de um livro de 1918",
+      "body": [
+        "Archibald Williams publicou este planador em Things To Make, um livro de projetos para jovens. Ele escreveu que sua forma lembra o aeroplano a vapor de Langley, e que um bom exemplar, lançado de cabeça para baixo, “se endireitará imediatamente”.",
+        "Em 6 de maio de 1896, o Aerodrome No. 5 não tripulado e movido a vapor de Samuel Langley voou cerca de 1,000 m sobre o rio Potomac com dois pares de asas em tandem, como este."
+      ],
+      "borrows": "Nosso redesenho mantém os dois pares de asas de Williams e sua cabeça dobrada, com tamanhos fixos para impressão."
+    },
+    "zh-Hans": {
+      "title": "源自 1918 年书籍的滑翔机",
+      "body": [
+        "Archibald Williams 在面向青少年的手工书《Things To Make》中刊登了这架滑翔机。他写道，它的外形让人联想到兰利的蒸汽动力飞机，而且一架好的滑翔机即使倒扣着投出，“也会立刻自行翻转回正”。",
+        "1896 年 6 月，塞缪尔·兰利的无人驾驶蒸汽动力“航空器 5 号”在波托马克河上空飞行了约 1,000 米，它采用的正是像这样的串列双翼。"
+      ],
+      "borrows": "我们重绘的图纸保留了威廉姆斯的两对机翼和折叠机头设计，并固定了打印尺寸。"
+    },
+    "de": {
+      "title": "Ein Gleiter aus einem 1918-Buch",
+      "body": [
+        "Archibald Williams druckte diesen Gleiter in Things To Make, einem Bastelbuch für junge Leute. Er schrieb, seine Form erinnere an Langleys dampfgetriebenes Flugzeug, und ein gutes Exemplar, kopfüber gestartet, „richtet sich sofort selbst auf“.",
+        "Am 6. Mai 1896 flog Samuel Langleys unbemanntes, dampfgetriebenes Aerodrome No. 5 etwa 1,000 m weit über den Potomac River – mit zwei Flügelpaaren hintereinander, genau wie dieses."
+      ],
+      "borrows": "Unsere Neuzeichnung behält Williams’ zwei Flügelpaare und seinen gefalteten Kopf bei, mit festen Maßen zum Ausdrucken."
+    },
+    "fr": {
+      "title": "Un planeur tiré d’un livre de 1918",
+      "body": [
+        "Archibald Williams a publié ce planeur dans Things To Make, un livre de projets pour les jeunes. Il écrivait que sa forme rappelle l’aéroplane à vapeur de Langley, et qu’un bon modèle, lancé à l’envers, « se redressera immédiatement ».",
+        "Le 6 mai 1896, l’Aerodrome n° 5 sans pilote et à vapeur de Samuel Langley a volé environ 1,000 m au-dessus du fleuve Potomac sur deux paires d’ailes en tandem, comme celui-ci."
+      ],
+      "borrows": "Notre nouveau dessin conserve les deux paires d’ailes de Williams et sa tête pliée, avec des dimensions fixes pour l’impression."
+    },
+    "it": {
+      "title": "Un aliante da un libro del 1918",
+      "body": [
+        "Archibald Williams pubblicò questo aliante in Things To Make, un libro di progetti per ragazzi. Scrisse che la sua forma ricorda l'aeroplano a vapore di Langley e che uno ben fatto, lanciato capovolto, “si raddrizzerà immediatamente”.",
+        "Il 6 maggio 1896, l'Aerodrome No. 5 senza pilota e a vapore di Samuel Langley volò per circa 1,000 m sul fiume Potomac su due coppie di ali in tandem, come questo."
+      ],
+      "borrows": "Il nostro ridisegno mantiene le due coppie di ali di Williams e la sua testa piegata, con dimensioni fisse per la stampa."
+    },
+    "ja": {
+      "title": "1918 年の本に載っていたグライダー",
+      "body": [
+        "Archibald Williams は、若者向けの工作本『Things To Make』にこのグライダーを掲載しました。彼はその形がラングレーの蒸気飛行機を思わせると書き、うまく作られたものは逆さまに投げても「すぐに元の向きに戻る」と述べています。",
+        "1896 年 6 月、Samuel Langley の無人蒸気飛行機「エアロドローム5号」は、これと同じように前後に2組の翼を持つタンデム翼で、ポトマック川の上空を約 1,000 m 飛びました。（5 号機）"
+      ],
+      "borrows": "この描き直し版では、ウィリアムズの2組の翼と折りたたんだ機首を残しつつ、印刷用にサイズを固定しています。"
+    },
+    "tr": {
+      "title": "1918 yılından kalma bir kitaptan planör",
+      "body": [
+        "Archibald Williams bu planörü gençler için bir proje kitabı olan Things To Make'te yayımladı. Şeklinin Langley'nin buharla çalışan uçağını andırdığını ve iyi bir tanesinin ters fırlatıldığında “hemen düzeleceğini” yazdı.",
+        "6 Mayıs 1896'da Samuel Langley'nin pilotsuz, buharla çalışan Aerodrome No. 5'si, tıpkı bunun gibi arka arkaya iki çift kanatla Potomac Nehri üzerinde yaklaşık 1,000 m uçtu."
+      ],
+      "borrows": "Yeniden çizimimiz Williams'ın iki çift kanadını ve katlanmış baş kısmını, yazdırma için sabit boyutlarla korur."
     }
   },
   "facts": {
@@ -401,6 +1017,230 @@
         "value": "Нашей перерисовки — пока нет",
         "evidence": "not-yet-measured"
       }
+    ],
+    "pt-BR": [
+      {
+        "label": "Molde",
+        "value": "152 mm de comprimento; asas dianteiras com 80 mm de largura",
+        "evidence": null
+      },
+      {
+        "label": "Papel",
+        "value": "Papel sulfite comum de 80 g/m²",
+        "evidence": null
+      },
+      {
+        "label": "Clipe",
+        "value": "Um clipe de papel pequeno na quilha, atrás do nariz",
+        "evidence": null
+      },
+      {
+        "label": "Apenas papel",
+        "value": "Provavelmente pesado de cauda",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Clipe necessário",
+        "value": "cerca de 0.1–0.38 g perto do nariz",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Voos registrados",
+        "value": "Nenhum ainda para o nosso redesenho",
+        "evidence": "not-yet-measured"
+      }
+    ],
+    "zh-Hans": [
+      {
+        "label": "图纸",
+        "value": "长 152 毫米；前翼展 80 毫米",
+        "evidence": null
+      },
+      {
+        "label": "原色纸张",
+        "value": "普通 80 克/平方米打印纸",
+        "evidence": null
+      },
+      {
+        "label": "回形针",
+        "value": "在机头后方的龙骨上夹一枚小号回形针",
+        "evidence": null
+      },
+      {
+        "label": "仅用纸张",
+        "value": "可能机尾偏重",
+        "evidence": "estimate"
+      },
+      {
+        "label": "需要回形针",
+        "value": "机头附近约 0.1–0.38 克",
+        "evidence": "estimate"
+      },
+      {
+        "label": "记录在案的飞行",
+        "value": "我们的重绘版本暂无记录",
+        "evidence": "not-yet-measured"
+      }
+    ],
+    "de": [
+      {
+        "label": "Vorlage",
+        "value": "152 mm lang; Vorderflügel 80 mm Spannweite",
+        "evidence": null
+      },
+      {
+        "label": "Papier",
+        "value": "Normales 80-g/m²-Druckerpapier",
+        "evidence": null
+      },
+      {
+        "label": "Klammer",
+        "value": "Eine kleine Büroklammer am Kiel, hinter der Nase",
+        "evidence": null
+      },
+      {
+        "label": "Nur Papier",
+        "value": "Wahrscheinlich hecklastig",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Klammer nötig",
+        "value": "etwa 0.1–0.38 g nahe der Nase",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Aufgezeichnete Flüge",
+        "value": "Noch keine für unsere Neuzeichnung",
+        "evidence": "not-yet-measured"
+      }
+    ],
+    "fr": [
+      {
+        "label": "Patron",
+        "value": "152 mm de long ; ailes avant de 80 mm d’envergure",
+        "evidence": null
+      },
+      {
+        "label": "Papier",
+        "value": "Papier d’imprimante ordinaire de 80 g/m²",
+        "evidence": null
+      },
+      {
+        "label": "Trombone",
+        "value": "Un petit trombone sur la quille, derrière le nez",
+        "evidence": null
+      },
+      {
+        "label": "Papier seul",
+        "value": "Probablement lourd de la queue",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Trombone nécessaire",
+        "value": "environ 0.1–0.38 g près du nez",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Vols enregistrés",
+        "value": "Aucun pour l'instant pour notre nouveau dessin",
+        "evidence": "not-yet-measured"
+      }
+    ],
+    "it": [
+      {
+        "label": "Modello",
+        "value": "lungo 152 mm; ali anteriori larghe 80 mm",
+        "evidence": null
+      },
+      {
+        "label": "Carta",
+        "value": "Comune carta da stampante da 80 g/m²",
+        "evidence": null
+      },
+      {
+        "label": "Graffetta",
+        "value": "Una piccola graffetta sulla chiglia, dietro il muso",
+        "evidence": null
+      },
+      {
+        "label": "Solo carta",
+        "value": "Probabilmente pesante in coda",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Serve la graffetta",
+        "value": "circa 0.1–0.38 g vicino al muso",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Voli registrati",
+        "value": "Nessuno ancora per il nostro ridisegno",
+        "evidence": "not-yet-measured"
+      }
+    ],
+    "ja": [
+      {
+        "label": "型紙",
+        "value": "全長 152 mm、前翼の幅 80 mm",
+        "evidence": null
+      },
+      {
+        "label": "紙",
+        "value": "普通の 80 g/m² コピー用紙",
+        "evidence": null
+      },
+      {
+        "label": "クリップ",
+        "value": "機首の後ろのキールに小さなゼムクリップ1個",
+        "evidence": null
+      },
+      {
+        "label": "紙のみ",
+        "value": "後ろが重くなりやすい",
+        "evidence": "estimate"
+      },
+      {
+        "label": "クリップが必要",
+        "value": "機首付近に約 0.1–0.38 g",
+        "evidence": "estimate"
+      },
+      {
+        "label": "記録された飛行",
+        "value": "描き直し版はまだありません",
+        "evidence": "not-yet-measured"
+      }
+    ],
+    "tr": [
+      {
+        "label": "Kalıp",
+        "value": "152 mm uzunluğunda; ön kanatlar 80 mm açıklığında",
+        "evidence": null
+      },
+      {
+        "label": "Kağıt",
+        "value": "Sıradan 80 g/m² yazıcı kâğıdı",
+        "evidence": null
+      },
+      {
+        "label": "Ataş",
+        "value": "Omurganın üzerinde, burnun arkasında bir küçük ataş",
+        "evidence": null
+      },
+      {
+        "label": "Yalnızca kâğıt",
+        "value": "Muhtemelen kuyruk ağır",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Ataş gerekli",
+        "value": "burun yakınında yaklaşık 0.1–0.38 g",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Kaydedilen uçuşlar",
+        "value": "Yeniden çizimimiz için henüz yok",
+        "evidence": "not-yet-measured"
+      }
     ]
   },
   "references": [
@@ -410,7 +1250,14 @@
       "note": {
         "en": "Public domain. Short quotes and the redrawn pattern.",
         "es": "Dominio público. Citas breves y el patrón redibujado.",
-        "ru": "Общественное достояние. Короткие цитаты и перерисованная выкройка."
+        "ru": "Общественное достояние. Короткие цитаты и перерисованная выкройка.",
+        "pt-BR": "Domínio público. Citações curtas e o molde redesenhado.",
+        "zh-Hans": "公有领域。简短引述及重绘的图样。",
+        "de": "Gemeinfrei. Kurze Zitate und die neu gezeichnete Vorlage.",
+        "fr": "Domaine public. Courtes citations et patron redessiné.",
+        "it": "Pubblico dominio. Brevi citazioni e il modello ridisegnato.",
+        "ja": "パブリックドメイン。短い引用と描き直した型紙。",
+        "tr": "Kamu malı. Kısa alıntılar ve yeniden çizilen desen."
       }
     },
     {
@@ -419,7 +1266,14 @@
       "note": {
         "en": "Readable chapter with figure 128. Linked.",
         "es": "Capítulo legible con la figura 128. Enlazado.",
-        "ru": "Глава с рисунком 128. Ссылка."
+        "ru": "Глава с рисунком 128. Ссылка.",
+        "pt-BR": "Capítulo legível com a figura 128. Com link.",
+        "zh-Hans": "可读章节，含图 128。已链接。",
+        "de": "Lesbares Kapitel mit Abbildung 128. Verlinkt.",
+        "fr": "Chapitre lisible avec la figure 128. Lien.",
+        "it": "Capitolo leggibile con figura 128. Collegato.",
+        "ja": "図 128 付きの読める章。リンクあり。",
+        "tr": "Şekil 128 ile okunabilir bölüm. Bağlantı verildi."
       }
     },
     {
@@ -428,7 +1282,14 @@
       "note": {
         "en": "The 6 May 1896 flights. Linked and paraphrased.",
         "es": "Los vuelos del 6 de mayo de 1896. Enlazado y parafraseado.",
-        "ru": "Полёты 6 мая 1896 года. Ссылка и пересказ."
+        "ru": "Полёты 6 мая 1896 года. Ссылка и пересказ.",
+        "pt-BR": "Os voos de 6 de maio de 1896. Com link e parafraseado.",
+        "zh-Hans": "1896年6月的飞行记录。已链接并改写。",
+        "de": "Die Flüge vom 6. Mai 1896. Verlinkt und zusammengefasst.",
+        "fr": "Les vols du 6 mai 1896. Lien et paraphrase.",
+        "it": "I voli del 6 maggio 1896. Collegati e parafrasati.",
+        "ja": "1896 年5月 6 日の飛行。リンクおよび要約。",
+        "tr": "6 Mayıs 1896 uçuşları. Bağlantı verildi ve özetlendi."
       }
     }
   ],
@@ -436,7 +1297,14 @@
     "urlTemplate": {
       "en": "https://openflight.design/flying-objects/tandem/{?colors,paper}",
       "es": "https://openflight.design/es/flying-objects/tandem/{?colors,paper}",
-      "ru": "https://openflight.design/ru/flying-objects/tandem/{?colors,paper}"
+      "ru": "https://openflight.design/ru/flying-objects/tandem/{?colors,paper}",
+      "pt-BR": "https://openflight.design/flying-objects/tandem/%7B?colors,paper}",
+      "zh-Hans": "https://openflight.design/flying-objects/tandem/%7B?colors,paper}",
+      "de": "https://openflight.design/flying-objects/tandem/%7B?colors,paper}",
+      "fr": "https://openflight.design/flying-objects/tandem/%7B?colors,paper}",
+      "it": "https://openflight.design/flying-objects/tandem/%7B?colors,paper}",
+      "ja": "https://openflight.design/flying-objects/tandem/%7B?colors,paper}",
+      "tr": "https://openflight.design/flying-objects/tandem/%7B?colors,paper}"
     },
     "parameters": [
       {
@@ -464,6 +1332,41 @@
             "field": "Исходные цвета",
             "sunset": "Закат",
             "indigo": "Индиго"
+          },
+          "pt-BR": {
+            "field": "Cores originais",
+            "sunset": "Pôr do sol",
+            "indigo": "Índigo"
+          },
+          "zh-Hans": {
+            "field": "原版配色",
+            "sunset": "日落橙",
+            "indigo": "靛蓝"
+          },
+          "de": {
+            "field": "Originalfarben",
+            "sunset": "Sonnenuntergang",
+            "indigo": "Indigo"
+          },
+          "fr": {
+            "field": "Couleurs d'origine",
+            "sunset": "Coucher de soleil",
+            "indigo": "Indigo"
+          },
+          "it": {
+            "field": "Colori originali",
+            "sunset": "Tramonto",
+            "indigo": "Indaco"
+          },
+          "ja": {
+            "field": "オリジナルカラー",
+            "sunset": "サンセット",
+            "indigo": "インディゴ"
+          },
+          "tr": {
+            "field": "Orijinal renkler",
+            "sunset": "Gün batımı",
+            "indigo": "Çivit"
           }
         }
       },
@@ -489,18 +1392,39 @@
     "page": {
       "en": "https://openflight.design/print/#m=&activities=tandem&paper=a4",
       "es": "https://openflight.design/es/print/#m=&activities=tandem&paper=a4",
-      "ru": "https://openflight.design/ru/print/#m=&activities=tandem&paper=a4"
+      "ru": "https://openflight.design/ru/print/#m=&activities=tandem&paper=a4",
+      "pt-BR": "https://openflight.design/pt-br/print/#m=&activities=tandem&paper=a4",
+      "zh-Hans": "https://openflight.design/zh-hans/print/#m=&activities=tandem&paper=a4",
+      "de": "https://openflight.design/de/print/#m=&activities=tandem&paper=a4",
+      "fr": "https://openflight.design/fr/print/#m=&activities=tandem&paper=a4",
+      "it": "https://openflight.design/it/print/#m=&activities=tandem&paper=a4",
+      "ja": "https://openflight.design/ja/print/#m=&activities=tandem&paper=a4",
+      "tr": "https://openflight.design/tr/print/#m=&activities=tandem&paper=a4"
     },
     "single": {
       "A4": {
         "en": "https://openflight.design/print/singles/F3-a4-en.pdf",
         "es": "https://openflight.design/print/singles/F3-a4-es.pdf",
-        "ru": "https://openflight.design/print/singles/F3-a4-ru.pdf"
+        "ru": "https://openflight.design/print/singles/F3-a4-ru.pdf",
+        "pt-BR": "https://openflight.design/downloads/pt-br/print/singles/F3-a4-pt-BR.pdf",
+        "zh-Hans": "https://openflight.design/downloads/zh-hans/print/singles/F3-a4-zh-Hans.pdf",
+        "de": "https://openflight.design/downloads/de/print/singles/F3-a4-de.pdf",
+        "fr": "https://openflight.design/downloads/fr/print/singles/F3-a4-fr.pdf",
+        "it": "https://openflight.design/downloads/it/print/singles/F3-a4-it.pdf",
+        "ja": "https://openflight.design/downloads/ja/print/singles/F3-a4-ja.pdf",
+        "tr": "https://openflight.design/downloads/tr/print/singles/F3-a4-tr.pdf"
       },
       "US_LETTER": {
         "en": "https://openflight.design/print/singles/F3-letter-en.pdf",
         "es": "https://openflight.design/print/singles/F3-letter-es.pdf",
-        "ru": "https://openflight.design/print/singles/F3-letter-ru.pdf"
+        "ru": "https://openflight.design/print/singles/F3-letter-ru.pdf",
+        "pt-BR": "https://openflight.design/downloads/pt-br/print/singles/F3-letter-pt-BR.pdf",
+        "zh-Hans": "https://openflight.design/downloads/zh-hans/print/singles/F3-letter-zh-Hans.pdf",
+        "de": "https://openflight.design/downloads/de/print/singles/F3-letter-de.pdf",
+        "fr": "https://openflight.design/downloads/fr/print/singles/F3-letter-fr.pdf",
+        "it": "https://openflight.design/downloads/it/print/singles/F3-letter-it.pdf",
+        "ja": "https://openflight.design/downloads/ja/print/singles/F3-letter-ja.pdf",
+        "tr": "https://openflight.design/downloads/tr/print/singles/F3-letter-tr.pdf"
       }
     }
   },
@@ -516,22 +1440,50 @@
     "scope": {
       "en": "The printable sheets and guides for models A1–A8, B1–B3 and F1–F3, their fold, cut and build drawings and steps, the model drawings and colour schemes, and the settings files the labs export.",
       "es": "Las hojas y guías imprimibles de los modelos A1–A8, B1–B3 y F1–F3, sus dibujos y pasos de plegado, corte y montaje, los dibujos de los modelos y sus combinaciones de colores, y los archivos de ajustes que exportan los laboratorios.",
-      "ru": "Листы и инструкции для печати моделей A1–A8, B1–B3 и F1–F3, их схемы и шаги сгибания, вырезания и сборки, рисунки моделей и их раскраски, а также файлы настроек, которые сохраняют лаборатории."
+      "ru": "Листы и инструкции для печати моделей A1–A8, B1–B3 и F1–F3, их схемы и шаги сгибания, вырезания и сборки, рисунки моделей и их раскраски, а также файлы настроек, которые сохраняют лаборатории.",
+      "pt-BR": "As folhas e guias para impressão dos modelos A1–A8, B1–B3 e F1–F3, seus desenhos e passos de dobra, corte e montagem, os desenhos dos modelos e esquemas de cores, e os arquivos de configuração exportados pelos laboratórios.",
+      "zh-Hans": "模型 A1–A8、B1–B3 和 F1–F3 的可打印图纸与指南，其折叠、裁剪和制作图纸与步骤，模型绘图与配色方案，以及实验室导出的设置文件。",
+      "de": "Die druckbaren Blätter und Anleitungen für die Modelle A1–A8, B1–B3 und F1–F3, ihre Falt-, Schnitt- und Bauzeichnungen sowie Schritte, die Modellzeichnungen und Farbschemata sowie die von den Laboren exportierten Einstellungsdateien.",
+      "fr": "Les feuilles et guides imprimables pour les modèles A1–A8, B1–B3 et F1–F3, leurs dessins et étapes de pliage, découpe et construction, les dessins et palettes de couleurs des modèles, et les fichiers de réglages exportés par les laboratoires.",
+      "it": "I fogli stampabili e le guide per i modelli A1–A8, B1–B3 e F1–F3, i loro disegni e passaggi di piegatura, taglio e costruzione, i disegni dei modelli e gli schemi di colori, e i file di impostazioni esportati dai laboratori.",
+      "ja": "モデルA1–A8、B1–B3、F1–F3の印刷用シートとガイド、折り・切り・組み立ての図面と手順、モデル図と配色、およびラボからエクスポートされる設定ファイル。",
+      "tr": "A1–A8, B1–B3 ve F1–F3 modelleri için yazdırılabilir sayfalar ve rehberler; katlama, kesme ve yapım çizimleri ile adımları; model çizimleri ve renk şemaları ile laboratuvarların dışa aktardığı ayar dosyaları."
     },
     "summary": {
       "en": "Print it, share it, adapt it or translate it for any non-commercial purpose, as long as you credit Open Flight. Selling it or using it commercially needs our permission.",
       "es": "Puedes imprimirlo, compartirlo, adaptarlo o traducirlo con cualquier fin no comercial, siempre que cites a Open Flight. Para venderlo o usarlo con fines comerciales, necesitas nuestro permiso.",
-      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение."
+      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение.",
+      "pt-BR": "Imprima, compartilhe, adapte ou traduza para qualquer finalidade não comercial, desde que dê crédito a Open Flight. Vender ou usar comercialmente requer nossa permissão.",
+      "zh-Hans": "你可以出于任何非商业目的打印、分享、改编或翻译它，只要注明 Open Flight 即可。销售或用于商业用途需经我们许可。",
+      "de": "Drucke, teile, passe an oder übersetze es für jeden nicht-kommerziellen Zweck, solange du Open Flight nennst. Für den Verkauf oder die kommerzielle Nutzung ist unsere Erlaubnis nötig.",
+      "fr": "Imprimez-le, partagez-le, adaptez-le ou traduisez-le pour tout usage non commercial, tant que vous créditez Open Flight. Le vendre ou l'utiliser à des fins commerciales nécessite notre autorisation.",
+      "it": "Stampalo, condividilo, adattalo o traducilo per qualsiasi scopo non commerciale, purché citi Open Flight. Venderlo o usarlo commercialmente richiede il nostro permesso.",
+      "ja": "Open Flightへのクレジットを表記すれば、あらゆる非営利目的で印刷、共有、改変、翻訳できます。販売や商業利用には許可が必要です。",
+      "tr": "Open Flight'a atıf yaptığın sürece ticari olmayan herhangi bir amaç için yazdır, paylaş, uyarla veya çevir. Satmak veya ticari olarak kullanmak için iznimiz gerekir."
     }
   },
   "creditHtml": {
     "en": "<a href=\"https://openflight.design/flying-objects/tandem/\">Williams tandem glider</a> (F3) by <a href=\"https://openflight.design/\">Open Flight</a>, after Model B in Archibald Williams’s Things To Make (1918) · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
     "es": "<a href=\"https://openflight.design/es/flying-objects/tandem/\">«Planeador tándem de Williams»</a> (F3), de <a href=\"https://openflight.design/\">Open Flight</a>, basado en el modelo B de «Things To Make», de Archibald Williams (1918) · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "ru": "<a href=\"https://openflight.design/ru/flying-objects/tandem/\">«Планёр-тандем Уильямса»</a> (F3), <a href=\"https://openflight.design/\">Open Flight</a>, по мотивам модели B из книги Арчибальда Уильямса «Things To Make» (1918) · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
+    "ru": "<a href=\"https://openflight.design/ru/flying-objects/tandem/\">«Планёр-тандем Уильямса»</a> (F3), <a href=\"https://openflight.design/\">Open Flight</a>, по мотивам модели B из книги Арчибальда Уильямса «Things To Make» (1918) · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "pt-BR": "<a href=\"https://openflight.design/flying-objects/tandem/\">Williams tandem glider</a> (F3) por <a href=\"https://openflight.design/\">Open Flight</a>, inspirado no Modelo B em Things To Make de Archibald Williams (1918) · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "zh-Hans": "<a href=\"https://openflight.design/flying-objects/tandem/\">Williams tandem glider</a>（F3），作者 <a href=\"https://openflight.design/\">Open Flight</a>，仿自 Archibald Williams 所著《Things To Make》（1918）中的 Model B · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "de": "<a href=\"https://openflight.design/flying-objects/tandem/\">Williams tandem glider</a> (F3) von <a href=\"https://openflight.design/\">Open Flight</a>, nach Modell B in Archibald Williams’ Things To Make (1918) · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "fr": "<a href=\"https://openflight.design/flying-objects/tandem/\">Williams tandem glider</a> (F3) par <a href=\"https://openflight.design/\">Open Flight</a>, d’après le Modèle B dans Things To Make d’Archibald Williams (1918) · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "it": "<a href=\"https://openflight.design/flying-objects/tandem/\">Williams tandem glider</a> (F3) di <a href=\"https://openflight.design/\">Open Flight</a>, dal Modello B in Things To Make di Archibald Williams (1918) · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "ja": "<a href=\"https://openflight.design/flying-objects/tandem/\">Williams tandem glider</a> (F3) 作：<a href=\"https://openflight.design/\">Open Flight</a>（Archibald Williams『Things To Make』（1918年）のModel Bをもとに設計） · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "tr": "<a href=\"https://openflight.design/flying-objects/tandem/\">Williams tandem glider</a> (F3) · Tasarım: <a href=\"https://openflight.design/\">Open Flight</a>, Archibald Williams'ın Things To Make (1918) kitabındaki Model B'den uyarlanmıştır · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
   },
   "evidence": {
     "en": "No Open Flight design has a recorded test flight yet. Performance figures are model estimates. Build it, launch it and record what happens before you describe how it flies.",
     "es": "Ningún diseño de Open Flight tiene todavía un vuelo de prueba registrado. Las cifras de rendimiento son estimaciones del modelo. Constrúyelo, lánzalo y anota lo que pasa antes de describir cómo vuela.",
-    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает."
+    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает.",
+    "pt-BR": "Nenhum modelo Open Flight tem um voo de teste registrado ainda. Os números de desempenho são estimativas do modelo. Construa-o, lance-o e registre o que acontece antes de descrever como ele voa.",
+    "zh-Hans": "目前还没有 Open Flight 设计的试飞记录。性能数据为模型估算值。在描述它的飞行表现前，请先制作、投掷并记录实际飞行情况。",
+    "de": "Für noch kein Open Flight-Design gibt es einen aufgezeichneten Testflug. Die Leistungsdaten sind Modellschätzungen. Baue es, starte es und halte fest, was passiert, bevor du beschreibst, wie es fliegt.",
+    "fr": "Aucun modèle Open Flight n’a encore de vol d’essai enregistré. Les chiffres de performance sont des estimations. Construis-le, lance-le et note ce qui se passe avant de décrire comment il vole.",
+    "it": "Nessun progetto Open Flight ha ancora un volo di prova registrato. I dati sulle prestazioni sono stime del modello. Costruiscilo, lancialo e annota cosa succede prima di descrivere come vola.",
+    "ja": "Open Flightの機体には、まだ記録されたテスト飛行がありません。性能の数値はモデルの推定値です。飛び方を説明する前に、まず作って飛ばし、どう飛んだかを記録しましょう。",
+    "tr": "Henüz hiçbir Open Flight tasarımının kayıtlı bir deneme uçuşu yok. Performans değerleri model tahminleridir. Nasıl uçtuğunu tanımlamadan önce onu yapın, fırlatın ve ne olduğunu kaydedin."
   }
 }

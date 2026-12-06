@@ -11,13 +11,27 @@
     "summary": {
       "en": "Print it, share it, adapt it or translate it for any non-commercial purpose, as long as you credit Open Flight. Selling it or using it commercially needs our permission.",
       "es": "Puedes imprimirlo, compartirlo, adaptarlo o traducirlo con cualquier fin no comercial, siempre que cites a Open Flight. Para venderlo o usarlo con fines comerciales, necesitas nuestro permiso.",
-      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение."
+      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение.",
+      "pt-BR": "Imprima, compartilhe, adapte ou traduza para qualquer finalidade não comercial, desde que dê crédito a Open Flight. Vender ou usar comercialmente requer nossa permissão.",
+      "zh-Hans": "你可以出于任何非商业目的打印、分享、改编或翻译它，只要注明 Open Flight 即可。销售或用于商业用途需经我们许可。",
+      "de": "Drucke, teile, passe an oder übersetze es für jeden nicht-kommerziellen Zweck, solange du Open Flight nennst. Für den Verkauf oder die kommerzielle Nutzung ist unsere Erlaubnis nötig.",
+      "fr": "Imprimez-le, partagez-le, adaptez-le ou traduisez-le pour tout usage non commercial, tant que vous créditez Open Flight. Le vendre ou l'utiliser à des fins commerciales nécessite notre autorisation.",
+      "it": "Stampalo, condividilo, adattalo o traducilo per qualsiasi scopo non commerciale, purché citi Open Flight. Venderlo o usarlo commercialmente richiede il nostro permesso.",
+      "ja": "Open Flightへのクレジットを表記すれば、あらゆる非営利目的で印刷、共有、改変、翻訳できます。販売や商業利用には許可が必要です。",
+      "tr": "Open Flight'a atıf yaptığın sürece ticari olmayan herhangi bir amaç için yazdır, paylaş, uyarla veya çevir. Satmak veya ticari olarak kullanmak için iznimiz gerekir."
     }
   },
   "evidence": {
     "en": "No Open Flight design has a recorded test flight yet. Performance figures are model estimates. Build it, launch it and record what happens before you describe how it flies.",
     "es": "Ningún diseño de Open Flight tiene todavía un vuelo de prueba registrado. Las cifras de rendimiento son estimaciones del modelo. Constrúyelo, lánzalo y anota lo que pasa antes de describir cómo vuela.",
-    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает."
+    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает.",
+    "pt-BR": "Nenhum modelo Open Flight tem um voo de teste registrado ainda. Os números de desempenho são estimativas do modelo. Construa-o, lance-o e registre o que acontece antes de descrever como ele voa.",
+    "zh-Hans": "目前还没有 Open Flight 设计的试飞记录。性能数据为模型估算值。在描述它的飞行表现前，请先制作、投掷并记录实际飞行情况。",
+    "de": "Für noch kein Open Flight-Design gibt es einen aufgezeichneten Testflug. Die Leistungsdaten sind Modellschätzungen. Baue es, starte es und halte fest, was passiert, bevor du beschreibst, wie es fliegt.",
+    "fr": "Aucun modèle Open Flight n’a encore de vol d’essai enregistré. Les chiffres de performance sont des estimations. Construis-le, lance-le et note ce qui se passe avant de décrire comment il vole.",
+    "it": "Nessun progetto Open Flight ha ancora un volo di prova registrato. I dati sulle prestazioni sono stime del modello. Costruiscilo, lancialo e annota cosa succede prima di descrivere come vola.",
+    "ja": "Open Flightの機体には、まだ記録されたテスト飛行がありません。性能の数値はモデルの推定値です。飛び方を説明する前に、まず作って飛ばし、どう飛んだかを記録しましょう。",
+    "tr": "Henüz hiçbir Open Flight tasarımının kayıtlı bir deneme uçuşu yok. Performans değerleri model tahminleridir. Nasıl uçtuğunu tanımlamadan önce onu yapın, fırlatın ve ne olduğunu kaydedin."
   },
   "models": [
     {
@@ -28,28 +42,63 @@
       "name": {
         "en": "Upper Deck",
         "es": "Dos pisos",
-        "ru": "Две палубы"
+        "ru": "Две палубы",
+        "pt-BR": "Upper Deck",
+        "zh-Hans": "上层甲板",
+        "de": "Upper Deck",
+        "fr": "Upper Deck",
+        "it": "Ponte Superiore",
+        "ja": "アッパーデッキ",
+        "tr": "Upper Deck"
       },
       "summary": {
         "en": "A broad paper glider after the Boeing 747",
         "es": "Planeador de papel de alas anchas inspirado en el Boeing 747",
-        "ru": "Широкий бумажный планёр по мотивам Boeing 747"
+        "ru": "Широкий бумажный планёр по мотивам Boeing 747",
+        "pt-BR": "Um planador de papel largo inspirado no Boeing 747",
+        "zh-Hans": "一款宽翼纸滑翔机，灵感源自波音 747",
+        "de": "Ein breiter Papiergleiter nach der Boeing 747",
+        "fr": "Un large planeur en papier inspiré du Boeing 747",
+        "it": "Un ampio aliante di carta ispirato al Boeing 747",
+        "ja": "ボーイング747をモデルにした幅広の紙グライダー",
+        "tr": "Boeing 747 modelinden esinlenen geniş bir kâğıt planör"
       },
       "flight": {
         "en": "Glider · gentle throw",
         "es": "Planeador · lanzamiento suave",
-        "ru": "Планёр · мягкий бросок"
+        "ru": "Планёр · мягкий бросок",
+        "pt-BR": "Planador · lançamento suave",
+        "zh-Hans": "滑翔机 · 轻柔投掷",
+        "de": "Gleiter · sanfter Wurf",
+        "fr": "Planeur · lancer doux",
+        "it": "Aliante · lancio leggero",
+        "ja": "グライダー · そっと投げる",
+        "tr": "Planör · hafif atış"
       },
       "provenance": {
         "en": "Open Flight fold",
         "es": "Pliegue de Open Flight",
-        "ru": "Сгиб Open Flight"
+        "ru": "Сгиб Open Flight",
+        "pt-BR": "Dobra Open Flight",
+        "zh-Hans": "Open Flight 折法",
+        "de": "Open Flight-Faltung",
+        "fr": "Pliage Open Flight",
+        "it": "Piega Open Flight",
+        "ja": "Open Flight折り",
+        "tr": "Open Flight katlama"
       },
       "basedOn": null,
       "page": {
         "en": "https://openflight.design/airplanes/boeing-747/",
         "es": "https://openflight.design/es/airplanes/boeing-747/",
-        "ru": "https://openflight.design/ru/airplanes/boeing-747/"
+        "ru": "https://openflight.design/ru/airplanes/boeing-747/",
+        "pt-BR": "https://openflight.design/pt-br/airplanes/boeing-747/",
+        "zh-Hans": "https://openflight.design/zh-hans/airplanes/boeing-747/",
+        "de": "https://openflight.design/de/airplanes/boeing-747/",
+        "fr": "https://openflight.design/fr/airplanes/boeing-747/",
+        "it": "https://openflight.design/it/airplanes/boeing-747/",
+        "ja": "https://openflight.design/ja/airplanes/boeing-747/",
+        "tr": "https://openflight.design/tr/airplanes/boeing-747/"
       },
       "detail": "https://openflight.design/api/v1/models/boeing-747.json",
       "image": "https://openflight.design/assets/viewer/boeing-747-heritage.webp",
@@ -57,24 +106,52 @@
         "A4": {
           "en": "https://openflight.design/library/boeing-747-A4-en.pdf",
           "es": "https://openflight.design/library/boeing-747-A4-es.pdf",
-          "ru": "https://openflight.design/library/boeing-747-A4-ru.pdf"
+          "ru": "https://openflight.design/library/boeing-747-A4-ru.pdf",
+          "pt-BR": "https://openflight.design/downloads/pt-br/library/boeing-747-A4-pt-BR.pdf",
+          "zh-Hans": "https://openflight.design/downloads/zh-hans/library/boeing-747-A4-zh-Hans.pdf",
+          "de": "https://openflight.design/downloads/de/library/boeing-747-A4-de.pdf",
+          "fr": "https://openflight.design/downloads/fr/library/boeing-747-A4-fr.pdf",
+          "it": "https://openflight.design/downloads/it/library/boeing-747-A4-it.pdf",
+          "ja": "https://openflight.design/downloads/ja/library/boeing-747-A4-ja.pdf",
+          "tr": "https://openflight.design/downloads/tr/library/boeing-747-A4-tr.pdf"
         },
         "US_LETTER": {
           "en": "https://openflight.design/library/boeing-747-US_LETTER-en.pdf",
           "es": "https://openflight.design/library/boeing-747-US_LETTER-es.pdf",
-          "ru": "https://openflight.design/library/boeing-747-US_LETTER-ru.pdf"
+          "ru": "https://openflight.design/library/boeing-747-US_LETTER-ru.pdf",
+          "pt-BR": "https://openflight.design/downloads/pt-br/library/boeing-747-US_LETTER-pt-BR.pdf",
+          "zh-Hans": "https://openflight.design/downloads/zh-hans/library/boeing-747-US_LETTER-zh-Hans.pdf",
+          "de": "https://openflight.design/downloads/de/library/boeing-747-US_LETTER-de.pdf",
+          "fr": "https://openflight.design/downloads/fr/library/boeing-747-US_LETTER-fr.pdf",
+          "it": "https://openflight.design/downloads/it/library/boeing-747-US_LETTER-it.pdf",
+          "ja": "https://openflight.design/downloads/ja/library/boeing-747-US_LETTER-ja.pdf",
+          "tr": "https://openflight.design/downloads/tr/library/boeing-747-US_LETTER-tr.pdf"
         }
       },
       "lab": {
         "en": "https://openflight.design/planes.html?lang=en&model=boeing-747",
         "es": "https://openflight.design/planes.html?lang=es&model=boeing-747",
-        "ru": "https://openflight.design/planes.html?lang=ru&model=boeing-747"
+        "ru": "https://openflight.design/planes.html?lang=ru&model=boeing-747",
+        "pt-BR": "https://openflight.design/pt-br/planes.html?model=boeing-747",
+        "zh-Hans": "https://openflight.design/zh-hans/planes.html?model=boeing-747",
+        "de": "https://openflight.design/de/planes.html?model=boeing-747",
+        "fr": "https://openflight.design/fr/planes.html?model=boeing-747",
+        "it": "https://openflight.design/it/planes.html?model=boeing-747",
+        "ja": "https://openflight.design/ja/planes.html?model=boeing-747",
+        "tr": "https://openflight.design/tr/planes.html?model=boeing-747"
       },
       "license": "CC-BY-NC-4.0",
       "credit": {
         "en": "Upper Deck (A1) by Open Flight. openflight.design/airplanes/boeing-747/ · CC BY-NC 4.0",
         "es": "«Dos pisos» (A1), de Open Flight. openflight.design/es/airplanes/boeing-747/ · CC BY-NC 4.0",
-        "ru": "«Две палубы» (A1), Open Flight. openflight.design/ru/airplanes/boeing-747/ · CC BY-NC 4.0"
+        "ru": "«Две палубы» (A1), Open Flight. openflight.design/ru/airplanes/boeing-747/ · CC BY-NC 4.0",
+        "pt-BR": "Upper Deck (A1) por Open Flight. openflight.design/airplanes/boeing-747/ · CC BY-NC 4.0",
+        "zh-Hans": "Upper Deck (A1) 由 Open Flight 设计。openflight.design/airplanes/boeing-747/ · CC BY-NC 4.0",
+        "de": "Upper Deck (A1) von Open Flight. openflight.design/airplanes/boeing-747/ · CC BY-NC 4.0",
+        "fr": "Upper Deck (A1) par Open Flight. openflight.design/airplanes/boeing-747/ · CC BY-NC 4.0",
+        "it": "Upper Deck (A1) di Open Flight. openflight.design/airplanes/boeing-747/ · CC BY-NC 4.0",
+        "ja": "Upper Deck (A1) by Open Flight. openflight.design/airplanes/boeing-747/ · CC BY-NC 4.0",
+        "tr": "Upper Deck (A1), Open Flight tarafından. openflight.design/airplanes/boeing-747/ · CC BY-NC 4.0"
       }
     },
     {
@@ -85,28 +162,63 @@
       "name": {
         "en": "Prairie Skipper",
         "es": "Planeador de la pradera",
-        "ru": "Луговой планёр"
+        "ru": "Луговой планёр",
+        "pt-BR": "Prairie Skipper",
+        "zh-Hans": "草原弄蝶",
+        "de": "Prairie Skipper",
+        "fr": "Prairie Skipper",
+        "it": "Saltatore della Prateria",
+        "ja": "プレーリースキッパー",
+        "tr": "Prairie Skipper"
       },
       "summary": {
         "en": "A slow, broad-winged glider after the Douglas DC-3",
         "es": "Planeador lento de alas anchas inspirado en el Douglas DC-3",
-        "ru": "Медленный ширококрылый планёр по мотивам Douglas DC-3"
+        "ru": "Медленный ширококрылый планёр по мотивам Douglas DC-3",
+        "pt-BR": "Um planador lento de asas largas inspirado no Douglas DC-3",
+        "zh-Hans": "一款飞行缓慢的宽翼滑翔机，灵感源自道格拉斯 DC-3",
+        "de": "Ein langsamer, breitflügeliger Gleiter nach der Douglas DC-3",
+        "fr": "Un planeur lent à larges ailes inspiré du Douglas DC-3",
+        "it": "Un aliante lento ad ali larghe ispirato al Douglas DC-3",
+        "ja": "ダグラスDC-3をモデルにした、ゆっくり飛ぶ幅広翼のグライダー",
+        "tr": "Douglas DC-3 modelinden esinlenen yavaş, geniş kanatlı bir planör"
       },
       "flight": {
         "en": "Slow glider · gentle throw",
         "es": "Planeador lento · lanzamiento suave",
-        "ru": "Медленный планёр · мягкий бросок"
+        "ru": "Медленный планёр · мягкий бросок",
+        "pt-BR": "Planador lento · lançamento suave",
+        "zh-Hans": "慢速滑翔机 · 轻柔投掷",
+        "de": "Langsamgleiter · sanfter Wurf",
+        "fr": "Planeur lent · lancer doux",
+        "it": "Aliante lento · lancio leggero",
+        "ja": "低速グライダー · そっと投げる",
+        "tr": "Yavaş planör · hafif atış"
       },
       "provenance": {
         "en": "Open Flight fold",
         "es": "Pliegue de Open Flight",
-        "ru": "Сгиб Open Flight"
+        "ru": "Сгиб Open Flight",
+        "pt-BR": "Dobra Open Flight",
+        "zh-Hans": "Open Flight 折法",
+        "de": "Open Flight-Faltung",
+        "fr": "Pliage Open Flight",
+        "it": "Piega Open Flight",
+        "ja": "Open Flight折り",
+        "tr": "Open Flight katlama"
       },
       "basedOn": null,
       "page": {
         "en": "https://openflight.design/airplanes/douglas-dc3/",
         "es": "https://openflight.design/es/airplanes/douglas-dc3/",
-        "ru": "https://openflight.design/ru/airplanes/douglas-dc3/"
+        "ru": "https://openflight.design/ru/airplanes/douglas-dc3/",
+        "pt-BR": "https://openflight.design/pt-br/airplanes/douglas-dc3/",
+        "zh-Hans": "https://openflight.design/zh-hans/airplanes/douglas-dc3/",
+        "de": "https://openflight.design/de/airplanes/douglas-dc3/",
+        "fr": "https://openflight.design/fr/airplanes/douglas-dc3/",
+        "it": "https://openflight.design/it/airplanes/douglas-dc3/",
+        "ja": "https://openflight.design/ja/airplanes/douglas-dc3/",
+        "tr": "https://openflight.design/tr/airplanes/douglas-dc3/"
       },
       "detail": "https://openflight.design/api/v1/models/douglas-dc3.json",
       "image": "https://openflight.design/assets/viewer/douglas-dc3-heritage.webp",
@@ -114,24 +226,52 @@
         "A4": {
           "en": "https://openflight.design/library/douglas-dc3-A4-en.pdf",
           "es": "https://openflight.design/library/douglas-dc3-A4-es.pdf",
-          "ru": "https://openflight.design/library/douglas-dc3-A4-ru.pdf"
+          "ru": "https://openflight.design/library/douglas-dc3-A4-ru.pdf",
+          "pt-BR": "https://openflight.design/downloads/pt-br/library/douglas-dc3-A4-pt-BR.pdf",
+          "zh-Hans": "https://openflight.design/downloads/zh-hans/library/douglas-dc3-A4-zh-Hans.pdf",
+          "de": "https://openflight.design/downloads/de/library/douglas-dc3-A4-de.pdf",
+          "fr": "https://openflight.design/downloads/fr/library/douglas-dc3-A4-fr.pdf",
+          "it": "https://openflight.design/downloads/it/library/douglas-dc3-A4-it.pdf",
+          "ja": "https://openflight.design/downloads/ja/library/douglas-dc3-A4-ja.pdf",
+          "tr": "https://openflight.design/downloads/tr/library/douglas-dc3-A4-tr.pdf"
         },
         "US_LETTER": {
           "en": "https://openflight.design/library/douglas-dc3-US_LETTER-en.pdf",
           "es": "https://openflight.design/library/douglas-dc3-US_LETTER-es.pdf",
-          "ru": "https://openflight.design/library/douglas-dc3-US_LETTER-ru.pdf"
+          "ru": "https://openflight.design/library/douglas-dc3-US_LETTER-ru.pdf",
+          "pt-BR": "https://openflight.design/downloads/pt-br/library/douglas-dc3-US_LETTER-pt-BR.pdf",
+          "zh-Hans": "https://openflight.design/downloads/zh-hans/library/douglas-dc3-US_LETTER-zh-Hans.pdf",
+          "de": "https://openflight.design/downloads/de/library/douglas-dc3-US_LETTER-de.pdf",
+          "fr": "https://openflight.design/downloads/fr/library/douglas-dc3-US_LETTER-fr.pdf",
+          "it": "https://openflight.design/downloads/it/library/douglas-dc3-US_LETTER-it.pdf",
+          "ja": "https://openflight.design/downloads/ja/library/douglas-dc3-US_LETTER-ja.pdf",
+          "tr": "https://openflight.design/downloads/tr/library/douglas-dc3-US_LETTER-tr.pdf"
         }
       },
       "lab": {
         "en": "https://openflight.design/planes.html?lang=en&model=douglas-dc3",
         "es": "https://openflight.design/planes.html?lang=es&model=douglas-dc3",
-        "ru": "https://openflight.design/planes.html?lang=ru&model=douglas-dc3"
+        "ru": "https://openflight.design/planes.html?lang=ru&model=douglas-dc3",
+        "pt-BR": "https://openflight.design/pt-br/planes.html?model=douglas-dc3",
+        "zh-Hans": "https://openflight.design/zh-hans/planes.html?model=douglas-dc3",
+        "de": "https://openflight.design/de/planes.html?model=douglas-dc3",
+        "fr": "https://openflight.design/fr/planes.html?model=douglas-dc3",
+        "it": "https://openflight.design/it/planes.html?model=douglas-dc3",
+        "ja": "https://openflight.design/ja/planes.html?model=douglas-dc3",
+        "tr": "https://openflight.design/tr/planes.html?model=douglas-dc3"
       },
       "license": "CC-BY-NC-4.0",
       "credit": {
         "en": "Prairie Skipper (A2) by Open Flight. openflight.design/airplanes/douglas-dc3/ · CC BY-NC 4.0",
         "es": "«Planeador de la pradera» (A2), de Open Flight. openflight.design/es/airplanes/douglas-dc3/ · CC BY-NC 4.0",
-        "ru": "«Луговой планёр» (A2), Open Flight. openflight.design/ru/airplanes/douglas-dc3/ · CC BY-NC 4.0"
+        "ru": "«Луговой планёр» (A2), Open Flight. openflight.design/ru/airplanes/douglas-dc3/ · CC BY-NC 4.0",
+        "pt-BR": "Prairie Skipper (A2) por Open Flight. openflight.design/airplanes/douglas-dc3/ · CC BY-NC 4.0",
+        "zh-Hans": "Prairie Skipper (A2) 由 Open Flight 设计。openflight.design/airplanes/douglas-dc3/ · CC BY-NC 4.0",
+        "de": "Prairie Skipper (A2) von Open Flight. openflight.design/airplanes/douglas-dc3/ · CC BY-NC 4.0",
+        "fr": "Prairie Skipper (A2) par Open Flight. openflight.design/airplanes/douglas-dc3/ · CC BY-NC 4.0",
+        "it": "Prairie Skipper (A2) di Open Flight. openflight.design/airplanes/douglas-dc3/ · CC BY-NC 4.0",
+        "ja": "Prairie Skipper (A2) by Open Flight. openflight.design/airplanes/douglas-dc3/ · CC BY-NC 4.0",
+        "tr": "Prairie Skipper (A2), Open Flight tarafından. openflight.design/airplanes/douglas-dc3/ · CC BY-NC 4.0"
       }
     },
     {
@@ -142,28 +282,63 @@
       "name": {
         "en": "Tailwind",
         "es": "Viento de cola",
-        "ru": "Попутный ветер"
+        "ru": "Попутный ветер",
+        "pt-BR": "Tailwind",
+        "zh-Hans": "顺风",
+        "de": "Tailwind",
+        "fr": "Tailwind",
+        "it": "Vento in Coda",
+        "ja": "テイルウィンド",
+        "tr": "Tailwind"
       },
       "summary": {
         "en": "A swept, steady flyer after the Ilyushin Il-62",
         "es": "Avión de alas en flecha y vuelo estable inspirado en el Ilyushin Il-62",
-        "ru": "Устойчивый самолёт со стреловидным крылом по мотивам Ил-62"
+        "ru": "Устойчивый самолёт со стреловидным крылом по мотивам Ил-62",
+        "pt-BR": "Um voador enflechado e estável inspirado no Ilyushin Il-62",
+        "zh-Hans": "一款后掠翼稳定飞行器，灵感源自伊尔 Il-62",
+        "de": "Ein gepfeilter, ruhiger Flieger nach der Ilyushin Il-62",
+        "fr": "Un avion en flèche stable inspiré de l'Iliouchine Il-62",
+        "it": "Un volatore stabile a freccia ispirato all'Ilyushin Il-62",
+        "ja": "イリューシンIl-62をモデルにした、後退翼の安定した機体",
+        "tr": "Ilyushin Il-62 modelinden esinlenen ok açılı, dengeli bir uçucu"
       },
       "flight": {
         "en": "Straight flyer · steady throw",
         "es": "Vuelo recto · lanzamiento firme",
-        "ru": "Прямой полёт · ровный бросок"
+        "ru": "Прямой полёт · ровный бросок",
+        "pt-BR": "Voador reto · lançamento firme",
+        "zh-Hans": "直线飞行器 · 稳定投掷",
+        "de": "Geradeausflieger · ruhiger Wurf",
+        "fr": "Vol droit · lancer régulier",
+        "it": "Volatore dritto · lancio costante",
+        "ja": "直進機 · 安定して投げる",
+        "tr": "Düz uçucu · dengeli atış"
       },
       "provenance": {
         "en": "Open Flight fold",
         "es": "Pliegue de Open Flight",
-        "ru": "Сгиб Open Flight"
+        "ru": "Сгиб Open Flight",
+        "pt-BR": "Dobra Open Flight",
+        "zh-Hans": "Open Flight 折法",
+        "de": "Open Flight-Faltung",
+        "fr": "Pliage Open Flight",
+        "it": "Piega Open Flight",
+        "ja": "Open Flight折り",
+        "tr": "Open Flight katlama"
       },
       "basedOn": null,
       "page": {
         "en": "https://openflight.design/airplanes/ilyushin-il62/",
         "es": "https://openflight.design/es/airplanes/ilyushin-il62/",
-        "ru": "https://openflight.design/ru/airplanes/ilyushin-il62/"
+        "ru": "https://openflight.design/ru/airplanes/ilyushin-il62/",
+        "pt-BR": "https://openflight.design/pt-br/airplanes/ilyushin-il62/",
+        "zh-Hans": "https://openflight.design/zh-hans/airplanes/ilyushin-il62/",
+        "de": "https://openflight.design/de/airplanes/ilyushin-il62/",
+        "fr": "https://openflight.design/fr/airplanes/ilyushin-il62/",
+        "it": "https://openflight.design/it/airplanes/ilyushin-il62/",
+        "ja": "https://openflight.design/ja/airplanes/ilyushin-il62/",
+        "tr": "https://openflight.design/tr/airplanes/ilyushin-il62/"
       },
       "detail": "https://openflight.design/api/v1/models/ilyushin-il62.json",
       "image": "https://openflight.design/assets/viewer/ilyushin-il62-heritage.webp",
@@ -171,24 +346,52 @@
         "A4": {
           "en": "https://openflight.design/library/ilyushin-il62-A4-en.pdf",
           "es": "https://openflight.design/library/ilyushin-il62-A4-es.pdf",
-          "ru": "https://openflight.design/library/ilyushin-il62-A4-ru.pdf"
+          "ru": "https://openflight.design/library/ilyushin-il62-A4-ru.pdf",
+          "pt-BR": "https://openflight.design/downloads/pt-br/library/ilyushin-il62-A4-pt-BR.pdf",
+          "zh-Hans": "https://openflight.design/downloads/zh-hans/library/ilyushin-il62-A4-zh-Hans.pdf",
+          "de": "https://openflight.design/downloads/de/library/ilyushin-il62-A4-de.pdf",
+          "fr": "https://openflight.design/downloads/fr/library/ilyushin-il62-A4-fr.pdf",
+          "it": "https://openflight.design/downloads/it/library/ilyushin-il62-A4-it.pdf",
+          "ja": "https://openflight.design/downloads/ja/library/ilyushin-il62-A4-ja.pdf",
+          "tr": "https://openflight.design/downloads/tr/library/ilyushin-il62-A4-tr.pdf"
         },
         "US_LETTER": {
           "en": "https://openflight.design/library/ilyushin-il62-US_LETTER-en.pdf",
           "es": "https://openflight.design/library/ilyushin-il62-US_LETTER-es.pdf",
-          "ru": "https://openflight.design/library/ilyushin-il62-US_LETTER-ru.pdf"
+          "ru": "https://openflight.design/library/ilyushin-il62-US_LETTER-ru.pdf",
+          "pt-BR": "https://openflight.design/downloads/pt-br/library/ilyushin-il62-US_LETTER-pt-BR.pdf",
+          "zh-Hans": "https://openflight.design/downloads/zh-hans/library/ilyushin-il62-US_LETTER-zh-Hans.pdf",
+          "de": "https://openflight.design/downloads/de/library/ilyushin-il62-US_LETTER-de.pdf",
+          "fr": "https://openflight.design/downloads/fr/library/ilyushin-il62-US_LETTER-fr.pdf",
+          "it": "https://openflight.design/downloads/it/library/ilyushin-il62-US_LETTER-it.pdf",
+          "ja": "https://openflight.design/downloads/ja/library/ilyushin-il62-US_LETTER-ja.pdf",
+          "tr": "https://openflight.design/downloads/tr/library/ilyushin-il62-US_LETTER-tr.pdf"
         }
       },
       "lab": {
         "en": "https://openflight.design/planes.html?lang=en&model=ilyushin-il62",
         "es": "https://openflight.design/planes.html?lang=es&model=ilyushin-il62",
-        "ru": "https://openflight.design/planes.html?lang=ru&model=ilyushin-il62"
+        "ru": "https://openflight.design/planes.html?lang=ru&model=ilyushin-il62",
+        "pt-BR": "https://openflight.design/pt-br/planes.html?model=ilyushin-il62",
+        "zh-Hans": "https://openflight.design/zh-hans/planes.html?model=ilyushin-il62",
+        "de": "https://openflight.design/de/planes.html?model=ilyushin-il62",
+        "fr": "https://openflight.design/fr/planes.html?model=ilyushin-il62",
+        "it": "https://openflight.design/it/planes.html?model=ilyushin-il62",
+        "ja": "https://openflight.design/ja/planes.html?model=ilyushin-il62",
+        "tr": "https://openflight.design/tr/planes.html?model=ilyushin-il62"
       },
       "license": "CC-BY-NC-4.0",
       "credit": {
         "en": "Tailwind (A3) by Open Flight. openflight.design/airplanes/ilyushin-il62/ · CC BY-NC 4.0",
         "es": "«Viento de cola» (A3), de Open Flight. openflight.design/es/airplanes/ilyushin-il62/ · CC BY-NC 4.0",
-        "ru": "«Попутный ветер» (A3), Open Flight. openflight.design/ru/airplanes/ilyushin-il62/ · CC BY-NC 4.0"
+        "ru": "«Попутный ветер» (A3), Open Flight. openflight.design/ru/airplanes/ilyushin-il62/ · CC BY-NC 4.0",
+        "pt-BR": "Tailwind (A3) por Open Flight. openflight.design/airplanes/ilyushin-il62/ · CC BY-NC 4.0",
+        "zh-Hans": "Tailwind (A3) 由 Open Flight 设计。openflight.design/airplanes/ilyushin-il62/ · CC BY-NC 4.0",
+        "de": "Tailwind (A3) von Open Flight. openflight.design/airplanes/ilyushin-il62/ · CC BY-NC 4.0",
+        "fr": "Tailwind (A3) par Open Flight. openflight.design/airplanes/ilyushin-il62/ · CC BY-NC 4.0",
+        "it": "Tailwind (A3) di Open Flight. openflight.design/airplanes/ilyushin-il62/ · CC BY-NC 4.0",
+        "ja": "Tailwind (A3) by Open Flight. openflight.design/airplanes/ilyushin-il62/ · CC BY-NC 4.0",
+        "tr": "Tailwind (A3), Open Flight tarafından. openflight.design/airplanes/ilyushin-il62/ · CC BY-NC 4.0"
       }
     },
     {
@@ -199,28 +402,63 @@
       "name": {
         "en": "Delta Comet",
         "es": "Cometa delta",
-        "ru": "Дельта-комета"
+        "ru": "Дельта-комета",
+        "pt-BR": "Delta Comet",
+        "zh-Hans": "三角彗星",
+        "de": "Delta Comet",
+        "fr": "Delta Comet",
+        "it": "Cometa Delta",
+        "ja": "デルタコメット",
+        "tr": "Delta Comet"
       },
       "summary": {
         "en": "The classic paper dart, after the Tupolev Tu-144",
         "es": "El clásico dardo de papel, inspirado en el Tupolev Tu-144",
-        "ru": "Классический бумажный дротик по мотивам Ту-144"
+        "ru": "Классический бумажный дротик по мотивам Ту-144",
+        "pt-BR": "O clássico dardo de papel, inspirado no Tupolev Tu-144",
+        "zh-Hans": "经典纸飞镖，灵感源自图波列夫 Tu-144",
+        "de": "Der klassische Papierpfeil nach der Tupolev Tu-144",
+        "fr": "La fléchette en papier classique, inspirée du Tupolev Tu-144",
+        "it": "La classica freccia di carta, ispirata al Tupolev Tu-144",
+        "ja": "ツポレフTu-144をモデルにした、定番のやり飛行機",
+        "tr": "Tupolev Tu-144 modelinden esinlenen klasik kâğıt ok"
       },
       "flight": {
         "en": "Dart · gentle, level launch",
         "es": "Dardo · lanzamiento suave y horizontal",
-        "ru": "Дротик · плавный горизонтальный запуск"
+        "ru": "Дротик · плавный горизонтальный запуск",
+        "pt-BR": "Dardo · lançamento suave e nivelado",
+        "zh-Hans": "纸飞镖 · 轻柔水平投出",
+        "de": "Pfeilflieger · sanfter, gerader Start",
+        "fr": "Fléchette · lancer doux et horizontal",
+        "it": "Freccia · lancio leggero e orizzontale",
+        "ja": "やり飛行機 · 水平にそっと投げる",
+        "tr": "Ok · hafif, yatay fırlatma"
       },
       "provenance": {
         "en": "Traditional dart",
         "es": "Dardo tradicional",
-        "ru": "Традиционный дротик"
+        "ru": "Традиционный дротик",
+        "pt-BR": "Dardo tradicional",
+        "zh-Hans": "传统标枪式",
+        "de": "Traditioneller Pfeil",
+        "fr": "Flèche traditionnelle",
+        "it": "Freccia tradizionale",
+        "ja": "伝統的なやり型",
+        "tr": "Geleneksel ok"
       },
       "basedOn": null,
       "page": {
         "en": "https://openflight.design/airplanes/tupolev-tu144/",
         "es": "https://openflight.design/es/airplanes/tupolev-tu144/",
-        "ru": "https://openflight.design/ru/airplanes/tupolev-tu144/"
+        "ru": "https://openflight.design/ru/airplanes/tupolev-tu144/",
+        "pt-BR": "https://openflight.design/pt-br/airplanes/tupolev-tu144/",
+        "zh-Hans": "https://openflight.design/zh-hans/airplanes/tupolev-tu144/",
+        "de": "https://openflight.design/de/airplanes/tupolev-tu144/",
+        "fr": "https://openflight.design/fr/airplanes/tupolev-tu144/",
+        "it": "https://openflight.design/it/airplanes/tupolev-tu144/",
+        "ja": "https://openflight.design/ja/airplanes/tupolev-tu144/",
+        "tr": "https://openflight.design/tr/airplanes/tupolev-tu144/"
       },
       "detail": "https://openflight.design/api/v1/models/tupolev-tu144.json",
       "image": "https://openflight.design/assets/viewer/tupolev-tu144-heritage.webp",
@@ -228,24 +466,52 @@
         "A4": {
           "en": "https://openflight.design/library/tupolev-tu144-A4-en.pdf",
           "es": "https://openflight.design/library/tupolev-tu144-A4-es.pdf",
-          "ru": "https://openflight.design/library/tupolev-tu144-A4-ru.pdf"
+          "ru": "https://openflight.design/library/tupolev-tu144-A4-ru.pdf",
+          "pt-BR": "https://openflight.design/downloads/pt-br/library/tupolev-tu144-A4-pt-BR.pdf",
+          "zh-Hans": "https://openflight.design/downloads/zh-hans/library/tupolev-tu144-A4-zh-Hans.pdf",
+          "de": "https://openflight.design/downloads/de/library/tupolev-tu144-A4-de.pdf",
+          "fr": "https://openflight.design/downloads/fr/library/tupolev-tu144-A4-fr.pdf",
+          "it": "https://openflight.design/downloads/it/library/tupolev-tu144-A4-it.pdf",
+          "ja": "https://openflight.design/downloads/ja/library/tupolev-tu144-A4-ja.pdf",
+          "tr": "https://openflight.design/downloads/tr/library/tupolev-tu144-A4-tr.pdf"
         },
         "US_LETTER": {
           "en": "https://openflight.design/library/tupolev-tu144-US_LETTER-en.pdf",
           "es": "https://openflight.design/library/tupolev-tu144-US_LETTER-es.pdf",
-          "ru": "https://openflight.design/library/tupolev-tu144-US_LETTER-ru.pdf"
+          "ru": "https://openflight.design/library/tupolev-tu144-US_LETTER-ru.pdf",
+          "pt-BR": "https://openflight.design/downloads/pt-br/library/tupolev-tu144-US_LETTER-pt-BR.pdf",
+          "zh-Hans": "https://openflight.design/downloads/zh-hans/library/tupolev-tu144-US_LETTER-zh-Hans.pdf",
+          "de": "https://openflight.design/downloads/de/library/tupolev-tu144-US_LETTER-de.pdf",
+          "fr": "https://openflight.design/downloads/fr/library/tupolev-tu144-US_LETTER-fr.pdf",
+          "it": "https://openflight.design/downloads/it/library/tupolev-tu144-US_LETTER-it.pdf",
+          "ja": "https://openflight.design/downloads/ja/library/tupolev-tu144-US_LETTER-ja.pdf",
+          "tr": "https://openflight.design/downloads/tr/library/tupolev-tu144-US_LETTER-tr.pdf"
         }
       },
       "lab": {
         "en": "https://openflight.design/planes.html?lang=en&model=tupolev-tu144",
         "es": "https://openflight.design/planes.html?lang=es&model=tupolev-tu144",
-        "ru": "https://openflight.design/planes.html?lang=ru&model=tupolev-tu144"
+        "ru": "https://openflight.design/planes.html?lang=ru&model=tupolev-tu144",
+        "pt-BR": "https://openflight.design/pt-br/planes.html?model=tupolev-tu144",
+        "zh-Hans": "https://openflight.design/zh-hans/planes.html?model=tupolev-tu144",
+        "de": "https://openflight.design/de/planes.html?model=tupolev-tu144",
+        "fr": "https://openflight.design/fr/planes.html?model=tupolev-tu144",
+        "it": "https://openflight.design/it/planes.html?model=tupolev-tu144",
+        "ja": "https://openflight.design/ja/planes.html?model=tupolev-tu144",
+        "tr": "https://openflight.design/tr/planes.html?model=tupolev-tu144"
       },
       "license": "CC-BY-NC-4.0",
       "credit": {
         "en": "Delta Comet (A4) by Open Flight. openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
         "es": "«Cometa delta» (A4), de Open Flight. openflight.design/es/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
-        "ru": "«Дельта-комета» (A4), Open Flight. openflight.design/ru/airplanes/tupolev-tu144/ · CC BY-NC 4.0"
+        "ru": "«Дельта-комета» (A4), Open Flight. openflight.design/ru/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
+        "pt-BR": "Delta Comet (A4) por Open Flight. openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
+        "zh-Hans": "三角彗星 (A4) 作者 Open Flight。openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
+        "de": "Delta Comet (A4) von Open Flight. openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
+        "fr": "Delta Comet (A4) par Open Flight. openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
+        "it": "Cometa Delta (A4) di Open Flight. openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
+        "ja": "Delta Comet (A4) by Open Flight. openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
+        "tr": "Delta Comet (A4), Open Flight tarafından. openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0"
       }
     },
     {
@@ -256,32 +522,74 @@
       "name": {
         "en": "Needle",
         "es": "Aguja",
-        "ru": "Игла"
+        "ru": "Игла",
+        "pt-BR": "Needle",
+        "zh-Hans": "银针",
+        "de": "Needle",
+        "fr": "Needle",
+        "it": "Ago",
+        "ja": "ニードル",
+        "tr": "Needle"
       },
       "summary": {
         "en": "A wrapped distance dart, after the Red Dart by Lazar Krstić",
         "es": "Un dardo de distancia de núcleo envuelto, basado en el Red Dart de Lazar Krstić",
-        "ru": "Дротик на дальность с обёрнутой сердцевиной по мотивам Red Dart Лазара Крстича"
+        "ru": "Дротик на дальность с обёрнутой сердцевиной по мотивам Red Dart Лазара Крстича",
+        "pt-BR": "Um dardo de distância enrolado, inspirado no Red Dart de Lazar Krstić",
+        "zh-Hans": "一款卷折远距纸飞镖，灵感源自 Lazar Krstić 的“红镖”",
+        "de": "Ein gewickelter Weitflugpfeil nach dem Red Dart von Lazar Krstić",
+        "fr": "Une fléchette de distance enveloppée, inspirée du Red Dart de Lazar Krstić",
+        "it": "Una freccia avvolta da distanza, ispirata al Red Dart di Lazar Krstić",
+        "ja": "Lazar KrstićのRed Dartをモデルにした、巻き折りタイプの長距離やり飛行機",
+        "tr": "Lazar Krstić'in Red Dart modelinden esinlenen sarılı mesafe oku"
       },
       "flight": {
         "en": "Distance dart · hard, level throw",
         "es": "Dardo de distancia · lanzamiento fuerte y a nivel",
-        "ru": "Дротик на дальность · сильный ровный бросок"
+        "ru": "Дротик на дальность · сильный ровный бросок",
+        "pt-BR": "Dardo de distância · lançamento forte e nivelado",
+        "zh-Hans": "远距飞镖 · 用力水平投掷",
+        "de": "Weitflugpfeil · kräftiger, gerader Wurf",
+        "fr": "Fléchette de distance · lancer fort et horizontal",
+        "it": "Freccia da distanza · lancio forte e orizzontale",
+        "ja": "長距離やり飛行機 · 水平に強く投げる",
+        "tr": "Mesafe oku · sert, yatay atış"
       },
       "provenance": {
         "en": "Based on a record design",
         "es": "Basado en un diseño récord",
-        "ru": "По мотивам рекордной модели"
+        "ru": "По мотивам рекордной модели",
+        "pt-BR": "Baseado em um modelo recordista",
+        "zh-Hans": "基于破纪录设计",
+        "de": "Basierend auf einem Rekord-Design",
+        "fr": "Inspiré d’un modèle record",
+        "it": "Basato su un modello da record",
+        "ja": "記録機をベースにしたデザイン",
+        "tr": "Rekor kıran bir tasarıma dayalı"
       },
       "basedOn": {
         "en": "based on the Red Dart by Lazar Krstić",
         "es": "basado en el Red Dart de Lazar Krstić",
-        "ru": "по мотивам Red Dart Лазара Крстича"
+        "ru": "по мотивам Red Dart Лазара Крстича",
+        "pt-BR": "baseado no Red Dart de Lazar Krstić",
+        "zh-Hans": "基于 Lazar Krstić 的 Red Dart",
+        "de": "basierend auf dem Red Dart von Lazar Krstić",
+        "fr": "d’après le Red Dart de Lazar Krstić",
+        "it": "basato sul Red Dart di Lazar Krstić",
+        "ja": "Lazar KrstićのRed Dartをもとに設計",
+        "tr": "Lazar Krstić'in Red Dart tasarımına dayanmaktadır"
       },
       "page": {
         "en": "https://openflight.design/airplanes/red-dart/",
         "es": "https://openflight.design/es/airplanes/red-dart/",
-        "ru": "https://openflight.design/ru/airplanes/red-dart/"
+        "ru": "https://openflight.design/ru/airplanes/red-dart/",
+        "pt-BR": "https://openflight.design/pt-br/airplanes/red-dart/",
+        "zh-Hans": "https://openflight.design/zh-hans/airplanes/red-dart/",
+        "de": "https://openflight.design/de/airplanes/red-dart/",
+        "fr": "https://openflight.design/fr/airplanes/red-dart/",
+        "it": "https://openflight.design/it/airplanes/red-dart/",
+        "ja": "https://openflight.design/ja/airplanes/red-dart/",
+        "tr": "https://openflight.design/tr/airplanes/red-dart/"
       },
       "detail": "https://openflight.design/api/v1/models/red-dart.json",
       "image": "https://openflight.design/assets/viewer/red-dart-heritage.webp",
@@ -289,24 +597,52 @@
         "A4": {
           "en": "https://openflight.design/library/red-dart-A4-en.pdf",
           "es": "https://openflight.design/library/red-dart-A4-es.pdf",
-          "ru": "https://openflight.design/library/red-dart-A4-ru.pdf"
+          "ru": "https://openflight.design/library/red-dart-A4-ru.pdf",
+          "pt-BR": "https://openflight.design/downloads/pt-br/library/red-dart-A4-pt-BR.pdf",
+          "zh-Hans": "https://openflight.design/downloads/zh-hans/library/red-dart-A4-zh-Hans.pdf",
+          "de": "https://openflight.design/downloads/de/library/red-dart-A4-de.pdf",
+          "fr": "https://openflight.design/downloads/fr/library/red-dart-A4-fr.pdf",
+          "it": "https://openflight.design/downloads/it/library/red-dart-A4-it.pdf",
+          "ja": "https://openflight.design/downloads/ja/library/red-dart-A4-ja.pdf",
+          "tr": "https://openflight.design/downloads/tr/library/red-dart-A4-tr.pdf"
         },
         "US_LETTER": {
           "en": "https://openflight.design/library/red-dart-US_LETTER-en.pdf",
           "es": "https://openflight.design/library/red-dart-US_LETTER-es.pdf",
-          "ru": "https://openflight.design/library/red-dart-US_LETTER-ru.pdf"
+          "ru": "https://openflight.design/library/red-dart-US_LETTER-ru.pdf",
+          "pt-BR": "https://openflight.design/downloads/pt-br/library/red-dart-US_LETTER-pt-BR.pdf",
+          "zh-Hans": "https://openflight.design/downloads/zh-hans/library/red-dart-US_LETTER-zh-Hans.pdf",
+          "de": "https://openflight.design/downloads/de/library/red-dart-US_LETTER-de.pdf",
+          "fr": "https://openflight.design/downloads/fr/library/red-dart-US_LETTER-fr.pdf",
+          "it": "https://openflight.design/downloads/it/library/red-dart-US_LETTER-it.pdf",
+          "ja": "https://openflight.design/downloads/ja/library/red-dart-US_LETTER-ja.pdf",
+          "tr": "https://openflight.design/downloads/tr/library/red-dart-US_LETTER-tr.pdf"
         }
       },
       "lab": {
         "en": "https://openflight.design/planes.html?lang=en&model=red-dart",
         "es": "https://openflight.design/planes.html?lang=es&model=red-dart",
-        "ru": "https://openflight.design/planes.html?lang=ru&model=red-dart"
+        "ru": "https://openflight.design/planes.html?lang=ru&model=red-dart",
+        "pt-BR": "https://openflight.design/pt-br/planes.html?model=red-dart",
+        "zh-Hans": "https://openflight.design/zh-hans/planes.html?model=red-dart",
+        "de": "https://openflight.design/de/planes.html?model=red-dart",
+        "fr": "https://openflight.design/fr/planes.html?model=red-dart",
+        "it": "https://openflight.design/it/planes.html?model=red-dart",
+        "ja": "https://openflight.design/ja/planes.html?model=red-dart",
+        "tr": "https://openflight.design/tr/planes.html?model=red-dart"
       },
       "license": "CC-BY-NC-4.0",
       "credit": {
         "en": "Needle (A5) by Open Flight, based on the Red Dart by Lazar Krstić. openflight.design/airplanes/red-dart/ · CC BY-NC 4.0",
         "es": "«Aguja» (A5), de Open Flight, basado en el Red Dart de Lazar Krstić. openflight.design/es/airplanes/red-dart/ · CC BY-NC 4.0",
-        "ru": "«Игла» (A5), Open Flight, по мотивам Red Dart Лазара Крстича. openflight.design/ru/airplanes/red-dart/ · CC BY-NC 4.0"
+        "ru": "«Игла» (A5), Open Flight, по мотивам Red Dart Лазара Крстича. openflight.design/ru/airplanes/red-dart/ · CC BY-NC 4.0",
+        "pt-BR": "Needle (A5) por Open Flight, baseado no Red Dart de Lazar Krstić. openflight.design/airplanes/red-dart/ · CC BY-NC 4.0",
+        "zh-Hans": "银针 (A5) 作者 Open Flight，基于 Lazar Krstić 的“红镖”。openflight.design/airplanes/red-dart/ · CC BY-NC 4.0",
+        "de": "Needle (A5) von Open Flight, basierend auf dem Red Dart von Lazar Krstić. openflight.design/airplanes/red-dart/ · CC BY-NC 4.0",
+        "fr": "Needle (A5) par Open Flight, d'après le Red Dart de Lazar Krstić. openflight.design/airplanes/red-dart/ · CC BY-NC 4.0",
+        "it": "Ago (A5) di Open Flight, basato su Red Dart di Lazar Krstić. openflight.design/airplanes/red-dart/ · CC BY-NC 4.0",
+        "ja": "Needle (A5) by Open Flight, based on the Red Dart by Lazar Krstić. openflight.design/airplanes/red-dart/ · CC BY-NC 4.0",
+        "tr": "Needle (A5), Open Flight tarafından, Lazar Krstić'in Red Dart modelinden uyarlanmıştır. openflight.design/airplanes/red-dart/ · CC BY-NC 4.0"
       }
     },
     {
@@ -317,32 +653,74 @@
       "name": {
         "en": "Sky Raft",
         "es": "Balsa del cielo",
-        "ru": "Небесный плот"
+        "ru": "Небесный плот",
+        "pt-BR": "Sky Raft",
+        "zh-Hans": "天空木筏",
+        "de": "Sky Raft",
+        "fr": "Sky Raft",
+        "it": "Zattera del Cielo",
+        "ja": "スカイラフト",
+        "tr": "Sky Raft"
       },
       "summary": {
         "en": "A square airtime glider, after the Shaheen Shin by Shin Moo Joon",
         "es": "Un planeador cuadrado de tiempo, basado en el Shaheen Shin de Shin Moo Joon",
-        "ru": "Квадратный планёр на время по мотивам Shaheen Shin Шин Му Джуна"
+        "ru": "Квадратный планёр на время по мотивам Shaheen Shin Шин Му Джуна",
+        "pt-BR": "Um planador quadrado de longa duração, inspirado no Shaheen Shin de Shin Moo Joon",
+        "zh-Hans": "一款方形滞空滑翔机，灵感源自 Shin Moo Joon 的“Shaheen Shin”",
+        "de": "Ein quadratischer Zeitflieger nach dem Shaheen Shin von Shin Moo Joon",
+        "fr": "Un planeur carré de durée de vol, inspiré du Shaheen Shin de Shin Moo Joon",
+        "it": "Un aliante quadrato per lunga permanenza in aria, ispirato allo Shaheen Shin di Shin Moo Joon",
+        "ja": "Shin Moo JoonのShaheen Shinをモデルにした、正方形の滞空グライダー",
+        "tr": "Shin Moo Joon'un Shaheen Shin modelinden esinlenen kare havada kalma planörü"
       },
       "flight": {
         "en": "Airtime glider · steep throw",
         "es": "Planeador de tiempo · lanzamiento empinado",
-        "ru": "Планёр на время · крутой бросок"
+        "ru": "Планёр на время · крутой бросок",
+        "pt-BR": "Planador de duração · lançamento íngreme",
+        "zh-Hans": "滞空滑翔机 · 大角度向上投掷",
+        "de": "Zeitflieger · steiler Wurf",
+        "fr": "Planeur de durée · lancer incliné",
+        "it": "Aliante da durata · lancio ripido",
+        "ja": "滞空グライダー · 上向きに投げる",
+        "tr": "Havada kalma planörü · dik atış"
       },
       "provenance": {
         "en": "Based on a record design",
         "es": "Basado en un diseño récord",
-        "ru": "По мотивам рекордной модели"
+        "ru": "По мотивам рекордной модели",
+        "pt-BR": "Baseado em um modelo recordista",
+        "zh-Hans": "基于破纪录设计",
+        "de": "Basierend auf einem Rekord-Design",
+        "fr": "Inspiré d’un modèle record",
+        "it": "Basato su un modello da record",
+        "ja": "記録機をベースにしたデザイン",
+        "tr": "Rekor kıran bir tasarıma dayalı"
       },
       "basedOn": {
         "en": "based on the Shaheen Shin by Shin Moo Joon",
         "es": "basado en el Shaheen Shin de Shin Moo Joon",
-        "ru": "по мотивам Shaheen Shin Шин Му Джуна"
+        "ru": "по мотивам Shaheen Shin Шин Му Джуна",
+        "pt-BR": "baseado no Shaheen Shin de Shin Moo Joon",
+        "zh-Hans": "基于 Shin Moo Joon 的 Shaheen Shin",
+        "de": "basierend auf dem Shaheen Shin von Shin Moo Joon",
+        "fr": "d’après le Shaheen Shin de Shin Moo Joon",
+        "it": "basato sullo Shaheen Shin di Shin Moo Joon",
+        "ja": "Shin Moo JoonのShaheen Shinをもとに設計",
+        "tr": "Shin Moo Joon'un Shaheen Shin tasarımına dayanmaktadır"
       },
       "page": {
         "en": "https://openflight.design/airplanes/shaheen-shin/",
         "es": "https://openflight.design/es/airplanes/shaheen-shin/",
-        "ru": "https://openflight.design/ru/airplanes/shaheen-shin/"
+        "ru": "https://openflight.design/ru/airplanes/shaheen-shin/",
+        "pt-BR": "https://openflight.design/pt-br/airplanes/shaheen-shin/",
+        "zh-Hans": "https://openflight.design/zh-hans/airplanes/shaheen-shin/",
+        "de": "https://openflight.design/de/airplanes/shaheen-shin/",
+        "fr": "https://openflight.design/fr/airplanes/shaheen-shin/",
+        "it": "https://openflight.design/it/airplanes/shaheen-shin/",
+        "ja": "https://openflight.design/ja/airplanes/shaheen-shin/",
+        "tr": "https://openflight.design/tr/airplanes/shaheen-shin/"
       },
       "detail": "https://openflight.design/api/v1/models/shaheen-shin.json",
       "image": "https://openflight.design/assets/viewer/shaheen-shin-heritage.webp",
@@ -350,24 +728,52 @@
         "A4": {
           "en": "https://openflight.design/library/shaheen-shin-A4-en.pdf",
           "es": "https://openflight.design/library/shaheen-shin-A4-es.pdf",
-          "ru": "https://openflight.design/library/shaheen-shin-A4-ru.pdf"
+          "ru": "https://openflight.design/library/shaheen-shin-A4-ru.pdf",
+          "pt-BR": "https://openflight.design/downloads/pt-br/library/shaheen-shin-A4-pt-BR.pdf",
+          "zh-Hans": "https://openflight.design/downloads/zh-hans/library/shaheen-shin-A4-zh-Hans.pdf",
+          "de": "https://openflight.design/downloads/de/library/shaheen-shin-A4-de.pdf",
+          "fr": "https://openflight.design/downloads/fr/library/shaheen-shin-A4-fr.pdf",
+          "it": "https://openflight.design/downloads/it/library/shaheen-shin-A4-it.pdf",
+          "ja": "https://openflight.design/downloads/ja/library/shaheen-shin-A4-ja.pdf",
+          "tr": "https://openflight.design/downloads/tr/library/shaheen-shin-A4-tr.pdf"
         },
         "US_LETTER": {
           "en": "https://openflight.design/library/shaheen-shin-US_LETTER-en.pdf",
           "es": "https://openflight.design/library/shaheen-shin-US_LETTER-es.pdf",
-          "ru": "https://openflight.design/library/shaheen-shin-US_LETTER-ru.pdf"
+          "ru": "https://openflight.design/library/shaheen-shin-US_LETTER-ru.pdf",
+          "pt-BR": "https://openflight.design/downloads/pt-br/library/shaheen-shin-US_LETTER-pt-BR.pdf",
+          "zh-Hans": "https://openflight.design/downloads/zh-hans/library/shaheen-shin-US_LETTER-zh-Hans.pdf",
+          "de": "https://openflight.design/downloads/de/library/shaheen-shin-US_LETTER-de.pdf",
+          "fr": "https://openflight.design/downloads/fr/library/shaheen-shin-US_LETTER-fr.pdf",
+          "it": "https://openflight.design/downloads/it/library/shaheen-shin-US_LETTER-it.pdf",
+          "ja": "https://openflight.design/downloads/ja/library/shaheen-shin-US_LETTER-ja.pdf",
+          "tr": "https://openflight.design/downloads/tr/library/shaheen-shin-US_LETTER-tr.pdf"
         }
       },
       "lab": {
         "en": "https://openflight.design/planes.html?lang=en&model=shaheen-shin",
         "es": "https://openflight.design/planes.html?lang=es&model=shaheen-shin",
-        "ru": "https://openflight.design/planes.html?lang=ru&model=shaheen-shin"
+        "ru": "https://openflight.design/planes.html?lang=ru&model=shaheen-shin",
+        "pt-BR": "https://openflight.design/pt-br/planes.html?model=shaheen-shin",
+        "zh-Hans": "https://openflight.design/zh-hans/planes.html?model=shaheen-shin",
+        "de": "https://openflight.design/de/planes.html?model=shaheen-shin",
+        "fr": "https://openflight.design/fr/planes.html?model=shaheen-shin",
+        "it": "https://openflight.design/it/planes.html?model=shaheen-shin",
+        "ja": "https://openflight.design/ja/planes.html?model=shaheen-shin",
+        "tr": "https://openflight.design/tr/planes.html?model=shaheen-shin"
       },
       "license": "CC-BY-NC-4.0",
       "credit": {
         "en": "Sky Raft (A6) by Open Flight, based on the Shaheen Shin by Shin Moo Joon. openflight.design/airplanes/shaheen-shin/ · CC BY-NC 4.0",
         "es": "«Balsa del cielo» (A6), de Open Flight, basado en el Shaheen Shin de Shin Moo Joon. openflight.design/es/airplanes/shaheen-shin/ · CC BY-NC 4.0",
-        "ru": "«Небесный плот» (A6), Open Flight, по мотивам Shaheen Shin Шин Му Джуна. openflight.design/ru/airplanes/shaheen-shin/ · CC BY-NC 4.0"
+        "ru": "«Небесный плот» (A6), Open Flight, по мотивам Shaheen Shin Шин Му Джуна. openflight.design/ru/airplanes/shaheen-shin/ · CC BY-NC 4.0",
+        "pt-BR": "Sky Raft (A6) por Open Flight, baseado no Shaheen Shin de Shin Moo Joon. openflight.design/airplanes/shaheen-shin/ · CC BY-NC 4.0",
+        "zh-Hans": "Sky Raft (A6) 由 Open Flight 制作，基于 Shin Moo Joon 的 Shaheen Shin。openflight.design/airplanes/shaheen-shin/ · CC BY-NC 4.0",
+        "de": "Sky Raft (A6) von Open Flight, basierend auf dem Shaheen Shin von Shin Moo Joon. openflight.design/airplanes/shaheen-shin/ · CC BY-NC 4.0",
+        "fr": "Sky Raft (A6) par Open Flight, d'après le Shaheen Shin de Shin Moo Joon. openflight.design/airplanes/shaheen-shin/ · CC BY-NC 4.0",
+        "it": "Sky Raft (A6) di Open Flight, basato sullo Shaheen Shin di Shin Moo Joon. openflight.design/airplanes/shaheen-shin/ · CC BY-NC 4.0",
+        "ja": "Sky Raft (A6) by Open Flight, Shin Moo JoonのShaheen Shinに基づく。openflight.design/airplanes/shaheen-shin/ · CC BY-NC 4.0",
+        "tr": "Sky Raft (A6), Open Flight tarafından, Shin Moo Joon'un Shaheen Shin tasarımına dayanmaktadır. openflight.design/airplanes/shaheen-shin/ · CC BY-NC 4.0"
       }
     },
     {
@@ -378,32 +784,74 @@
       "name": {
         "en": "Homecoming",
         "es": "Regreso",
-        "ru": "Возвращение"
+        "ru": "Возвращение",
+        "pt-BR": "Homecoming",
+        "zh-Hans": "归巢",
+        "de": "Homecoming",
+        "fr": "Homecoming",
+        "it": "Ritorno a Casa",
+        "ja": "ホームカミング",
+        "tr": "Homecoming"
       },
       "summary": {
         "en": "A returning plane, after the Crescent Boomerang flown by Seunghoon Lee",
         "es": "Un avión que vuelve, basado en el Crescent Boomerang que lanzó Seunghoon Lee",
-        "ru": "Возвращающийся самолёт по мотивам Crescent Boomerang Сынхуна Ли"
+        "ru": "Возвращающийся самолёт по мотивам Crescent Boomerang Сынхуна Ли",
+        "pt-BR": "Um avião que retorna, inspirado no Crescent Boomerang pilotado por Seunghoon Lee",
+        "zh-Hans": "一款回旋纸飞机，灵感源自 Seunghoon Lee 放飞的“新月回旋镖”",
+        "de": "Ein Rückkehrflieger nach dem Crescent Boomerang von Seunghoon Lee",
+        "fr": "Un avion qui revient, inspiré du Crescent Boomerang piloté par Seunghoon Lee",
+        "it": "Un aereo che ritorna, ispirato al Crescent Boomerang volato da Seunghoon Lee",
+        "ja": "Seunghoon Leeが飛ばしたCrescent Boomerangをモデルにした、戻ってくる飛行機",
+        "tr": "Seunghoon Lee'nin uçurduğu Crescent Boomerang modelinden esinlenen geri dönen uçak"
       },
       "flight": {
         "en": "Boomerang · sideways throw",
         "es": "Bumerán · lanzamiento de lado",
-        "ru": "Бумеранг · бросок вбок"
+        "ru": "Бумеранг · бросок вбок",
+        "pt-BR": "Bumerangue · lançamento lateral",
+        "zh-Hans": "回旋机 · 侧向投掷",
+        "de": "Bumerang · seitlicher Wurf",
+        "fr": "Boomerang · lancer latéral",
+        "it": "Boomerang · lancio laterale",
+        "ja": "ブーメラン · 横向きに投げる",
+        "tr": "Bumerang · yana doğru atış"
       },
       "provenance": {
         "en": "Based on a record design",
         "es": "Basado en un diseño récord",
-        "ru": "По мотивам рекордной модели"
+        "ru": "По мотивам рекордной модели",
+        "pt-BR": "Baseado em um modelo recordista",
+        "zh-Hans": "基于破纪录设计",
+        "de": "Basierend auf einem Rekord-Design",
+        "fr": "Inspiré d’un modèle record",
+        "it": "Basato su un modello da record",
+        "ja": "記録機をベースにしたデザイン",
+        "tr": "Rekor kıran bir tasarıma dayalı"
       },
       "basedOn": {
         "en": "based on the Crescent Boomerang flown by Seunghoon Lee",
         "es": "basado en el Crescent Boomerang que lanzó Seunghoon Lee",
-        "ru": "по мотивам Crescent Boomerang, с которым выступал Сынхун Ли"
+        "ru": "по мотивам Crescent Boomerang, с которым выступал Сынхун Ли",
+        "pt-BR": "baseado no Crescent Boomerang voado por Seunghoon Lee",
+        "zh-Hans": "基于 Seunghoon Lee 放飞的 Crescent Boomerang",
+        "de": "basierend auf dem Crescent Boomerang, geflogen von Seunghoon Lee",
+        "fr": "d’après le Crescent Boomerang piloté par Seunghoon Lee",
+        "it": "basato sul Crescent Boomerang fatto volare da Seunghoon Lee",
+        "ja": "Seunghoon Leeが飛ばしたCrescent Boomerangをもとに設計",
+        "tr": "Seunghoon Lee tarafından uçurulan Crescent Boomerang tasarımına dayanmaktadır"
       },
       "page": {
         "en": "https://openflight.design/airplanes/crescent-boomerang/",
         "es": "https://openflight.design/es/airplanes/crescent-boomerang/",
-        "ru": "https://openflight.design/ru/airplanes/crescent-boomerang/"
+        "ru": "https://openflight.design/ru/airplanes/crescent-boomerang/",
+        "pt-BR": "https://openflight.design/pt-br/airplanes/crescent-boomerang/",
+        "zh-Hans": "https://openflight.design/zh-hans/airplanes/crescent-boomerang/",
+        "de": "https://openflight.design/de/airplanes/crescent-boomerang/",
+        "fr": "https://openflight.design/fr/airplanes/crescent-boomerang/",
+        "it": "https://openflight.design/it/airplanes/crescent-boomerang/",
+        "ja": "https://openflight.design/ja/airplanes/crescent-boomerang/",
+        "tr": "https://openflight.design/tr/airplanes/crescent-boomerang/"
       },
       "detail": "https://openflight.design/api/v1/models/crescent-boomerang.json",
       "image": "https://openflight.design/assets/viewer/crescent-boomerang-heritage.webp",
@@ -411,24 +859,52 @@
         "A4": {
           "en": "https://openflight.design/library/crescent-boomerang-A4-en.pdf",
           "es": "https://openflight.design/library/crescent-boomerang-A4-es.pdf",
-          "ru": "https://openflight.design/library/crescent-boomerang-A4-ru.pdf"
+          "ru": "https://openflight.design/library/crescent-boomerang-A4-ru.pdf",
+          "pt-BR": "https://openflight.design/downloads/pt-br/library/crescent-boomerang-A4-pt-BR.pdf",
+          "zh-Hans": "https://openflight.design/downloads/zh-hans/library/crescent-boomerang-A4-zh-Hans.pdf",
+          "de": "https://openflight.design/downloads/de/library/crescent-boomerang-A4-de.pdf",
+          "fr": "https://openflight.design/downloads/fr/library/crescent-boomerang-A4-fr.pdf",
+          "it": "https://openflight.design/downloads/it/library/crescent-boomerang-A4-it.pdf",
+          "ja": "https://openflight.design/downloads/ja/library/crescent-boomerang-A4-ja.pdf",
+          "tr": "https://openflight.design/downloads/tr/library/crescent-boomerang-A4-tr.pdf"
         },
         "US_LETTER": {
           "en": "https://openflight.design/library/crescent-boomerang-US_LETTER-en.pdf",
           "es": "https://openflight.design/library/crescent-boomerang-US_LETTER-es.pdf",
-          "ru": "https://openflight.design/library/crescent-boomerang-US_LETTER-ru.pdf"
+          "ru": "https://openflight.design/library/crescent-boomerang-US_LETTER-ru.pdf",
+          "pt-BR": "https://openflight.design/downloads/pt-br/library/crescent-boomerang-US_LETTER-pt-BR.pdf",
+          "zh-Hans": "https://openflight.design/downloads/zh-hans/library/crescent-boomerang-US_LETTER-zh-Hans.pdf",
+          "de": "https://openflight.design/downloads/de/library/crescent-boomerang-US_LETTER-de.pdf",
+          "fr": "https://openflight.design/downloads/fr/library/crescent-boomerang-US_LETTER-fr.pdf",
+          "it": "https://openflight.design/downloads/it/library/crescent-boomerang-US_LETTER-it.pdf",
+          "ja": "https://openflight.design/downloads/ja/library/crescent-boomerang-US_LETTER-ja.pdf",
+          "tr": "https://openflight.design/downloads/tr/library/crescent-boomerang-US_LETTER-tr.pdf"
         }
       },
       "lab": {
         "en": "https://openflight.design/planes.html?lang=en&model=crescent-boomerang",
         "es": "https://openflight.design/planes.html?lang=es&model=crescent-boomerang",
-        "ru": "https://openflight.design/planes.html?lang=ru&model=crescent-boomerang"
+        "ru": "https://openflight.design/planes.html?lang=ru&model=crescent-boomerang",
+        "pt-BR": "https://openflight.design/pt-br/planes.html?model=crescent-boomerang",
+        "zh-Hans": "https://openflight.design/zh-hans/planes.html?model=crescent-boomerang",
+        "de": "https://openflight.design/de/planes.html?model=crescent-boomerang",
+        "fr": "https://openflight.design/fr/planes.html?model=crescent-boomerang",
+        "it": "https://openflight.design/it/planes.html?model=crescent-boomerang",
+        "ja": "https://openflight.design/ja/planes.html?model=crescent-boomerang",
+        "tr": "https://openflight.design/tr/planes.html?model=crescent-boomerang"
       },
       "license": "CC-BY-NC-4.0",
       "credit": {
         "en": "Homecoming (A7) by Open Flight, based on the Crescent Boomerang flown by Seunghoon Lee. openflight.design/airplanes/crescent-boomerang/ · CC BY-NC 4.0",
         "es": "«Regreso» (A7), de Open Flight, basado en el Crescent Boomerang que lanzó Seunghoon Lee. openflight.design/es/airplanes/crescent-boomerang/ · CC BY-NC 4.0",
-        "ru": "«Возвращение» (A7), Open Flight, по мотивам Crescent Boomerang, с которым выступал Сынхун Ли. openflight.design/ru/airplanes/crescent-boomerang/ · CC BY-NC 4.0"
+        "ru": "«Возвращение» (A7), Open Flight, по мотивам Crescent Boomerang, с которым выступал Сынхун Ли. openflight.design/ru/airplanes/crescent-boomerang/ · CC BY-NC 4.0",
+        "pt-BR": "Homecoming (A7) por Open Flight, baseado no Crescent Boomerang voado por Seunghoon Lee. openflight.design/airplanes/crescent-boomerang/ · CC BY-NC 4.0",
+        "zh-Hans": "Homecoming (A7) 由 Open Flight 制作，基于 Seunghoon Lee 放飞的 Crescent Boomerang。openflight.design/airplanes/crescent-boomerang/ · CC BY-NC 4.0",
+        "de": "Homecoming (A7) von Open Flight, basierend auf dem Crescent Boomerang, geflogen von Seunghoon Lee. openflight.design/airplanes/crescent-boomerang/ · CC BY-NC 4.0",
+        "fr": "Homecoming (A7) par Open Flight, d'après le Crescent Boomerang piloté par Seunghoon Lee. openflight.design/airplanes/crescent-boomerang/ · CC BY-NC 4.0",
+        "it": "Homecoming (A7) di Open Flight, basato sul Crescent Boomerang volato da Seunghoon Lee. openflight.design/airplanes/crescent-boomerang/ · CC BY-NC 4.0",
+        "ja": "Homecoming (A7) by Open Flight, Seunghoon Leeが飛ばしたCrescent Boomerangに基づく。openflight.design/airplanes/crescent-boomerang/ · CC BY-NC 4.0",
+        "tr": "Homecoming (A7), Open Flight tarafından, Seunghoon Lee tarafından uçurulan Crescent Boomerang'a dayanmaktadır. openflight.design/airplanes/crescent-boomerang/ · CC BY-NC 4.0"
       }
     },
     {
@@ -439,32 +915,74 @@
       "name": {
         "en": "Snub Nose",
         "es": "Nariz chata",
-        "ru": "Курносик"
+        "ru": "Курносик",
+        "pt-BR": "Snub Nose",
+        "zh-Hans": "钝鼻",
+        "de": "Snub Nose",
+        "fr": "Snub Nose",
+        "it": "Naso Corto",
+        "ja": "スナブノーズ",
+        "tr": "Snub Nose"
       },
       "summary": {
         "en": "A blunt-nosed glider, after the Sky King by Takuo Toda",
         "es": "Un planeador de punta roma, basado en el Sky King de Takuo Toda",
-        "ru": "Планёр с тупым носом по мотивам Sky King Такуо Тоды"
+        "ru": "Планёр с тупым носом по мотивам Sky King Такуо Тоды",
+        "pt-BR": "Um planador de nariz rombudo, inspirado no Sky King de Takuo Toda",
+        "zh-Hans": "一款平头滑翔机，灵感源自户田拓夫（Takuo Toda）的“天空之王”",
+        "de": "Ein stumpfnasiger Gleiter nach dem Sky King von Takuo Toda",
+        "fr": "Un planeur à nez plat, inspiré du Sky King de Takuo Toda",
+        "it": "Un aliante dal muso smussato, ispirato allo Sky King di Takuo Toda",
+        "ja": "戸田拓夫のSky Kingをモデルにした、先端が丸いグライダー",
+        "tr": "Takuo Toda'nın Sky King modelinden esinlenen küt burunlu planör"
       },
       "flight": {
         "en": "Glider · gentle or steep throw",
         "es": "Planeador · lanzamiento suave o empinado",
-        "ru": "Планёр · мягкий или крутой бросок"
+        "ru": "Планёр · мягкий или крутой бросок",
+        "pt-BR": "Planador · lançamento suave ou íngreme",
+        "zh-Hans": "滑翔机 · 轻柔或大角度投掷",
+        "de": "Gleiter · sanfter oder steiler Wurf",
+        "fr": "Planeur · lancer doux ou incliné",
+        "it": "Aliante · lancio leggero o ripido",
+        "ja": "グライダー · そっと、または上向きに投げる",
+        "tr": "Planör · hafif veya dik atış"
       },
       "provenance": {
         "en": "Based on a record design",
         "es": "Basado en un diseño récord",
-        "ru": "По мотивам рекордной модели"
+        "ru": "По мотивам рекордной модели",
+        "pt-BR": "Baseado em um modelo recordista",
+        "zh-Hans": "基于破纪录设计",
+        "de": "Basierend auf einem Rekord-Design",
+        "fr": "Inspiré d’un modèle record",
+        "it": "Basato su un modello da record",
+        "ja": "記録機をベースにしたデザイン",
+        "tr": "Rekor kıran bir tasarıma dayalı"
       },
       "basedOn": {
         "en": "based on the Sky King by Takuo Toda",
         "es": "basado en el Sky King de Takuo Toda",
-        "ru": "по мотивам Sky King Такуо Тоды"
+        "ru": "по мотивам Sky King Такуо Тоды",
+        "pt-BR": "baseado no Sky King de Takuo Toda",
+        "zh-Hans": "基于 Takuo Toda 的 Sky King",
+        "de": "basierend auf dem Sky King von Takuo Toda",
+        "fr": "d’après le Sky King de Takuo Toda",
+        "it": "basato sullo Sky King di Takuo Toda",
+        "ja": "Takuo TodaのSky Kingをもとに設計",
+        "tr": "Takuo Toda'nın Sky King tasarımına dayanmaktadır"
       },
       "page": {
         "en": "https://openflight.design/airplanes/sky-king/",
         "es": "https://openflight.design/es/airplanes/sky-king/",
-        "ru": "https://openflight.design/ru/airplanes/sky-king/"
+        "ru": "https://openflight.design/ru/airplanes/sky-king/",
+        "pt-BR": "https://openflight.design/pt-br/airplanes/sky-king/",
+        "zh-Hans": "https://openflight.design/zh-hans/airplanes/sky-king/",
+        "de": "https://openflight.design/de/airplanes/sky-king/",
+        "fr": "https://openflight.design/fr/airplanes/sky-king/",
+        "it": "https://openflight.design/it/airplanes/sky-king/",
+        "ja": "https://openflight.design/ja/airplanes/sky-king/",
+        "tr": "https://openflight.design/tr/airplanes/sky-king/"
       },
       "detail": "https://openflight.design/api/v1/models/sky-king.json",
       "image": "https://openflight.design/assets/viewer/sky-king-heritage.webp",
@@ -472,24 +990,52 @@
         "A4": {
           "en": "https://openflight.design/library/sky-king-A4-en.pdf",
           "es": "https://openflight.design/library/sky-king-A4-es.pdf",
-          "ru": "https://openflight.design/library/sky-king-A4-ru.pdf"
+          "ru": "https://openflight.design/library/sky-king-A4-ru.pdf",
+          "pt-BR": "https://openflight.design/downloads/pt-br/library/sky-king-A4-pt-BR.pdf",
+          "zh-Hans": "https://openflight.design/downloads/zh-hans/library/sky-king-A4-zh-Hans.pdf",
+          "de": "https://openflight.design/downloads/de/library/sky-king-A4-de.pdf",
+          "fr": "https://openflight.design/downloads/fr/library/sky-king-A4-fr.pdf",
+          "it": "https://openflight.design/downloads/it/library/sky-king-A4-it.pdf",
+          "ja": "https://openflight.design/downloads/ja/library/sky-king-A4-ja.pdf",
+          "tr": "https://openflight.design/downloads/tr/library/sky-king-A4-tr.pdf"
         },
         "US_LETTER": {
           "en": "https://openflight.design/library/sky-king-US_LETTER-en.pdf",
           "es": "https://openflight.design/library/sky-king-US_LETTER-es.pdf",
-          "ru": "https://openflight.design/library/sky-king-US_LETTER-ru.pdf"
+          "ru": "https://openflight.design/library/sky-king-US_LETTER-ru.pdf",
+          "pt-BR": "https://openflight.design/downloads/pt-br/library/sky-king-US_LETTER-pt-BR.pdf",
+          "zh-Hans": "https://openflight.design/downloads/zh-hans/library/sky-king-US_LETTER-zh-Hans.pdf",
+          "de": "https://openflight.design/downloads/de/library/sky-king-US_LETTER-de.pdf",
+          "fr": "https://openflight.design/downloads/fr/library/sky-king-US_LETTER-fr.pdf",
+          "it": "https://openflight.design/downloads/it/library/sky-king-US_LETTER-it.pdf",
+          "ja": "https://openflight.design/downloads/ja/library/sky-king-US_LETTER-ja.pdf",
+          "tr": "https://openflight.design/downloads/tr/library/sky-king-US_LETTER-tr.pdf"
         }
       },
       "lab": {
         "en": "https://openflight.design/planes.html?lang=en&model=sky-king",
         "es": "https://openflight.design/planes.html?lang=es&model=sky-king",
-        "ru": "https://openflight.design/planes.html?lang=ru&model=sky-king"
+        "ru": "https://openflight.design/planes.html?lang=ru&model=sky-king",
+        "pt-BR": "https://openflight.design/pt-br/planes.html?model=sky-king",
+        "zh-Hans": "https://openflight.design/zh-hans/planes.html?model=sky-king",
+        "de": "https://openflight.design/de/planes.html?model=sky-king",
+        "fr": "https://openflight.design/fr/planes.html?model=sky-king",
+        "it": "https://openflight.design/it/planes.html?model=sky-king",
+        "ja": "https://openflight.design/ja/planes.html?model=sky-king",
+        "tr": "https://openflight.design/tr/planes.html?model=sky-king"
       },
       "license": "CC-BY-NC-4.0",
       "credit": {
         "en": "Snub Nose (A8) by Open Flight, based on the Sky King by Takuo Toda. openflight.design/airplanes/sky-king/ · CC BY-NC 4.0",
         "es": "«Nariz chata» (A8), de Open Flight, basado en el Sky King de Takuo Toda. openflight.design/es/airplanes/sky-king/ · CC BY-NC 4.0",
-        "ru": "«Курносик» (A8), Open Flight, по мотивам Sky King Такуо Тоды. openflight.design/ru/airplanes/sky-king/ · CC BY-NC 4.0"
+        "ru": "«Курносик» (A8), Open Flight, по мотивам Sky King Такуо Тоды. openflight.design/ru/airplanes/sky-king/ · CC BY-NC 4.0",
+        "pt-BR": "Snub Nose (A8) por Open Flight, baseado no Sky King de Takuo Toda. openflight.design/airplanes/sky-king/ · CC BY-NC 4.0",
+        "zh-Hans": "Snub Nose (A8) 由 Open Flight 制作，基于 Takuo Toda 的 Sky King。openflight.design/airplanes/sky-king/ · CC BY-NC 4.0",
+        "de": "Snub Nose (A8) von Open Flight, basierend auf dem Sky King von Takuo Toda. openflight.design/airplanes/sky-king/ · CC BY-NC 4.0",
+        "fr": "Snub Nose (A8) par Open Flight, d'après le Sky King de Takuo Toda. openflight.design/airplanes/sky-king/ · CC BY-NC 4.0",
+        "it": "Snub Nose (A8) di Open Flight, basato sullo Sky King di Takuo Toda. openflight.design/airplanes/sky-king/ · CC BY-NC 4.0",
+        "ja": "Snub Nose (A8) by Open Flight, 戸田拓夫のSky Kingに基づく。openflight.design/airplanes/sky-king/ · CC BY-NC 4.0",
+        "tr": "Snub Nose (A8), Open Flight tarafından, Takuo Toda'nın Sky King tasarımına dayanmaktadır. openflight.design/airplanes/sky-king/ · CC BY-NC 4.0"
       }
     },
     {
@@ -500,28 +1046,63 @@
       "name": {
         "en": "Monarch",
         "es": "Monarca",
-        "ru": "Монарх"
+        "ru": "Монарх",
+        "pt-BR": "Monarca",
+        "zh-Hans": "帝王蝶",
+        "de": "Monarchfalter",
+        "fr": "Monarque",
+        "it": "Monarca",
+        "ja": "オオカバマダラ",
+        "tr": "Kral kelebeği"
       },
       "summary": {
         "en": "A paper glider with a monarch’s wings",
         "es": "Planeador de papel con alas de monarca",
-        "ru": "Бумажный планёр с крыльями монарха"
+        "ru": "Бумажный планёр с крыльями монарха",
+        "pt-BR": "Um planador de papel com asas de borboleta-monarca",
+        "zh-Hans": "一架拥有帝王蝶翅膀的纸滑翔机",
+        "de": "Ein Papiergleiter mit den Flügeln eines Monarchfalters",
+        "fr": "Un planeur en papier avec les ailes d'un monarque",
+        "it": "Un aliante di carta con le ali di una farfalla monarca",
+        "ja": "オオカバマダラの羽を持つ紙グライダー",
+        "tr": "Kral kelebeği kanatlı bir kâğıt planör"
       },
       "flight": {
         "en": "Glider · smooth push",
         "es": "Planeador · empuje suave",
-        "ru": "Планёр · плавный толчок"
+        "ru": "Планёр · плавный толчок",
+        "pt-BR": "Planador · empurrão suave",
+        "zh-Hans": "滑翔机 · 平稳推出",
+        "de": "Gleiter · sanfter Schub",
+        "fr": "Planeur · poussée fluide",
+        "it": "Aliante · spinta fluida",
+        "ja": "グライダー · なめらかに押し出す",
+        "tr": "Planör · yumuşak itiş"
       },
       "provenance": {
         "en": "Paper glider",
         "es": "Planeador de papel",
-        "ru": "Бумажный планёр"
+        "ru": "Бумажный планёр",
+        "pt-BR": "Planador de papel",
+        "zh-Hans": "纸滑翔机",
+        "de": "Papiergleiter",
+        "fr": "Planeur en papier",
+        "it": "Aliante di carta",
+        "ja": "紙グライダー",
+        "tr": "Kâğıt planör"
       },
       "basedOn": null,
       "page": {
         "en": "https://openflight.design/butterflies/monarch/",
         "es": "https://openflight.design/es/butterflies/monarch/",
-        "ru": "https://openflight.design/ru/butterflies/monarch/"
+        "ru": "https://openflight.design/ru/butterflies/monarch/",
+        "pt-BR": "https://openflight.design/pt-br/butterflies/monarch/",
+        "zh-Hans": "https://openflight.design/zh-hans/butterflies/monarch/",
+        "de": "https://openflight.design/de/butterflies/monarch/",
+        "fr": "https://openflight.design/fr/butterflies/monarch/",
+        "it": "https://openflight.design/it/butterflies/monarch/",
+        "ja": "https://openflight.design/ja/butterflies/monarch/",
+        "tr": "https://openflight.design/tr/butterflies/monarch/"
       },
       "detail": "https://openflight.design/api/v1/models/monarch.json",
       "image": "https://openflight.design/assets/atlas/monarch-k3-natural.svg",
@@ -529,24 +1110,52 @@
         "A4": {
           "en": "https://openflight.design/library/monarch-k3-A4-en.pdf",
           "es": "https://openflight.design/library/monarch-k3-A4-es.pdf",
-          "ru": "https://openflight.design/library/monarch-k3-A4-ru.pdf"
+          "ru": "https://openflight.design/library/monarch-k3-A4-ru.pdf",
+          "pt-BR": "https://openflight.design/downloads/pt-br/library/monarch-k3-A4-pt-BR.pdf",
+          "zh-Hans": "https://openflight.design/downloads/zh-hans/library/monarch-k3-A4-zh-Hans.pdf",
+          "de": "https://openflight.design/downloads/de/library/monarch-k3-A4-de.pdf",
+          "fr": "https://openflight.design/downloads/fr/library/monarch-k3-A4-fr.pdf",
+          "it": "https://openflight.design/downloads/it/library/monarch-k3-A4-it.pdf",
+          "ja": "https://openflight.design/downloads/ja/library/monarch-k3-A4-ja.pdf",
+          "tr": "https://openflight.design/downloads/tr/library/monarch-k3-A4-tr.pdf"
         },
         "US_LETTER": {
           "en": "https://openflight.design/library/monarch-k3-US_LETTER-en.pdf",
           "es": "https://openflight.design/library/monarch-k3-US_LETTER-es.pdf",
-          "ru": "https://openflight.design/library/monarch-k3-US_LETTER-ru.pdf"
+          "ru": "https://openflight.design/library/monarch-k3-US_LETTER-ru.pdf",
+          "pt-BR": "https://openflight.design/downloads/pt-br/library/monarch-k3-US_LETTER-pt-BR.pdf",
+          "zh-Hans": "https://openflight.design/downloads/zh-hans/library/monarch-k3-US_LETTER-zh-Hans.pdf",
+          "de": "https://openflight.design/downloads/de/library/monarch-k3-US_LETTER-de.pdf",
+          "fr": "https://openflight.design/downloads/fr/library/monarch-k3-US_LETTER-fr.pdf",
+          "it": "https://openflight.design/downloads/it/library/monarch-k3-US_LETTER-it.pdf",
+          "ja": "https://openflight.design/downloads/ja/library/monarch-k3-US_LETTER-ja.pdf",
+          "tr": "https://openflight.design/downloads/tr/library/monarch-k3-US_LETTER-tr.pdf"
         }
       },
       "lab": {
         "en": "https://openflight.design/costa.html?lang=en&species=monarch",
         "es": "https://openflight.design/costa.html?lang=es&species=monarch",
-        "ru": "https://openflight.design/costa.html?lang=ru&species=monarch"
+        "ru": "https://openflight.design/costa.html?lang=ru&species=monarch",
+        "pt-BR": "https://openflight.design/pt-br/costa.html?species=monarch",
+        "zh-Hans": "https://openflight.design/zh-hans/costa.html?species=monarch",
+        "de": "https://openflight.design/de/costa.html?species=monarch",
+        "fr": "https://openflight.design/fr/costa.html?species=monarch",
+        "it": "https://openflight.design/it/costa.html?species=monarch",
+        "ja": "https://openflight.design/ja/costa.html?species=monarch",
+        "tr": "https://openflight.design/tr/costa.html?species=monarch"
       },
       "license": "CC-BY-NC-4.0",
       "credit": {
         "en": "Monarch (B1) by Open Flight. openflight.design/butterflies/monarch/ · CC BY-NC 4.0",
         "es": "«Monarca» (B1), de Open Flight. openflight.design/es/butterflies/monarch/ · CC BY-NC 4.0",
-        "ru": "«Монарх» (B1), Open Flight. openflight.design/ru/butterflies/monarch/ · CC BY-NC 4.0"
+        "ru": "«Монарх» (B1), Open Flight. openflight.design/ru/butterflies/monarch/ · CC BY-NC 4.0",
+        "pt-BR": "Monarca (B1) por Open Flight. openflight.design/butterflies/monarch/ · CC BY-NC 4.0",
+        "zh-Hans": "黑脉金斑蝶 (B1)，作者 Open Flight。openflight.design/butterflies/monarch/ · CC BY-NC 4.0",
+        "de": "Monarch (B1) von Open Flight. openflight.design/butterflies/monarch/ · CC BY-NC 4.0",
+        "fr": "Monarque (B1) par Open Flight. openflight.design/butterflies/monarch/ · CC BY-NC 4.0",
+        "it": "Monarca (B1) di Open Flight. openflight.design/butterflies/monarch/ · CC BY-NC 4.0",
+        "ja": "Monarch (B1) by Open Flight. openflight.design/butterflies/monarch/ · CC BY-NC 4.0",
+        "tr": "Kral Kelebek (B1), Open Flight tarafından. openflight.design/butterflies/monarch/ · CC BY-NC 4.0"
       }
     },
     {
@@ -557,28 +1166,63 @@
       "name": {
         "en": "Blue morpho",
         "es": "Morfo azul",
-        "ru": "Голубой морфо"
+        "ru": "Голубой морфо",
+        "pt-BR": "Morfo-azul",
+        "zh-Hans": "大蓝闪蝶",
+        "de": "Blauer Morphofalter",
+        "fr": "Morpho bleu",
+        "it": "Farfalla morfo blu",
+        "ja": "モルフォチョウ",
+        "tr": "Mavi morfo"
       },
       "summary": {
         "en": "A paper glider with a blue morpho’s wings",
         "es": "Planeador de papel con alas de morfo azul",
-        "ru": "Бумажный планёр с крыльями голубой морфо"
+        "ru": "Бумажный планёр с крыльями голубой морфо",
+        "pt-BR": "Um planador de papel com asas de borboleta morfo-azul",
+        "zh-Hans": "一架拥有大蓝闪蝶翅膀的纸滑翔机",
+        "de": "Ein Papiergleiter mit den Flügeln eines Blauen Morphofalters",
+        "fr": "Un planeur en papier avec les ailes d'un morpho bleu",
+        "it": "Un aliante di carta con le ali di una farfalla morfo blu",
+        "ja": "モルフォチョウの羽を持つ紙グライダー",
+        "tr": "Mavi morfo kanatlı bir kâğıt planör"
       },
       "flight": {
         "en": "Glider · smooth push",
         "es": "Planeador · empuje suave",
-        "ru": "Планёр · плавный толчок"
+        "ru": "Планёр · плавный толчок",
+        "pt-BR": "Planador · empurrão suave",
+        "zh-Hans": "滑翔机 · 平稳推出",
+        "de": "Gleiter · sanfter Schub",
+        "fr": "Planeur · poussée fluide",
+        "it": "Aliante · spinta fluida",
+        "ja": "グライダー · なめらかに押し出す",
+        "tr": "Planör · yumuşak itiş"
       },
       "provenance": {
         "en": "Paper glider",
         "es": "Planeador de papel",
-        "ru": "Бумажный планёр"
+        "ru": "Бумажный планёр",
+        "pt-BR": "Planador de papel",
+        "zh-Hans": "纸滑翔机",
+        "de": "Papiergleiter",
+        "fr": "Planeur en papier",
+        "it": "Aliante di carta",
+        "ja": "紙グライダー",
+        "tr": "Kâğıt planör"
       },
       "basedOn": null,
       "page": {
         "en": "https://openflight.design/butterflies/morpho/",
         "es": "https://openflight.design/es/butterflies/morpho/",
-        "ru": "https://openflight.design/ru/butterflies/morpho/"
+        "ru": "https://openflight.design/ru/butterflies/morpho/",
+        "pt-BR": "https://openflight.design/pt-br/butterflies/morpho/",
+        "zh-Hans": "https://openflight.design/zh-hans/butterflies/morpho/",
+        "de": "https://openflight.design/de/butterflies/morpho/",
+        "fr": "https://openflight.design/fr/butterflies/morpho/",
+        "it": "https://openflight.design/it/butterflies/morpho/",
+        "ja": "https://openflight.design/ja/butterflies/morpho/",
+        "tr": "https://openflight.design/tr/butterflies/morpho/"
       },
       "detail": "https://openflight.design/api/v1/models/morpho.json",
       "image": "https://openflight.design/assets/atlas/morpho-k3-natural.svg",
@@ -586,24 +1230,52 @@
         "A4": {
           "en": "https://openflight.design/library/morpho-k3-A4-en.pdf",
           "es": "https://openflight.design/library/morpho-k3-A4-es.pdf",
-          "ru": "https://openflight.design/library/morpho-k3-A4-ru.pdf"
+          "ru": "https://openflight.design/library/morpho-k3-A4-ru.pdf",
+          "pt-BR": "https://openflight.design/downloads/pt-br/library/morpho-k3-A4-pt-BR.pdf",
+          "zh-Hans": "https://openflight.design/downloads/zh-hans/library/morpho-k3-A4-zh-Hans.pdf",
+          "de": "https://openflight.design/downloads/de/library/morpho-k3-A4-de.pdf",
+          "fr": "https://openflight.design/downloads/fr/library/morpho-k3-A4-fr.pdf",
+          "it": "https://openflight.design/downloads/it/library/morpho-k3-A4-it.pdf",
+          "ja": "https://openflight.design/downloads/ja/library/morpho-k3-A4-ja.pdf",
+          "tr": "https://openflight.design/downloads/tr/library/morpho-k3-A4-tr.pdf"
         },
         "US_LETTER": {
           "en": "https://openflight.design/library/morpho-k3-US_LETTER-en.pdf",
           "es": "https://openflight.design/library/morpho-k3-US_LETTER-es.pdf",
-          "ru": "https://openflight.design/library/morpho-k3-US_LETTER-ru.pdf"
+          "ru": "https://openflight.design/library/morpho-k3-US_LETTER-ru.pdf",
+          "pt-BR": "https://openflight.design/downloads/pt-br/library/morpho-k3-US_LETTER-pt-BR.pdf",
+          "zh-Hans": "https://openflight.design/downloads/zh-hans/library/morpho-k3-US_LETTER-zh-Hans.pdf",
+          "de": "https://openflight.design/downloads/de/library/morpho-k3-US_LETTER-de.pdf",
+          "fr": "https://openflight.design/downloads/fr/library/morpho-k3-US_LETTER-fr.pdf",
+          "it": "https://openflight.design/downloads/it/library/morpho-k3-US_LETTER-it.pdf",
+          "ja": "https://openflight.design/downloads/ja/library/morpho-k3-US_LETTER-ja.pdf",
+          "tr": "https://openflight.design/downloads/tr/library/morpho-k3-US_LETTER-tr.pdf"
         }
       },
       "lab": {
         "en": "https://openflight.design/costa.html?lang=en&species=morpho",
         "es": "https://openflight.design/costa.html?lang=es&species=morpho",
-        "ru": "https://openflight.design/costa.html?lang=ru&species=morpho"
+        "ru": "https://openflight.design/costa.html?lang=ru&species=morpho",
+        "pt-BR": "https://openflight.design/pt-br/costa.html?species=morpho",
+        "zh-Hans": "https://openflight.design/zh-hans/costa.html?species=morpho",
+        "de": "https://openflight.design/de/costa.html?species=morpho",
+        "fr": "https://openflight.design/fr/costa.html?species=morpho",
+        "it": "https://openflight.design/it/costa.html?species=morpho",
+        "ja": "https://openflight.design/ja/costa.html?species=morpho",
+        "tr": "https://openflight.design/tr/costa.html?species=morpho"
       },
       "license": "CC-BY-NC-4.0",
       "credit": {
         "en": "Blue morpho (B2) by Open Flight. openflight.design/butterflies/morpho/ · CC BY-NC 4.0",
         "es": "«Morfo azul» (B2), de Open Flight. openflight.design/es/butterflies/morpho/ · CC BY-NC 4.0",
-        "ru": "«Голубой морфо» (B2), Open Flight. openflight.design/ru/butterflies/morpho/ · CC BY-NC 4.0"
+        "ru": "«Голубой морфо» (B2), Open Flight. openflight.design/ru/butterflies/morpho/ · CC BY-NC 4.0",
+        "pt-BR": "Morfo-azul (B2) por Open Flight. openflight.design/butterflies/morpho/ · CC BY-NC 4.0",
+        "zh-Hans": "大蓝闪蝶 (B2)，作者 Open Flight。openflight.design/butterflies/morpho/ · CC BY-NC 4.0",
+        "de": "Blauer Morphofalter (B2) von Open Flight. openflight.design/butterflies/morpho/ · CC BY-NC 4.0",
+        "fr": "Morpho bleu (B2) par Open Flight. openflight.design/butterflies/morpho/ · CC BY-NC 4.0",
+        "it": "Morfo blu (B2) di Open Flight. openflight.design/butterflies/morpho/ · CC BY-NC 4.0",
+        "ja": "Blue morpho (B2) by Open Flight. openflight.design/butterflies/morpho/ · CC BY-NC 4.0",
+        "tr": "Mavi morfo (B2), Open Flight tarafından. openflight.design/butterflies/morpho/ · CC BY-NC 4.0"
       }
     },
     {
@@ -614,28 +1286,63 @@
       "name": {
         "en": "Old World swallowtail",
         "es": "Macaón",
-        "ru": "Махаон"
+        "ru": "Махаон",
+        "pt-BR": "Cauda-de-andorinha",
+        "zh-Hans": "金凤蝶",
+        "de": "Schwalbenschwanz",
+        "fr": "Machaon",
+        "it": "Macaone",
+        "ja": "キアゲハ",
+        "tr": "Kırlangıçkuyruk"
       },
       "summary": {
         "en": "A paper glider with a swallowtail’s wings",
         "es": "Planeador de papel con alas de macaón",
-        "ru": "Бумажный планёр с крыльями махаона"
+        "ru": "Бумажный планёр с крыльями махаона",
+        "pt-BR": "Um planador de papel com asas de borboleta cauda-de-andorinha",
+        "zh-Hans": "一架拥有金凤蝶翅膀的纸滑翔机",
+        "de": "Ein Papiergleiter mit den Flügeln eines Schwalbenschwanzes",
+        "fr": "Un planeur en papier avec les ailes d'un machaon",
+        "it": "Un aliante di carta con le ali di un macaone",
+        "ja": "キアゲハの羽を持つ紙グライダー",
+        "tr": "Kırlangıçkuyruk kelebeği kanatlı bir kâğıt planör"
       },
       "flight": {
         "en": "Glider · smooth push",
         "es": "Planeador · empuje suave",
-        "ru": "Планёр · плавный толчок"
+        "ru": "Планёр · плавный толчок",
+        "pt-BR": "Planador · empurrão suave",
+        "zh-Hans": "滑翔机 · 平稳推出",
+        "de": "Gleiter · sanfter Schub",
+        "fr": "Planeur · poussée fluide",
+        "it": "Aliante · spinta fluida",
+        "ja": "グライダー · なめらかに押し出す",
+        "tr": "Planör · yumuşak itiş"
       },
       "provenance": {
         "en": "Paper glider",
         "es": "Planeador de papel",
-        "ru": "Бумажный планёр"
+        "ru": "Бумажный планёр",
+        "pt-BR": "Planador de papel",
+        "zh-Hans": "纸滑翔机",
+        "de": "Papiergleiter",
+        "fr": "Planeur en papier",
+        "it": "Aliante di carta",
+        "ja": "紙グライダー",
+        "tr": "Kâğıt planör"
       },
       "basedOn": null,
       "page": {
         "en": "https://openflight.design/butterflies/swallowtail/",
         "es": "https://openflight.design/es/butterflies/swallowtail/",
-        "ru": "https://openflight.design/ru/butterflies/swallowtail/"
+        "ru": "https://openflight.design/ru/butterflies/swallowtail/",
+        "pt-BR": "https://openflight.design/pt-br/butterflies/swallowtail/",
+        "zh-Hans": "https://openflight.design/zh-hans/butterflies/swallowtail/",
+        "de": "https://openflight.design/de/butterflies/swallowtail/",
+        "fr": "https://openflight.design/fr/butterflies/swallowtail/",
+        "it": "https://openflight.design/it/butterflies/swallowtail/",
+        "ja": "https://openflight.design/ja/butterflies/swallowtail/",
+        "tr": "https://openflight.design/tr/butterflies/swallowtail/"
       },
       "detail": "https://openflight.design/api/v1/models/swallowtail.json",
       "image": "https://openflight.design/assets/atlas/swallowtail-k3-natural.svg",
@@ -643,24 +1350,52 @@
         "A4": {
           "en": "https://openflight.design/library/swallowtail-k3-A4-en.pdf",
           "es": "https://openflight.design/library/swallowtail-k3-A4-es.pdf",
-          "ru": "https://openflight.design/library/swallowtail-k3-A4-ru.pdf"
+          "ru": "https://openflight.design/library/swallowtail-k3-A4-ru.pdf",
+          "pt-BR": "https://openflight.design/downloads/pt-br/library/swallowtail-k3-A4-pt-BR.pdf",
+          "zh-Hans": "https://openflight.design/downloads/zh-hans/library/swallowtail-k3-A4-zh-Hans.pdf",
+          "de": "https://openflight.design/downloads/de/library/swallowtail-k3-A4-de.pdf",
+          "fr": "https://openflight.design/downloads/fr/library/swallowtail-k3-A4-fr.pdf",
+          "it": "https://openflight.design/downloads/it/library/swallowtail-k3-A4-it.pdf",
+          "ja": "https://openflight.design/downloads/ja/library/swallowtail-k3-A4-ja.pdf",
+          "tr": "https://openflight.design/downloads/tr/library/swallowtail-k3-A4-tr.pdf"
         },
         "US_LETTER": {
           "en": "https://openflight.design/library/swallowtail-k3-US_LETTER-en.pdf",
           "es": "https://openflight.design/library/swallowtail-k3-US_LETTER-es.pdf",
-          "ru": "https://openflight.design/library/swallowtail-k3-US_LETTER-ru.pdf"
+          "ru": "https://openflight.design/library/swallowtail-k3-US_LETTER-ru.pdf",
+          "pt-BR": "https://openflight.design/downloads/pt-br/library/swallowtail-k3-US_LETTER-pt-BR.pdf",
+          "zh-Hans": "https://openflight.design/downloads/zh-hans/library/swallowtail-k3-US_LETTER-zh-Hans.pdf",
+          "de": "https://openflight.design/downloads/de/library/swallowtail-k3-US_LETTER-de.pdf",
+          "fr": "https://openflight.design/downloads/fr/library/swallowtail-k3-US_LETTER-fr.pdf",
+          "it": "https://openflight.design/downloads/it/library/swallowtail-k3-US_LETTER-it.pdf",
+          "ja": "https://openflight.design/downloads/ja/library/swallowtail-k3-US_LETTER-ja.pdf",
+          "tr": "https://openflight.design/downloads/tr/library/swallowtail-k3-US_LETTER-tr.pdf"
         }
       },
       "lab": {
         "en": "https://openflight.design/costa.html?lang=en&species=swallowtail",
         "es": "https://openflight.design/costa.html?lang=es&species=swallowtail",
-        "ru": "https://openflight.design/costa.html?lang=ru&species=swallowtail"
+        "ru": "https://openflight.design/costa.html?lang=ru&species=swallowtail",
+        "pt-BR": "https://openflight.design/pt-br/costa.html?species=swallowtail",
+        "zh-Hans": "https://openflight.design/zh-hans/costa.html?species=swallowtail",
+        "de": "https://openflight.design/de/costa.html?species=swallowtail",
+        "fr": "https://openflight.design/fr/costa.html?species=swallowtail",
+        "it": "https://openflight.design/it/costa.html?species=swallowtail",
+        "ja": "https://openflight.design/ja/costa.html?species=swallowtail",
+        "tr": "https://openflight.design/tr/costa.html?species=swallowtail"
       },
       "license": "CC-BY-NC-4.0",
       "credit": {
         "en": "Old World swallowtail (B3) by Open Flight. openflight.design/butterflies/swallowtail/ · CC BY-NC 4.0",
         "es": "«Macaón» (B3), de Open Flight. openflight.design/es/butterflies/swallowtail/ · CC BY-NC 4.0",
-        "ru": "«Махаон» (B3), Open Flight. openflight.design/ru/butterflies/swallowtail/ · CC BY-NC 4.0"
+        "ru": "«Махаон» (B3), Open Flight. openflight.design/ru/butterflies/swallowtail/ · CC BY-NC 4.0",
+        "pt-BR": "Cauda-de-andorinha (B3) por Open Flight. openflight.design/butterflies/swallowtail/ · CC BY-NC 4.0",
+        "zh-Hans": "金凤蝶 (B3)，作者 Open Flight。openflight.design/butterflies/swallowtail/ · CC BY-NC 4.0",
+        "de": "Schwalbenschwanz (B3) von Open Flight. openflight.design/butterflies/swallowtail/ · CC BY-NC 4.0",
+        "fr": "Machaon (B3) par Open Flight. openflight.design/butterflies/swallowtail/ · CC BY-NC 4.0",
+        "it": "Macaone (B3) di Open Flight. openflight.design/butterflies/swallowtail/ · CC BY-NC 4.0",
+        "ja": "Old World swallowtail (B3) by Open Flight. openflight.design/butterflies/swallowtail/ · CC BY-NC 4.0",
+        "tr": "Kırlangıçkuyruk (B3), Open Flight tarafından. openflight.design/butterflies/swallowtail/ · CC BY-NC 4.0"
       }
     },
     {
@@ -671,32 +1406,74 @@
       "name": {
         "en": "Ring glider",
         "es": "Planeador de anillo",
-        "ru": "Кольцеплан"
+        "ru": "Кольцеплан",
+        "pt-BR": "Planador anelar",
+        "zh-Hans": "环形滑翔机",
+        "de": "Ringgleiter",
+        "fr": "Planeur anneau",
+        "it": "Aliante ad anello",
+        "ja": "リンググライダー",
+        "tr": "Halka planör"
       },
       "summary": {
         "en": "A ring wing rolled from one sheet",
         "es": "Un ala en anillo hecha con una sola hoja",
-        "ru": "Кольцевое крыло из одного листа"
+        "ru": "Кольцевое крыло из одного листа",
+        "pt-BR": "Uma asa em anel enrolada a partir de uma folha",
+        "zh-Hans": "用一张纸卷成的环形机翼",
+        "de": "Ein Ringflügel aus einem einzigen Blatt gerollt",
+        "fr": "Une aile en anneau roulée à partir d'une feuille",
+        "it": "Un'ala ad anello arrotolata da un solo foglio",
+        "ja": "1枚の紙を丸めて作るリング翼",
+        "tr": "Tek yapraktan kıvrılmış bir halka kanat"
       },
       "flight": {
         "en": "Ring wing · overarm release",
         "es": "Ala en anillo · lanzamiento por encima del hombro",
-        "ru": "Кольцевое крыло · запуск из-за плеча"
+        "ru": "Кольцевое крыло · запуск из-за плеча",
+        "pt-BR": "Asa em anel · lançamento por cima do ombro",
+        "zh-Hans": "环形机翼 · 过肩投出",
+        "de": "Ringflügel · Überkopfwurf",
+        "fr": "Aile en anneau · lancer par-dessus l'épaule",
+        "it": "Ala ad anello · lancio dall'alto",
+        "ja": "リング翼 · 上から投げる",
+        "tr": "Halka kanat · omuz üstü bırakma"
       },
       "provenance": {
         "en": "Classic design",
         "es": "Diseño clásico",
-        "ru": "Классическая модель"
+        "ru": "Классическая модель",
+        "pt-BR": "Modelo clássico",
+        "zh-Hans": "经典设计",
+        "de": "Klassisches Design",
+        "fr": "Modèle classique",
+        "it": "Modello classico",
+        "ja": "クラシックなデザイン",
+        "tr": "Klasik tasarım"
       },
       "basedOn": {
         "en": "after the ring glider activity by NASA/JPL Education",
         "es": "basado en la actividad del planeador de anillo de NASA/JPL Education",
-        "ru": "по мотивам занятия NASA/JPL Education о кольцевом планёре"
+        "ru": "по мотивам занятия NASA/JPL Education о кольцевом планёре",
+        "pt-BR": "inspirado na atividade do planador em anel da NASA/JPL Education",
+        "zh-Hans": "仿自 NASA/JPL 教育部的环翼滑翔机活动",
+        "de": "nach der Ringgleiter-Aktivität von NASA/JPL Education",
+        "fr": "d’après l’activité planeur annulaire de NASA/JPL Education",
+        "it": "da un'attività sull'aliante ad anello di NASA/JPL Education",
+        "ja": "NASA/JPL Educationのリンググライダー教材をもとに設計",
+        "tr": "NASA/JPL Education'ın halka planör etkinliğinden uyarlanmıştır"
       },
       "page": {
         "en": "https://openflight.design/flying-objects/ring/",
         "es": "https://openflight.design/es/flying-objects/ring/",
-        "ru": "https://openflight.design/ru/flying-objects/ring/"
+        "ru": "https://openflight.design/ru/flying-objects/ring/",
+        "pt-BR": "https://openflight.design/pt-br/flying-objects/ring/",
+        "zh-Hans": "https://openflight.design/zh-hans/flying-objects/ring/",
+        "de": "https://openflight.design/de/flying-objects/ring/",
+        "fr": "https://openflight.design/fr/flying-objects/ring/",
+        "it": "https://openflight.design/it/flying-objects/ring/",
+        "ja": "https://openflight.design/ja/flying-objects/ring/",
+        "tr": "https://openflight.design/tr/flying-objects/ring/"
       },
       "detail": "https://openflight.design/api/v1/models/ring.json",
       "image": "https://openflight.design/assets/viewer/ring-field.webp",
@@ -704,12 +1481,26 @@
         "A4": {
           "en": "https://openflight.design/assets/objects/flight-lab-A4-en.pdf#page=1",
           "es": "https://openflight.design/assets/objects/flight-lab-A4-es.pdf#page=1",
-          "ru": "https://openflight.design/assets/objects/flight-lab-A4-ru.pdf#page=1"
+          "ru": "https://openflight.design/assets/objects/flight-lab-A4-ru.pdf#page=1",
+          "pt-BR": "https://openflight.design/downloads/pt-br/assets/objects/flight-lab-A4-pt-BR.pdf#page=1",
+          "zh-Hans": "https://openflight.design/downloads/zh-hans/assets/objects/flight-lab-A4-zh-Hans.pdf#page=1",
+          "de": "https://openflight.design/downloads/de/assets/objects/flight-lab-A4-de.pdf#page=1",
+          "fr": "https://openflight.design/downloads/fr/assets/objects/flight-lab-A4-fr.pdf#page=1",
+          "it": "https://openflight.design/downloads/it/assets/objects/flight-lab-A4-it.pdf#page=1",
+          "ja": "https://openflight.design/downloads/ja/assets/objects/flight-lab-A4-ja.pdf#page=1",
+          "tr": "https://openflight.design/downloads/tr/assets/objects/flight-lab-A4-tr.pdf#page=1"
         },
         "US_LETTER": {
           "en": "https://openflight.design/assets/objects/flight-lab-US_LETTER-en.pdf#page=1",
           "es": "https://openflight.design/assets/objects/flight-lab-US_LETTER-es.pdf#page=1",
-          "ru": "https://openflight.design/assets/objects/flight-lab-US_LETTER-ru.pdf#page=1"
+          "ru": "https://openflight.design/assets/objects/flight-lab-US_LETTER-ru.pdf#page=1",
+          "pt-BR": "https://openflight.design/downloads/pt-br/assets/objects/flight-lab-US_LETTER-pt-BR.pdf#page=1",
+          "zh-Hans": "https://openflight.design/downloads/zh-hans/assets/objects/flight-lab-US_LETTER-zh-Hans.pdf#page=1",
+          "de": "https://openflight.design/downloads/de/assets/objects/flight-lab-US_LETTER-de.pdf#page=1",
+          "fr": "https://openflight.design/downloads/fr/assets/objects/flight-lab-US_LETTER-fr.pdf#page=1",
+          "it": "https://openflight.design/downloads/it/assets/objects/flight-lab-US_LETTER-it.pdf#page=1",
+          "ja": "https://openflight.design/downloads/ja/assets/objects/flight-lab-US_LETTER-ja.pdf#page=1",
+          "tr": "https://openflight.design/downloads/tr/assets/objects/flight-lab-US_LETTER-tr.pdf#page=1"
         }
       },
       "lab": null,
@@ -717,7 +1508,14 @@
       "credit": {
         "en": "Ring glider (F1) by Open Flight, after the ring glider activity by NASA/JPL Education. openflight.design/flying-objects/ring/ · CC BY-NC 4.0",
         "es": "«Planeador de anillo» (F1), de Open Flight, basado en la actividad del planeador de anillo de NASA/JPL Education. openflight.design/es/flying-objects/ring/ · CC BY-NC 4.0",
-        "ru": "«Кольцеплан» (F1), Open Flight, по мотивам занятия NASA/JPL Education о кольцевом планёре. openflight.design/ru/flying-objects/ring/ · CC BY-NC 4.0"
+        "ru": "«Кольцеплан» (F1), Open Flight, по мотивам занятия NASA/JPL Education о кольцевом планёре. openflight.design/ru/flying-objects/ring/ · CC BY-NC 4.0",
+        "pt-BR": "Planador anel (F1) por Open Flight, inspirado na atividade do planador anel da NASA/JPL Education. openflight.design/flying-objects/ring/ · CC BY-NC 4.0",
+        "zh-Hans": "环形滑翔机（F1），作者 Open Flight，改编自 NASA/JPL Education 的环形滑翔机活动。openflight.design/flying-objects/ring/ · CC BY-NC 4.0",
+        "de": "Ringgleiter (F1) von Open Flight, nach der Ringgleiter-Aktivität von NASA/JPL Education. openflight.design/flying-objects/ring/ · CC BY-NC 4.0",
+        "fr": "Planeur anneau (F1) par Open Flight, d’après l’activité du planeur anneau de NASA/JPL Education. openflight.design/flying-objects/ring/ · CC BY-NC 4.0",
+        "it": "Aliante ad anello (F1) di Open Flight, ispirato all'attività sull'aliante ad anello della NASA/JPL Education. openflight.design/flying-objects/ring/ · CC BY-NC 4.0",
+        "ja": "リンググライダー (F1) 作成: Open Flight（NASA/JPL Education のリンググライダー・アクティビティに基づく）。openflight.design/flying-objects/ring/ · CC BY-NC 4.0",
+        "tr": "Halka planör (F1), Open Flight tarafından, NASA/JPL Education'ın halka planör etkinliğinden esinlenerek. openflight.design/flying-objects/ring/ · CC BY-NC 4.0"
       }
     },
     {
@@ -728,32 +1526,74 @@
       "name": {
         "en": "Maple spinner",
         "es": "Semilla giratoria",
-        "ru": "Кленовая крылатка"
+        "ru": "Кленовая крылатка",
+        "pt-BR": "Semente de bordo giratória",
+        "zh-Hans": "枫叶旋翼",
+        "de": "Ahorn-Wirbler",
+        "fr": "Samare d'érable",
+        "it": "Elica d'acero",
+        "ja": "カエデの種スピナー",
+        "tr": "Akçaağaç fırıldağı"
       },
       "summary": {
         "en": "A paper maple seed that spins as it falls",
         "es": "Una semilla de arce de papel que gira al caer",
-        "ru": "Бумажная крылатка клёна, которая вращается при падении"
+        "ru": "Бумажная крылатка клёна, которая вращается при падении",
+        "pt-BR": "Uma semente de bordo de papel que gira enquanto cai",
+        "zh-Hans": "一粒下落时会旋转的纸质枫树种子",
+        "de": "Ein Papier-Ahornsamen, der sich im Fall dreht",
+        "fr": "Une graine d'érable en papier qui tournoie en tombant",
+        "it": "Un seme d'acero di carta che gira mentre cade",
+        "ja": "落ちながら回転する紙のカエデの種",
+        "tr": "Düşerken dönen bir kâğıt akçaağaç tohumu"
       },
       "flight": {
         "en": "Spinner · drop from high",
         "es": "Semilla giratoria · suéltala desde lo alto",
-        "ru": "Крылатка · отпустить с высоты"
+        "ru": "Крылатка · отпустить с высоты",
+        "pt-BR": "Girador · soltar do alto",
+        "zh-Hans": "旋翼 · 从高处松手",
+        "de": "Wirbler · aus der Höhe fallen lassen",
+        "fr": "Toupie · lâcher de haut",
+        "it": "Elica · lascia cadere dall'alto",
+        "ja": "スピナー · 高い所から落とす",
+        "tr": "Fırıldak · yüksekten bırak"
       },
       "provenance": {
         "en": "Classic design",
         "es": "Diseño clásico",
-        "ru": "Классическая модель"
+        "ru": "Классическая модель",
+        "pt-BR": "Modelo clássico",
+        "zh-Hans": "经典设计",
+        "de": "Klassisches Design",
+        "fr": "Modèle classique",
+        "it": "Modello classico",
+        "ja": "クラシックなデザイン",
+        "tr": "Klasik tasarım"
       },
       "basedOn": {
         "en": "after the maple seed activity by Gregory Vogt, NASA Glenn",
         "es": "basado en la actividad de la semilla de arce de Gregory Vogt, NASA Glenn",
-        "ru": "по мотивам занятия Грегори Вогта (NASA Glenn) о крылатке клёна"
+        "ru": "по мотивам занятия Грегори Вогта (NASA Glenn) о крылатке клёна",
+        "pt-BR": "inspirado na atividade da semente de bordo de Gregory Vogt, NASA Glenn",
+        "zh-Hans": "仿自 NASA 格伦研究中心 Gregory Vogt 的枫树种子活动",
+        "de": "nach der Ahornsamen-Aktivität von Gregory Vogt, NASA Glenn",
+        "fr": "d’après l’activité samare d’érable de Gregory Vogt, NASA Glenn",
+        "it": "da un'attività sul seme d'acero di Gregory Vogt, NASA Glenn",
+        "ja": "NASAグレンのGregory Vogtによるカエデの種アクティビティをもとに設計",
+        "tr": "Gregory Vogt, NASA Glenn'in akçaağaç tohumu etkinliğinden uyarlanmıştır"
       },
       "page": {
         "en": "https://openflight.design/flying-objects/samara/",
         "es": "https://openflight.design/es/flying-objects/samara/",
-        "ru": "https://openflight.design/ru/flying-objects/samara/"
+        "ru": "https://openflight.design/ru/flying-objects/samara/",
+        "pt-BR": "https://openflight.design/pt-br/flying-objects/samara/",
+        "zh-Hans": "https://openflight.design/zh-hans/flying-objects/samara/",
+        "de": "https://openflight.design/de/flying-objects/samara/",
+        "fr": "https://openflight.design/fr/flying-objects/samara/",
+        "it": "https://openflight.design/it/flying-objects/samara/",
+        "ja": "https://openflight.design/ja/flying-objects/samara/",
+        "tr": "https://openflight.design/tr/flying-objects/samara/"
       },
       "detail": "https://openflight.design/api/v1/models/samara.json",
       "image": "https://openflight.design/assets/viewer/samara-field.webp",
@@ -761,12 +1601,26 @@
         "A4": {
           "en": "https://openflight.design/print/singles/F2-a4-en.pdf",
           "es": "https://openflight.design/print/singles/F2-a4-es.pdf",
-          "ru": "https://openflight.design/print/singles/F2-a4-ru.pdf"
+          "ru": "https://openflight.design/print/singles/F2-a4-ru.pdf",
+          "pt-BR": "https://openflight.design/downloads/pt-br/print/singles/F2-a4-pt-BR.pdf",
+          "zh-Hans": "https://openflight.design/downloads/zh-hans/print/singles/F2-a4-zh-Hans.pdf",
+          "de": "https://openflight.design/downloads/de/print/singles/F2-a4-de.pdf",
+          "fr": "https://openflight.design/downloads/fr/print/singles/F2-a4-fr.pdf",
+          "it": "https://openflight.design/downloads/it/print/singles/F2-a4-it.pdf",
+          "ja": "https://openflight.design/downloads/ja/print/singles/F2-a4-ja.pdf",
+          "tr": "https://openflight.design/downloads/tr/print/singles/F2-a4-tr.pdf"
         },
         "US_LETTER": {
           "en": "https://openflight.design/print/singles/F2-letter-en.pdf",
           "es": "https://openflight.design/print/singles/F2-letter-es.pdf",
-          "ru": "https://openflight.design/print/singles/F2-letter-ru.pdf"
+          "ru": "https://openflight.design/print/singles/F2-letter-ru.pdf",
+          "pt-BR": "https://openflight.design/downloads/pt-br/print/singles/F2-letter-pt-BR.pdf",
+          "zh-Hans": "https://openflight.design/downloads/zh-hans/print/singles/F2-letter-zh-Hans.pdf",
+          "de": "https://openflight.design/downloads/de/print/singles/F2-letter-de.pdf",
+          "fr": "https://openflight.design/downloads/fr/print/singles/F2-letter-fr.pdf",
+          "it": "https://openflight.design/downloads/it/print/singles/F2-letter-it.pdf",
+          "ja": "https://openflight.design/downloads/ja/print/singles/F2-letter-ja.pdf",
+          "tr": "https://openflight.design/downloads/tr/print/singles/F2-letter-tr.pdf"
         }
       },
       "lab": null,
@@ -774,7 +1628,14 @@
       "credit": {
         "en": "Maple spinner (F2) by Open Flight, after the maple seed activity by Gregory Vogt, NASA Glenn. openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
         "es": "«Semilla giratoria» (F2), de Open Flight, basado en la actividad de la semilla de arce de Gregory Vogt, NASA Glenn. openflight.design/es/flying-objects/samara/ · CC BY-NC 4.0",
-        "ru": "«Кленовая крылатка» (F2), Open Flight, по мотивам занятия Грегори Вогта (NASA Glenn) о крылатке клёна. openflight.design/ru/flying-objects/samara/ · CC BY-NC 4.0"
+        "ru": "«Кленовая крылатка» (F2), Open Flight, по мотивам занятия Грегори Вогта (NASA Glenn) о крылатке клёна. openflight.design/ru/flying-objects/samara/ · CC BY-NC 4.0",
+        "pt-BR": "Rotor de bordo (F2) por Open Flight, inspirado na atividade de semente de bordo por Gregory Vogt, NASA Glenn. openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
+        "zh-Hans": "枫树旋转翼（F2），作者 Open Flight，改编自 NASA Glenn 的 Gregory Vogt 设计的枫树种子活动。openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
+        "de": "Ahorn-Wirbler (F2) von Open Flight, nach der Ahornsamen-Aktivität von Gregory Vogt, NASA Glenn. openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
+        "fr": "Graine d’érable tournante (F2) par Open Flight, d’après l’activité graine d’érable de Gregory Vogt, NASA Glenn. openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
+        "it": "Elica d'acero (F2) di Open Flight, ispirata all'attività sul seme d'acero di Gregory Vogt, NASA Glenn. openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
+        "ja": "カエデスピナー (F2) 作成: Open Flight（Gregory Vogt, NASA Glenn のカエデの種アクティビティに基づく）。openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
+        "tr": "Akçaağaç fırıldağı (F2), Open Flight tarafından, Gregory Vogt, NASA Glenn'in akçaağaç tohumu etkinliğinden esinlenerek. openflight.design/flying-objects/samara/ · CC BY-NC 4.0"
       }
     },
     {
@@ -785,32 +1646,74 @@
       "name": {
         "en": "Williams tandem glider",
         "es": "Planeador tándem de Williams",
-        "ru": "Планёр-тандем Уильямса"
+        "ru": "Планёр-тандем Уильямса",
+        "pt-BR": "Planador tandem de Williams",
+        "zh-Hans": "威廉姆斯串联滑翔机",
+        "de": "Williams-Tandemgleiter",
+        "fr": "Planeur tandem Williams",
+        "it": "Aliante tandem di Williams",
+        "ja": "ウィリアムズ・タンデムグライダー",
+        "tr": "Williams tandem planörü"
       },
       "summary": {
         "en": "A two-winged glider from a 1918 book",
         "es": "Un planeador de dos alas de un libro de 1918",
-        "ru": "Двукрылый планёр из книги 1918 года"
+        "ru": "Двукрылый планёр из книги 1918 года",
+        "pt-BR": "Um planador de duas asas de um livro de 1918",
+        "zh-Hans": "一款出自 1918 书中的双翼滑翔机",
+        "de": "Ein zweiflügeliger Gleiter aus einem Buch von 1918",
+        "fr": "Un planeur à deux ailes tiré d'un livre de 1918",
+        "it": "Un aliante a due ali tratto da un libro del 1918",
+        "ja": "1918の本に掲載された2枚翼のグライダー",
+        "tr": "Bir 1918 kitabından iki kanatlı bir planör"
       },
       "flight": {
         "en": "Tandem glider · gentle push",
         "es": "Planeador tándem · empuje suave",
-        "ru": "Тандемный планёр · мягкий толчок"
+        "ru": "Тандемный планёр · мягкий толчок",
+        "pt-BR": "Planador tandem · empurrão suave",
+        "zh-Hans": "串联滑翔机 · 轻柔推出",
+        "de": "Tandemgleiter · sanfter Schub",
+        "fr": "Planeur tandem · poussée douce",
+        "it": "Aliante tandem · spinta leggera",
+        "ja": "タンデムグライダー · そっと押し出す",
+        "tr": "Tandem planör · hafif itiş"
       },
       "provenance": {
         "en": "From a 1918 book",
         "es": "De un libro de 1918",
-        "ru": "Из книги 1918 года"
+        "ru": "Из книги 1918 года",
+        "pt-BR": "De um livro de 1918",
+        "zh-Hans": "出自一本 1918 书",
+        "de": "Aus einem 1918-Buch",
+        "fr": "Tiré d’un livre 1918",
+        "it": "Da un libro 1918",
+        "ja": "1918の本より",
+        "tr": "Bir 1918 kitabından"
       },
       "basedOn": {
         "en": "after Model B in Archibald Williams’s Things To Make (1918)",
         "es": "basado en el modelo B de «Things To Make», de Archibald Williams (1918)",
-        "ru": "по мотивам модели B из книги Арчибальда Уильямса «Things To Make» (1918)"
+        "ru": "по мотивам модели B из книги Арчибальда Уильямса «Things To Make» (1918)",
+        "pt-BR": "inspirado no Modelo B em Things To Make de Archibald Williams (1918)",
+        "zh-Hans": "仿自 Archibald Williams 所著《Things To Make》（1918）中的 Model B",
+        "de": "nach Modell B in Archibald Williams’ Things To Make (1918)",
+        "fr": "d’après le Modèle B dans Things To Make d’Archibald Williams (1918)",
+        "it": "dal Modello B in Things To Make di Archibald Williams (1918)",
+        "ja": "Archibald Williams『Things To Make』（1918年）のModel Bをもとに設計",
+        "tr": "Archibald Williams'ın Things To Make (1918) kitabındaki Model B'den uyarlanmıştır"
       },
       "page": {
         "en": "https://openflight.design/flying-objects/tandem/",
         "es": "https://openflight.design/es/flying-objects/tandem/",
-        "ru": "https://openflight.design/ru/flying-objects/tandem/"
+        "ru": "https://openflight.design/ru/flying-objects/tandem/",
+        "pt-BR": "https://openflight.design/pt-br/flying-objects/tandem/",
+        "zh-Hans": "https://openflight.design/zh-hans/flying-objects/tandem/",
+        "de": "https://openflight.design/de/flying-objects/tandem/",
+        "fr": "https://openflight.design/fr/flying-objects/tandem/",
+        "it": "https://openflight.design/it/flying-objects/tandem/",
+        "ja": "https://openflight.design/ja/flying-objects/tandem/",
+        "tr": "https://openflight.design/tr/flying-objects/tandem/"
       },
       "detail": "https://openflight.design/api/v1/models/tandem.json",
       "image": "https://openflight.design/assets/viewer/tandem-field.webp",
@@ -818,12 +1721,26 @@
         "A4": {
           "en": "https://openflight.design/assets/objects/flight-lab-A4-en.pdf#page=3",
           "es": "https://openflight.design/assets/objects/flight-lab-A4-es.pdf#page=3",
-          "ru": "https://openflight.design/assets/objects/flight-lab-A4-ru.pdf#page=3"
+          "ru": "https://openflight.design/assets/objects/flight-lab-A4-ru.pdf#page=3",
+          "pt-BR": "https://openflight.design/downloads/pt-br/assets/objects/flight-lab-A4-pt-BR.pdf#page=3",
+          "zh-Hans": "https://openflight.design/downloads/zh-hans/assets/objects/flight-lab-A4-zh-Hans.pdf#page=3",
+          "de": "https://openflight.design/downloads/de/assets/objects/flight-lab-A4-de.pdf#page=3",
+          "fr": "https://openflight.design/downloads/fr/assets/objects/flight-lab-A4-fr.pdf#page=3",
+          "it": "https://openflight.design/downloads/it/assets/objects/flight-lab-A4-it.pdf#page=3",
+          "ja": "https://openflight.design/downloads/ja/assets/objects/flight-lab-A4-ja.pdf#page=3",
+          "tr": "https://openflight.design/downloads/tr/assets/objects/flight-lab-A4-tr.pdf#page=3"
         },
         "US_LETTER": {
           "en": "https://openflight.design/assets/objects/flight-lab-US_LETTER-en.pdf#page=3",
           "es": "https://openflight.design/assets/objects/flight-lab-US_LETTER-es.pdf#page=3",
-          "ru": "https://openflight.design/assets/objects/flight-lab-US_LETTER-ru.pdf#page=3"
+          "ru": "https://openflight.design/assets/objects/flight-lab-US_LETTER-ru.pdf#page=3",
+          "pt-BR": "https://openflight.design/downloads/pt-br/assets/objects/flight-lab-US_LETTER-pt-BR.pdf#page=3",
+          "zh-Hans": "https://openflight.design/downloads/zh-hans/assets/objects/flight-lab-US_LETTER-zh-Hans.pdf#page=3",
+          "de": "https://openflight.design/downloads/de/assets/objects/flight-lab-US_LETTER-de.pdf#page=3",
+          "fr": "https://openflight.design/downloads/fr/assets/objects/flight-lab-US_LETTER-fr.pdf#page=3",
+          "it": "https://openflight.design/downloads/it/assets/objects/flight-lab-US_LETTER-it.pdf#page=3",
+          "ja": "https://openflight.design/downloads/ja/assets/objects/flight-lab-US_LETTER-ja.pdf#page=3",
+          "tr": "https://openflight.design/downloads/tr/assets/objects/flight-lab-US_LETTER-tr.pdf#page=3"
         }
       },
       "lab": null,
@@ -831,7 +1748,14 @@
       "credit": {
         "en": "Williams tandem glider (F3) by Open Flight, after Model B in Archibald Williams’s Things To Make (1918). openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
         "es": "«Planeador tándem de Williams» (F3), de Open Flight, basado en el modelo B de «Things To Make», de Archibald Williams (1918). openflight.design/es/flying-objects/tandem/ · CC BY-NC 4.0",
-        "ru": "«Планёр-тандем Уильямса» (F3), Open Flight, по мотивам модели B из книги Арчибальда Уильямса «Things To Make» (1918). openflight.design/ru/flying-objects/tandem/ · CC BY-NC 4.0"
+        "ru": "«Планёр-тандем Уильямса» (F3), Open Flight, по мотивам модели B из книги Арчибальда Уильямса «Things To Make» (1918). openflight.design/ru/flying-objects/tandem/ · CC BY-NC 4.0",
+        "pt-BR": "Planador tandem Williams (F3) por Open Flight, inspirado no Model B em Things To Make de Archibald Williams (1918). openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
+        "zh-Hans": "威廉姆斯串列翼滑翔机（F3），作者 Open Flight，改编自 Archibald Williams 的《Things To Make》（1918）中的 Model B。openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
+        "de": "Williams-Tandemgleiter (F3) von Open Flight, nach Model B in Archibald Williams’ Things To Make (1918). openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
+        "fr": "Planeur tandem de Williams (F3) par Open Flight, d’après le Modèle B dans Things To Make d’Archibald Williams (1918). openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
+        "it": "Aliante tandem di Williams (F3) di Open Flight, ispirato al Model B in Things To Make di Archibald Williams (1918). openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
+        "ja": "ウィリアムズのタンデムグライダー (F3) 作成: Open Flight（Archibald Williams『Things To Make』(1918) の Model B に基づく）。openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
+        "tr": "Williams tandem planör (F3), Open Flight tarafından, Archibald Williams'ın Things To Make (1918) kitabındaki Model B'den esinlenerek. openflight.design/flying-objects/tandem/ · CC BY-NC 4.0"
       }
     }
   ]

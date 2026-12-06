@@ -1,4 +1,4 @@
-import { objectPalettes, objectDrawing } from './appearance.js?v=f622ac1bf4f9'
+import { objectPalettes, objectDrawing } from './appearance.js?v=ce7d156b2efd'
 
 // Coordinates are millimetres. The ring uses an illustrative opening, which the builder measures after tucking.
 export function objectModel(id, appearance = 'field', second = false) {

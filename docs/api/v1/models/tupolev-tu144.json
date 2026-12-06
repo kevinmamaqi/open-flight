@@ -6,28 +6,63 @@
   "name": {
     "en": "Delta Comet",
     "es": "Cometa delta",
-    "ru": "Дельта-комета"
+    "ru": "Дельта-комета",
+    "pt-BR": "Delta Comet",
+    "zh-Hans": "三角彗星",
+    "de": "Delta Comet",
+    "fr": "Delta Comet",
+    "it": "Cometa Delta",
+    "ja": "デルタコメット",
+    "tr": "Delta Comet"
   },
   "summary": {
     "en": "The classic paper dart, after the Tupolev Tu-144",
     "es": "El clásico dardo de papel, inspirado en el Tupolev Tu-144",
-    "ru": "Классический бумажный дротик по мотивам Ту-144"
+    "ru": "Классический бумажный дротик по мотивам Ту-144",
+    "pt-BR": "O clássico dardo de papel, inspirado no Tupolev Tu-144",
+    "zh-Hans": "经典纸飞镖，灵感源自图波列夫 Tu-144",
+    "de": "Der klassische Papierpfeil nach der Tupolev Tu-144",
+    "fr": "La fléchette en papier classique, inspirée du Tupolev Tu-144",
+    "it": "La classica freccia di carta, ispirata al Tupolev Tu-144",
+    "ja": "ツポレフTu-144をモデルにした、定番のやり飛行機",
+    "tr": "Tupolev Tu-144 modelinden esinlenen klasik kâğıt ok"
   },
   "flight": {
     "en": "Dart · gentle, level launch",
     "es": "Dardo · lanzamiento suave y horizontal",
-    "ru": "Дротик · плавный горизонтальный запуск"
+    "ru": "Дротик · плавный горизонтальный запуск",
+    "pt-BR": "Dardo · lançamento suave e nivelado",
+    "zh-Hans": "纸飞镖 · 轻柔水平投出",
+    "de": "Pfeilflieger · sanfter, gerader Start",
+    "fr": "Fléchette · lancer doux et horizontal",
+    "it": "Freccia · lancio leggero e orizzontale",
+    "ja": "やり飛行機 · 水平にそっと投げる",
+    "tr": "Ok · hafif, yatay fırlatma"
   },
   "provenance": {
     "en": "Traditional dart",
     "es": "Dardo tradicional",
-    "ru": "Традиционный дротик"
+    "ru": "Традиционный дротик",
+    "pt-BR": "Dardo tradicional",
+    "zh-Hans": "传统标枪式",
+    "de": "Traditioneller Pfeil",
+    "fr": "Flèche traditionnelle",
+    "it": "Freccia tradizionale",
+    "ja": "伝統的なやり型",
+    "tr": "Geleneksel ok"
   },
   "basedOn": null,
   "page": {
     "en": "https://openflight.design/airplanes/tupolev-tu144/",
     "es": "https://openflight.design/es/airplanes/tupolev-tu144/",
-    "ru": "https://openflight.design/ru/airplanes/tupolev-tu144/"
+    "ru": "https://openflight.design/ru/airplanes/tupolev-tu144/",
+    "pt-BR": "https://openflight.design/pt-br/airplanes/tupolev-tu144/",
+    "zh-Hans": "https://openflight.design/zh-hans/airplanes/tupolev-tu144/",
+    "de": "https://openflight.design/de/airplanes/tupolev-tu144/",
+    "fr": "https://openflight.design/fr/airplanes/tupolev-tu144/",
+    "it": "https://openflight.design/it/airplanes/tupolev-tu144/",
+    "ja": "https://openflight.design/ja/airplanes/tupolev-tu144/",
+    "tr": "https://openflight.design/tr/airplanes/tupolev-tu144/"
   },
   "detail": "https://openflight.design/api/v1/models/tupolev-tu144.json",
   "image": "https://openflight.design/assets/viewer/tupolev-tu144-heritage.webp",
@@ -35,29 +70,64 @@
     "A4": {
       "en": "https://openflight.design/library/tupolev-tu144-A4-en.pdf",
       "es": "https://openflight.design/library/tupolev-tu144-A4-es.pdf",
-      "ru": "https://openflight.design/library/tupolev-tu144-A4-ru.pdf"
+      "ru": "https://openflight.design/library/tupolev-tu144-A4-ru.pdf",
+      "pt-BR": "https://openflight.design/downloads/pt-br/library/tupolev-tu144-A4-pt-BR.pdf",
+      "zh-Hans": "https://openflight.design/downloads/zh-hans/library/tupolev-tu144-A4-zh-Hans.pdf",
+      "de": "https://openflight.design/downloads/de/library/tupolev-tu144-A4-de.pdf",
+      "fr": "https://openflight.design/downloads/fr/library/tupolev-tu144-A4-fr.pdf",
+      "it": "https://openflight.design/downloads/it/library/tupolev-tu144-A4-it.pdf",
+      "ja": "https://openflight.design/downloads/ja/library/tupolev-tu144-A4-ja.pdf",
+      "tr": "https://openflight.design/downloads/tr/library/tupolev-tu144-A4-tr.pdf"
     },
     "US_LETTER": {
       "en": "https://openflight.design/library/tupolev-tu144-US_LETTER-en.pdf",
       "es": "https://openflight.design/library/tupolev-tu144-US_LETTER-es.pdf",
-      "ru": "https://openflight.design/library/tupolev-tu144-US_LETTER-ru.pdf"
+      "ru": "https://openflight.design/library/tupolev-tu144-US_LETTER-ru.pdf",
+      "pt-BR": "https://openflight.design/downloads/pt-br/library/tupolev-tu144-US_LETTER-pt-BR.pdf",
+      "zh-Hans": "https://openflight.design/downloads/zh-hans/library/tupolev-tu144-US_LETTER-zh-Hans.pdf",
+      "de": "https://openflight.design/downloads/de/library/tupolev-tu144-US_LETTER-de.pdf",
+      "fr": "https://openflight.design/downloads/fr/library/tupolev-tu144-US_LETTER-fr.pdf",
+      "it": "https://openflight.design/downloads/it/library/tupolev-tu144-US_LETTER-it.pdf",
+      "ja": "https://openflight.design/downloads/ja/library/tupolev-tu144-US_LETTER-ja.pdf",
+      "tr": "https://openflight.design/downloads/tr/library/tupolev-tu144-US_LETTER-tr.pdf"
     }
   },
   "lab": {
     "en": "https://openflight.design/planes.html?lang=en&model=tupolev-tu144",
     "es": "https://openflight.design/planes.html?lang=es&model=tupolev-tu144",
-    "ru": "https://openflight.design/planes.html?lang=ru&model=tupolev-tu144"
+    "ru": "https://openflight.design/planes.html?lang=ru&model=tupolev-tu144",
+    "pt-BR": "https://openflight.design/pt-br/planes.html?model=tupolev-tu144",
+    "zh-Hans": "https://openflight.design/zh-hans/planes.html?model=tupolev-tu144",
+    "de": "https://openflight.design/de/planes.html?model=tupolev-tu144",
+    "fr": "https://openflight.design/fr/planes.html?model=tupolev-tu144",
+    "it": "https://openflight.design/it/planes.html?model=tupolev-tu144",
+    "ja": "https://openflight.design/ja/planes.html?model=tupolev-tu144",
+    "tr": "https://openflight.design/tr/planes.html?model=tupolev-tu144"
   },
   "license": "CC-BY-NC-4.0",
   "credit": {
     "en": "Delta Comet (A4) by Open Flight. openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
     "es": "«Cometa delta» (A4), de Open Flight. openflight.design/es/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
-    "ru": "«Дельта-комета» (A4), Open Flight. openflight.design/ru/airplanes/tupolev-tu144/ · CC BY-NC 4.0"
+    "ru": "«Дельта-комета» (A4), Open Flight. openflight.design/ru/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
+    "pt-BR": "Delta Comet (A4) por Open Flight. openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
+    "zh-Hans": "三角彗星 (A4) 作者 Open Flight。openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
+    "de": "Delta Comet (A4) von Open Flight. openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
+    "fr": "Delta Comet (A4) par Open Flight. openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
+    "it": "Cometa Delta (A4) di Open Flight. openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
+    "ja": "Delta Comet (A4) by Open Flight. openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
+    "tr": "Delta Comet (A4), Open Flight tarafından. openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0"
   },
   "materials": {
     "en": "One rectangular sheet and a ruler. You can start with plain paper.",
     "es": "Una hoja rectangular y una regla. Puedes usar papel sin imprimir.",
-    "ru": "Прямоугольный лист и линейка. Подойдёт обычная бумага без рисунка."
+    "ru": "Прямоугольный лист и линейка. Подойдёт обычная бумага без рисунка.",
+    "pt-BR": "Uma folha retangular e uma régua. Você pode começar com papel comum.",
+    "zh-Hans": "一张长方形纸和一把尺子。你可以先用普通白纸练习。",
+    "de": "Ein rechteckiges Blatt und ein Lineal. Du kannst mit normalem Papier anfangen.",
+    "fr": "Une feuille rectangulaire et une règle. Vous pouvez commencer avec du papier ordinaire.",
+    "it": "Un foglio rettangolare e un righello. Puoi iniziare con carta comune.",
+    "ja": "長方形の紙1枚と定規。最初は普通の紙から始められます。",
+    "tr": "Bir dikdörtgen kağıt ve bir cetvel. Düz kağıtla başlayabilirsiniz."
   },
   "steps": {
     "en": [
@@ -155,12 +225,243 @@
         "title": "Поднимите законцовки",
         "action": "Поднимите каждый конец крыла примерно на 10 мм над сгибом корпуса. Отогните вверх по 4 мм вдоль внешнего края каждого крыла. Посмотрите с хвоста и выровняйте законцовки."
       }
+    ],
+    "pt-BR": [
+      {
+        "step": 1,
+        "title": "Encontre o centro",
+        "action": "Recorte a folha ao longo da borda grossa. Lado impresso para cima. Coloque a borda curta no topo. Junte as duas bordas longas, aperte o vinco do meio e abra a folha novamente."
+      },
+      {
+        "step": 2,
+        "title": "Leve os cantos ao centro",
+        "action": "Dobre cada canto superior para dentro. Apoie as duas bordas curtas superiores ao longo do vinco central. Aperte as duas diagonais."
+      },
+      {
+        "step": 3,
+        "title": "Enfleche as bordas para dentro novamente",
+        "action": "Traga cada borda frontal inclinada para dentro até que ela fique ao longo do vinco central. Comece no nariz e alise as longas diagonais uma de cada vez."
+      },
+      {
+        "step": 4,
+        "title": "Feche o corpo",
+        "action": "Mantenha os detalhes dobrados virados para cima. Dobre a metade direita para longe de você, atrás da esquerda, ao longo da linha central. Os detalhes dobrados ficarão do lado de fora."
+      },
+      {
+        "step": 5,
+        "title": "Dobre uma asa e depois iguale a outra",
+        "action": "Segure o corpo fechado com a borda central à sua direita. Dobre apenas a asa superior para fora na linha a 18 mm dessa borda. Vire o modelo e dobre a outra asa igual. Por trás, as asas formam um T com o corpo pendurado abaixo."
+      },
+      {
+        "step": 6,
+        "title": "Levante as pontas das asas",
+        "action": "Levante cada ponta de asa cerca de 10 mm acima da dobra do corpo. Dobre para cima os 4 mm externos de cada lado longo até que ambas as pontas fiquem em pé. Olhe pela cauda e iguale as alturas."
+      }
+    ],
+    "zh-Hans": [
+      {
+        "step": 1,
+        "title": "找到中心线",
+        "action": "沿粗边框剪下纸张。印刷面朝上，短边放在上方。将两条长边对齐，压出中间折痕，然后再将纸展开。"
+      },
+      {
+        "step": 2,
+        "title": "将顶角折向中心",
+        "action": "将顶部两个角向内折，使两条短顶边贴紧中心折痕，压实两条斜折痕。"
+      },
+      {
+        "step": 3,
+        "title": "再次向内收折斜边",
+        "action": "将两侧倾斜的前缘向内折，使其与中心折痕对齐。从机头开始，一次抚平一条长斜边。"
+      },
+      {
+        "step": 4,
+        "title": "合拢机身",
+        "action": "保持折叠细节朝上。沿中心线将右半部分向后折到左半部分后面。折叠细节将留在外侧。"
+      },
+      {
+        "step": 5,
+        "title": "先折一侧机翼，再对称折另一侧",
+        "action": "握住合拢的机身，使中心边朝右。仅将上方的机翼沿距离中心边 18 毫米的线向外折。将模型翻面，以同样方式折出另一侧机翼。从后方看，机翼与下垂的机身呈 T 形。"
+      },
+      {
+        "step": 6,
+        "title": "折起翼尖",
+        "action": "将两侧翼尖抬高至机身折痕上方约 10 毫米处。将每条长边外侧的 4 毫米向上折起，直到两侧翼尖直立。从机尾方向目测并对齐两侧高度。"
+      }
+    ],
+    "de": [
+      {
+        "step": 1,
+        "title": "Die Mitte finden",
+        "action": "Schneide das Blatt entlang des dicken Rahmens aus. Druckseite nach oben. Lege die kurze Kante nach oben. Lege die beiden langen Kanten aufeinander, drücke die Mittelfalte fest und öffne das Blatt wieder."
+      },
+      {
+        "step": 2,
+        "title": "Die Ecken zur Mitte bringen",
+        "action": "Falte beide oberen Ecken nach innen. Lege die beiden kurzen Oberkanten an die Mittelfalte. Drücke die beiden Diagonalen fest."
+      },
+      {
+        "step": 3,
+        "title": "Kanten noch einmal nach innen pfeilen",
+        "action": "Bringe jede schräge Vorderkante nach innen, bis sie am Mittelfalz anliegt. Beginne an der Nase und streiche die langen Diagonalen nacheinander glatt."
+      },
+      {
+        "step": 4,
+        "title": "Den Rumpf schließen",
+        "action": "Halte die gefalteten Details nach oben. Falte die rechte Hälfte von dir weg, hinter die linke, entlang der Mittellinie. Die gefalteten Details liegen dann außen."
+      },
+      {
+        "step": 5,
+        "title": "Einen Flügel falten, dann den zweiten angleichen",
+        "action": "Halte den geschlossenen Rumpf mit der Mittelkante nach rechts. Falte nur den oberen Flügel auf der Linie 18 mm von dieser Kante nach außen. Drehe das Modell um und falte den anderen Flügel passend dazu. Von hinten bilden die Flügel ein T mit dem Rumpf darunter."
+      },
+      {
+        "step": 6,
+        "title": "Die Flügelspitzen hochstellen",
+        "action": "Hebe jede Flügelspitze etwa 10 mm über den Rumpffalz an. Klappe die äußeren 4 mm jeder Längsseite hoch, bis beide Spitzen senkrecht stehen. Peile vom Heck aus und gleiche die Höhen an."
+      }
+    ],
+    "fr": [
+      {
+        "step": 1,
+        "title": "Trouver le centre",
+        "action": "Découpez la feuille le long de la bordure épaisse. Face imprimée vers le haut. Placez le petit côté en haut. Rapprochez les deux grands côtés, marquez le pli central, puis rouvrez la feuille."
+      },
+      {
+        "step": 2,
+        "title": "Amener les coins au centre",
+        "action": "Pliez chaque coin supérieur vers l'intérieur. Alignez les deux petits bords supérieurs le long du pli central. Marquez les deux diagonales."
+      },
+      {
+        "step": 3,
+        "title": "Rabattre encore les bords en flèche",
+        "action": "Ramène chaque bord avant incliné vers l’intérieur jusqu’à ce qu’il longe le pli central. Commence au nez et lisse les longues diagonales une par une."
+      },
+      {
+        "step": 4,
+        "title": "Fermer le fuselage",
+        "action": "Gardez les détails pliés face vers le haut. Pliez la moitié droite loin de vous, derrière la gauche, le long de la ligne centrale. Les détails pliés seront à l'extérieur."
+      },
+      {
+        "step": 5,
+        "title": "Plier une aile, puis sa jumelle",
+        "action": "Tiens le corps fermé avec le bord central à ta droite. Plie seulement l’aile supérieure vers l’extérieur sur la ligne à 18 mm de ce bord. Retourne le modèle et plie l’autre aile à l’identique. Vues de derrière, les ailes forment un T avec le corps qui pend dessous."
+      },
+      {
+        "step": 6,
+        "title": "Relever les bouts d'ailes",
+        "action": "Relève chaque bout d’aile d’environ 10 mm au-dessus du pli du corps. Relève les 4 mm extérieurs de chaque long côté jusqu’à ce que les deux pointes soient droites. Vise depuis la queue et égalise les hauteurs."
+      }
+    ],
+    "it": [
+      {
+        "step": 1,
+        "title": "Trova il centro",
+        "action": "Ritaglia il foglio lungo il bordo spesso. Lato stampato verso l'alto. Metti il lato corto in alto. Avvicina i due lati lunghi, premi la piega centrale, poi riapri il foglio."
+      },
+      {
+        "step": 2,
+        "title": "Porta gli angoli al centro",
+        "action": "Piega ciascun angolo superiore verso l'interno. Appoggia i due bordi corti superiori lungo la piega centrale. Premi le due diagonali."
+      },
+      {
+        "step": 3,
+        "title": "Inclina di nuovo i bordi verso l'interno",
+        "action": "Porta ciascun bordo anteriore inclinato verso l'interno finché non giace lungo la piega centrale. Inizia dalla punta e liscia le lunghe diagonali una alla volta."
+      },
+      {
+        "step": 4,
+        "title": "Chiudi il corpo",
+        "action": "Tieni i dettagli piegati rivolti verso l'alto. Piega la metà destra lontano da te, dietro la sinistra, lungo la linea centrale. I dettagli piegati resteranno all'esterno."
+      },
+      {
+        "step": 5,
+        "title": "Piega un'ala, poi abbina la gemella",
+        "action": "Tieni il corpo chiuso con il bordo centrale alla tua destra. Piega solo l'ala superiore verso l'esterno sulla linea a 18 mm da quel bordo. Gira il modello e piega l'altra ala allo stesso modo. Da dietro, le ali formano una T con il corpo che pende sotto."
+      },
+      {
+        "step": 6,
+        "title": "Alza le punte delle ali",
+        "action": "Solleva ogni estremità alare di circa 10 mm sopra la piega del corpo. Piega verso l'alto gli ultimi 4 mm esterni di ciascun lato lungo finché entrambe le punte stanno dritte. Guarda dalla coda e pareggia le altezze."
+      }
+    ],
+    "ja": [
+      {
+        "step": 1,
+        "title": "中心を見つける",
+        "action": "太い枠線に沿って紙を切り抜きます。印刷面を上にします。短い辺を上に向けます。2つの長い辺を合わせ、中央の折り目を押さえてから、紙を再び開きます。"
+      },
+      {
+        "step": 2,
+        "title": "角を中心に向ける",
+        "action": "上の左右の角を内側に折ります。上の2つの短い辺を中央の折り目に合わせます。2つの斜めの線を押さえます。"
+      },
+      {
+        "step": 3,
+        "title": "もう一度斜めのふちを内側に折る",
+        "action": "左右の斜めの前のふちを、中心の折り目にぴったり合うように内側へ折ります。機首から始めて、長い斜めの折り目を片側ずつ伸ばしていきます。"
+      },
+      {
+        "step": 4,
+        "title": "胴体を閉じる",
+        "action": "折った細部を上にしたままにします。右半分を中央線に沿って左半分の後ろ側へ折ります。折った細部が外側になります。"
+      },
+      {
+        "step": 5,
+        "title": "片方の翼を折り、もう片方を合わせる",
+        "action": "閉じた胴体の中心のふちを右側にして持ちます。上の翼だけを中心のふちから18 mmの線に沿って外側に折ります。裏返して、もう片方の翼も同じように折ります。後ろから見ると、翼がTの字になり、その下に胴体がぶら下がる形になります。"
+      },
+      {
+        "step": 6,
+        "title": "翼端を立てる",
+        "action": "左右の翼端を胴体の折り目より約10 mm上に持ち上げます。長い両ふちの外側4 mmを、両方ともまっすぐ立つまで上に折り上げます。尾翼側から見て左右の高さをそろえます。"
+      }
+    ],
+    "tr": [
+      {
+        "step": 1,
+        "title": "Ortayı bulun",
+        "action": "Kağıdı kalın kenar çizgisi boyunca kesin. Baskılı yüzü yukarı baksın. Kısa kenarı üste koyun. İki uzun kenarı bir araya getirin, orta kat izini bastırın, ardından kağıdı tekrar açın."
+      },
+      {
+        "step": 2,
+        "title": "Köşeleri ortaya getirin",
+        "action": "Her iki üst köşeyi içe doğru katlayın. İki kısa üst kenarı orta kat izi boyunca yatırın. İki çapraz katı bastırın."
+      },
+      {
+        "step": 3,
+        "title": "Kenarları tekrar içe süpürün",
+        "action": "Her eğimli ön kenarı orta kat izine yaslanana kadar içe getirin. Burundan başlayın ve uzun köşegenleri tek tek düzleştirin."
+      },
+      {
+        "step": 4,
+        "title": "Gövdeyi kapatın",
+        "action": "Katlanmış ayrıntıları yüzü yukarı bakacak şekilde tutun. Sağ yarıyı orta çizgi boyunca kendinizden uzağa, sol yarının arkasına katlayın. Katlanmış ayrıntılar dışta kalacaktır."
+      },
+      {
+        "step": 5,
+        "title": "Bir kanadı katlayın, sonra eşini yapın",
+        "action": "Kapalı gövdeyi orta kenar sağınızda olacak şekilde tutun. Yalnızca üst kanadı o kenardan 18 mm uzaklıktaki çizgi boyunca dışa doğru katlayın. Modeli çevirin ve diğer kanadı da aynı şekilde katlayın. Arkadan bakıldığında, kanatlar altında gövdenin sarktığı bir T şekli oluşturur."
+      },
+      {
+        "step": 6,
+        "title": "Kanat uçlarını kaldırın",
+        "action": "Her kanat ucunu gövde katının yaklaşık 10 mm yukarısına kaldırın. Her uzun kenarın dıştaki 4 mm'lik kısmını her iki uç dik durana kadar yukarı kıvırın. Kuyruktan hizalayın ve yükseklikleri eşitleyin."
+      }
     ]
   },
   "launch": {
     "en": "Hold the body under the wings at shoulder height, with the nose level. Give it a gentle, straight push into a clear flight lane. Aim away from people.",
     "es": "Sujeta el cuerpo por debajo de las alas a la altura del hombro, con el morro horizontal. Dale un empujón suave y recto hacia un pasillo de vuelo despejado. Apunta lejos de las personas.",
-    "ru": "Держите корпус под крыльями на уровне плеча, нос горизонтально. Плавно толкните модель прямо вперёд. Выберите свободную полосу полёта и направляйте модель в сторону от людей."
+    "ru": "Держите корпус под крыльями на уровне плеча, нос горизонтально. Плавно толкните модель прямо вперёд. Выберите свободную полосу полёта и направляйте модель в сторону от людей.",
+    "pt-BR": "Segure o corpo sob as asas na altura do ombro, com o nariz nivelado. Dê um empurrão suave e reto em uma pista de voo livre. Mire longe das pessoas.",
+    "zh-Hans": "握住机翼下方的机身，举至齐肩高度，机头保持水平。向空旷的飞行跑道轻轻水平推出。注意避开人群。",
+    "de": "Halte den Rumpf unter den Flügeln in Schulterhöhe, mit waagerechter Nase. Gib ihm einen sanften, geraden Schubs in eine freie Flugbahn. Ziele weg von Menschen.",
+    "fr": "Tiens le corps sous les ailes à hauteur d’épaule, le nez horizontal. Donne une poussée douce et droite dans un couloir de vol dégagé. Vise loin des personnes.",
+    "it": "Tieni il corpo sotto le ali all'altezza delle spalle, con la punta dritta. Dagli una spinta delicata e dritta in una corsia di volo libera. Mira lontano dalle persone.",
+    "ja": "翼の下の胴体を持ち、肩の高さで機首を水平に構えます。人や物のない安全な飛行レーンへ向けて、まっすぐやさしく押し出します。",
+    "tr": "Gövdeyi kanatların altından omuz hizasında, burnu düz olacak şekilde tutun. Açık bir uçuş şeridine doğru nazik ve düz bir itiş yapın. İnsanlardan uzağa nişan alın."
   },
   "trim": {
     "en": {
@@ -237,6 +538,181 @@
         }
       ],
       "note": "Что попробовать. Эти советы основаны на поведении бумажных планёров. На этой модели их ещё не проверяли."
+    },
+    "pt-BR": {
+      "rows": [
+        {
+          "see": "Mergulha",
+          "fix": "Repita o lançamento suave e nivelado. Se ainda mergulhar, dobre ambas as bordas traseiras para cima 1 mm perto do corpo e tente novamente. Depois tente 2 mm."
+        },
+        {
+          "see": "Vibra ou abre em voo",
+          "fix": "Vinque a dobra do corpo com força novamente."
+        },
+        {
+          "see": "Vira para a esquerda",
+          "fix": "Olhe por trás e deixe ambas as asas, ambas as pontas e o V iguais. Depois dobre a borda traseira da asa direita para cima em 1 mm."
+        },
+        {
+          "see": "Vira para a direita",
+          "fix": "Deixe ambos os lados iguais. Depois dobre a borda traseira da asa esquerda para cima em 1 mm."
+        },
+        {
+          "see": "Gira e cai em espiral",
+          "fix": "Levante cada ponta até cerca de 10 mm acima da dobra do corpo, ambas na mesma altura."
+        }
+      ],
+      "note": "O que tentar. Esses ajustes seguem como planadores de papel se comportam. Eles ainda não foram testados neste modelo."
+    },
+    "zh-Hans": {
+      "rows": [
+        {
+          "see": "俯冲",
+          "fix": "重复轻柔、水平的投掷。如果它仍然俯冲，将靠近机身处的两侧后缘向上弯折 1 毫米再试一次。然后再试试 2 毫米。"
+        },
+        {
+          "see": "飞行时抖动或机翼散开",
+          "fix": "再次用力压实机身中线的折痕。"
+        },
+        {
+          "see": "向左转弯",
+          "fix": "从尾部观察，确保两侧机翼、翼尖和 V 字形角度对称。然后将右侧机翼的后缘向上弯折 1 毫米。"
+        },
+        {
+          "see": "向右转弯",
+          "fix": "确保两侧对称。然后将左侧机翼的后缘向上弯折 1 毫米。"
+        },
+        {
+          "see": "翻转并螺旋下坠",
+          "fix": "将两侧翼尖抬高至距机身折痕约 10 毫米处，并保持两侧高度一致。"
+        }
+      ],
+      "note": "可尝试的调整。这些修正方法基于纸滑翔机的飞行规律，尚未在本款设计上经过实测。"
+    },
+    "de": {
+      "rows": [
+        {
+          "see": "Taucht ab",
+          "fix": "Wiederhole den sanften, waagerechten Start. Taucht er immer noch ab, biege beide Hinterkanten nahe am Rumpf um 1 mm hoch und versuche es erneut. Danach probiere 2 mm."
+        },
+        {
+          "see": "Flattert oder öffnet sich im Flug",
+          "fix": "Ziehe den Rumpffalz noch einmal kräftig nach."
+        },
+        {
+          "see": "Nach links dreht",
+          "fix": "Schaue von hinten und gleiche beide Flügel, beide Spitzen und das V an. Biege dann die Hinterkante des rechten Flügels um 1 mm hoch."
+        },
+        {
+          "see": "Nach rechts dreht",
+          "fix": "Gleiche beide Seiten an. Biege dann die Hinterkante des linken Flügels um 1 mm hoch."
+        },
+        {
+          "see": "Wegkippt und spiralförmig fällt",
+          "fix": "Hebe jede Spitze auf etwa 10 mm über die Rumpffalte, beide gleich hoch."
+        }
+      ],
+      "note": "Was man ausprobieren kann. Diese Korrekturen folgen dem Verhalten von Papiergleitern. An diesem Modell wurden sie noch nicht getestet."
+    },
+    "fr": {
+      "rows": [
+        {
+          "see": "Pique",
+          "fix": "Répète le lancer doux et horizontal. S’il pique encore, relève les deux bords arrière de 1 mm près du corps et réessaie. Puis essaie 2 mm."
+        },
+        {
+          "see": "Bat des ailes ou s’ouvre en vol",
+          "fix": "Marque à nouveau fortement le pli du corps."
+        },
+        {
+          "see": "Tourne à gauche",
+          "fix": "Regardez depuis l'arrière et égalisez les deux ailes, les deux bouts et le V. Puis relevez le bord arrière de l'aile droite de 1 mm."
+        },
+        {
+          "see": "Tourne à droite",
+          "fix": "Égalisez les deux côtés. Puis relevez le bord arrière de l'aile gauche de 1 mm."
+        },
+        {
+          "see": "Bascule et part en vrille",
+          "fix": "Soulevez chaque bout à environ 10 mm au-dessus du pli du fuselage, tous deux à la même hauteur."
+        }
+      ],
+      "note": "Que tenter. Ces réglages suivent le comportement habituel des planeurs en papier. Ils n'ont pas encore été testés sur ce modèle."
+    },
+    "it": {
+      "rows": [
+        {
+          "see": "Picchia",
+          "fix": "Ripeti il lancio delicato e dritto. Se picchia ancora, piega entrambi i bordi posteriori verso l'alto di 1 mm vicino al corpo e riprova. Poi prova 2 mm."
+        },
+        {
+          "see": "Sfarfalla o si apre in volo",
+          "fix": "Ripassa con forza la piega del corpo."
+        },
+        {
+          "see": "Vira a sinistra",
+          "fix": "Guarda da dietro e fai in modo che entrambe le ali, entrambe le punte e la V siano uguali. Poi piega verso l'alto il bordo posteriore dell'ala destra di 1 mm."
+        },
+        {
+          "see": "Vira a destra",
+          "fix": "Fai in modo che entrambi i lati siano uguali. Poi piega verso l'alto il bordo posteriore dell'ala sinistra di 1 mm."
+        },
+        {
+          "see": "Si ribalta e scende a spirale",
+          "fix": "Solleva ciascuna punta a circa 10 mm sopra la piega del corpo, entrambe alla stessa altezza."
+        }
+      ],
+      "note": "Che cosa provare. Questi aggiustamenti seguono il comportamento degli alianti di carta. Non sono ancora stati testati su questo modello."
+    },
+    "ja": {
+      "rows": [
+        {
+          "see": "急降下する",
+          "fix": "水平にやさしく飛ばすのをもう一度試します。それでも急降下する場合は、胴体の近くの後ろのふちを左右とも1 mm上に曲げて試してみてください。次は2 mmを試します。"
+        },
+        {
+          "see": "飛んでいるときにパタパタしたり開いたりする",
+          "fix": "胴体の折り目をもう一度強く折り直します。"
+        },
+        {
+          "see": "左に曲がる",
+          "fix": "後ろから見て、両翼、両翼端、V字の形が左右対称になるようにします。次に、右翼の後ろの縁を1 mm上に曲げます。"
+        },
+        {
+          "see": "右に曲がる",
+          "fix": "左右を揃えます。次に、左翼の後ろの縁を1 mm上に曲げます。"
+        },
+        {
+          "see": "裏返ってらせん状に落ちる",
+          "fix": "各翼端を胴体の折り目から約10 mm上まで持ち上げ、左右の高さを揃えます。"
+        }
+      ],
+      "note": "試すべきこと。これらの修正方法は紙のグライダーの一般的な性質に基づいています。このデザインではまだテストされていません。"
+    },
+    "tr": {
+      "rows": [
+        {
+          "see": "Dalış yapıyor",
+          "fix": "Nazik, düz fırlatışı tekrarlayın. Hala dalış yapıyorsa, gövdeye yakın her iki arka kenarı 1 mm yukarı bükün ve tekrar deneyin. Sonra 2 mm deneyin."
+        },
+        {
+          "see": "Uçuşta titriyor veya açılıyor",
+          "fix": "Gövde katını tekrar sertçe bastırın."
+        },
+        {
+          "see": "Sola dönüyorsa",
+          "fix": "Arkadan bakın ve her iki kanadı, her iki ucu ve V açısını eşitleyin. Ardından sağ kanadın arka kenarını 1 mm yukarı bükün."
+        },
+        {
+          "see": "Sağa dönüyorsa",
+          "fix": "Her iki tarafı eşitleyin. Ardından sol kanadın arka kenarını 1 mm yukarı bükün."
+        },
+        {
+          "see": "Yana yatıp spiral çizerek düşüyorsa",
+          "fix": "Her iki ucu da aynı yükseklikte olacak şekilde gövde katının yaklaşık 10 mm üzerine kaldırın."
+        }
+      ],
+      "note": "Ne denenmeli. Bu düzeltmeler kağıt planörlerin nasıl davrandığına dayanır. Bu tasarım üzerinde henüz test edilmemiştir."
     }
   },
   "howItFlies": {
@@ -274,6 +750,90 @@
       "grownUps": [
         "Удлинение «Дельта-кометы» — мера того, насколько крыло длинное и узкое, — 1,03. Передние кромки отведены назад на 67,5°, у корпуса крыло шириной 240 мм, на конце — 56 мм. Точка равновесия — в 152 мм от носа, на 21 % средней ширины крыла. Простая модель плоского крыла ставит нейтральную точку — место, где действует добавочная подъёмная сила, когда нос приподнимается, — в 166 мм (30 %). Разница, около +9 % средней ширины, делает самолёт устойчивым. Но плоское крыло с такой балансировкой уравновесится только там, где не даёт подъёмной силы, и будет пикировать. Если немного отогнуть задние кромки вверх, воздух прижмёт хвост вниз, и самолёт будет планировать с чуть поднятым носом и создавать подъёмную силу: отогнутые кромки делают работу руля высоты большого самолёта. Сведение углов к середине добавляет слои, но сдвигает бумагу внутрь и назад, а не вперёд. Балансировка зависит от того, где вес находится относительно подъёмной силы, а не от того, насколько тяжёлым кажется нос. На больших углах узкие треугольные крылья получают дополнительную подъёмную силу от вихрей воздуха вдоль передних кромок (Полхамус). Все эти цифры — оценки по геометрии сгибов.",
         "По расчёту масса на квадратный метр крыла составляет около 198 г (1,9 Н/м²), а скорость планирования — около 2–3 м/с. Для опыта в классе используйте плавный горизонтальный запуск. Если хотите обойтись без ножниц, выберите вариант из целого листа."
+      ]
+    },
+    "pt-BR": {
+      "lead": "O Delta Comet é o dardo clássico com asas estreitas e triangulares.",
+      "body": [
+        "Seu empurrão o coloca em movimento. Após o lançamento, o peso o puxa para baixo e a resistência do ar o desacelera.",
+        "O ângulo das bordas traseiras pode mudar se o nariz inclina para cima ou para baixo. Uma pequena dobra para cima em ambas as bordas pode ajudar um dardo que mergulha.",
+        "Compare bordas planas e dobradas na atividade abaixo. Nosso modelo coloca o ponto de equilíbrio cerca de 152 mm atrás do nariz em A4. Ainda precisamos de voos registrados para esta montagem."
+      ],
+      "grownUps": [
+        "A razão de aspecto do Delta Comet, uma medida de quão longa e estreita é uma asa, é 1.03. Suas bordas frontais enflecham para trás a 67.5°, e a asa tem 240 mm de profundidade no corpo e 56 mm na ponta. O ponto de equilíbrio fica 152 mm atrás do nariz, 21 % da profundidade média da asa. Um modelo simples de asa plana coloca o ponto neutro, o ponto onde a sustentação extra atua quando o nariz sobe, em 166 mm (30 %). A folga, cerca de +9 % da profundidade média, o mantém estável. Mas uma asa plana equilibrada assim se estabilizaria apenas onde não gera sustentação, então mergulharia. Dobrar as bordas traseiras um pouco para cima faz o ar empurrar a cauda para baixo, então o avião plana com o nariz levemente para cima e gera sustentação: as bordas dobradas fazem o trabalho dos profundores de um avião grande. Dobrar cantos até o centro adiciona camadas, mas move o papel para dentro e para trás, não para frente. Equilíbrio é sobre onde o peso fica em comparação com a sustentação, não sobre o quão pesado o nariz parece. Em ângulos mais íngremes, asas triangulares estreitas ganham sustentação extra de redemoinhos de ar ao longo de suas bordas frontais (Polhamus). Todos esses números são estimativas da geometria das dobras.",
+        "O modelo estima cerca de 198 g de massa por metro quadrado de asa (1.9 N/m²) e uma velocidade de planeio de cerca de 2–3 m/s. Para a comparação em sala de aula, use um empurrão suave e nivelado. Escolha a versão de folha inteira se quiser uma montagem sem cortes."
+      ]
+    },
+    "zh-Hans": {
+      "lead": "Delta Comet 是经典的飞镖机，拥有窄长的三角形机翼。",
+      "body": [
+        "你的推力让它飞起来。松手后，重力将它向下拉，空气阻力使它减速。",
+        "后缘的角度可以改变机头是上仰还是下沉。将两侧后缘微微向上弯折，或许能改善飞镖机的俯冲问题。",
+        "在下面的活动中对比平直后缘与弯折后缘。我们的模型显示，使用 A4 纸张时，平衡点位于机头后方约 152 毫米处。我们仍需要这款折法的实际飞行记录。"
+      ],
+      "grownUps": [
+        "Delta Comet 的展弦比（衡量机翼修长程度的指标）为 1.03。它的前缘后掠角为 67.5°，机翼在机身处的深度为 240 毫米，在翼尖处为 56 毫米。平衡点位于机头后方 152 毫米处，即机翼平均深度的 21 % 处。简单的平板机翼模型将中性点（机头上仰时额外升力作用的位置）定在 166 毫米（30 %）处。两者之间约占平均深度 +9 % 的距离使它保持稳定。但是，如果一块平板机翼这样配重，它只会在不产生升力的角度下稳定下来，也就是说它会一直俯冲。将后缘微微向上弯折，空气就会把机尾向下压，从而使飞机以机头微扬的姿态滑翔并产生升力：弯折的后缘起到了真飞机升降舵的作用。将机角向中心线折叠虽然增加了纸的层数，但只是把纸向内、向后移动，并没有前移。平衡取决于重量相对于升力的位置，而不是机头看起来有多重。在更大的迎角下，修长的三角翼会从前缘的空气涡流中获得额外升力（Polhamus）。以上所有数据均根据折纸几何形状估算得出。",
+        "模型估算每平方米机翼承受约 198 克的质量（1.9 N/m²），滑翔速度约为 2–3 米/秒。在课堂对比实验中，请使用轻柔、水平的推力。如果你想折一架不裁剪的飞机，请选择整张纸版本。"
+      ]
+    },
+    "de": {
+      "lead": "Delta Comet ist der klassische Pfeil mit schmalen, dreieckigen Flügeln.",
+      "body": [
+        "Dein Schubs bringt ihn in Bewegung. Nach dem Loslassen zieht ihn das Gewicht nach unten und der Luftwiderstand bremst ihn.",
+        "Der Winkel der Hinterkanten kann verändern, ob sich die Nase hebt oder senkt. Ein leichtes Hochbiegen beider Kanten kann einem Pfeil helfen, der abtaucht.",
+        "Vergleiche flache und gebogene Kanten in der Aktivität unten. Unser Modell setzt den Schwerpunkt auf 152 etwa A4 mm hinter die Nase. Für diese Variante fehlen uns noch aufgezeichnete Flüge."
+      ],
+      "grownUps": [
+        "Die Streckung des Delta Comet, ein Maß dafür, wie lang und schlank ein Flügel ist, beträgt 1.03. Seine Vorderkanten sind um 67.5° nach hinten gepfeilt, und der Flügel ist am Rumpf 240 mm und an der Spitze 56 mm tief. Der Schwerpunkt liegt 152 mm hinter der Nase, bei 21 % der mittleren Flügeltiefe. Ein einfaches Flachflügel-Modell setzt den Neutralpunkt, die Stelle, an der zusätzlicher Auftrieb wirkt, wenn sich die Nase hebt, bei 166 mm (30 %). Der Abstand, etwa +9 % der mittleren Tiefe, hält ihn stabil. Aber ein so ausbalancierter flacher Flügel würde sich nur dort einpendeln, wo er keinen Auftrieb erzeugt, und würde daher abtauchen. Durch leichtes Hochbiegen der Hinterkanten drückt die Luft das Heck nach unten, sodass das Flugzeug mit leicht gehobener Nase gleitet und Auftrieb erzeugt: Die gebogenen Kanten übernehmen die Aufgabe des Höhenruders großer Flugzeuge. Ecken zur Mitte zu falten fügt Lagen hinzu, bewegt das Papier aber nach innen und hinten, nicht nach vorn. Gleichgewicht hängt davon ab, wo das Gewicht im Vergleich zum Auftrieb sitzt, nicht davon, wie schwer die Nase aussieht. Bei steileren Winkeln gewinnen schlanke Dreiecksflügel zusätzlichen Auftrieb durch Luftwirbel entlang ihrer Vorderkanten (Polhamus). Alle diese Werte sind Schätzungen aus der Faltgeometrie.",
+        "Das Modell schätzt etwa 198 g Masse pro Quadratmeter Flügel (1.9 N/m²) und eine Gleitgeschwindigkeit von etwa 2–3 m/s. Nutze für den Klassenvergleich einen sanften, waagerechten Schubs. Wähle die Ganzblatt-Version, wenn du ein ungeschnittenes Modell möchtest."
+      ]
+    },
+    "fr": {
+      "lead": "Delta Comet est la fléchette classique aux ailes étroites et triangulaires.",
+      "body": [
+        "Ta poussée le met en mouvement. Après le lâcher, le poids le tire vers le bas et la résistance de l’air le ralentit.",
+        "L’angle des bords arrière peut changer si le nez penche vers le haut ou vers le bas. Une petite courbure vers le haut sur les deux bords peut aider une fléchette qui pique.",
+        "Compare les bords plats et courbés dans l’activité ci-dessous. Notre modèle place le point d’équilibre à environ 152 mm derrière le nez sur A4. Nous avons encore besoin de vols enregistrés pour ce montage."
+      ],
+      "grownUps": [
+        "L’allongement de Delta Comet, qui mesure à quel point une aile est longue et élancée, est de 1.03. Ses bords avant sont en flèche à 67.5°, et l’aile mesure 240 mm de profondeur au corps et 56 mm au bout. Le point d’équilibre est à 152 mm derrière le nez, soit 21 % de la profondeur moyenne de l’aile. Un modèle simple d’aile plate place le foyer, l’endroit où la portance supplémentaire agit quand le nez se relève, à 166 mm (30 %). L’écart, environ +9 % de la profondeur moyenne, le garde stable. Mais une aile plate équilibrée ainsi ne se stabiliserait que là où elle ne produit aucune portance, donc elle piquerait. Relever un peu les bords arrière fait pousser la queue vers le bas par l’air, donc l’avion plane avec le nez légèrement relevé et produit de la portance : les bords pliés font le travail des gouvernes de profondeur d’un grand avion. Plier les coins vers le centre ajoute des couches mais déplace le papier vers l’intérieur et vers l’arrière, pas vers l’avant. L’équilibre dépend de l’endroit où se trouve le poids par rapport à la portance, pas de l’aspect lourd du nez. À des angles plus raides, les ailes triangulaires étroites gagnent une portance supplémentaire grâce aux tourbillons d’air le long de leurs bords avant (Polhamus). Tous ces chiffres sont des estimations tirées de la géométrie du pliage.",
+        "Le modèle estime environ 198 g de masse par mètre carré d’aile (1.9 N/m²) et une vitesse de vol plané d’environ 2–3 m/s. Pour la comparaison en classe, utilise une poussée douce et horizontale. Choisis la version feuille entière si tu veux un montage sans découpe."
+      ]
+    },
+    "it": {
+      "lead": "Delta Comet è il classico dardo con ali strette e triangolari.",
+      "body": [
+        "La tua spinta lo fa partire. Dopo il rilascio, il peso lo tira giù e la resistenza dell'aria lo frena.",
+        "L'angolo dei bordi posteriori può cambiare se il muso si inclina verso l'alto o verso il basso. Una piccola piega verso l'alto su entrambi i bordi può aiutare un dardo che picchia.",
+        "Confronta bordi piatti e piegati nell'attività qui sotto. Il nostro modello colloca il punto di equilibrio a circa 152 mm dietro la punta su A4. Abbiamo ancora bisogno di voli registrati per questa costruzione."
+      ],
+      "grownUps": [
+        "L'allungamento alare di Delta Comet, una misura di quanto è lunga e snella un'ala, è 1.03. I suoi bordi anteriori sono inclinati indietro di 67.5°, e l'ala è profonda 240 mm al corpo e 56 mm all'estremità. Il punto di equilibrio è a 152 mm dietro la punta, al 21 % lungo la profondità media dell'ala. Un semplice modello ad ala piatta colloca il punto neutro, il punto in cui agisce la portanza extra quando il muso si alza, a 166 mm (30 %). Il divario, circa il +9 % della profondità media, lo mantiene stabile. Ma un'ala piatta bilanciata così si stabilizzerebbe solo dove non produce portanza, quindi picchierebbe. Piegare un po' i bordi posteriori verso l'alto fa sì che l'aria spinga la coda verso il basso, così l'aereo plana con il muso leggermente alzato e produce portanza: i bordi piegati fanno il lavoro degli equilibratori di un grande aereo. Piegare gli angoli verso il centro aggiunge strati ma sposta la carta verso l'interno e indietro, non in avanti. L'equilibrio riguarda dove si trova il peso rispetto alla portanza, non quanto sembra pesante la punta. Ad angoli più ripidi, le ali triangolari snelle guadagnano portanza extra dai vortici d'aria lungo i bordi anteriori (Polhamus). Tutte queste cifre sono stime ricavate dalla geometria delle pieghe.",
+        "Il modello stima circa 198 g di massa per metro quadrato d'ala (1.9 N/m²) e una velocità di planata di circa 2–3 m/s. Per il confronto in classe, usa una spinta delicata e dritta. Scegli la versione a foglio intero se vuoi una costruzione senza tagli."
+      ]
+    },
+    "ja": {
+      "lead": "Delta Cometは、細長い三角形の翼を持つ定番のダーツ型です。",
+      "body": [
+        "手で押し出すことで動き出し、手を離れたあとは重力が下に引き、空気抵抗がスピードを落とします。",
+        "後ろのふちの角度によって、機首が上を向くか下を向くかが変わります。両方のふちを少し上向きに曲げると、急降下するダーツを助けられることがあります。",
+        "下のアクティビティで、平らなふちと曲げたふちを比べてみましょう。私たちのモデルでは、A4用紙での重心は機首から約152 mm後ろになります。この機体の飛行記録はまだ集まっていません。"
+      ],
+      "grownUps": [
+        "Delta Cometのアスペクト比（翼の細長さ）は1.03です。前のふちは67.5°後ろに傾いており、翼の奥行きは胴体側で240 mm、翼端で56 mmです。重心は機首から152 mm後ろで、翼の平均奥行きの21 %の位置にあります。単純な平板翼モデルでは、機首が上がったときに余分な揚力が働く中立点は166 mm（30 %）になります。平均奥行きの約+9 %にあたるこの差が機体を安定させています。しかし、このようにバランスを取った平らな翼は、揚力が生まれない角度でしか落ち着かないため、そのままでは急降下してしまいます。後ろのふちを少し上に曲げると、空気が尾部を下に押し下げて機首が少し上がった状態で滑空できるようになり、揚力が生まれます。曲げたふちが大きな飛行機の昇降舵（エレベーター）の役割を果たしているのです。角を中心線に合わせて折ると紙の重なりは増えますが、紙は前ではなく内側と後ろへ移動します。バランスとは、機首が重そうに見えるかではなく、揚力に対して重さがどこにあるかで決まります。角度が急になると、細長い三角翼は前のふちに沿ってできる空気のうずから追加の揚力を得ます（Polhamus）。これらの数値はすべて折り方の形状からの推定値です。",
+        "このモデルでは、翼1平方メートルあたりの質量は約198 g（1.9 N/m²）、滑空速度は約2〜3 m/sと推定されます。教室での比較実験では、水平にやさしく押し出して飛ばしてください。切り込みのない作り方にする場合は、切り取りなしのバージョンを選んでください。"
+      ]
+    },
+    "tr": {
+      "lead": "Delta Comet, dar, üçgen kanatlı klasik ok uçaktır.",
+      "body": [
+        "İtişiniz onu harekete geçirir. Bıraktıktan sonra ağırlık onu aşağı çeker ve hava direnci yavaşlatır.",
+        "Arka kenarların açısı, burnun yukarı mı yoksa aşağı mı eğileceğini değiştirebilir. Her iki kenardaki hafif bir yukarı bükülme, dalış yapan bir ok uçağa yardımcı olabilir.",
+        "Aşağıdaki etkinlikte düz ve bükülmüş kenarları karşılaştırın. Modelimiz A4 üzerinde denge noktasını burnun yaklaşık 152 mm arkasına yerleştiriyor. Bu yapım için hala kaydedilmiş uçuşlara ihtiyacımız var."
+      ],
+      "grownUps": [
+        "Delta Comet'in, bir kanadın ne kadar uzun ve ince olduğunun ölçüsü olan en-boy oranı 1.03'dır. Ön kenarları 67.5° geriye eğimlidir ve kanat gövdede 240 mm, uçta 56 mm derinliğindedir. Denge noktası burnun 152 mm arkasında, kanadın ortalama derinliğinin %21'indedir. Basit bir düz kanat modeli, burun yukarı kalktığında ek kaldırma kuvvetinin etki ettiği nötr noktayı 166 mm'ye (%30) yerleştirir. Ortalama derinliğin yaklaşık %+9'i kadar olan bu fark onu dengede tutar. Ancak bu şekilde dengelenmiş düz bir kanat yalnızca hiç kaldırma üretmediği yerde durur, bu yüzden dalış yapar. Arka kenarları biraz yukarı bükmek havanın kuyruğu aşağı itmesini sağlar, böylece uçak burnu hafifçe yukarıda süzülür ve kaldırma üretir: bükülmüş kenarlar büyük bir uçağın irtifa dümenlerinin işini yapar. Köşeleri ortaya katlamak katman ekler ancak kağıdı öne değil içe ve geriye taşır. Denge, burnun ne kadar ağır göründüğüyle değil, ağırlığın kaldırma kuvvetine göre nerede durduğuyla ilgilidir. Daha dik açılarda, ince üçgen kanatlar ön kenarlarındaki hava girdaplarından ek kaldırma kazanır (Polhamus). Tüm bu değerler katlama geometrisinden elde edilen tahminlerdir.",
+        "Model, kanadın metrekaresi başına yaklaşık 198 g kütle (1.9 N/m²) ve yaklaşık 2–3 m/s süzülme hızı tahmin etmektedir. Sınıf karşılaştırması için nazik, düz bir itiş kullanın. Kesilmemiş bir yapım istiyorsanız tam sayfa versiyonunu seçin."
       ]
     }
   },
@@ -313,6 +873,90 @@
         "Отмечайте место первого касания пола. Если модель задела стену или выскользнула из пальцев, запишите это."
       ],
       "lookFor": "Сравните отметки A и B и отметьте, когда дротик пикировал. Обе группы отметок могут перемешаться."
+    },
+    "pt-BR": {
+      "question": "O que as bordas traseiras fazem?",
+      "prediction": "Dobrar ambas as bordas traseiras para cima mudará onde o dardo toca o chão pela primeira vez?",
+      "steps": [
+        "Dobre um Delta Comet.",
+        "Chame as bordas traseiras planas de A. Para B, dobre para cima uma seção de 15 mm de cada borda traseira ao lado do corpo em cerca de 2 mm.",
+        "Alterne A e B até ter cinco voos com cada ajuste.",
+        "Use a mesma linha de lançamento, nariz nivelado e empurrão suave todas as vezes.",
+        "Marque onde cada voo toca o chão pela primeira vez. Anote quaisquer batidas na parede ou escorregões."
+      ],
+      "lookFor": "Compare as marcas A e B e observe quando o dardo mergulha. Os dois conjuntos de marcas podem se sobrepor."
+    },
+    "zh-Hans": {
+      "question": "后缘有什么作用？",
+      "prediction": "将两侧后缘向上弯折，会改变飞镖机最先触地的位置吗？",
+      "steps": [
+        "折一架 Delta Comet。",
+        "将平直的后缘记为状态 A。对于状态 B，将靠近机身处两侧后缘各 15 毫米宽的一段向上弯折约 2 毫米。",
+        "交替使用状态 A 和状态 B 放飞，直到每种设置各完成五次飞行。",
+        "每次都使用相同的起飞线、保持机头水平，并用同样轻柔的力度推出。",
+        "标记每次飞行最先触地的位置。记下任何撞墙或滑倒的情况。"
+      ],
+      "lookFor": "对比 A 组和 B 组的标记，并记下飞镖机何时出现俯冲。两组标记可能会有重叠。"
+    },
+    "de": {
+      "question": "Was bewirken die Hinterkanten?",
+      "prediction": "Verändert das Hochbiegen beider Hinterkanten, wo der Pfeil zuerst den Boden berührt?",
+      "steps": [
+        "Falte einen Delta Comet.",
+        "Nenne die flachen Hinterkanten A. Für B biege neben dem Rumpf jeweils einen 15 mm breiten Abschnitt jeder Hinterkante um etwa 2 mm hoch.",
+        "Wechsle zwischen A und B ab, bis du fünf Flüge mit jeder Einstellung hast.",
+        "Nutze jedes Mal dieselbe Startlinie, waagerechte Nase und denselben sanften Schubs.",
+        "Markiere, wo jeder Flug zuerst den Boden berührt. Notiere Wandtreffer oder Ausrutscher."
+      ],
+      "lookFor": "Vergleiche die Markierungen von A und B und notiere, wann der Pfeil abtaucht. Die beiden Gruppen können sich überschneiden."
+    },
+    "fr": {
+      "question": "Que font les bords arrière ?",
+      "prediction": "Est-ce que relever les deux bords arrière changera l’endroit où la fléchette touche le sol en premier ?",
+      "steps": [
+        "Plie un Delta Comet.",
+        "Appelle A les bords arrière plats. Pour B, relève d’environ 2 mm une section de 15 mm de chaque bord arrière près du corps.",
+        "Alterne A et B jusqu’à avoir cinq vols avec chaque réglage.",
+        "Utilise la même ligne de lancer, le nez horizontal et une poussée douce à chaque fois.",
+        "Marque l’endroit où chaque vol touche le sol en premier. Note tout choc contre un mur ou toute glissade."
+      ],
+      "lookFor": "Compare les marques A et B et note quand la fléchette pique. Les deux séries de marques peuvent se chevaucher."
+    },
+    "it": {
+      "question": "Cosa fanno i bordi posteriori?",
+      "prediction": "Piegare entrambi i bordi posteriori verso l'alto cambierà il punto in cui il dardo tocca il pavimento per la prima volta?",
+      "steps": [
+        "Piega un Delta Comet.",
+        "Chiama A i bordi posteriori piatti. Per B, piega verso l'alto una sezione di 15 mm di ciascun bordo posteriore vicino al corpo di circa 2 mm.",
+        "Alterna A e B finché non hai cinque voli con ciascuna impostazione.",
+        "Usa sempre la stessa linea di lancio, punta dritta e spinta delicata.",
+        "Segna dove ogni volo tocca il pavimento per la prima volta. Annota eventuali urti contro il muro o scivolamenti."
+      ],
+      "lookFor": "Confronta i segni A e B e annota quando il dardo picchia. I due gruppi di segni possono sovrapporsi."
+    },
+    "ja": {
+      "question": "後ろのふちにはどんな働きがある？",
+      "prediction": "両方の後ろのふちを上に曲げると、ダーツが最初に床に触れる場所は変わるでしょうか？",
+      "steps": [
+        "Delta Cometを1機折ります。",
+        "後ろのふちが平らな状態をAとします。Bでは、胴体のすぐ横にある後ろのふちの15 mmの部分を約2 mm上に曲げます。",
+        "AとBを交互に繰り返し、それぞれの設定で5回ずつ飛ばします。",
+        "毎回同じスタートラインから、機首を水平にして同じくらいのやさしい押し出しで飛ばします。",
+        "それぞれが最初に床に触れた場所に印をつけます。壁に当たったりすべったりしたら記録しておきます。"
+      ],
+      "lookFor": "AとBの印を比べ、ダーツが急降下した回もメモします。2つの印のグループは重なり合うことがあります。"
+    },
+    "tr": {
+      "question": "Arka kenarlar ne işe yarar?",
+      "prediction": "Her iki arka kenarı da yukarı bükmek, ok uçağın yere ilk değdiği yeri değiştirir mi?",
+      "steps": [
+        "Bir Delta Comet katlayın.",
+        "Düz arka kenarlara A deyin. B için, gövdenin yanındaki her arka kenarın 15 mm'lik bir bölümünü yaklaşık 2 mm yukarı bükün.",
+        "Her ayarla beş uçuş yapana kadar A ve B'yi sırayla deneyin.",
+        "Her seferinde aynı fırlatma çizgisini, düz burnu ve nazik itişi kullanın.",
+        "Her uçuşun yere ilk değdiği yeri işaretleyin. Duvara çarpmaları veya kaymaları not edin."
+      ],
+      "lookFor": "A ve B işaretlerini karşılaştırın ve ok uçağın ne zaman dalış yaptığını not edin. İki işaret kümesi üst üste binebilir."
     }
   },
   "why": {
@@ -339,6 +983,62 @@
         "Название отсылает к Ту-144, первому сверхзвуковому пассажирскому самолёту, поднявшемуся в воздух. Он взлетел под Москвой 31 декабря 1968 года. Оба — бесхвостые «треугольники». Ни у одного нет горизонтального хвоста, поэтому оба балансируются подвижными поверхностями на задней кромке крыла. На Ту-144 они называются элевонами. На бумаге это задние кромки, которые вы отгибаете. Поздние Ту-144 получили небольшие убирающиеся крылья у носа для полёта на малой скорости. Бумажный дротик не повторяет изогнутое крыло Ту-144 с двойной стреловидностью."
       ],
       "borrows": "От Ту-144 модель берёт бесхвостый треугольник и элевоны — задние кромки, которые вы отгибаете."
+    },
+    "pt-BR": {
+      "title": "Por que ele existe",
+      "body": [
+        "Este é o dardo que a maioria das pessoas aprende primeiro. Ninguém sabe quem o dobrou pela primeira vez. Open Flight o mediu, desenhou cada dobra em escala e adicionou pontas de 4 mm.",
+        "Seu nome remete ao Tupolev Tu-144, o primeiro avião comercial supersônico a voar. Ele decolou perto de Moscou em 31 de dezembro de 1968. Ambos são deltas sem cauda. Nenhum tem cauda horizontal, então ambos se equilibram com superfícies móveis na borda traseira da asa. No Tu-144 elas são chamadas de elevons. No papel, são as bordas traseiras que você dobra. Tu-144 posteriores adicionaram pequenas asas retráteis perto do nariz para ajudar em baixa velocidade. O dardo de papel não copia a asa curva e duplamente enflechada do Tu-144."
+      ],
+      "borrows": "Ele pega emprestado o delta sem cauda do Tu-144 e seus elevons, as bordas traseiras que você dobra."
+    },
+    "zh-Hans": {
+      "title": "设计渊源",
+      "body": [
+        "这是大多数人最先学会的飞镖机，没有人知道最初是谁发明了它。Open Flight 测量了它的尺寸，按比例绘制了每一条折痕，并加上了 4 毫米高的翼尖。",
+        "它的名字致敬图波列夫 Tu-144——世界上第一款首飞的超音速客机。它于 1968 年 31 月在莫斯科附近起飞。两者都是无尾三角翼飞机，都没有水平尾翼，因此都依靠机翼后缘的活动面来保持平衡。在 Tu-144 上，这些活动面叫做升降副翼；在纸飞机上，它们就是你弯折的后缘。后来的图--144 在机头附近增加了可收放的小翼，以改善低速性能。这架纸飞镖机并没有模仿 Tu-144 弯曲的双后掠机翼。"
+      ],
+      "borrows": "它借鉴了 Tu-144 的无尾三角翼及其升降副翼——也就是你弯折的后缘。"
+    },
+    "de": {
+      "title": "Warum es ihn gibt",
+      "body": [
+        "Das ist der Pfeil, den die meisten zuerst lernen. Niemand weiß, wer ihn zuerst gefaltet hat. Open Flight hat ihn vermessen, jeden Falz maßstabsgetreu gezeichnet und 4 mm hohe Spitzen ergänzt.",
+        "Sein Name verweist auf die Tupolev Tu-144, das erste Überschall-Verkehrsflugzeug, das flog. Sie startete am 31. Dezember 1968 bei Moskau. Beide sind schwanzlose Deltas. Keines hat ein Höhenleitwerk, daher halten beide das Gleichgewicht mit beweglichen Flächen an der Flügelhinterkante. Bei der Tu-144 heißen sie Elevons. Auf Papier sind es die Hinterkanten, die du biegst. Spätere Tu-144 bekamen kleine ausfahrbare Flügel nahe der Nase für langsame Geschwindigkeiten. Der Papierpfeil kopiert nicht den geschwungenen, doppelt gepfeilten Flügel der Tu-144."
+      ],
+      "borrows": "Er übernimmt den schwanzlosen Deltaflügel der Tu-144 und ihre Elevons, die Hinterkanten, die du biegst."
+    },
+    "fr": {
+      "title": "Pourquoi il existe",
+      "body": [
+        "C’est la fléchette que la plupart des gens apprennent en premier. Personne ne sait qui l’a pliée en premier. Open Flight l’a mesurée, a dessiné chaque pli à l’échelle et a ajouté des pointes de 4 mm.",
+        "Son nom fait référence au Tupolev Tu-144, le premier avion de ligne supersonique à voler. Il a décollé près de Moscou le 31 décembre 1968. Les deux sont des deltas sans queue. Aucun n’a d’empennage horizontal, donc les deux s’équilibrent avec des surfaces mobiles sur le bord arrière de l’aile. Sur le Tu-144, on les appelle des élevons. Sur le papier, ce sont les bords arrière que tu plies. Plus tard, les Tu-144 ont ajouté de petites ailes rétractables près du nez pour aider à basse vitesse. La fléchette en papier ne copie pas l’aile courbe à double flèche du Tu-144."
+      ],
+      "borrows": "Elle emprunte au Tu-144 son delta sans queue et ses élevons, les bords arrière que tu plies."
+    },
+    "it": {
+      "title": "Perché esiste",
+      "body": [
+        "Questo è il dardo che la maggior parte delle persone impara per primo. Nessuno sa chi lo abbia piegato per primo. Open Flight lo ha misurato, ha disegnato ogni piega in scala e ha aggiunto estremità da 4 mm.",
+        "Il suo nome richiama il Tupolev Tu-144, il primo aereo di linea supersonico a volare. Decollò vicino a Mosca il 31 dicembre 1968. Entrambi sono delta senza coda. Nessuno dei due ha una coda orizzontale, quindi entrambi si bilanciano con superfici mobili sul bordo posteriore dell'ala. Sul Tu-144 si chiamano elevoni. Sulla carta, sono i bordi posteriori che pieghi. I Tu-144 successivi aggiunsero piccole ali retrattili vicino al muso per aiutare a bassa velocità. Il dardo di carta non copia l'ala curva a doppia freccia del Tu-144."
+      ],
+      "borrows": "Prende in prestito il delta senza coda del Tu-144 e i suoi elevoni, i bordi posteriori che pieghi."
+    },
+    "ja": {
+      "title": "誕生の理由",
+      "body": [
+        "これは多くの人が最初に覚える定番のダーツです。誰が最初に折ったのかは分かっていません。Open Flightが寸法を測り、すべての折り目を縮尺どおりに描き、4 mmの翼端を加えました。",
+        "名前の由来となったツポレフ Tu-144 は、世界で初めて飛行した超音速旅客機で、1968年12月31日にモスクワ近郊から初飛行しました。どちらも水平尾翼のない無尾翼デルタ機であり、翼の後ろのふちにある可動面でバランスを取ります。Tu-144ではこれをエレボンと呼び、紙飛行機では手で曲げる後ろのふちにあたります。のちのTu-144には、低速時の飛行を助けるために機首付近に収納式の小さな翼が追加されました。この紙のダーツは、Tu-144の曲線を描いた二重後退翼までは再現していません。"
+      ],
+      "borrows": "Tu-144の無尾翼デルタと、手で曲げる後ろのふちにあたるエレボンの考え方を受け継いでいます。"
+    },
+    "tr": {
+      "title": "Neden var",
+      "body": [
+        "Bu, çoğu insanın ilk öğrendiği ok uçaktır. İlk kimin katladığını kimse bilmiyor. Open Flight onu ölçtü, her katlamayı ölçekli çizdi ve 4 mm'lik uçlar ekledi.",
+        "Adı, uçan ilk süpersonik yolcu uçağı Tupolev Tu-144'e işaret eder. 31 Aralık 1968'de Moskova yakınlarından havalandı. İkisi de kuyruksuz deltadır. İkisinin de yatay kuyruğu yoktur, bu yüzden ikisi de kanadın arka kenarındaki hareketli yüzeylerle dengelenir. Tu-144'te bunlara elevon denir. Kağıtta ise büktüğünüz arka kenarlardır. Daha sonraki Tu-144'ler düşük hızda yardımcı olması için burnun yakınında küçük açılır kanatlar ekledi. Kağıt ok uçak, Tu-144'ün kavisli, çift ok açılı kanadını kopyalamaz."
+      ],
+      "borrows": "Tu-144'ün kuyruksuz deltasını ve elevonlarını, yani büktüğünüz arka kenarları ödünç alır."
     }
   },
   "facts": {
@@ -437,6 +1137,230 @@
         "value": "Традиционный дротик с добавленными законцовками 4 мм",
         "evidence": null
       }
+    ],
+    "pt-BR": [
+      {
+        "label": "Tempo de montagem",
+        "value": "10–15 min · 6 passos",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Você precisa de",
+        "value": "1 folha de A4 ou US Letter · tesoura",
+        "evidence": null
+      },
+      {
+        "label": "Ponto de equilíbrio",
+        "value": "152 mm atrás do nariz (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Envergadura",
+        "value": "152 mm, pontas dobradas para cima (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Voo esperado",
+        "value": "Dardo rápido · aguardando registros de voo",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Dobrar",
+        "value": "O dardo tradicional, com pontas de 4 mm adicionadas",
+        "evidence": null
+      }
+    ],
+    "zh-Hans": [
+      {
+        "label": "制作时间",
+        "value": "10–15 分钟 · 6 个步骤",
+        "evidence": "estimate"
+      },
+      {
+        "label": "所需材料",
+        "value": "1 张 A4 或 US Letter 纸 · 剪刀",
+        "evidence": null
+      },
+      {
+        "label": "重心位置",
+        "value": "机头后方 152 毫米 (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "翼展",
+        "value": "152 毫米，翼尖向上折起 (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "预期飞行表现",
+        "value": "快速飞镖机 · 等待飞行记录",
+        "evidence": "estimate"
+      },
+      {
+        "label": "折叠",
+        "value": "传统飞镖机，增加了 4 毫米高的翼尖",
+        "evidence": null
+      }
+    ],
+    "de": [
+      {
+        "label": "Bauzeit",
+        "value": "10–15 Min. · 6 Schritte",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Du brauchst",
+        "value": "1 Blatt A4 oder US Letter · Schere",
+        "evidence": null
+      },
+      {
+        "label": "Schwerpunkt",
+        "value": "152 mm hinter der Nase (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Spannweite",
+        "value": "152 mm, Spitzen hochgefaltet (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Erwarteter Flug",
+        "value": "Schneller Pfeil · wartet auf Flugdaten",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Falten",
+        "value": "Der klassische Pfeil, ergänzt um 4 mm hohe Spitzen",
+        "evidence": null
+      }
+    ],
+    "fr": [
+      {
+        "label": "Temps de montage",
+        "value": "10–15 min · 6 étapes",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Il vous faut",
+        "value": "1 feuille de A4 ou US Letter · ciseaux",
+        "evidence": null
+      },
+      {
+        "label": "Point d'équilibre",
+        "value": "152 mm derrière le nez (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Envergure",
+        "value": "152 mm, pointes relevées (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Vol attendu",
+        "value": "Fléchette rapide · en attente de relevés de vol",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Plier",
+        "value": "La fléchette traditionnelle, avec des pointes de 4 mm ajoutées",
+        "evidence": null
+      }
+    ],
+    "it": [
+      {
+        "label": "Tempo di costruzione",
+        "value": "10–15 min · 6 passaggi",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Ti serve",
+        "value": "1 foglio di A4 o US Letter · forbici",
+        "evidence": null
+      },
+      {
+        "label": "Punto di equilibrio",
+        "value": "152 mm dietro la punta (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Apertura alare",
+        "value": "152 mm, estremità piegate verso l'alto (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Volo previsto",
+        "value": "Dardo veloce · in attesa di record di volo",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Piega",
+        "value": "Il dardo tradizionale, con estremità da 4 mm aggiunte",
+        "evidence": null
+      }
+    ],
+    "ja": [
+      {
+        "label": "製作時間",
+        "value": "10〜15 分 · 6 ステップ",
+        "evidence": "estimate"
+      },
+      {
+        "label": "必要なもの",
+        "value": "A4 または US Letter の紙 1枚 · はさみ",
+        "evidence": null
+      },
+      {
+        "label": "バランスポイント",
+        "value": "機首から 152 mm 後ろ（A4）",
+        "evidence": "estimate"
+      },
+      {
+        "label": "翼幅",
+        "value": "152 mm、翼端を上向きに折る（A4）",
+        "evidence": "estimate"
+      },
+      {
+        "label": "予想される飛び方",
+        "value": "高速ダーツ · 飛行記録を募集中",
+        "evidence": "estimate"
+      },
+      {
+        "label": "折る",
+        "value": "定番のダーツに 4 mm の翼端を追加",
+        "evidence": null
+      }
+    ],
+    "tr": [
+      {
+        "label": "Yapım süresi",
+        "value": "10–15 dk · 6 adım",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Gerekenler",
+        "value": "1 sayfa A4 veya US Letter · makas",
+        "evidence": null
+      },
+      {
+        "label": "Denge noktası",
+        "value": "Burnun 152 mm arkasında (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Kanat açıklığı",
+        "value": "152 mm, uçlar yukarı katlı (A4)",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Beklenen uçuş",
+        "value": "Hızlı ok uçak · uçuş kayıtları bekleniyor",
+        "evidence": "estimate"
+      },
+      {
+        "label": "Katla",
+        "value": "4 mm'lik uçlar eklenmiş geleneksel ok uçak",
+        "evidence": null
+      }
     ]
   },
   "references": [
@@ -446,7 +1370,14 @@
       "note": {
         "en": "How a raised back edge pitches the nose up.",
         "es": "Cómo un borde trasero levantado sube el morro.",
-        "ru": "Как поднятая задняя кромка поднимает нос."
+        "ru": "Как поднятая задняя кромка поднимает нос.",
+        "pt-BR": "Como uma borda traseira levantada empina o nariz para cima.",
+        "zh-Hans": "翘起的后缘如何让机头仰起。",
+        "de": "Wie eine hochgebogene Hinterkante die Nase anhebt.",
+        "fr": "Comment un bord arrière relevé fait cabrer le nez.",
+        "it": "Come un bordo posteriore alzato fa cabrare il muso.",
+        "ja": "持ち上げたうしろのふちが、どうやって機首を上げるか。",
+        "tr": "Yukarı kaldırılmış bir arka kenarın burnu nasıl yukarı eğdiği."
       }
     },
     {
@@ -455,7 +1386,14 @@
       "note": {
         "en": "Where the weight acts, and how to find it.",
         "es": "Dónde actúa el peso y cómo encontrarlo.",
-        "ru": "Где действует вес и как его найти."
+        "ru": "Где действует вес и как его найти.",
+        "pt-BR": "Onde o peso atua e como encontrá-lo.",
+        "zh-Hans": "重力的作用点在哪里，以及如何找到它。",
+        "de": "Wo das Gewicht angreift und wie man es findet.",
+        "fr": "Où le poids agit, et comment le trouver.",
+        "it": "Dove agisce il peso e come trovarlo.",
+        "ja": "重さがどこに働くか、そしてその見つけ方。",
+        "tr": "Ağırlığın nereye etki ettiği ve nasıl bulunacağı."
       }
     },
     {
@@ -464,7 +1402,14 @@
       "note": {
         "en": "Balance ahead of the lift, nose folds and a bent-up back edge.",
         "es": "El equilibrio por delante de la sustentación, los pliegues del morro y el borde trasero levantado.",
-        "ru": "Центр тяжести впереди подъёмной силы, сгибы носа и отогнутая вверх задняя кромка."
+        "ru": "Центр тяжести впереди подъёмной силы, сгибы носа и отогнутая вверх задняя кромка.",
+        "pt-BR": "Equilíbrio à frente da sustentação, dobras no nariz e uma borda traseira dobrada para cima.",
+        "zh-Hans": "重心在升力中心之前、机头折叠与向上弯折的后缘。",
+        "de": "Schwerpunkt vor dem Auftrieb, Nasenfaltungen und eine hochgebogene Hinterkante.",
+        "fr": "L'équilibre devant la portance, les plis du nez et un bord arrière relevé.",
+        "it": "Equilibrio davanti alla portanza, pieghe del muso e un bordo posteriore piegato in su.",
+        "ja": "揚力より前のバランス、機首の折り方、上に曲げたうしろのふち。",
+        "tr": "Kaldırmanın önünde denge, burun katları ve yukarı bükülmüş arka kenar."
       }
     },
     {
@@ -473,7 +1418,14 @@
       "note": {
         "en": "The real aircraft’s wing and its flight tests.",
         "es": "El ala del avión real y sus ensayos en vuelo.",
-        "ru": "Крыло настоящего самолёта и его лётные испытания."
+        "ru": "Крыло настоящего самолёта и его лётные испытания.",
+        "pt-BR": "A asa da aeronave real e seus testes de voo.",
+        "zh-Hans": "真实飞机的机翼及其试飞。",
+        "de": "Der Flügel des echten Flugzeugs und seine Flugtests.",
+        "fr": "L'aile du vrai avion et ses essais en vol.",
+        "it": "L'ala dell'aereo vero e i suoi voli di prova.",
+        "ja": "実機のつばさとその飛行テスト。",
+        "tr": "Gerçek uçağın kanadı ve uçuş testleri."
       }
     },
     {
@@ -482,7 +1434,14 @@
       "note": {
         "en": "A Tu-144 you can see today.",
         "es": "Un Tu-144 que puedes ver hoy.",
-        "ru": "Ту-144, который можно увидеть сегодня."
+        "ru": "Ту-144, который можно увидеть сегодня.",
+        "pt-BR": "Um Tu-144 que você pode ver hoje.",
+        "zh-Hans": "你今天依然能看到的一架 Tu-144。",
+        "de": "Ein Tu-144, das du heute noch sehen kannst.",
+        "fr": "Un Tu-144 que vous pouvez voir aujourd'hui.",
+        "it": "Un Tu-144 che puoi vedere oggi.",
+        "ja": "今日見ることができる Tu-144。",
+        "tr": "Bugün görebileceğiniz bir Tu-144."
       }
     },
     {
@@ -491,7 +1450,14 @@
       "note": {
         "en": "Extra lift from the vortices over sharp edges.",
         "es": "La sustentación extra de los vórtices sobre bordes afilados.",
-        "ru": "Дополнительная подъёмная сила вихрей над острыми кромками."
+        "ru": "Дополнительная подъёмная сила вихрей над острыми кромками.",
+        "pt-BR": "Sustentação extra dos vórtices sobre bordas afiadas.",
+        "zh-Hans": "尖锐边缘上方涡流带来的额外升力。",
+        "de": "Zusätzlicher Auftrieb durch Wirbel über scharfen Kanten.",
+        "fr": "Portance supplémentaire due aux tourbillons au-dessus des bords tranchants.",
+        "it": "Portanza extra dai vortici sopra i bordi affilati.",
+        "ja": "とがったふちの上にできるうずからの追加の揚力。",
+        "tr": "Keskin kenarların üzerindeki girdaplardan gelen ekstra kaldırma kuvveti."
       }
     }
   ],
@@ -499,7 +1465,14 @@
     "urlTemplate": {
       "en": "https://openflight.design/airplanes/tupolev-tu144/{?colors,paper}",
       "es": "https://openflight.design/es/airplanes/tupolev-tu144/{?colors,paper}",
-      "ru": "https://openflight.design/ru/airplanes/tupolev-tu144/{?colors,paper}"
+      "ru": "https://openflight.design/ru/airplanes/tupolev-tu144/{?colors,paper}",
+      "pt-BR": "https://openflight.design/airplanes/tupolev-tu144/%7B?colors,paper}",
+      "zh-Hans": "https://openflight.design/airplanes/tupolev-tu144/%7B?colors,paper}",
+      "de": "https://openflight.design/airplanes/tupolev-tu144/%7B?colors,paper}",
+      "fr": "https://openflight.design/airplanes/tupolev-tu144/%7B?colors,paper}",
+      "it": "https://openflight.design/airplanes/tupolev-tu144/%7B?colors,paper}",
+      "ja": "https://openflight.design/airplanes/tupolev-tu144/%7B?colors,paper}",
+      "tr": "https://openflight.design/airplanes/tupolev-tu144/%7B?colors,paper}"
     },
     "parameters": [
       {
@@ -531,6 +1504,48 @@
             "festival": "Праздничные цвета",
             "pencil": "Графит",
             "airshow": "Авиашоу"
+          },
+          "pt-BR": {
+            "heritage": "Listras clássicas",
+            "festival": "Cores de festival",
+            "pencil": "Grafite",
+            "airshow": "Show aéreo"
+          },
+          "zh-Hans": {
+            "heritage": "经典条纹",
+            "festival": "节日色彩",
+            "pencil": "石墨灰",
+            "airshow": "航展涂装"
+          },
+          "de": {
+            "heritage": "Traditionsstreifen",
+            "festival": "Festivalfarben",
+            "pencil": "Graphit",
+            "airshow": "Flugshow"
+          },
+          "fr": {
+            "heritage": "Rayures classiques",
+            "festival": "Couleurs de festival",
+            "pencil": "Graphite",
+            "airshow": "Meeting aérien"
+          },
+          "it": {
+            "heritage": "Strisce classiche",
+            "festival": "Colori da festival",
+            "pencil": "Grafite",
+            "airshow": "Airshow"
+          },
+          "ja": {
+            "heritage": "ヘリテージ・ストライプ",
+            "festival": "フェスティバル・カラー",
+            "pencil": "グラファイト",
+            "airshow": "エアショー"
+          },
+          "tr": {
+            "heritage": "Miras şeritleri",
+            "festival": "Festival renkleri",
+            "pencil": "Grafit",
+            "airshow": "Hava gösterisi"
           }
         }
       },
@@ -556,7 +1571,14 @@
     "url": {
       "en": "https://openflight.design/planes.html?lang=en&model=tupolev-tu144",
       "es": "https://openflight.design/planes.html?lang=es&model=tupolev-tu144",
-      "ru": "https://openflight.design/planes.html?lang=ru&model=tupolev-tu144"
+      "ru": "https://openflight.design/planes.html?lang=ru&model=tupolev-tu144",
+      "pt-BR": "https://openflight.design/pt-br/planes.html?model=tupolev-tu144",
+      "zh-Hans": "https://openflight.design/zh-hans/planes.html?model=tupolev-tu144",
+      "de": "https://openflight.design/de/planes.html?model=tupolev-tu144",
+      "fr": "https://openflight.design/fr/planes.html?model=tupolev-tu144",
+      "it": "https://openflight.design/it/planes.html?model=tupolev-tu144",
+      "ja": "https://openflight.design/ja/planes.html?model=tupolev-tu144",
+      "tr": "https://openflight.design/tr/planes.html?model=tupolev-tu144"
     },
     "urlTemplate": "https://openflight.design/planes.html?model=tupolev-tu144{&lang,paper,edge,keel,tips,livery,view}",
     "parameters": [
@@ -638,6 +1660,48 @@
             "festival": "Праздничные цвета",
             "pencil": "Графит",
             "airshow": "Авиашоу"
+          },
+          "pt-BR": {
+            "heritage": "Listras clássicas",
+            "festival": "Cores de festival",
+            "pencil": "Grafite",
+            "airshow": "Show aéreo"
+          },
+          "zh-Hans": {
+            "heritage": "经典条纹",
+            "festival": "节日色彩",
+            "pencil": "石墨灰",
+            "airshow": "航展涂装"
+          },
+          "de": {
+            "heritage": "Traditionsstreifen",
+            "festival": "Festivalfarben",
+            "pencil": "Graphit",
+            "airshow": "Flugshow"
+          },
+          "fr": {
+            "heritage": "Rayures classiques",
+            "festival": "Couleurs de festival",
+            "pencil": "Graphite",
+            "airshow": "Meeting aérien"
+          },
+          "it": {
+            "heritage": "Strisce classiche",
+            "festival": "Colori da festival",
+            "pencil": "Grafite",
+            "airshow": "Airshow"
+          },
+          "ja": {
+            "heritage": "ヘリテージ・ストライプ",
+            "festival": "フェスティバル・カラー",
+            "pencil": "グラファイト",
+            "airshow": "エアショー"
+          },
+          "tr": {
+            "heritage": "Miras şeritleri",
+            "festival": "Festival renkleri",
+            "pencil": "Grafit",
+            "airshow": "Hava gösterisi"
           }
         }
       },
@@ -671,18 +1735,39 @@
     "page": {
       "en": "https://openflight.design/print/#m=tupolev-tu144&paper=a4",
       "es": "https://openflight.design/es/print/#m=tupolev-tu144&paper=a4",
-      "ru": "https://openflight.design/ru/print/#m=tupolev-tu144&paper=a4"
+      "ru": "https://openflight.design/ru/print/#m=tupolev-tu144&paper=a4",
+      "pt-BR": "https://openflight.design/pt-br/print/#m=tupolev-tu144&paper=a4",
+      "zh-Hans": "https://openflight.design/zh-hans/print/#m=tupolev-tu144&paper=a4",
+      "de": "https://openflight.design/de/print/#m=tupolev-tu144&paper=a4",
+      "fr": "https://openflight.design/fr/print/#m=tupolev-tu144&paper=a4",
+      "it": "https://openflight.design/it/print/#m=tupolev-tu144&paper=a4",
+      "ja": "https://openflight.design/ja/print/#m=tupolev-tu144&paper=a4",
+      "tr": "https://openflight.design/tr/print/#m=tupolev-tu144&paper=a4"
     },
     "single": {
       "A4": {
         "en": "https://openflight.design/print/singles/A4-a4-en.pdf",
         "es": "https://openflight.design/print/singles/A4-a4-es.pdf",
-        "ru": "https://openflight.design/print/singles/A4-a4-ru.pdf"
+        "ru": "https://openflight.design/print/singles/A4-a4-ru.pdf",
+        "pt-BR": "https://openflight.design/downloads/pt-br/print/singles/A4-a4-pt-BR.pdf",
+        "zh-Hans": "https://openflight.design/downloads/zh-hans/print/singles/A4-a4-zh-Hans.pdf",
+        "de": "https://openflight.design/downloads/de/print/singles/A4-a4-de.pdf",
+        "fr": "https://openflight.design/downloads/fr/print/singles/A4-a4-fr.pdf",
+        "it": "https://openflight.design/downloads/it/print/singles/A4-a4-it.pdf",
+        "ja": "https://openflight.design/downloads/ja/print/singles/A4-a4-ja.pdf",
+        "tr": "https://openflight.design/downloads/tr/print/singles/A4-a4-tr.pdf"
       },
       "US_LETTER": {
         "en": "https://openflight.design/print/singles/A4-letter-en.pdf",
         "es": "https://openflight.design/print/singles/A4-letter-es.pdf",
-        "ru": "https://openflight.design/print/singles/A4-letter-ru.pdf"
+        "ru": "https://openflight.design/print/singles/A4-letter-ru.pdf",
+        "pt-BR": "https://openflight.design/downloads/pt-br/print/singles/A4-letter-pt-BR.pdf",
+        "zh-Hans": "https://openflight.design/downloads/zh-hans/print/singles/A4-letter-zh-Hans.pdf",
+        "de": "https://openflight.design/downloads/de/print/singles/A4-letter-de.pdf",
+        "fr": "https://openflight.design/downloads/fr/print/singles/A4-letter-fr.pdf",
+        "it": "https://openflight.design/downloads/it/print/singles/A4-letter-it.pdf",
+        "ja": "https://openflight.design/downloads/ja/print/singles/A4-letter-ja.pdf",
+        "tr": "https://openflight.design/downloads/tr/print/singles/A4-letter-tr.pdf"
       }
     }
   },
@@ -698,22 +1783,50 @@
     "scope": {
       "en": "The printable sheets and guides for models A1–A8, B1–B3 and F1–F3, their fold, cut and build drawings and steps, the model drawings and colour schemes, and the settings files the labs export.",
       "es": "Las hojas y guías imprimibles de los modelos A1–A8, B1–B3 y F1–F3, sus dibujos y pasos de plegado, corte y montaje, los dibujos de los modelos y sus combinaciones de colores, y los archivos de ajustes que exportan los laboratorios.",
-      "ru": "Листы и инструкции для печати моделей A1–A8, B1–B3 и F1–F3, их схемы и шаги сгибания, вырезания и сборки, рисунки моделей и их раскраски, а также файлы настроек, которые сохраняют лаборатории."
+      "ru": "Листы и инструкции для печати моделей A1–A8, B1–B3 и F1–F3, их схемы и шаги сгибания, вырезания и сборки, рисунки моделей и их раскраски, а также файлы настроек, которые сохраняют лаборатории.",
+      "pt-BR": "As folhas e guias para impressão dos modelos A1–A8, B1–B3 e F1–F3, seus desenhos e passos de dobra, corte e montagem, os desenhos dos modelos e esquemas de cores, e os arquivos de configuração exportados pelos laboratórios.",
+      "zh-Hans": "模型 A1–A8、B1–B3 和 F1–F3 的可打印图纸与指南，其折叠、裁剪和制作图纸与步骤，模型绘图与配色方案，以及实验室导出的设置文件。",
+      "de": "Die druckbaren Blätter und Anleitungen für die Modelle A1–A8, B1–B3 und F1–F3, ihre Falt-, Schnitt- und Bauzeichnungen sowie Schritte, die Modellzeichnungen und Farbschemata sowie die von den Laboren exportierten Einstellungsdateien.",
+      "fr": "Les feuilles et guides imprimables pour les modèles A1–A8, B1–B3 et F1–F3, leurs dessins et étapes de pliage, découpe et construction, les dessins et palettes de couleurs des modèles, et les fichiers de réglages exportés par les laboratoires.",
+      "it": "I fogli stampabili e le guide per i modelli A1–A8, B1–B3 e F1–F3, i loro disegni e passaggi di piegatura, taglio e costruzione, i disegni dei modelli e gli schemi di colori, e i file di impostazioni esportati dai laboratori.",
+      "ja": "モデルA1–A8、B1–B3、F1–F3の印刷用シートとガイド、折り・切り・組み立ての図面と手順、モデル図と配色、およびラボからエクスポートされる設定ファイル。",
+      "tr": "A1–A8, B1–B3 ve F1–F3 modelleri için yazdırılabilir sayfalar ve rehberler; katlama, kesme ve yapım çizimleri ile adımları; model çizimleri ve renk şemaları ile laboratuvarların dışa aktardığı ayar dosyaları."
     },
     "summary": {
       "en": "Print it, share it, adapt it or translate it for any non-commercial purpose, as long as you credit Open Flight. Selling it or using it commercially needs our permission.",
       "es": "Puedes imprimirlo, compartirlo, adaptarlo o traducirlo con cualquier fin no comercial, siempre que cites a Open Flight. Para venderlo o usarlo con fines comerciales, necesitas nuestro permiso.",
-      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение."
+      "ru": "Модель можно печатать, распространять, изменять и переводить для любых некоммерческих целей, если указать Open Flight. Для продажи или коммерческого использования нужно наше разрешение.",
+      "pt-BR": "Imprima, compartilhe, adapte ou traduza para qualquer finalidade não comercial, desde que dê crédito a Open Flight. Vender ou usar comercialmente requer nossa permissão.",
+      "zh-Hans": "你可以出于任何非商业目的打印、分享、改编或翻译它，只要注明 Open Flight 即可。销售或用于商业用途需经我们许可。",
+      "de": "Drucke, teile, passe an oder übersetze es für jeden nicht-kommerziellen Zweck, solange du Open Flight nennst. Für den Verkauf oder die kommerzielle Nutzung ist unsere Erlaubnis nötig.",
+      "fr": "Imprimez-le, partagez-le, adaptez-le ou traduisez-le pour tout usage non commercial, tant que vous créditez Open Flight. Le vendre ou l'utiliser à des fins commerciales nécessite notre autorisation.",
+      "it": "Stampalo, condividilo, adattalo o traducilo per qualsiasi scopo non commerciale, purché citi Open Flight. Venderlo o usarlo commercialmente richiede il nostro permesso.",
+      "ja": "Open Flightへのクレジットを表記すれば、あらゆる非営利目的で印刷、共有、改変、翻訳できます。販売や商業利用には許可が必要です。",
+      "tr": "Open Flight'a atıf yaptığın sürece ticari olmayan herhangi bir amaç için yazdır, paylaş, uyarla veya çevir. Satmak veya ticari olarak kullanmak için iznimiz gerekir."
     }
   },
   "creditHtml": {
     "en": "<a href=\"https://openflight.design/airplanes/tupolev-tu144/\">Delta Comet</a> (A4) by <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
     "es": "<a href=\"https://openflight.design/es/airplanes/tupolev-tu144/\">«Cometa delta»</a> (A4), de <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "ru": "<a href=\"https://openflight.design/ru/airplanes/tupolev-tu144/\">«Дельта-комета»</a> (A4), <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
+    "ru": "<a href=\"https://openflight.design/ru/airplanes/tupolev-tu144/\">«Дельта-комета»</a> (A4), <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "pt-BR": "<a href=\"https://openflight.design/airplanes/tupolev-tu144/\">Delta Comet</a> (A4) por <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "zh-Hans": "<a href=\"https://openflight.design/airplanes/tupolev-tu144/\">Delta Comet</a>（A4），作者 <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "de": "<a href=\"https://openflight.design/airplanes/tupolev-tu144/\">Delta Comet</a> (A4) von <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "fr": "<a href=\"https://openflight.design/airplanes/tupolev-tu144/\">Delta Comet</a> (A4) par <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "it": "<a href=\"https://openflight.design/airplanes/tupolev-tu144/\">Delta Comet</a> (A4) di <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "ja": "<a href=\"https://openflight.design/airplanes/tupolev-tu144/\">Delta Comet</a> (A4) 作：<a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "tr": "<a href=\"https://openflight.design/airplanes/tupolev-tu144/\">Delta Comet</a> (A4) · Tasarım: <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
   },
   "evidence": {
     "en": "No Open Flight design has a recorded test flight yet. Performance figures are model estimates. Build it, launch it and record what happens before you describe how it flies.",
     "es": "Ningún diseño de Open Flight tiene todavía un vuelo de prueba registrado. Las cifras de rendimiento son estimaciones del modelo. Constrúyelo, lánzalo y anota lo que pasa antes de describir cómo vuela.",
-    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает."
+    "ru": "Ни у одной модели Open Flight пока нет записанного испытательного полёта. Лётные характеристики — оценки модели. Соберите её, запустите и запишите результат, прежде чем описывать, как она летает.",
+    "pt-BR": "Nenhum modelo Open Flight tem um voo de teste registrado ainda. Os números de desempenho são estimativas do modelo. Construa-o, lance-o e registre o que acontece antes de descrever como ele voa.",
+    "zh-Hans": "目前还没有 Open Flight 设计的试飞记录。性能数据为模型估算值。在描述它的飞行表现前，请先制作、投掷并记录实际飞行情况。",
+    "de": "Für noch kein Open Flight-Design gibt es einen aufgezeichneten Testflug. Die Leistungsdaten sind Modellschätzungen. Baue es, starte es und halte fest, was passiert, bevor du beschreibst, wie es fliegt.",
+    "fr": "Aucun modèle Open Flight n’a encore de vol d’essai enregistré. Les chiffres de performance sont des estimations. Construis-le, lance-le et note ce qui se passe avant de décrire comment il vole.",
+    "it": "Nessun progetto Open Flight ha ancora un volo di prova registrato. I dati sulle prestazioni sono stime del modello. Costruiscilo, lancialo e annota cosa succede prima di descrivere come vola.",
+    "ja": "Open Flightの機体には、まだ記録されたテスト飛行がありません。性能の数値はモデルの推定値です。飛び方を説明する前に、まず作って飛ばし、どう飛んだかを記録しましょう。",
+    "tr": "Henüz hiçbir Open Flight tasarımının kayıtlı bir deneme uçuşu yok. Performans değerleri model tahminleridir. Nasıl uçtuğunu tanımlamadan önce onu yapın, fırlatın ve ne olduğunu kaydedin."
   }
 }

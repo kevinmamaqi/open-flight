@@ -1,0 +1,3846 @@
+{
+  "files": [
+    {
+      "source": "assets/book/samples/flight-book-A4-en.pdf",
+      "pages": 67,
+      "sha256": "598ab9784ba18c35fb247024deda7def80eee179de630d94543fa8775f924d86"
+    },
+    {
+      "source": "assets/motor/OF-M0-r1-A4.pdf",
+      "pages": 1,
+      "sha256": "5606835289d7d5cbb0b0754e284672ff9204239b42023c6bd3fb84e5876c38a2"
+    },
+    {
+      "source": "assets/motor/OF-M0-r1-Letter.pdf",
+      "pages": 1,
+      "sha256": "cee195640027aeec105261aa7b455d2110de6ade9ebf98b83f9e627d929484fa"
+    },
+    {
+      "source": "assets/objects/flight-lab-A4-en-indigo.pdf",
+      "pages": 3,
+      "sha256": "38adbf6f594dcdda78108308c6bb4af4d4e5cc6566b43fda0eec5d610a004af9"
+    },
+    {
+      "source": "assets/objects/flight-lab-A4-en-sunset.pdf",
+      "pages": 3,
+      "sha256": "c3e836b663d3ae7f12544cd3200b2f401fdd8923210ace41f3f5a827d05270b1"
+    },
+    {
+      "source": "assets/objects/flight-lab-A4-en.pdf",
+      "pages": 3,
+      "sha256": "9d7687cdea5bd1ec95c22aafed94e216e85662ed9a209f8053c48ff5abb07b44"
+    },
+    {
+      "source": "assets/objects/flight-lab-US_LETTER-en-indigo.pdf",
+      "pages": 3,
+      "sha256": "c51f2146154ae9d816e693d5c464f9e62f2b9f9e22d5bb0477663a535087921e"
+    },
+    {
+      "source": "assets/objects/flight-lab-US_LETTER-en-sunset.pdf",
+      "pages": 3,
+      "sha256": "1a20bf5211509865cdb18b41d17fceb073bcd1b1122060f35282933c6a235788"
+    },
+    {
+      "source": "assets/objects/flight-lab-US_LETTER-en.pdf",
+      "pages": 3,
+      "sha256": "e7ac923bacb9bda739e56932de0f10c10cc5a4edea19f2b75f677eab5dd8ecb9"
+    },
+    {
+      "source": "assets/objects/paper-balloons-A4-en.pdf",
+      "pages": 2,
+      "sha256": "689e2b90661e40c21e1a3a7a49db14170830c48d06b9fa8d12098f28cba03b6d"
+    },
+    {
+      "source": "assets/objects/paper-balloons-US_LETTER-en.pdf",
+      "pages": 2,
+      "sha256": "df51fd9635030ccce35eadbd641689b2ca85d866921b27a970d321dd28148313"
+    },
+    {
+      "source": "library/boeing-747-A4-en.pdf",
+      "pages": 5,
+      "sha256": "61c3a8c58e3432fc52e63323e392f347f5cb908eecd491fd80d21b17155e06a3"
+    },
+    {
+      "source": "library/boeing-747-US_LETTER-en.pdf",
+      "pages": 5,
+      "sha256": "7d8a0122485f813dc9ba221037dec4e503f3fcd47f2504db01e261cf86258283"
+    },
+    {
+      "source": "library/crescent-boomerang-A4-en.pdf",
+      "pages": 7,
+      "sha256": "83a9a76971c06950feaa9f38f3032c3119d4ce8a15164aa01a66cde97f3411a5"
+    },
+    {
+      "source": "library/crescent-boomerang-US_LETTER-en.pdf",
+      "pages": 7,
+      "sha256": "2cba96ae025e39019c0b2d71116b513fc15a088cb5c356cc3a738203937d22d4"
+    },
+    {
+      "source": "library/douglas-dc3-A4-en.pdf",
+      "pages": 5,
+      "sha256": "e37eab73e99e1af8f03165ac998cd81c16953de1e61d129297349bb0c5c55427"
+    },
+    {
+      "source": "library/douglas-dc3-US_LETTER-en.pdf",
+      "pages": 5,
+      "sha256": "ece7b4965022e24d0fc75991d755d6f4774476b6459a76791a5364932e9615ec"
+    },
+    {
+      "source": "library/ilyushin-il62-A4-en.pdf",
+      "pages": 5,
+      "sha256": "8f23af9289717e1883e815e55fe5806381cbf5c9375ebddb1d828f4f0951be6c"
+    },
+    {
+      "source": "library/ilyushin-il62-US_LETTER-en.pdf",
+      "pages": 5,
+      "sha256": "554c93edbfc5cd9bfac1582eb1f8541dd331a5dc6a107984ed50e18f47c84ca1"
+    },
+    {
+      "source": "library/monarch-A4-en.pdf",
+      "pages": 1,
+      "sha256": "2fd92cfb639297137a57f25502a355896b0ec3f32ef4872a4b53a352725b372b"
+    },
+    {
+      "source": "library/monarch-US_LETTER-en.pdf",
+      "pages": 1,
+      "sha256": "bc0a93860af89be975fe5ee5a1d12516d9e59d60cf09a3378f8fc5793c5c1c61"
+    },
+    {
+      "source": "library/monarch-k1-A4-en.pdf",
+      "pages": 3,
+      "sha256": "2ca7ed0dcbf8d5b11d7f516e45d6eb1b6901191d937a4dd6a0d7fb460ef9f2c7"
+    },
+    {
+      "source": "library/monarch-k1-US_LETTER-en.pdf",
+      "pages": 3,
+      "sha256": "a653279e0a0a84f1bf59768851b4c5123bfc5fbb0f26d682ba78215a4d21d708"
+    },
+    {
+      "source": "library/monarch-k2-A4-en.pdf",
+      "pages": 3,
+      "sha256": "7505af22ce16b047c1cb8d8f0128639400a37c6c835d4ea576ceb83a98b845a7"
+    },
+    {
+      "source": "library/monarch-k2-US_LETTER-en.pdf",
+      "pages": 3,
+      "sha256": "d8a3a0d913d076839c37cab941faa578bd711e6d52f11826950560a6b023268c"
+    },
+    {
+      "source": "library/monarch-k3-A4-en.pdf",
+      "pages": 3,
+      "sha256": "518c03c0fbd0b77cea7fbe751219231b90e4fb63d6ad8baf3b85b8579d2600b7"
+    },
+    {
+      "source": "library/monarch-k3-US_LETTER-en.pdf",
+      "pages": 3,
+      "sha256": "1e91c7074db34ed7172a81d4ff580416c716c9355d0fcca2e248d9c7ffe2ae4b"
+    },
+    {
+      "source": "library/morpho-A4-en.pdf",
+      "pages": 1,
+      "sha256": "e4cda3d50c26ec4549790591a120fd639ac978526eb4ab43ba6c7000f3a28423"
+    },
+    {
+      "source": "library/morpho-US_LETTER-en.pdf",
+      "pages": 1,
+      "sha256": "10ca86190679add7fc7f76c7e554fb2b1035243fc90cbe81170c63450ab21e68"
+    },
+    {
+      "source": "library/morpho-k1-A4-en.pdf",
+      "pages": 3,
+      "sha256": "64d91bd4083b250314956c2f40e0d9674b5538a3292d8cbc0fab7ad23735c387"
+    },
+    {
+      "source": "library/morpho-k1-US_LETTER-en.pdf",
+      "pages": 3,
+      "sha256": "040b9c23da221e909f65be1e15ef7f6bd8557f46fdd3eaff3ceb223290ec4df6"
+    },
+    {
+      "source": "library/morpho-k2-A4-en.pdf",
+      "pages": 3,
+      "sha256": "d9804f71786999f83158555d6a8e055299d462213f6d75f6d70343316d3d8cfc"
+    },
+    {
+      "source": "library/morpho-k2-US_LETTER-en.pdf",
+      "pages": 3,
+      "sha256": "9b766f0b497482e87ceab84ae9a8e8909f5a3c2251bafba3de268f44717799ad"
+    },
+    {
+      "source": "library/morpho-k3-A4-en.pdf",
+      "pages": 3,
+      "sha256": "18a51a3bc1ff076348f9ccef5c7848796504d73ec4e17bec569abeed64f75dcb"
+    },
+    {
+      "source": "library/morpho-k3-US_LETTER-en.pdf",
+      "pages": 3,
+      "sha256": "18415473c900e8408985367ea6fee082040c72e599efd966949998b43c691d00"
+    },
+    {
+      "source": "library/red-dart-A4-en.pdf",
+      "pages": 7,
+      "sha256": "64724de35f97b5ded433dd170a137e68c8d186c5a9772fd81d95caf30b0dd0f5"
+    },
+    {
+      "source": "library/red-dart-US_LETTER-en.pdf",
+      "pages": 7,
+      "sha256": "76d5611e83bc049ccd418592acb0fb806a4aba667a1b58f572e8ec2241c95aa7"
+    },
+    {
+      "source": "library/shaheen-shin-A4-en.pdf",
+      "pages": 8,
+      "sha256": "c91235081105c9cbbe90437f87c0a49dd603ed7024710389d0218d6558d07caa"
+    },
+    {
+      "source": "library/shaheen-shin-US_LETTER-en.pdf",
+      "pages": 8,
+      "sha256": "b63afd8ff507337d9915aa052bf143824b19067b1fdeb371e2d7bbe212a028dc"
+    },
+    {
+      "source": "library/sky-king-A4-en.pdf",
+      "pages": 8,
+      "sha256": "0e507c3efa2a7075b34dcad3e7cfed428d3b9cfd5850897889599c46ba176e45"
+    },
+    {
+      "source": "library/sky-king-US_LETTER-en.pdf",
+      "pages": 8,
+      "sha256": "4de0dc81cb927112632e8bc7fcd0b6524c4db12a0065cee34b33a603700f3fc9"
+    },
+    {
+      "source": "library/swallowtail-A4-en.pdf",
+      "pages": 1,
+      "sha256": "30bf60b0c22d7f8918ad10f6fde2cad01250634a5584ad7b87e08462898a2bf7"
+    },
+    {
+      "source": "library/swallowtail-US_LETTER-en.pdf",
+      "pages": 1,
+      "sha256": "018706e6aef9fa36ea3fda7ef04652817b53c42d0b0335020f8eec144ad21e0b"
+    },
+    {
+      "source": "library/swallowtail-k1-A4-en.pdf",
+      "pages": 3,
+      "sha256": "1d3617667246bdb91e441105365242a739f73619f55cc0944c4051367a8c38f3"
+    },
+    {
+      "source": "library/swallowtail-k1-US_LETTER-en.pdf",
+      "pages": 3,
+      "sha256": "b75dffe4a3d9eb8fd7dbaec11673622d6ea184bfc009b868c4122ff259f0b927"
+    },
+    {
+      "source": "library/swallowtail-k2-A4-en.pdf",
+      "pages": 3,
+      "sha256": "13490c360eb6cb25f4035aa2c1b6a2d28d0bfea37480d35468ccfd204ccb6ade"
+    },
+    {
+      "source": "library/swallowtail-k2-US_LETTER-en.pdf",
+      "pages": 3,
+      "sha256": "35bbeaf7f1b9a02c735bc02c4dcedb6a673014d5809a27b14f31033cc08c011b"
+    },
+    {
+      "source": "library/swallowtail-k3-A4-en.pdf",
+      "pages": 3,
+      "sha256": "8db14e58499e749ee3a457ae4d0bfc73da012104a419e72934e8bee12b5bea88"
+    },
+    {
+      "source": "library/swallowtail-k3-US_LETTER-en.pdf",
+      "pages": 3,
+      "sha256": "84c8ef2b2cf8650534588fa1763061ec733b95eb13ba2eb0580754a15010b096"
+    },
+    {
+      "source": "library/tupolev-tu144-A4-en.pdf",
+      "pages": 5,
+      "sha256": "0342ae1e48295feaaf647affe5058ccc8d6d3f7c85a44d3cf048f27bdf05593f"
+    },
+    {
+      "source": "library/tupolev-tu144-US_LETTER-en.pdf",
+      "pages": 5,
+      "sha256": "e667d173f31fbc136e9ea1538934fb4ff86cc1fd7044568c72a38c4cd749d7e7"
+    },
+    {
+      "source": "print/sets/first-flight-a4-en.pdf",
+      "pages": 7,
+      "sha256": "a47cb62525ce11ac231ec9b4618651f6e49f09a297153eb9b64a18d2844d6839"
+    },
+    {
+      "source": "print/sets/first-flight-letter-en.pdf",
+      "pages": 7,
+      "sha256": "051bbd8923362b3439d766886d1d99a4376c76e6b6e3cb8b0e8f235d771ba331"
+    },
+    {
+      "source": "print/sets/no-scissors-a4-en.pdf",
+      "pages": 6,
+      "sha256": "5d9fa8d68022790737cacd65f0778c544c0a995abd820f4d937dea39dfbabcfb"
+    },
+    {
+      "source": "print/sets/no-scissors-letter-en.pdf",
+      "pages": 6,
+      "sha256": "055433e98e4f3e9c169a7a70b5359018094d7e2a1851b57b558045670e5d90be"
+    },
+    {
+      "source": "print/sets/spin-and-glide-a4-en.pdf",
+      "pages": 6,
+      "sha256": "cdae90fa85e775bc9aced43341196c65297985c71774350df5daa5e54b81b2c6"
+    },
+    {
+      "source": "print/sets/spin-and-glide-letter-en.pdf",
+      "pages": 6,
+      "sha256": "18dfecf3931d8f363b69d044c0221256e050747fd51e139c5851a230ede8db4d"
+    },
+    {
+      "source": "print/singles/A1-a4-en.pdf",
+      "pages": 2,
+      "sha256": "9185c759a271b219b897ae045e3b0addd5b26adbb4d915278e85f1cc99a9232c"
+    },
+    {
+      "source": "print/singles/A1-letter-en.pdf",
+      "pages": 2,
+      "sha256": "e3c41e3900e690decc7103c3ba979c4cfcd399874314afa6ba6ed84c9c6851e6"
+    },
+    {
+      "source": "print/singles/A2-a4-en.pdf",
+      "pages": 2,
+      "sha256": "d36ca24896a50fec071f15db3bfb9ed8137133f214ab4fd68a0590e143025e6c"
+    },
+    {
+      "source": "print/singles/A2-letter-en.pdf",
+      "pages": 2,
+      "sha256": "a7b99687597fec740cf6695d1a0a8c39c8f1597ff6a7f33182046ef51bd51649"
+    },
+    {
+      "source": "print/singles/A3-a4-en.pdf",
+      "pages": 2,
+      "sha256": "a7190964eca913480eb60caae66d4a07a8041fc53525cb43a997a8f3376bbe47"
+    },
+    {
+      "source": "print/singles/A3-letter-en.pdf",
+      "pages": 2,
+      "sha256": "48d6f09a2fd2cce6c7ba371cf1060c69ee9833401c8e464b2880236c5be242f3"
+    },
+    {
+      "source": "print/singles/A4-a4-en.pdf",
+      "pages": 2,
+      "sha256": "5674919ce6e2d7532d423dc25e18f5f31b65f78dde82838cb36763bb236dd426"
+    },
+    {
+      "source": "print/singles/A4-letter-en.pdf",
+      "pages": 2,
+      "sha256": "a2bb1f34b55b5166c60740bd178eee76dc7919bd6feb90dbfdd303a680f92bdf"
+    },
+    {
+      "source": "print/singles/A5-a4-en.pdf",
+      "pages": 2,
+      "sha256": "82c5f903a3c79484e1e90a3c9c2a1837fdc37eb5dddccf905c284759c9444a91"
+    },
+    {
+      "source": "print/singles/A5-letter-en.pdf",
+      "pages": 2,
+      "sha256": "bb176e3e94bbb7c3545d7b30e6b67db97c396de2bc49f87cff4b85a4faecc973"
+    },
+    {
+      "source": "print/singles/A6-a4-en.pdf",
+      "pages": 2,
+      "sha256": "2df5d067b831b92a193d690453d7a222ca9624ce9e1fc5b17549880ba7475e97"
+    },
+    {
+      "source": "print/singles/A6-letter-en.pdf",
+      "pages": 2,
+      "sha256": "73bf82befa5c82ea3d62c91d6a56834eb52e10f173d0e02be5cb971d9086f386"
+    },
+    {
+      "source": "print/singles/A7-a4-en.pdf",
+      "pages": 2,
+      "sha256": "a4db0e6bb491a4340873d1d2f5aa91b472fe2f6ab4789831f34c6fbd5eaf2586"
+    },
+    {
+      "source": "print/singles/A7-letter-en.pdf",
+      "pages": 2,
+      "sha256": "9d4755c5952a19c3f0d8bda5e5288507c0fa354e3d3a6cd1a91260fd13211e0b"
+    },
+    {
+      "source": "print/singles/A8-a4-en.pdf",
+      "pages": 2,
+      "sha256": "57607550cbeb1bf9616ba40c1f91603f08c785eabc13ef3f941421107db4949a"
+    },
+    {
+      "source": "print/singles/A8-letter-en.pdf",
+      "pages": 2,
+      "sha256": "4044bbb49315c1ad67bf7887a6ae49057aa0b3578e60ae3a582818166a7115b1"
+    },
+    {
+      "source": "print/singles/B1-a4-en.pdf",
+      "pages": 3,
+      "sha256": "97233d7b95c0012437fdd3e55a9bcc3fbf8913f3607017bf391fdc540e90bb43"
+    },
+    {
+      "source": "print/singles/B1-letter-en.pdf",
+      "pages": 3,
+      "sha256": "4c257a5c0b7f950528c94a1d580a03eb8eb3877e1c195f8c94fed4b5b8fd987f"
+    },
+    {
+      "source": "print/singles/B2-a4-en.pdf",
+      "pages": 3,
+      "sha256": "4c6eafc572229cf88edc80cf758d876e11e275fa1f23f88f6d6b430efebf5881"
+    },
+    {
+      "source": "print/singles/B2-letter-en.pdf",
+      "pages": 3,
+      "sha256": "42902f57973ad77202ef62fde467da153b317d79ff001a64d1581cf359e9664d"
+    },
+    {
+      "source": "print/singles/B3-a4-en.pdf",
+      "pages": 3,
+      "sha256": "25feb783737feb12827e25e894c91e615ed923781843e41196c91d3fbf4fc85c"
+    },
+    {
+      "source": "print/singles/B3-letter-en.pdf",
+      "pages": 3,
+      "sha256": "564a16d26d7345c10e2a7545c333b4a67de906c46a577ff2b7d0397fce269390"
+    },
+    {
+      "source": "print/singles/F1-a4-en.pdf",
+      "pages": 2,
+      "sha256": "56183b26c070be2b3f39f7cc0cdac66298fbc15e810078fa7436ba048dda9ec9"
+    },
+    {
+      "source": "print/singles/F1-letter-en.pdf",
+      "pages": 2,
+      "sha256": "ce09d5493b5ea1e060ac09e56dfd59ca806e833a787cb314f6232f5dc6b3ada7"
+    },
+    {
+      "source": "print/singles/F2-a4-en.pdf",
+      "pages": 2,
+      "sha256": "91543e4eaeed5a372f172b407e4f1b392630dd1996fc5a765227889c5a78ee12"
+    },
+    {
+      "source": "print/singles/F2-letter-en.pdf",
+      "pages": 2,
+      "sha256": "6f99df9ce5cd12e74f2c98211b7fa09cd171b076cf1973683eec67332bbe928c"
+    },
+    {
+      "source": "print/singles/F3-a4-en.pdf",
+      "pages": 2,
+      "sha256": "1ba682a268afc14e4ffb795b910de28ebc21df7a5e6895c88c516b6110bfe775"
+    },
+    {
+      "source": "print/singles/F3-letter-en.pdf",
+      "pages": 2,
+      "sha256": "6218244c1f750267ad788929336ef6a9b02621f12b19ccb3432cdc8e46fbb36d"
+    },
+    {
+      "source": "trials/monarch-k1-k2-A4-en.pdf",
+      "pages": 10,
+      "sha256": "38dfadba0cdb7c3a7eb88e2cf49d9571f6320092356ee5fc04b2701af90ad595"
+    },
+    {
+      "source": "trials/monarch-k1-k2-US_LETTER-en.pdf",
+      "pages": 10,
+      "sha256": "e9108f3c0782cfe32691ddbe4fe9eb0e1540fea4f8f136141432686ff27413c1"
+    }
+  ],
+  "strings": [
+    {
+      "text": "Edition 02 · 14 models · A4",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 1"
+    },
+    {
+      "text": "Flight Book",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 1"
+    },
+    {
+      "text": "Monarch · K3",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 1"
+    },
+    {
+      "text": "Choose a wing. Make it together. See where it lands.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 1"
+    },
+    {
+      "text": "PILOT",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 1"
+    },
+    {
+      "text": "Before you fly",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 2"
+    },
+    {
+      "text": "Print at actual size",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 2"
+    },
+    {
+      "text": "Match the printer paper to this book. Select Actual size or 100%, turn off Fit to page and print on one side. Print this page first and measure the line below with a ruler.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 2"
+    },
+    {
+      "text": "Pick a model and get ready",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 2"
+    },
+    {
+      "text": "For butterflies, gather scissors and the clips listed on the pattern. For K2, score the folds with a ruler and an empty ballpoint pen. Ask a grown-up to help cut. Fold a plain airplane sheet whole. For a printed airplane with a thick border, cut along the border first.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 2"
+    },
+    {
+      "text": "Predict, launch and compare",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 2"
+    },
+    {
+      "text": "Point to where you think it will land. Launch away from people and mark where it first touches down. Change one thing and try five launches from the same spot.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 2"
+    },
+    {
+      "text": "This line should measure 50 mm (1.97 in).",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 2"
+    },
+    {
+      "text": "Your fleet",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 3"
+    },
+    {
+      "text": "Find your model, gather its tools and turn to its numbered sheets.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 3"
+    },
+    {
+      "text": "Sheets",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 3"
+    },
+    {
+      "text": "Monarch",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 3"
+    },
+    {
+      "text": "Swept dart fold · Easy · 10–15 min · Scissors, one 33 mm clip and a spare, glue stick",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 3"
+    },
+    {
+      "text": "Boeing 747",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 3"
+    },
+    {
+      "text": "Cut border · Medium · 15–20 min · Paper, scissors",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 3"
+    },
+    {
+      "text": "Douglas DC-3",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 3"
+    },
+    {
+      "text": "Blue morpho",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 3"
+    },
+    {
+      "text": "Swept dart fold · Medium · 15–20 min · Scissors, one 33 mm clip and a spare, glue stick",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 3"
+    },
+    {
+      "text": "Ilyushin Il-62",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 3"
+    },
+    {
+      "text": "Old World swallowtail",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 3"
+    },
+    {
+      "text": "Swept dart fold · Challenging · 20–25 min · Scissors, one 33 mm clip and a spare, glue stick",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 3"
+    },
+    {
+      "text": "Tupolev Tu-144",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 3"
+    },
+    {
+      "text": "Cut border · Easy · 10–15 min · Paper, scissors",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 3"
+    },
+    {
+      "text": "Based on the Sky King by Takuo Toda",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 3"
+    },
+    {
+      "text": "Based on the Crescent Boomerang flown by Seunghoon Lee",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 3"
+    },
+    {
+      "text": "Based on the Shaheen Shin by Shin Moo Joon",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 3"
+    },
+    {
+      "text": "Cut border · Challenging · 20–25 min · Paper, scissors",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 3"
+    },
+    {
+      "text": "Based on the Red Dart by Lazar Krstić",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 3"
+    },
+    {
+      "text": "Flight atlas · 54–64",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 3"
+    },
+    {
+      "text": "Ring glider",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 3"
+    },
+    {
+      "text": "Maple spinner",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 3"
+    },
+    {
+      "text": "Williams tandem glider",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 3"
+    },
+    {
+      "text": "Build times are estimates.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 3"
+    },
+    {
+      "text": "Flight log",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 4"
+    },
+    {
+      "text": "Make a prediction. Try five launches from the same spot. Change one thing, then try five more.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 4"
+    },
+    {
+      "text": "Model",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 4"
+    },
+    {
+      "text": "Date",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 4"
+    },
+    {
+      "text": "Where might it land?",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 4"
+    },
+    {
+      "text": "What will you change?",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 4"
+    },
+    {
+      "text": "Launch",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 4"
+    },
+    {
+      "text": "First setup",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 4"
+    },
+    {
+      "text": "One change",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 4"
+    },
+    {
+      "text": "Where did it first touch down?",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 4"
+    },
+    {
+      "text": "What did you notice?",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 4"
+    },
+    {
+      "text": "Try lifting one rear tab or wingtip slightly. Keep the model and launch height the same.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 4"
+    },
+    {
+      "text": "Keep this page for your next flight.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 4"
+    },
+    {
+      "text": "Pilot certificate",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 5"
+    },
+    {
+      "text": "For building a paper flyer, testing a prediction and recording a landing.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 5"
+    },
+    {
+      "text": "Pilot",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 5"
+    },
+    {
+      "text": "Signature",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 5"
+    },
+    {
+      "text": "Scan to reopen this edition",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 5"
+    },
+    {
+      "text": "Open Flight contributors · github.com/kevinmamaqi/open-flight",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 5"
+    },
+    {
+      "text": "Art and guides · © Open Flight · CC BY-NC 4.0 | Aircraft patterns · CERN-OHL-W-2.0",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 5"
+    },
+    {
+      "text": "Open Flight K3",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 6"
+    },
+    {
+      "text": "172 mm finished span",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 6"
+    },
+    {
+      "text": "K3 dart butterfly · Swept wings, a head with antennae and a folded body.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 6"
+    },
+    {
+      "text": "Cut the solid line, including the V between each antenna and the nose flap.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 6"
+    },
+    {
+      "text": "Cut",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 6"
+    },
+    {
+      "text": "Valley: folds toward you",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 6"
+    },
+    {
+      "text": "Mountain: folds away",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 6"
+    },
+    {
+      "text": "Balance dot",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 6"
+    },
+    {
+      "text": "50 mm",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 6"
+    },
+    {
+      "text": "Print at 100%, landscape. Measure this line before cutting.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 6"
+    },
+    {
+      "text": "120 g/m² uncoated paper or light card (100–140 works). One 33 mm metal paper clip, and a spare for trim. A glue stick makes the front edges stiffer.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 6"
+    },
+    {
+      "text": "Estimate for 172 mm on 120 g/m² with one clip: balance 36 mm behind the head, glide about 2.5 m/s. Not yet measured.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 6"
+    },
+    {
+      "text": "Tip-height strip",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 6"
+    },
+    {
+      "text": "Stand it beside a wingtip: tip at 18 mm.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 6"
+    },
+    {
+      "text": "Open Flight / CERN-OHL-W-2.0 / © Open Flight · CC BY-NC 4.0 / K3",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 6"
+    },
+    {
+      "text": "Open Flight · K3",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 7"
+    },
+    {
+      "text": "Fold, balance and trim · Monarch",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 7"
+    },
+    {
+      "text": "1. Cut",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 7"
+    },
+    {
+      "text": "Cut the solid outline. Cut the V between each antenna and the dark nose flap, and the four short slits at the back of the hindwings.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 7"
+    },
+    {
+      "text": "One piece. The nose flap is free from both antennae.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 7"
+    },
+    {
+      "text": "2. Score",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 7"
+    },
+    {
+      "text": "Lay a ruler on every dashed line and press along it with an empty ballpoint pen.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 7"
+    },
+    {
+      "text": "Each fold line shows a groove.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 7"
+    },
+    {
+      "text": "3. Fold the front edges",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 7"
+    },
+    {
+      "text": "Fold each tan strip (3) under its forewing on the dash-dot line. A glue stick under the strip makes the wing stiffer.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 7"
+    },
+    {
+      "text": "The front edge runs straight from the head to the wingtip, doubled.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 7"
+    },
+    {
+      "text": "4. Tuck the nose flap",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 7"
+    },
+    {
+      "text": "Fold the dark nose flap (4) under, behind the head, on its dash-dot line. Press hard.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 7"
+    },
+    {
+      "text": "The flap lies flat behind the head. Its eyes face down.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 7"
+    },
+    {
+      "text": "5. Fold the body",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 7"
+    },
+    {
+      "text": "Fold in half on the dashed centre line (5), colors inside. The nose flap wraps round the front of the body.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 7"
+    },
+    {
+      "text": "The eyes now show on both sides of the head.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 7"
+    },
+    {
+      "text": "6. Open the wings",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 7"
+    },
+    {
+      "text": "Fold each wing back out on its dash-dot root line (6). Set a shallow V with the tip-height strip.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 7"
+    },
+    {
+      "text": "The body is deep at the head and shallow at the tail. Both wingtips are the same height.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 7"
+    },
+    {
+      "text": "7. Clip and balance",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 7"
+    },
+    {
+      "text": "Slide one clip flat onto the outside of the keel at its front, under the wings, over the nose flap. Nothing on the head or wings. Rest the wings on two fingertips under the green dots.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 7"
+    },
+    {
+      "text": "It stays level. Tail drops: push the clip fully on. Still drops, or flips up in flight: slide a second clip over the first. Nose drops: slide the clip back 2 mm.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 7"
+    },
+    {
+      "text": "8. Launch and trim",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 7"
+    },
+    {
+      "text": "Push it smoothly forward, nose level, about as fast as a jog. Dives: bend both hindwing tabs up 1–2 mm. Climbs and stalls: flatten them.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 7"
+    },
+    {
+      "text": "Turns left: lift the right tab a little (seen from the tail). Turns right: the left tab.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 7"
+    },
+    {
+      "text": "Cut along the thick border first.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 8"
+    },
+    {
+      "text": "Upper Deck",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 8"
+    },
+    {
+      "text": "© Open Flight contributors Geometry · CERN-OHL-W-2.0 Art and lessons · © Open Flight · CC BY-NC 4.0",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 8"
+    },
+    {
+      "text": "Print at 100%: this line is 50 mm",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 8"
+    },
+    {
+      "text": "Open Flight · Boeing 747",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 9"
+    },
+    {
+      "text": "Folding guide 1 / 3",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 9"
+    },
+    {
+      "text": "A4 • 20 / 6 mm",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 9"
+    },
+    {
+      "text": "Use the airplane template. For two printed faces, print the template and its reverse from the separate airplane PDF, flipping on the long edge. Cut along the thick border, then fold. Any print scale works because the lines meet the border you cut.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 9"
+    },
+    {
+      "text": "Find the centre",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 9"
+    },
+    {
+      "text": "FOLD",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 9"
+    },
+    {
+      "text": "REOPEN",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 9"
+    },
+    {
+      "text": "Cut out the sheet along the thick border. Print side up. Put the short edge at the top. Bring the two long edges together, press the middle crease, then open the sheet again.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 9"
+    },
+    {
+      "text": "Bring the corners to the centre",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 9"
+    },
+    {
+      "text": "CHECK",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 9"
+    },
+    {
+      "text": "Fold each top corner inward. Lay the two short top edges along the centre crease. Press the two diagonals.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 9"
+    },
+    {
+      "text": "Turn the nose down",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 9"
+    },
+    {
+      "text": "Fold the pointed nose towards the tail on line 3. The tip rests 68 mm from the original top edge. Press across all the layers.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 9"
+    },
+    {
+      "text": "White: printed side · Pale: reverse · Shaded: flap that moves · Dashes: crease",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 9"
+    },
+    {
+      "text": "Open Flight · 747 · r2",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 9"
+    },
+    {
+      "text": "Folding guide 2 / 3",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 10"
+    },
+    {
+      "text": "Make the upper-deck pleat",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 10"
+    },
+    {
+      "text": "Lift only the loose triangular tip. Fold it back towards the nose on line 4 until its point touches the new front edge. The lower layers stay flat.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 10"
+    },
+    {
+      "text": "Close the body",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 10"
+    },
+    {
+      "text": "Keep the folded details face up. Fold the right half away from you, behind the left, along the centre line. The folded details will be on the outside.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 10"
+    },
+    {
+      "text": "Fold one wing, then match its twin",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 10"
+    },
+    {
+      "text": "ONE WING AT A TIME",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 10"
+    },
+    {
+      "text": "20 mm from spine",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 10"
+    },
+    {
+      "text": "TAIL VIEW",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 10"
+    },
+    {
+      "text": "20 mm",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 10"
+    },
+    {
+      "text": "Hold the closed body with the centre edge on your right. Fold only the upper wing outward on the line 20 mm from that edge. Turn the model over and fold the other wing to match. From behind, the wings make a T with the body hanging below.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 10"
+    },
+    {
+      "text": "Folding guide 3 / 3",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 11"
+    },
+    {
+      "text": "Raise the wing tips",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 11"
+    },
+    {
+      "text": "Match the height of both tips",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 11"
+    },
+    {
+      "text": "6 mm",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 11"
+    },
+    {
+      "text": "Lift each wingtip about 10 mm above the body fold. Turn up the outer 6 mm of each long side until both tips stand upright. Sight from the tail and match the heights.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 11"
+    },
+    {
+      "text": "Flight notebook",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 11"
+    },
+    {
+      "text": "Hold the body near the front. Launch gently and level into clear space. Make a second copy with a deeper body fold. Predict first: will its balance point move? Balance both on a pencil to check. Then launch each five times from the same height. Mark where each first touches the floor, and whether it glided, dived or stalled.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 11"
+    },
+    {
+      "text": "Where did it land? What changed?",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 11"
+    },
+    {
+      "text": "Raised upper deck",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 11"
+    },
+    {
+      "text": "Fold 4 · Lift the loose tip back toward the nose to make the step. Look from the side for the two layers at the nose. The stepped bands repeat the idea in color.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 11"
+    },
+    {
+      "text": "The Museum of Flight • Boeing 747-121",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 11"
+    },
+    {
+      "text": "© Open Flight contributors",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 11"
+    },
+    {
+      "text": "Geometry · CERN-OHL-W-2.0",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 11"
+    },
+    {
+      "text": "Art and lessons · © Open Flight · CC BY-NC 4.0",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 11"
+    },
+    {
+      "text": "Prairie Skipper",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 12"
+    },
+    {
+      "text": "Open Flight · Douglas DC-3",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 13"
+    },
+    {
+      "text": "A4 • 16 / 8 mm",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 13"
+    },
+    {
+      "text": "Fold a narrow front cuff",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 13"
+    },
+    {
+      "text": "Bring the short top edge down 24 mm to make a 12 mm cuff. Press the whole width.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 13"
+    },
+    {
+      "text": "Roll the cuff once more",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 13"
+    },
+    {
+      "text": "Roll the same strip towards you over its lower edge. The new front sits 24 mm from the original top. Both folds should be parallel.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 13"
+    },
+    {
+      "text": "Open Flight · DC·3 · r2",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 13"
+    },
+    {
+      "text": "Fold in the shoulders",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 14"
+    },
+    {
+      "text": "On each side fold the cuff corner diagonally inwards on line 4. The marked diagonal joins two points 56 mm from that corner. A straight strip stays across the middle of the nose.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 14"
+    },
+    {
+      "text": "16 mm from spine",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 14"
+    },
+    {
+      "text": "16 mm",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 14"
+    },
+    {
+      "text": "Hold the closed body with the centre edge on your right. Fold only the upper wing outward on the line 16 mm from that edge. Turn the model over and fold the other wing to match. From behind, the wings make a T with the body hanging below.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 14"
+    },
+    {
+      "text": "8 mm",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 15"
+    },
+    {
+      "text": "Lift each wingtip about 10 mm above the body fold. Turn up the outer 8 mm of each long side until both tips stand upright. Sight from the tail and match the heights.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 15"
+    },
+    {
+      "text": "Hold the body near the front. Launch gently and level into clear space. Open the wings into a very shallow V. Compare five gentle launches with five from a copy with taller turned-up tips. Count how often each lands wings-level.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 15"
+    },
+    {
+      "text": "Long wing and twin propellers",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 15"
+    },
+    {
+      "text": "Folds 2–4 · Roll the front edge twice and fold in its corners. Pinch the double edge and look for the broad outline and fan-shaped stripes.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 15"
+    },
+    {
+      "text": "Smithsonian • Douglas DC-3",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 15"
+    },
+    {
+      "text": "176 mm finished span",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 16"
+    },
+    {
+      "text": "Estimate for 176 mm on 120 g/m² with one clip: balance 44 mm behind the head, glide about 2.4 m/s. Not yet measured.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 16"
+    },
+    {
+      "text": "Stand it beside a wingtip: tip at 17 mm.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 16"
+    },
+    {
+      "text": "Fold, balance and trim · Blue morpho",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 17"
+    },
+    {
+      "text": "Tailwind",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 18"
+    },
+    {
+      "text": "Open Flight · Ilyushin Il-62",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 19"
+    },
+    {
+      "text": "A4 • 22 / 10 mm",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 19"
+    },
+    {
+      "text": "Weight the front edge",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 19"
+    },
+    {
+      "text": "Fold the top edge down to the 36 mm mark. This makes an 18 mm band across the sheet.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 19"
+    },
+    {
+      "text": "Fold the hemmed corners",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 19"
+    },
+    {
+      "text": "Using the new front edge, fold both corners to the centre. Smooth each thick diagonal outwards from the tip.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 19"
+    },
+    {
+      "text": "Open Flight · IL·62 · r2",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 19"
+    },
+    {
+      "text": "Shape the swept shoulders",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 20"
+    },
+    {
+      "text": "Fold each sloping shoulder inward on line 4. The crease runs from the nose to a mark 160 mm down each side from the new front. The folded edges stay apart.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 20"
+    },
+    {
+      "text": "22 mm from spine",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 20"
+    },
+    {
+      "text": "22 mm",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 20"
+    },
+    {
+      "text": "Hold the closed body with the centre edge on your right. Fold only the upper wing outward on the line 22 mm from that edge. Turn the model over and fold the other wing to match. From behind, the wings make a T with the body hanging below.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 20"
+    },
+    {
+      "text": "10 mm",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 21"
+    },
+    {
+      "text": "Lift each wingtip about 10 mm above the body fold. Turn up the outer 10 mm of each long side until both tips stand upright. Sight from the tail and match the heights.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 21"
+    },
+    {
+      "text": "Hold the body near the front. Launch gently and level into clear space. Make one copy with flat tips and one with 10 mm tips. Give each five level launches. Record any left or right landings before changing another fold.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 21"
+    },
+    {
+      "text": "Twin pairs at the tail",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 21"
+    },
+    {
+      "text": "Fold 4 · Fold the shoulders inward to angle back the paper wing. Look for the pairs of stripes toward the wing tips. The bands suggest the paired engines.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 21"
+    },
+    {
+      "text": "State Aviation Museum • Il-62",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 21"
+    },
+    {
+      "text": "Swallowtail",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 22"
+    },
+    {
+      "text": "Estimate for 176 mm on 120 g/m² with one clip: balance 35 mm behind the head, glide about 2.5 m/s. Not yet measured.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 22"
+    },
+    {
+      "text": "Fold, balance and trim · Swallowtail",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 23"
+    },
+    {
+      "text": "Open Flight · Tupolev Tu-144",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 25"
+    },
+    {
+      "text": "Folding guide 1 / 2",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 25"
+    },
+    {
+      "text": "A4 • 18 / 4 mm",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 25"
+    },
+    {
+      "text": "Sweep the edges in again",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 25"
+    },
+    {
+      "text": "Bring each sloping front edge in until it lies along the centre crease. Start at the nose and smooth out the long diagonals one at a time.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 25"
+    },
+    {
+      "text": "Open Flight · 144 · r2",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 25"
+    },
+    {
+      "text": "Folding guide 2 / 2",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 26"
+    },
+    {
+      "text": "18 mm from spine",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 26"
+    },
+    {
+      "text": "18 mm",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 26"
+    },
+    {
+      "text": "Hold the closed body with the centre edge on your right. Fold only the upper wing outward on the line 18 mm from that edge. Turn the model over and fold the other wing to match. From behind, the wings make a T with the body hanging below.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 26"
+    },
+    {
+      "text": "4 mm",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 26"
+    },
+    {
+      "text": "Lift each wingtip about 10 mm above the body fold. Turn up the outer 4 mm of each long side until both tips stand upright. Sight from the tail and match the heights.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 26"
+    },
+    {
+      "text": "Open Flight · Delta Comet",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 27"
+    },
+    {
+      "text": "Hold the body near the front. Launch gently and level into clear space. Fold one Delta Comet. Compare flat back edges with a 2 mm upward bend along 15 mm of each back edge next to the body. Predict what will change. Alternate between settings until you have five flights each. Use the same gentle, level push and mark each first touch.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 27"
+    },
+    {
+      "text": "Long delta wing",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 27"
+    },
+    {
+      "text": "Fold 3 · The second diagonal draws the paper into a slimmer triangle. Look for the triangular outline and the angled stripes that follow it.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 27"
+    },
+    {
+      "text": "Technik Museum Sinsheim • Tupolev Tu-144",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 27"
+    },
+    {
+      "text": "Snub Nose",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 28"
+    },
+    {
+      "text": "Original: Sky King · Takuo Toda Folds derived from the original Diagrams and lessons · © Open Flight · CC BY-NC 4.0",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 28"
+    },
+    {
+      "text": "Open Flight · Based on the Sky King by Takuo Toda",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 29"
+    },
+    {
+      "text": "Folding guide 1 / 5",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 29"
+    },
+    {
+      "text": "A4 • 15 / 13 mm",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 29"
+    },
+    {
+      "text": "Cut out the sheet along the thick border. Print side down, short edge at the top. Fold in half lengthwise, press the middle crease and open the sheet again.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 29"
+    },
+    {
+      "text": "Fold both top corners in so their edges meet on the centre crease.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 29"
+    },
+    {
+      "text": "Point down",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 29"
+    },
+    {
+      "text": "Fold the point down so its tip stops 23.8 mm above the bottom edge.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 29"
+    },
+    {
+      "text": "Open Flight · SK·09 · r2",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 29"
+    },
+    {
+      "text": "Folding guide 2 / 5",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 30"
+    },
+    {
+      "text": "Corners in, then open",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 30"
+    },
+    {
+      "text": "Fold the new top corners in to the centre through all layers, crease well and open them again.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 30"
+    },
+    {
+      "text": "Sides to the creases",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 30"
+    },
+    {
+      "text": "Fold each side edge in so it lies along the crease you just made.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 30"
+    },
+    {
+      "text": "Corners in again",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 30"
+    },
+    {
+      "text": "Refold the corners on the creases from step 4, carrying the side flaps inside. The two flap edges meet in a slit along the centre.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 30"
+    },
+    {
+      "text": "Folding guide 3 / 5",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 31"
+    },
+    {
+      "text": "Mark the nose",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 31"
+    },
+    {
+      "text": "Fold the nose tip down to the end of the slit, crease and open again.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 31"
+    },
+    {
+      "text": "Turn over",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 31"
+    },
+    {
+      "text": "TURN OVER",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 31"
+    },
+    {
+      "text": "Turn the model over, left to right, so the print faces up. The nose still points away.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 31"
+    },
+    {
+      "text": "Fold in half",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 31"
+    },
+    {
+      "text": "Fold the right half behind the left along the centre. The flaps end up outside.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 31"
+    },
+    {
+      "text": "Folding guide 4 / 5",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 32"
+    },
+    {
+      "text": "Blunt the nose",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 32"
+    },
+    {
+      "text": "Fold the tip back 14.4 mm, crease, open, and push it inside between the layers (an inside reverse fold). The front is now blunt.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 32"
+    },
+    {
+      "text": "Squash the nose",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 32"
+    },
+    {
+      "text": "SHAPE",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 32"
+    },
+    {
+      "text": "Open the reversed tip into a pocket and squash it flat into a small square on the front. Pull the square’s tip down halfway and flatten it again. Its top edge marks where the wings fold.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 32"
+    },
+    {
+      "text": "15 mm from spine",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 32"
+    },
+    {
+      "text": "15 mm",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 32"
+    },
+    {
+      "text": "Fold the upper wing down along the top of the square, parallel to the keel and 15 mm from it. Turn over and fold the other wing to match.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 32"
+    },
+    {
+      "text": "Folding guide 5 / 5",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 33"
+    },
+    {
+      "text": "Fins and elevator",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 33"
+    },
+    {
+      "text": "13 mm",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 33"
+    },
+    {
+      "text": "Fold the outer 13 mm of each wing up into a fin, parallel to the centre line. From behind: a shallow V, fins upright. Curl the back edges up slightly.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 33"
+    },
+    {
+      "text": "Open Flight · Snub Nose",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 34"
+    },
+    {
+      "text": "For practice, push it gently and level at shoulder height. For time, throw it hard nearly straight up and let it level off. Fold one. Launch it five times gently and level with flat back edges, then curl both back edges up slightly and launch five more. Predict first: which version dives and which climbs? Count the seconds in the air and mark each landing.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 34"
+    },
+    {
+      "text": "The blunt nose",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 34"
+    },
+    {
+      "text": "Folds 10–11 · Reverse the tip inside, then squash it flat. Look for the crown of bands that meets at the blunt nose.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 34"
+    },
+    {
+      "text": "TIME • Best Inventions of 2009: the Sky King",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 34"
+    },
+    {
+      "text": "Original: Sky King · Takuo Toda",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 34"
+    },
+    {
+      "text": "Folds derived from the original",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 34"
+    },
+    {
+      "text": "Diagrams and lessons · © Open Flight · CC BY-NC 4.0",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 34"
+    },
+    {
+      "text": "Where it comes from",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 34"
+    },
+    {
+      "text": "Takuo Toda of the Japan Origami Airplane Association designs planes folded from one uncut sheet. In 2009 a modified Sky King stayed up for 27.9 s, a Guinness record. His 2010 record, 29.2 s, used a newer design, the Sky King Zero Fighter, folded from A5. Today’s record, 31.2 s from 2026, belongs to another team. It is based on the A4 Sky King taught to everyone, which most airtime finalists flew in 2022. This is Open Flight’s version of it.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 34"
+    },
+    {
+      "text": "Open Flight’s version of a credited design. The diagrams, text and art are original Open Flight work, drawn from the fold geometry; the fold sequence is derived from the credited design. Nothing is copied from the videos or books. Red Bull, Guinness and the original plane names appear only as factual references; there is no endorsement.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 34"
+    },
+    {
+      "text": "Homecoming",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 35"
+    },
+    {
+      "text": "Original: Crescent Boomerang · Designer not established Folds derived from the original Diagrams and lessons · © Open Flight · CC BY-NC 4.0",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 35"
+    },
+    {
+      "text": "Open Flight · Based on the Crescent Boomerang flown by Seunghoon Lee",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 36"
+    },
+    {
+      "text": "Folding guide 1 / 4",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 36"
+    },
+    {
+      "text": "A4 • 24 / 10 mm",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 36"
+    },
+    {
+      "text": "Cut out the sheet along the thick border. Print side up, short edge at the top. Fold the sheet in half lengthwise, behind, and open it again.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 36"
+    },
+    {
+      "text": "Corners in, 1 mm short",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 36"
+    },
+    {
+      "text": "Fold each top corner down so its top edge stops 1 mm short of the centre crease. A 2 mm flat stays at the top.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 36"
+    },
+    {
+      "text": "Tip down to the mark",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 36"
+    },
+    {
+      "text": "Mark the centre crease 50.5 mm from the bottom edge. Fold the whole top down so the tip lands on the mark.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 36"
+    },
+    {
+      "text": "Open Flight · CB·22 · r2",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 36"
+    },
+    {
+      "text": "Folding guide 2 / 4",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 37"
+    },
+    {
+      "text": "New corners in, then open",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 37"
+    },
+    {
+      "text": "Fold the two new top corners in to 1 mm from the centre, through all layers. Crease firmly and open them again.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 37"
+    },
+    {
+      "text": "Outer edges to the creases",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 37"
+    },
+    {
+      "text": "Fold each long outer edge in to the crease you just made, stopping 1 mm short of it. The lower part of the sheet stays flat.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 37"
+    },
+    {
+      "text": "Fold the corners in again",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 37"
+    },
+    {
+      "text": "Refold on the creases from step 4, carrying the edge strips inside. The leading edges are now doubled.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 37"
+    },
+    {
+      "text": "Folding guide 3 / 4",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 38"
+    },
+    {
+      "text": "Lock the flaps",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 38"
+    },
+    {
+      "text": "Fold the small tip that shows below the flaps up as far as it goes and tuck it under their edges. The flaps no longer spring open.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 38"
+    },
+    {
+      "text": "Fold the right half behind the left along the centre crease. The flaps stay on the outside.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 38"
+    },
+    {
+      "text": "24 mm from spine at the tail",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 38"
+    },
+    {
+      "text": "24 mm",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 38"
+    },
+    {
+      "text": "Mark 9.3 mm from the centre fold at the nose and 24 mm at the tail. Fold the upper wing down on that line against a ruler. Turn over and fold the other wing to match.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 38"
+    },
+    {
+      "text": "Folding guide 4 / 4",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 39"
+    },
+    {
+      "text": "Winglets and tail",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 39"
+    },
+    {
+      "text": "Fold the outer 10 mm of each wing back up into a winglet, against a ruler. Bend both back edges up for the elevator: the more bend, the tighter it circles.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 39"
+    },
+    {
+      "text": "Open Flight · Homecoming",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 40"
+    },
+    {
+      "text": "Hold the body with the wings vertical, never flat. Turn your body and release it sideways at chest height, roughly level. Hold it with the wings vertical and throw it sideways at chest height, five times with flat back edges and five with both back edges bent up. Predict first: which circle is smaller? Mark where you stood and where each throw lands.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 40"
+    },
+    {
+      "text": "The locked nose",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 40"
+    },
+    {
+      "text": "Fold 7 · Lift the tip that shows below the flaps and tuck it in. Look for the crescent bands that curve across both wings.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 40"
+    },
+    {
+      "text": "Red Bull • Paper Wings World Final 2022 results",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 40"
+    },
+    {
+      "text": "Original: Crescent Boomerang · Designer not established",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 40"
+    },
+    {
+      "text": "Seunghoon Lee, a science teacher from South Korea, won the aerobatics final of Red Bull Paper Wings on 14 May 2022 with a one-minute routine; this boomerang came back to his hand. We found no named designer: his channel WePlay published the same fold in 2018, and “Crescent Boomerang” appears to be Foldable Flight’s name. Thrown on its side, its lift points into a circle. This is Open Flight’s version of it.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 40"
+    },
+    {
+      "text": "Sky Raft",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 41"
+    },
+    {
+      "text": "Original: Shaheen Shin · Shin Moo Joon Folds derived from the original Diagrams and lessons · © Open Flight · CC BY-NC 4.0",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 41"
+    },
+    {
+      "text": "Open Flight · Based on the Shaheen Shin by Shin Moo Joon",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 42"
+    },
+    {
+      "text": "A4 • 18 / 15 mm",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 42"
+    },
+    {
+      "text": "Cut out the sheet along the thick border. Print side up, short edge at the top. Fold in half lengthwise, press the middle crease and open the sheet again.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 42"
+    },
+    {
+      "text": "Fold each top corner down so its edge stops 1 mm short of the centre crease. A 2 mm gap stays between them.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 42"
+    },
+    {
+      "text": "Fold the top point down to where the two corner tips meet. The fold runs 48.5 mm below the old top edge.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 42"
+    },
+    {
+      "text": "Open Flight · SS·22 · r2",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 42"
+    },
+    {
+      "text": "Fold the edge down twice",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 43"
+    },
+    {
+      "text": "Divide the distance from the top edge to the point into thirds. Fold the top edge down on the first third, then fold the band over once more along its lower edge.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 43"
+    },
+    {
+      "text": "Open everything",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 43"
+    },
+    {
+      "text": "OPEN",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 43"
+    },
+    {
+      "text": "Unfold the sheet completely. The band has left short creases across the corner flaps; the innermost pair is about 18 mm either side of the centre.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 43"
+    },
+    {
+      "text": "Pre-crease the wing roots",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 43"
+    },
+    {
+      "text": "Fold a long crease 18 mm either side of the centre, parallel to it, for the full length of the sheet. Fold each one behind, then open.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 43"
+    },
+    {
+      "text": "Refold the nose",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 44"
+    },
+    {
+      "text": "Repeat the corners, the point and the two band folds on the creases you already have.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 44"
+    },
+    {
+      "text": "Start rolling",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 44"
+    },
+    {
+      "text": "Mark 104.8 mm up from the bottom edge on both sides. Roll the whole nose down tightly, keeping the root creases of every layer lined up.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 44"
+    },
+    {
+      "text": "Roll to the mark",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 44"
+    },
+    {
+      "text": "Keep rolling. The last roll must land exactly on the marks: five rolls in all. A 104.8 mm deep wing is left, with a thick bar along its front.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 44"
+    },
+    {
+      "text": "Chamfer the tips",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 45"
+    },
+    {
+      "text": "Mark 25.2 mm in from each front corner along the bar and 14.9 mm down the side. Fold each corner in on the line between the marks.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 45"
+    },
+    {
+      "text": "Fold the right half over onto the left along the centre crease, the bar inside.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 45"
+    },
+    {
+      "text": "Wings out",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 45"
+    },
+    {
+      "text": "Fold the upper wing back out on its root crease, 18 mm from the centre fold, through the nose layers. Turn over and fold the other wing to match.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 45"
+    },
+    {
+      "text": "Fold the fins",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 46"
+    },
+    {
+      "text": "Fold the outer 15 mm of each wing up into a fin, over the folded corner, against a ruler so it is straight. Give the wings a slight V and curl the back edges up a little.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 46"
+    },
+    {
+      "text": "Open Flight · Sky Raft",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 47"
+    },
+    {
+      "text": "Indoors, start with gentle throws at about 45°. In competition the throw goes hard, nearly straight up, and the plane levels off at the top. Fold one. Launch it five times gently and level, then curl the back edge up by 2 mm and launch five more. Predict first: which glides longer? Count the seconds from release to landing for each throw.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 47"
+    },
+    {
+      "text": "The rolled bar",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 47"
+    },
+    {
+      "text": "Folds 9–10 · Roll the nose down five times to the mark. Look for the bands that wrap the bar and run back onto the wing.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 47"
+    },
+    {
+      "text": "Guinness World Records • Paper Wings airtime",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 47"
+    },
+    {
+      "text": "Original: Shaheen Shin · Shin Moo Joon",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 47"
+    },
+    {
+      "text": "Rana Muhammad Usman Saeed from Pakistan won the airtime final of Red Bull Paper Wings in May 2022 with a square glider: 14.86 s. His 16.39 s throw the day before is the championship’s Guinness record, not the overall time-aloft record. Foldable Flight credits the design to Shin Moo Joon, inspired by Ken Blackburn’s glider, and calls it “Shaheen Shin”; we found no other source for the name. This is Open Flight’s version of it.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 47"
+    },
+    {
+      "text": "Needle",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 48"
+    },
+    {
+      "text": "Original: Red Dart · Lazar Krstić Folds derived from the original Diagrams and lessons · © Open Flight · CC BY-NC 4.0",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 48"
+    },
+    {
+      "text": "Open Flight · Based on the Red Dart by Lazar Krstić",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 49"
+    },
+    {
+      "text": "A4 • 12 / 0 mm",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 49"
+    },
+    {
+      "text": "Fold the long diagonal",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 49"
+    },
+    {
+      "text": "Cut out the sheet along the thick border. Print side up, short edge at the top. Fold the top edge down onto the right edge. The crease runs from the top right corner. Press it flat.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 49"
+    },
+    {
+      "text": "Fold to a pencil line",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 49"
+    },
+    {
+      "text": "Mark the folded edge 138.1 mm from its lower end and the bottom edge 42.5 mm from the left corner. Join the marks with a pencil line and fold the lower left part over on it. The first mark becomes the nose.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 49"
+    },
+    {
+      "text": "Fold the edge onto the layers",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 49"
+    },
+    {
+      "text": "Pivot on the nose mark. Fold the new folded edge over until it lies on the raw edge underneath. Wrap the layers as tightly as you can.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 49"
+    },
+    {
+      "text": "Open Flight · RD·22 · r2",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 49"
+    },
+    {
+      "text": "Mark the core",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 50"
+    },
+    {
+      "text": "Measure 188.6 mm from the nose along both long edges and join the marks. Crease the line both ways, then open it. This narrow triangle is the core of the plane.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 50"
+    },
+    {
+      "text": "Tuck the back",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 50"
+    },
+    {
+      "text": "Fold everything that sticks out past the back line inside, over the line.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 50"
+    },
+    {
+      "text": "First wrap",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 50"
+    },
+    {
+      "text": "Fold everything outside the core over its right long side, all layers together. Tuck anything that crosses the back line inside again.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 50"
+    },
+    {
+      "text": "Second wrap",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 51"
+    },
+    {
+      "text": "Now fold everything outside over the left long side, turning the same way as before. Tuck the back again.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 51"
+    },
+    {
+      "text": "Keep wrapping",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 51"
+    },
+    {
+      "text": "Keep wrapping the remaining paper round the core, side after side, as tightly as you can. Stop when the small free triangle near the nose is covered. One loose flap is left over.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 51"
+    },
+    {
+      "text": "Fold the core in half",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 51"
+    },
+    {
+      "text": "Turn the core nose up. Fold it in half along its middle, the right half behind the left. The loose flap goes with it.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 51"
+    },
+    {
+      "text": "12 mm from spine at the tail",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 52"
+    },
+    {
+      "text": "12 mm",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 52"
+    },
+    {
+      "text": "Fold the upper wing down on a line from the nose to a point 12 mm from the centre fold at the tail. Near the nose, roll the thick layers as far as they go. Turn over and fold the other wing to match.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 52"
+    },
+    {
+      "text": "Lock the body",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 52"
+    },
+    {
+      "text": "Wrap the loose flap round the body, over the centre fold and back over the wing root, and press it flat. Nothing should flap loose: the body is hard and smooth. Open the wings level, a thin T from behind.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 52"
+    },
+    {
+      "text": "Open Flight · Needle",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 53"
+    },
+    {
+      "text": "Hold the body near the back with a finger on the back edge. Throw hard and level, like a javelin, into a long clear space. Fold two copies: one with loose wraps and one wrapped as tightly as you can. Predict first: which flies straighter? Throw each five times with the same hard, level push, like a javelin. Mark where each first touches the floor and how far it curved.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 53"
+    },
+    {
+      "text": "The wrapped core",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 53"
+    },
+    {
+      "text": "Folds 6–8 · Wrap the paper round the core, side after side. Look along the body from the tail: the bands spiral round the layers.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 53"
+    },
+    {
+      "text": "Original: Red Dart · Lazar Krstić",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 53"
+    },
+    {
+      "text": "Lazar Krstić from Serbia won the distance final of Red Bull Paper Wings in Salzburg on 14 May 2022 with this dart: 61.11 m. Guinness lists it as the farthest throw at that championship; the overall distance record is held by other designs. “Red Dart” is Foldable Flight’s name for it. The whole sheet is wrapped round a narrow triangle, so it is almost all body and hardly any wing. This is Open Flight’s version of it.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 53"
+    },
+    {
+      "text": "Flight atlas",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 54"
+    },
+    {
+      "text": "Butterfly field notes",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 54"
+    },
+    {
+      "text": "Danaus plexippus · JamesDeMers · CC0",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 54"
+    },
+    {
+      "text": "Natural Earth",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 54"
+    },
+    {
+      "text": "Where to find it",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 54"
+    },
+    {
+      "text": "Wintering site · Sierra Chincua, Michoacán, Mexico · Autumn migration and winter",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 54"
+    },
+    {
+      "text": "In autumn, many monarchs from eastern North America fly south to spend the winter in fir forests in central Mexico.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 54"
+    },
+    {
+      "text": "Look closely",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 54"
+    },
+    {
+      "text": "Milkweed feeds the caterpillars. The adults also need flowers for nectar and forest shelter in winter.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 54"
+    },
+    {
+      "text": "The workshop photograph shows one adult. The map marks a wintering site for the eastern population.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 54"
+    },
+    {
+      "text": "Explore the sources",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 54"
+    },
+    {
+      "text": "U.S. Fish & Wildlife Service · fws.gov",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 54"
+    },
+    {
+      "text": "CONABIO · Monarch migration · biomx.biodiversidad.gob.mx",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 54"
+    },
+    {
+      "text": "Aircraft history",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 55"
+    },
+    {
+      "text": "Where and when",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 55"
+    },
+    {
+      "text": "First flight · Everett, Washington, USA · 9 February 1969",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 55"
+    },
+    {
+      "text": "Boeing built the first 747 in a new factory in Everett. Its broad cabin had room for two aisles. The raised flight deck gave it a hump.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 55"
+    },
+    {
+      "text": "What changed?",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 55"
+    },
+    {
+      "text": "The 747 introduced wide-body passenger flying. Trace the hump on the paper model with your finger.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 55"
+    },
+    {
+      "text": "Who worked on it?",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 55"
+    },
+    {
+      "text": "Joe Sutter — Led the design team · Jack Waddell — Pilot on the first flight",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 55"
+    },
+    {
+      "text": "From the pilot archive",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 55"
+    },
+    {
+      "text": "John Glenn · 16 July 1957 · Project Bullet. For Project Bullet, test pilot John Glenn flew an F8U-1P Crusader from Los Alamitos, California, to Brooklyn, New York. The crossing took about 3 hours and 23 minutes, averaging faster than sound. Glenn’s later Earth orbits in 1962 were aboard Friendship 7.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 55"
+    },
+    {
+      "text": "Boeing · Everett and the first 747 · boeing.com",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 55"
+    },
+    {
+      "text": "Museum of Flight · Waddell archive · archives.museumofflight.org",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 55"
+    },
+    {
+      "text": "Boeing · Aircraft history · boeing.com",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 55"
+    },
+    {
+      "text": "U.S. Naval History and Heritage Command · history.navy.mil",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 55"
+    },
+    {
+      "text": "Ohio State University · John Glenn archive · library.osu.edu",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 55"
+    },
+    {
+      "text": "NASA · Glenn’s aviation and space flights · nasa.gov",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 55"
+    },
+    {
+      "text": "First flight · Santa Monica, California, USA · 17 December 1935",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 56"
+    },
+    {
+      "text": "Douglas built the first version in Santa Monica with beds for overnight passengers. A daytime version with seats followed.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 56"
+    },
+    {
+      "text": "The DC-3 helped airlines earn money by carrying people. Feel the paper model’s doubled front edge and look for its broad wing.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 56"
+    },
+    {
+      "text": "C. R. Smith — Airline president who asked Douglas for a sleeper airplane",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 56"
+    },
+    {
+      "text": "Smithsonian · Douglas DC-3 · airandspace.si.edu",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 56"
+    },
+    {
+      "text": "Boeing · Douglas aircraft history · boeing.com",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 56"
+    },
+    {
+      "text": "Morpho peleides · Meli1670 · CC0",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 57"
+    },
+    {
+      "text": "Habitat example · Guanacaste, Costa Rica · Tropical forest",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 57"
+    },
+    {
+      "text": "This blue morpho lives in tropical forests from Mexico through Central America into South America. Look for the flash of blue as it turns.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 57"
+    },
+    {
+      "text": "Tiny layers in the wing scales reflect blue light. Adult morphos feed on fallen fruit in the forest.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 57"
+    },
+    {
+      "text": "The photo shows one adult in a butterfly house. Guanacaste is an example of its wild habitat. Some collections use the name Morpho helenor peleides.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 57"
+    },
+    {
+      "text": "Natural History Museum · Blue morpho · nhm.ac.uk",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 57"
+    },
+    {
+      "text": "Guanacaste Conservation Area · acguanacaste.ac.cr",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 57"
+    },
+    {
+      "text": "Harvard Museum of Comparative Zoology · Name record · mczbase.mcz.harvard.edu",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 57"
+    },
+    {
+      "text": "Design and prototype · Moscow, USSR (now Russia) · January 1963",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 58"
+    },
+    {
+      "text": "Ilyushin’s team in Moscow built a Soviet jet for long passenger routes. The prototype first flew in January 1963.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 58"
+    },
+    {
+      "text": "Four engines sat by the tail, leaving a clear wing. Two pairs of stripes on the illustrated paper wings recall those engines.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 58"
+    },
+    {
+      "text": "Sergei Ilyushin — Led the design team · Vladimir Kokkinaki — Pilot on the first flight",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 58"
+    },
+    {
+      "text": "Yuri Gagarin · 1955–1957 · Jet training. Gagarin trained at the flight school in Chkalov and progressed to the MiG-15bis jet. He graduated in 1957. On 12 April 1961 he launched from Baikonur aboard the Vostok spacecraft and became the first person in space.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 58"
+    },
+    {
+      "text": "Il design bureau recollections · aviaport.ru",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 58"
+    },
+    {
+      "text": "Engineer Genrikh Novozhilov’s memoir · mashin.ru",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 58"
+    },
+    {
+      "text": "Russian State Archive · Gagarin’s training · rgantd.ru",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 58"
+    },
+    {
+      "text": "Presidential Library · Vostok flight · prlib.ru",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 58"
+    },
+    {
+      "text": "Papilio machaon · makamuki0 · CC0",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 59"
+    },
+    {
+      "text": "Habitat example · Kizhi, Karelia, Russia · Early summer at Kizhi",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 59"
+    },
+    {
+      "text": "The swallowtail lives across much of temperate Eurasia and in parts of North Africa and North America. The Kizhi museum records it where forests, meadows and wetlands meet.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 59"
+    },
+    {
+      "text": "The caterpillars eat plants in the carrot family, such as wild angelica in Karelia. Can you spot the short tail on each hindwing?",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 59"
+    },
+    {
+      "text": "The map marks a documented population in the Kizhi archipelago. The photographed butterfly’s location is unverified.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 59"
+    },
+    {
+      "text": "Kizhi Museum Reserve · Swallowtail · site.kizhi.karelia.ru",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 59"
+    },
+    {
+      "text": "First flight · Zhukovsky, USSR (now Russia) · 31 December 1968",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 60"
+    },
+    {
+      "text": "The Soviet Tupolev team made the first supersonic passenger airplane to fly. The prototype took off near Moscow on the last day of 1968.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 60"
+    },
+    {
+      "text": "Its triangular wing was made for fast flight. The airplane first flew faster than sound in June 1969.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 60"
+    },
+    {
+      "text": "Eduard Elyan — Pilot on the first flight",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 60"
+    },
+    {
+      "text": "TsAGI · Tu-144 flight and wing · tsagi.ru",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 60"
+    },
+    {
+      "text": "Tupolev · Aircraft history · aviationunion.ru",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 60"
+    },
+    {
+      "text": "Sky King · Takuo Toda",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 61"
+    },
+    {
+      "text": "Designer’s country · Japan · 2009 · time-aloft record, 27.9 s",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 61"
+    },
+    {
+      "text": "Takuo Toda folds his planes from one uncut sheet. In 2009 a modified Sky King stayed up for 27.9 s and took the Guinness record; in 2010 his newer Zero Fighter reached 29.2 s.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 61"
+    },
+    {
+      "text": "The squashed nose stacks layers at the front, so the plane survives a hard throw and still glides.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 61"
+    },
+    {
+      "text": "Takuo Toda — Designed the Sky King and set the 2009 and 2010 records",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 61"
+    },
+    {
+      "text": "WIRED · Takuo Toda folds the Sky King (2009) · youtube.com",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 61"
+    },
+    {
+      "text": "TIME · Best Inventions of 2009 · content.time.com",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 61"
+    },
+    {
+      "text": "Guinness World Records · Longest time flying a paper aircraft · guinnessworldrecords.com",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 61"
+    },
+    {
+      "text": "Crescent Boomerang · Seunghoon Lee",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 62"
+    },
+    {
+      "text": "World Final · Hangar-7, Salzburg, Austria · 14 May 2022 · aerobatics, 46 points",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 62"
+    },
+    {
+      "text": "Seunghoon Lee, a science teacher from South Korea, won the aerobatics final of Red Bull Paper Wings with a one-minute show. This boomerang flew back to his hand. No designer is named; his channel WePlay published the same fold in 2018.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 62"
+    },
+    {
+      "text": "Thrown on its side, its lift points into a circle. Bend the back edges up and the circle gets smaller.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 62"
+    },
+    {
+      "text": "Seunghoon Lee — Flew it in the winning routine",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 62"
+    },
+    {
+      "text": "Red Bull · World Final 2022 results · redbull.com",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 62"
+    },
+    {
+      "text": "WePlay · Boomerang plane (2018) · youtube.com",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 62"
+    },
+    {
+      "text": "Foldable Flight · Crescent Boomerang tutorial · youtube.com",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 62"
+    },
+    {
+      "text": "Shaheen Shin · Shin Moo Joon",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 63"
+    },
+    {
+      "text": "World Final · Hangar-7, Salzburg, Austria · May 2022 · airtime, 14.86 s",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 63"
+    },
+    {
+      "text": "Rana Muhammad Usman Saeed from Pakistan won the airtime final of Red Bull Paper Wings with a square glider: 14.86 s. Foldable Flight credits the design to Shin Moo Joon, inspired by Ken Blackburn’s glider.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 63"
+    },
+    {
+      "text": "An airtime plane must climb straight on a hard throw, then glide slowly. Feel the rolled bar that does the first job.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 63"
+    },
+    {
+      "text": "Shin Moo Joon — Credited with the design by the tutorial · Rana Muhammad Usman Saeed — Won the airtime final with it",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 63"
+    },
+    {
+      "text": "Guinness World Records · Longest time aloft at the championship · guinnessworldrecords.com",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 63"
+    },
+    {
+      "text": "Foldable Flight · Shaheen Shin tutorial · youtube.com",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 63"
+    },
+    {
+      "text": "Red Dart · Lazar Krstić",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 64"
+    },
+    {
+      "text": "World Final · Hangar-7, Salzburg, Austria · 14 May 2022 · distance, 61.11 m",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 64"
+    },
+    {
+      "text": "Lazar Krstić from Serbia threw his dart 61.11 m to win the distance final of Red Bull Paper Wings at Hangar-7 in Salzburg. He had come second in 2019 and refined the plane and his throw.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 64"
+    },
+    {
+      "text": "Almost the whole sheet becomes body. Squeeze the needle’s nose to feel how many layers are wrapped there.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 64"
+    },
+    {
+      "text": "Lazar Krstić — Designed and threw the plane",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 64"
+    },
+    {
+      "text": "Guinness World Records · Farthest throw at the championship · guinnessworldrecords.com",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 64"
+    },
+    {
+      "text": "Foldable Flight · Red Dart tutorial · youtube.com",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 64"
+    },
+    {
+      "text": "Open Flight · Flying objects",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 65"
+    },
+    {
+      "text": "Can a loop of paper glide farther when you make the ring smaller?",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 65"
+    },
+    {
+      "text": "Print single-sided at 100%. Check the 50 mm line with a ruler.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 65"
+    },
+    {
+      "text": "Materials No printing needed: one plain A4 or US Letter sheet (write down which) and a ruler. A small piece of tape is optional.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 65"
+    },
+    {
+      "text": "Lay the sheet sideways. Fold along the diagonal between opposite corners. The other two corners form two separate peaks.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 65"
+    },
+    {
+      "text": "Fold the long folded edge over by about 13 mm, then once more by the same width. NASA/JPL folds it once; the second fold adds weight at the front.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 65"
+    },
+    {
+      "text": "Bend that thick edge into a ring with the folded strip on the inside. Tuck one end into the fold of the other, or add a small piece of tape.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 65"
+    },
+    {
+      "text": "Hold the ring at the bottom of the V between the peaks, two fingers inside and your thumb outside, rim forward. Reach your arm back, swing it up and let go gently beside your ear.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 65"
+    },
+    {
+      "text": "Folding guide · Use a separate plain sheet for the glider.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 65"
+    },
+    {
+      "text": "Flight trial",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 65"
+    },
+    {
+      "text": "Measure across the opening. Try five level tosses and mark the first landing of each. Tuck the ends a little farther in, measure again and repeat from the same spot.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 65"
+    },
+    {
+      "text": "Opening (mm) / first landing (cm)",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 65"
+    },
+    {
+      "text": "Diameter ____ mm",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 65"
+    },
+    {
+      "text": "The folds put more paper in the front rim. The curved sheet forms a wing around an opening. Changing the overlap changes both diameter and seam stiffness.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 65"
+    },
+    {
+      "text": "If it goes wrong Dives: unroll one rim fold. Climbs and falls back: launch more gently. If the ends slip apart, tuck them deeper or tape them, the same way for both sets.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 65"
+    },
+    {
+      "text": "Reference NASA/JPL Education",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 65"
+    },
+    {
+      "text": "SVG attached",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 65"
+    },
+    {
+      "text": "Guide and art · © Open Flight · CC BY-NC 4.0",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 65"
+    },
+    {
+      "text": "Fonts · SIL OFL 1.1",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 65"
+    },
+    {
+      "text": "Can you make one paper wing spin just by letting it fall?",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 66"
+    },
+    {
+      "text": "Materials The maple wing template, scissors and one small metal paper clip. A helper can cut the outline.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 66"
+    },
+    {
+      "text": "Cut along the solid line around the printed wing. Keep the wing and its rounded root in one piece.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 66"
+    },
+    {
+      "text": "Slide the clip onto the short edge at dot A. Its long side should lie flat on the paper.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 66"
+    },
+    {
+      "text": "With the printed side up, lift the dotted long edge slightly with your fingers to give the wing a shallow curl.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 66"
+    },
+    {
+      "text": "A tall helper holds the wing tip as high as they can, about 2 m and never lower than 1.5 m, clip pointing down, and opens their fingers. Watch for complete turns.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 66"
+    },
+    {
+      "text": "Full-size template · Cut along the solid outline.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 66"
+    },
+    {
+      "text": "Drop five times from the same height. Count full turns, including zero. Move the same clip to B and repeat. Keep the curl and release the same.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 66"
+    },
+    {
+      "text": "Clip position / full turns",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 66"
+    },
+    {
+      "text": "Clip A",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 66"
+    },
+    {
+      "text": "Clip B",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 66"
+    },
+    {
+      "text": "The clip shifts the balance toward the root. As the wing falls, air pushes on its curved surface and makes it spin around its balance point, near the clip, tracing a cone.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 66"
+    },
+    {
+      "text": "If it goes wrong If it falls straight, try a little more curl. Start both sets again with that curl.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 66"
+    },
+    {
+      "text": "Reference Gregory Vogt · NASA Glenn",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 66"
+    },
+    {
+      "text": "What happens when you raise all four wingtips just a little?",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 67"
+    },
+    {
+      "text": "Materials One printed sheet of ordinary paper, scissors, a ruler and one small paper clip. Cutting is easier with a helper.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 67"
+    },
+    {
+      "text": "Print at 100% and cut around the solid outline.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 67"
+    },
+    {
+      "text": "With the printed side up, find the four dotted lines on the left. Fold the nose inward at each line, starting at the end.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 67"
+    },
+    {
+      "text": "Fold the long dashed center line so the printed faces meet. Turn the folded edge down. Open all four wings along the dash-dot lines until they sit level.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 67"
+    },
+    {
+      "text": "Slide the clip onto the keel just behind the nose. Look from behind: the back wings must line up with the front wings, left and right at the same height.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 67"
+    },
+    {
+      "text": "Give it five gentle, level pushes indoors from the same line and height. Then raise the tips slightly and try five more.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 67"
+    },
+    {
+      "text": "Mark the first landing each time. Compare distance and how far the glider drifted sideways.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 67"
+    },
+    {
+      "text": "Level",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 67"
+    },
+    {
+      "text": "Tips raised",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 67"
+    },
+    {
+      "text": "The two wing pairs share the lift. Raising both sides may help the glider roll back toward level after a small tilt.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 67"
+    },
+    {
+      "text": "If it goes wrong Sinks flat: slide the clip forward. Plunges: move it back, or unroll one nose fold. Turns: line up the wings again. Williams’s rules, 1918.",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 67"
+    },
+    {
+      "text": "Reference Archibald Williams · Things To Make · Paper Gliders, Fig. 128 (Model B)",
+      "context": "assets/book/samples/flight-book-A4-en.pdf page 67"
+    },
+    {
+      "text": "OF-M0-r1 · Fit check / Prueba de ajuste / Примерка",
+      "context": "assets/motor/OF-M0-r1-A4.pdf page 1"
+    },
+    {
+      "text": "Print at 100% / Imprime al 100% / Печатай в масштабе 100%",
+      "context": "assets/motor/OF-M0-r1-A4.pdf page 1"
+    },
+    {
+      "text": "Paper and low-tack tape / Papel y cinta removible / Бумага и малярная лента",
+      "context": "assets/motor/OF-M0-r1-A4.pdf page 1"
+    },
+    {
+      "text": "45 × 34 mm · 15 / 4 / 15 mm",
+      "context": "assets/motor/OF-M0-r1-A4.pdf page 1"
+    },
+    {
+      "text": "Cut / Recorta / Вырежи",
+      "context": "assets/motor/OF-M0-r1-A4.pdf page 1"
+    },
+    {
+      "text": "Fold down / Dobla hacia abajo / Согни вниз",
+      "context": "assets/motor/OF-M0-r1-A4.pdf page 1"
+    },
+    {
+      "text": "Keel / Quilla / Киль",
+      "context": "assets/motor/OF-M0-r1-A4.pdf page 1"
+    },
+    {
+      "text": "Soft ballast / Lastre blando / Мягкий груз",
+      "context": "assets/motor/OF-M0-r1-A4.pdf page 1"
+    },
+    {
+      "text": "Check / Comprueba / Проверь · 50 mm",
+      "context": "assets/motor/OF-M0-r1-A4.pdf page 1"
+    },
+    {
+      "text": "Rear / Desde atrás / Вид сзади",
+      "context": "assets/motor/OF-M0-r1-A4.pdf page 1"
+    },
+    {
+      "text": "Balance from nose / Desde la punta / Равновесие от носа",
+      "context": "assets/motor/OF-M0-r1-A4.pdf page 1"
+    },
+    {
+      "text": "Before / Antes / До __________________ mm",
+      "context": "assets/motor/OF-M0-r1-A4.pdf page 1"
+    },
+    {
+      "text": "With ballast / Con lastre / С грузом __________________ mm",
+      "context": "assets/motor/OF-M0-r1-A4.pdf page 1"
+    },
+    {
+      "text": "Added mass / Masa añadida / Добавленная масса __________________ g",
+      "context": "assets/motor/OF-M0-r1-A4.pdf page 1"
+    },
+    {
+      "text": "First contact / Primer contacto / Первое касание",
+      "context": "assets/motor/OF-M0-r1-A4.pdf page 1"
+    },
+    {
+      "text": "https://openflight.design/motor · Apache-2.0",
+      "context": "assets/motor/OF-M0-r1-A4.pdf page 1"
+    },
+    {
+      "text": "Open Flight · The Art of Floating",
+      "context": "assets/objects/paper-balloons-A4-en.pdf page 1"
+    },
+    {
+      "text": "Fold a paper balloon",
+      "context": "assets/objects/paper-balloons-A4-en.pdf page 1"
+    },
+    {
+      "text": "Print at 100%",
+      "context": "assets/objects/paper-balloons-A4-en.pdf page 1"
+    },
+    {
+      "text": "You need. Use 1 square of thin origami paper, about 15 cm across. This traditional fold is also called a waterbomb. For this activity, fill it with air.",
+      "context": "assets/objects/paper-balloons-A4-en.pdf page 1"
+    },
+    {
+      "text": "1. Make four creases",
+      "context": "assets/objects/paper-balloons-A4-en.pdf page 1"
+    },
+    {
+      "text": "Fold corner to corner and open. Repeat on the other diagonal. Turn the sheet over. Fold it in half edge to edge in both directions, opening after each fold.",
+      "context": "assets/objects/paper-balloons-A4-en.pdf page 1"
+    },
+    {
+      "text": "Check. You can see a cross and an X.",
+      "context": "assets/objects/paper-balloons-A4-en.pdf page 1"
+    },
+    {
+      "text": "2. Collapse the square",
+      "context": "assets/objects/paper-balloons-A4-en.pdf page 1"
+    },
+    {
+      "text": "Turn it over again. Bring the left and right edge midpoints inward and bring the top edge down to the bottom edge. Flatten the layers.",
+      "context": "assets/objects/paper-balloons-A4-en.pdf page 1"
+    },
+    {
+      "text": "Check. A triangle points away from you. Its wide edge is nearest you.",
+      "context": "assets/objects/paper-balloons-A4-en.pdf page 1"
+    },
+    {
+      "text": "3. Lift the front corners",
+      "context": "assets/objects/paper-balloons-A4-en.pdf page 1"
+    },
+    {
+      "text": "Bring the 2 front corners of the wide edge to the top point. Turn the triangle over from side to side and repeat.",
+      "context": "assets/objects/paper-balloons-A4-en.pdf page 1"
+    },
+    {
+      "text": "Check. You have a diamond with loose tips at the top.",
+      "context": "assets/objects/paper-balloons-A4-en.pdf page 1"
+    },
+    {
+      "text": "American Museum of Natural History · Waterbomb",
+      "context": "assets/objects/paper-balloons-A4-en.pdf page 1"
+    },
+    {
+      "text": "Drawings and text © Open Flight. Free for home and classroom use.",
+      "context": "assets/objects/paper-balloons-A4-en.pdf page 1"
+    },
+    {
+      "text": "4. Make the pockets",
+      "context": "assets/objects/paper-balloons-A4-en.pdf page 2"
+    },
+    {
+      "text": "Fold the left and right points of the front layer to the centre line. Turn it over from side to side and repeat.",
+      "context": "assets/objects/paper-balloons-A4-en.pdf page 2"
+    },
+    {
+      "text": "Check. Each face has 2 side flaps. Feel for the pocket opening along the upper edge of each one.",
+      "context": "assets/objects/paper-balloons-A4-en.pdf page 2"
+    },
+    {
+      "text": "5. Tuck in the loose tips",
+      "context": "assets/objects/paper-balloons-A4-en.pdf page 2"
+    },
+    {
+      "text": "Bend each loose tip down toward its own side. Open the pocket just below it and slip the tip inside. Repeat on the back.",
+      "context": "assets/objects/paper-balloons-A4-en.pdf page 2"
+    },
+    {
+      "text": "Check. All 4 tips stay tucked when you loosen your grip.",
+      "context": "assets/objects/paper-balloons-A4-en.pdf page 2"
+    },
+    {
+      "text": "6. Open the balloon",
+      "context": "assets/objects/paper-balloons-A4-en.pdf page 2"
+    },
+    {
+      "text": "Gently spread the folded sides. Find the tiny hole at the bottom point and puff into it while holding the sides lightly.",
+      "context": "assets/objects/paper-balloons-A4-en.pdf page 2"
+    },
+    {
+      "text": "Check. The flat fold opens into a hollow shape.",
+      "context": "assets/objects/paper-balloons-A4-en.pdf page 2"
+    },
+    {
+      "text": "If a flap slips or the opening is hard to find, steady the fold and let the builder try the tuck or puff again. Keep the folded balloons indoors and away from heat.",
+      "context": "assets/objects/paper-balloons-A4-en.pdf page 2"
+    },
+    {
+      "text": "Upper Deck · Back of the sheet",
+      "context": "library/boeing-747-A4-en.pdf page 2"
+    },
+    {
+      "text": "Print both pages double-sided, flipping on the long edge, to see the fold lines on both faces. Folds that are valleys on the front are mountains here. Hold the sheet to a window: each pair of crosses should overlap.",
+      "context": "library/boeing-747-A4-en.pdf page 2"
+    },
+    {
+      "text": "US Letter • 20 / 6 mm",
+      "context": "library/boeing-747-US_LETTER-en.pdf page 3"
+    },
+    {
+      "text": "Homecoming · Back of the sheet",
+      "context": "library/crescent-boomerang-A4-en.pdf page 2"
+    },
+    {
+      "text": "US Letter • 24 / 10 mm",
+      "context": "library/crescent-boomerang-US_LETTER-en.pdf page 3"
+    },
+    {
+      "text": "Mark the centre crease 47.4 mm from the bottom edge. Fold the whole top down so the tip lands on the mark.",
+      "context": "library/crescent-boomerang-US_LETTER-en.pdf page 3"
+    },
+    {
+      "text": "Mark 9.6 mm from the centre fold at the nose and 24 mm at the tail. Fold the upper wing down on that line against a ruler. Turn over and fold the other wing to match.",
+      "context": "library/crescent-boomerang-US_LETTER-en.pdf page 5"
+    },
+    {
+      "text": "Prairie Skipper · Back of the sheet",
+      "context": "library/douglas-dc3-A4-en.pdf page 2"
+    },
+    {
+      "text": "US Letter • 16 / 8 mm",
+      "context": "library/douglas-dc3-US_LETTER-en.pdf page 3"
+    },
+    {
+      "text": "Tailwind · Back of the sheet",
+      "context": "library/ilyushin-il62-A4-en.pdf page 2"
+    },
+    {
+      "text": "US Letter • 22 / 10 mm",
+      "context": "library/ilyushin-il62-US_LETTER-en.pdf page 3"
+    },
+    {
+      "text": "Open Flight BUTTERFLY WORKSHOP",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "Danaus plexippus · 172 mm flat wingspan",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "Measure this line · 50 mm",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "Print at 100% / actual size",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "L",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "R",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "Wing fold",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "Tab fold",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "Build your butterfly",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "Cut out the shape",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "Follow the outside edge and the",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "two solid slits on each rear tab.",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "Stop at the dots. Keep the hinge.",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "Lift both wings",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "≈ 17 mm",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "Print side up, nose away. Keep the",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "center flat. Measure both outer tips.",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "Set each tail tab",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "Left 0°",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "flat",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "Right 0°",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "Read left and right from behind.",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "Bend each tab from its own wing.",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "Clip the nose",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "Slide one small, blunt paper clip",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "onto the nose. Stop its back end",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "at the cross. Keep the clip in place.",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "17 mm",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "Launch gently and level in a clear space. Try five level glides with flat tabs. Change one tab, then compare five more.",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "Use one sheet of plain copier paper and one small paper clip. Record which ones you use.",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "Source /v1/designs/butterfly-monarch/revisions/w1",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "SHA-256 eab3831280fa9dcea0357a670479aedc408c7a5d6e00617aa3d5982a16a1e207",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "Experimental paper glider / CERN-OHL-W-2.0 / CC BY-SA 4.0",
+      "context": "library/monarch-A4-en.pdf page 1"
+    },
+    {
+      "text": "Open Flight K1",
+      "context": "library/monarch-k1-A4-en.pdf page 1"
+    },
+    {
+      "text": "Experimental folded body · Physical build and flight trials pending",
+      "context": "library/monarch-k1-A4-en.pdf page 1"
+    },
+    {
+      "text": "172 mm finished span · 188 mm flat span",
+      "context": "library/monarch-k1-A4-en.pdf page 1"
+    },
+    {
+      "text": "Center valley",
+      "context": "library/monarch-k1-A4-en.pdf page 1"
+    },
+    {
+      "text": "Wing mountains",
+      "context": "library/monarch-k1-A4-en.pdf page 1"
+    },
+    {
+      "text": "Clip stop",
+      "context": "library/monarch-k1-A4-en.pdf page 1"
+    },
+    {
+      "text": "50 mm Print at 100% / actual size. Measure this line before cutting.",
+      "context": "library/monarch-k1-A4-en.pdf page 1"
+    },
+    {
+      "text": "Build with scissors and one small rounded paper clip",
+      "context": "library/monarch-k1-A4-en.pdf page 1"
+    },
+    {
+      "text": "Follow the illustrated guide “How to build and launch”.",
+      "context": "library/monarch-k1-A4-en.pdf page 1"
+    },
+    {
+      "text": "1. Cut out your butterfly",
+      "context": "library/monarch-k1-A4-en.pdf page 1"
+    },
+    {
+      "text": "2. Bring the wingtips together",
+      "context": "library/monarch-k1-A4-en.pdf page 1"
+    },
+    {
+      "text": "3. Fold each wing back",
+      "context": "library/monarch-k1-A4-en.pdf page 1"
+    },
+    {
+      "text": "4. Set the wings flat",
+      "context": "library/monarch-k1-A4-en.pdf page 1"
+    },
+    {
+      "text": "5. Turn over and add the clip",
+      "context": "library/monarch-k1-A4-en.pdf page 1"
+    },
+    {
+      "text": "6. Let it glide",
+      "context": "library/monarch-k1-A4-en.pdf page 1"
+    },
+    {
+      "text": "Full-size nose and clip gauge",
+      "context": "library/monarch-k1-A4-en.pdf page 1"
+    },
+    {
+      "text": "Nose",
+      "context": "library/monarch-k1-A4-en.pdf page 1"
+    },
+    {
+      "text": "Back of clip",
+      "context": "library/monarch-k1-A4-en.pdf page 1"
+    },
+    {
+      "text": "Place the folded body on its side. Match its nose to the left line.",
+      "context": "library/monarch-k1-A4-en.pdf page 1"
+    },
+    {
+      "text": "The back end of the clip should meet the thick stop line.",
+      "context": "library/monarch-k1-A4-en.pdf page 1"
+    },
+    {
+      "text": "Open Flight / CERN-OHL-W-2.0 / CC BY-SA 4.0",
+      "context": "library/monarch-k1-A4-en.pdf page 1"
+    },
+    {
+      "text": "Open Flight · K1",
+      "context": "library/monarch-k1-A4-en.pdf page 2"
+    },
+    {
+      "text": "Monarch · Back of the sheet",
+      "context": "library/monarch-k1-A4-en.pdf page 2"
+    },
+    {
+      "text": "How to build and launch",
+      "context": "library/monarch-k1-A4-en.pdf page 3"
+    },
+    {
+      "text": "View from tail toward nose (2–4, 6)",
+      "context": "library/monarch-k1-A4-en.pdf page 3"
+    },
+    {
+      "text": "Start with the colors up and the nose pointing away. Cut only around the outside edge. Keep the paper between the wings whole. Ask a helper to cut around the tight corners.",
+      "context": "library/monarch-k1-A4-en.pdf page 3"
+    },
+    {
+      "text": "The butterfly is one piece, with three fold lines down the middle.",
+      "context": "library/monarch-k1-A4-en.pdf page 3"
+    },
+    {
+      "text": "Lift both wings until the tips meet and the colored faces touch. Pinch the dotted center crease from nose to tail.",
+      "context": "library/monarch-k1-A4-en.pdf page 3"
+    },
+    {
+      "text": "The tips line up and the colors are inside.",
+      "context": "library/monarch-k1-A4-en.pdf page 3"
+    },
+    {
+      "text": "Ask a helper to pinch the folded strip, or hold it with one hand. Fold one whole wing out along its dash-dot line, then the other.",
+      "context": "library/monarch-k1-A4-en.pdf page 3"
+    },
+    {
+      "text": "Each wing has its own crease, and the two layers of the strip still touch.",
+      "context": "library/monarch-k1-A4-en.pdf page 3"
+    },
+    {
+      "text": "Place the butterfly color-side down on a flat table. Keep the folded strip standing straight up as you gently press both wings onto the table.",
+      "context": "library/monarch-k1-A4-en.pdf page 3"
+    },
+    {
+      "text": "Both wings touch the table. The folded strip stands between them.",
+      "context": "library/monarch-k1-A4-en.pdf page 3"
+    },
+    {
+      "text": "Turn it color-side up, with the folded strip underneath. Slide a small rounded paper clip (about 6–8 mm wide) onto the nose so it grips both layers. Look from the side and stop with the back of the clip directly under the dots by the folds.",
+      "context": "library/monarch-k1-A4-en.pdf page 3"
+    },
+    {
+      "text": "The clip holds both layers. Both wings sit at the same height.",
+      "context": "library/monarch-k1-A4-en.pdf page 3"
+    },
+    {
+      "text": "Hold the folded strip just behind the clip. Point the nose straight ahead with both wings level, then let go with a gentle forward push.",
+      "context": "library/monarch-k1-A4-en.pdf page 3"
+    },
+    {
+      "text": "Watch where it touches down first. Point to that spot, or mark it and compare five launches.",
+      "context": "library/monarch-k1-A4-en.pdf page 3"
+    },
+    {
+      "text": "Open Flight K2",
+      "context": "library/monarch-k2-A4-en.pdf page 1"
+    },
+    {
+      "text": "K2 costa glider · Fold the leading edge under each wing",
+      "context": "library/monarch-k2-A4-en.pdf page 1"
+    },
+    {
+      "text": "Wing and costa mountains",
+      "context": "library/monarch-k2-A4-en.pdf page 1"
+    },
+    {
+      "text": "Edge strip folds under",
+      "context": "library/monarch-k2-A4-en.pdf page 1"
+    },
+    {
+      "text": "Clip zone",
+      "context": "library/monarch-k2-A4-en.pdf page 1"
+    },
+    {
+      "text": "50 mm Print at 100% / actual size, landscape. Measure this line before cutting.",
+      "context": "library/monarch-k2-A4-en.pdf page 1"
+    },
+    {
+      "text": "Paper and clips",
+      "context": "library/monarch-k2-A4-en.pdf page 1"
+    },
+    {
+      "text": "120 g/m² uncoated printer paper or light card (100–140 works). The wings run along the long side of the sheet. Most office paper is stiffer that way. 2 standard metal paper clips, 33 mm long.",
+      "context": "library/monarch-k2-A4-en.pdf page 1"
+    },
+    {
+      "text": "Estimate for 172 mm on 120 g/m² with two clips: balance 41 mm behind the nose, glide about 2.7 m/s. Not yet measured.",
+      "context": "library/monarch-k2-A4-en.pdf page 1"
+    },
+    {
+      "text": "wingtip",
+      "context": "library/monarch-k2-A4-en.pdf page 1"
+    },
+    {
+      "text": "Cut out. Stand it on the table beside a wingtip. 18 mm above the body.",
+      "context": "library/monarch-k2-A4-en.pdf page 1"
+    },
+    {
+      "text": "Open Flight / CERN-OHL-W-2.0 / CC BY-SA 4.0 / K2",
+      "context": "library/monarch-k2-A4-en.pdf page 1"
+    },
+    {
+      "text": "Open Flight · K2",
+      "context": "library/monarch-k2-A4-en.pdf page 2"
+    },
+    {
+      "text": "Print both pages double-sided, flipping on the short edge, to see the fold lines on both faces. Folds that are valleys on the front are mountains here. Hold the sheet to a window: each pair of crosses should overlap.",
+      "context": "library/monarch-k2-A4-en.pdf page 2"
+    },
+    {
+      "text": "Build, balance and trim · Monarch",
+      "context": "library/monarch-k2-A4-en.pdf page 3"
+    },
+    {
+      "text": "Cut the outside line, including the edge strips and the antenna clubs. Cut the four short slits at the back of the hindwings.",
+      "context": "library/monarch-k2-A4-en.pdf page 3"
+    },
+    {
+      "text": "One piece. Each hindwing has a tab between two slits.",
+      "context": "library/monarch-k2-A4-en.pdf page 3"
+    },
+    {
+      "text": "Lay a ruler on each dashed line and press along it with an empty ballpoint pen.",
+      "context": "library/monarch-k2-A4-en.pdf page 3"
+    },
+    {
+      "text": "Every fold line shows a groove. Thick paper now folds cleanly.",
+      "context": "library/monarch-k2-A4-en.pdf page 3"
+    },
+    {
+      "text": "3. Fold the costa",
+      "context": "library/monarch-k2-A4-en.pdf page 3"
+    },
+    {
+      "text": "Fold each edge strip under its wing along its dashed line. Press it flat.",
+      "context": "library/monarch-k2-A4-en.pdf page 3"
+    },
+    {
+      "text": "The front edge is straight and doubled, like the costa vein of a real wing.",
+      "context": "library/monarch-k2-A4-en.pdf page 3"
+    },
+    {
+      "text": "4. Fold the body",
+      "context": "library/monarch-k2-A4-en.pdf page 3"
+    },
+    {
+      "text": "Fold in half on the dashed centre line, colors inside. Then fold each wing back out on its dash-dot line.",
+      "context": "library/monarch-k2-A4-en.pdf page 3"
+    },
+    {
+      "text": "The two body layers hang underneath and touch.",
+      "context": "library/monarch-k2-A4-en.pdf page 3"
+    },
+    {
+      "text": "5. Clip the head",
+      "context": "library/monarch-k2-A4-en.pdf page 3"
+    },
+    {
+      "text": "Slide both clips onto the head over the two body layers, one on top of the other, all the way to the nose.",
+      "context": "library/monarch-k2-A4-en.pdf page 3"
+    },
+    {
+      "text": "The clips stay inside the dashed clip box.",
+      "context": "library/monarch-k2-A4-en.pdf page 3"
+    },
+    {
+      "text": "6. Balance",
+      "context": "library/monarch-k2-A4-en.pdf page 3"
+    },
+    {
+      "text": "Rest the wings on two fingertips under the ringed dots. Tail drops: add a clip. Nose drops: slide a clip back, or remove one.",
+      "context": "library/monarch-k2-A4-en.pdf page 3"
+    },
+    {
+      "text": "It stays level on your fingers.",
+      "context": "library/monarch-k2-A4-en.pdf page 3"
+    },
+    {
+      "text": "7. Set the V",
+      "context": "library/monarch-k2-A4-en.pdf page 3"
+    },
+    {
+      "text": "Lift both wings into a shallow V. Look from the tail and compare each wingtip with the strip.",
+      "context": "library/monarch-k2-A4-en.pdf page 3"
+    },
+    {
+      "text": "Both tips are the same height.",
+      "context": "library/monarch-k2-A4-en.pdf page 3"
+    },
+    {
+      "text": "Push it smoothly forward, nose level, about as fast as a jog. Dives: bend both tabs up 1–2 mm. Swoops up and stalls: flatten them.",
+      "context": "library/monarch-k2-A4-en.pdf page 3"
+    },
+    {
+      "text": "Turns left: bend the right tab up a little. Turns right: the left tab.",
+      "context": "library/monarch-k2-A4-en.pdf page 3"
+    },
+    {
+      "text": "Blue Morpho",
+      "context": "library/morpho-A4-en.pdf page 1"
+    },
+    {
+      "text": "Morpho peleides · 160 mm flat wingspan",
+      "context": "library/morpho-A4-en.pdf page 1"
+    },
+    {
+      "text": "≈ 21 mm",
+      "context": "library/morpho-A4-en.pdf page 1"
+    },
+    {
+      "text": "Source /v1/designs/butterfly-morpho/revisions/w1",
+      "context": "library/morpho-A4-en.pdf page 1"
+    },
+    {
+      "text": "SHA-256 89307c623d132a1baf56558bd68a104a62f448d0295aa420044c4601e07ec37b",
+      "context": "library/morpho-A4-en.pdf page 1"
+    },
+    {
+      "text": "160 mm finished span · 176 mm flat span",
+      "context": "library/morpho-k1-A4-en.pdf page 1"
+    },
+    {
+      "text": "Blue morpho · Back of the sheet",
+      "context": "library/morpho-k1-A4-en.pdf page 2"
+    },
+    {
+      "text": "164 mm finished span",
+      "context": "library/morpho-k2-A4-en.pdf page 1"
+    },
+    {
+      "text": "Estimate for 164 mm on 120 g/m² with two clips: balance 51 mm behind the nose, glide about 2.5 m/s. Not yet measured.",
+      "context": "library/morpho-k2-A4-en.pdf page 1"
+    },
+    {
+      "text": "Cut out. Stand it on the table beside a wingtip. 23 mm above the body.",
+      "context": "library/morpho-k2-A4-en.pdf page 1"
+    },
+    {
+      "text": "Build, balance and trim · Blue morpho",
+      "context": "library/morpho-k2-A4-en.pdf page 3"
+    },
+    {
+      "text": "Needle · Back of the sheet",
+      "context": "library/red-dart-A4-en.pdf page 2"
+    },
+    {
+      "text": "US Letter • 12 / 0 mm",
+      "context": "library/red-dart-US_LETTER-en.pdf page 3"
+    },
+    {
+      "text": "Mark the folded edge 132.3 mm from its lower end and the bottom edge 40.7 mm from the left corner. Join the marks with a pencil line and fold the lower left part over on it. The first mark becomes the nose.",
+      "context": "library/red-dart-US_LETTER-en.pdf page 3"
+    },
+    {
+      "text": "Measure 174.3 mm from the nose along both long edges and join the marks. Crease the line both ways, then open it. This narrow triangle is the core of the plane.",
+      "context": "library/red-dart-US_LETTER-en.pdf page 4"
+    },
+    {
+      "text": "Sky Raft · Back of the sheet",
+      "context": "library/shaheen-shin-A4-en.pdf page 2"
+    },
+    {
+      "text": "US Letter • 18 / 15 mm",
+      "context": "library/shaheen-shin-US_LETTER-en.pdf page 3"
+    },
+    {
+      "text": "Fold the top point down to where the two corner tips meet. The fold runs 50.0 mm below the old top edge.",
+      "context": "library/shaheen-shin-US_LETTER-en.pdf page 3"
+    },
+    {
+      "text": "Mark 98.3 mm up from the bottom edge on both sides. Roll the whole nose down tightly, keeping the root creases of every layer lined up.",
+      "context": "library/shaheen-shin-US_LETTER-en.pdf page 5"
+    },
+    {
+      "text": "Keep rolling. The last roll must land exactly on the marks: five rolls in all. A 98.3 mm deep wing is left, with a thick bar along its front.",
+      "context": "library/shaheen-shin-US_LETTER-en.pdf page 5"
+    },
+    {
+      "text": "Mark 26.0 mm in from each front corner along the bar and 15.4 mm down the side. Fold each corner in on the line between the marks.",
+      "context": "library/shaheen-shin-US_LETTER-en.pdf page 6"
+    },
+    {
+      "text": "Snub Nose · Back of the sheet",
+      "context": "library/sky-king-A4-en.pdf page 2"
+    },
+    {
+      "text": "US Letter • 15 / 13 mm",
+      "context": "library/sky-king-US_LETTER-en.pdf page 3"
+    },
+    {
+      "text": "Fold the point down so its tip stops 22.3 mm above the bottom edge.",
+      "context": "library/sky-king-US_LETTER-en.pdf page 3"
+    },
+    {
+      "text": "Fold the tip back 14.8 mm, crease, open, and push it inside between the layers (an inside reverse fold). The front is now blunt.",
+      "context": "library/sky-king-US_LETTER-en.pdf page 6"
+    },
+    {
+      "text": "Papilio machaon · 180 mm flat wingspan",
+      "context": "library/swallowtail-A4-en.pdf page 1"
+    },
+    {
+      "text": "≈ 15 mm",
+      "context": "library/swallowtail-A4-en.pdf page 1"
+    },
+    {
+      "text": "Source /v1/designs/butterfly-swallowtail/revisions/w1",
+      "context": "library/swallowtail-A4-en.pdf page 1"
+    },
+    {
+      "text": "SHA-256 967ad633fb4b8b787f54f78ca4b9e9ec3466703c0effe699ceb0f25c0afa6645",
+      "context": "library/swallowtail-A4-en.pdf page 1"
+    },
+    {
+      "text": "180 mm finished span · 196 mm flat span",
+      "context": "library/swallowtail-k1-A4-en.pdf page 1"
+    },
+    {
+      "text": "Swallowtail · Back of the sheet",
+      "context": "library/swallowtail-k1-A4-en.pdf page 2"
+    },
+    {
+      "text": "Estimate for 176 mm on 120 g/m² with two clips: balance 39 mm behind the nose, glide about 2.7 m/s. Not yet measured.",
+      "context": "library/swallowtail-k2-A4-en.pdf page 1"
+    },
+    {
+      "text": "Cut out. Stand it on the table beside a wingtip. 15 mm above the body.",
+      "context": "library/swallowtail-k2-A4-en.pdf page 1"
+    },
+    {
+      "text": "Build, balance and trim · Swallowtail",
+      "context": "library/swallowtail-k2-A4-en.pdf page 3"
+    },
+    {
+      "text": "Delta Comet · Back of the sheet",
+      "context": "library/tupolev-tu144-A4-en.pdf page 2"
+    },
+    {
+      "text": "US Letter • 18 / 4 mm",
+      "context": "library/tupolev-tu144-US_LETTER-en.pdf page 3"
+    },
+    {
+      "text": "B1 · 1/3",
+      "context": "print/sets/first-flight-a4-en.pdf page 1"
+    },
+    {
+      "text": "B1 · 2/3",
+      "context": "print/sets/first-flight-a4-en.pdf page 2"
+    },
+    {
+      "text": "A paper glider with a monarch’s wings",
+      "context": "print/sets/first-flight-a4-en.pdf page 3"
+    },
+    {
+      "text": "Glider · smooth push · Paper glider",
+      "context": "print/sets/first-flight-a4-en.pdf page 3"
+    },
+    {
+      "text": "You need",
+      "context": "print/sets/first-flight-a4-en.pdf page 3"
+    },
+    {
+      "text": "120 g/m² paper, scissors and one 33 mm paper clip, with a spare for trim. A ruler and an empty ballpoint pen for the folds, a glue stick for the front edges.",
+      "context": "print/sets/first-flight-a4-en.pdf page 3"
+    },
+    {
+      "text": "Launch it",
+      "context": "print/sets/first-flight-a4-en.pdf page 3"
+    },
+    {
+      "text": "Hold the body under the wings between finger and thumb, nose level. Stand still in a room without draughts. Push forward smoothly, about as fast as a jog, and let go. Do not throw it upward. Mark where it first touches the floor.",
+      "context": "print/sets/first-flight-a4-en.pdf page 3"
+    },
+    {
+      "text": "Trim it",
+      "context": "print/sets/first-flight-a4-en.pdf page 3"
+    },
+    {
+      "text": "If it…",
+      "context": "print/sets/first-flight-a4-en.pdf page 3"
+    },
+    {
+      "text": "Try this",
+      "context": "print/sets/first-flight-a4-en.pdf page 3"
+    },
+    {
+      "text": "Dives into the floor",
+      "context": "print/sets/first-flight-a4-en.pdf page 3"
+    },
+    {
+      "text": "Bend both tabs up 1–2 mm. Still diving: slide one clip back a little. It must still balance on the dots.",
+      "context": "print/sets/first-flight-a4-en.pdf page 3"
+    },
+    {
+      "text": "Swoops up, slows, then drops",
+      "context": "print/sets/first-flight-a4-en.pdf page 3"
+    },
+    {
+      "text": "Flatten both tabs. Check that it balances on the dots.",
+      "context": "print/sets/first-flight-a4-en.pdf page 3"
+    },
+    {
+      "text": "Turns to one side",
+      "context": "print/sets/first-flight-a4-en.pdf page 3"
+    },
+    {
+      "text": "Bend the tab on the outside of the turn up a little: the right tab for a left turn, the left tab for a right turn.",
+      "context": "print/sets/first-flight-a4-en.pdf page 3"
+    },
+    {
+      "text": "What to try. These fixes follow how paper gliders behave. They have not yet been tested on this design.",
+      "context": "print/sets/first-flight-a4-en.pdf page 3"
+    },
+    {
+      "text": "Mark five landings:",
+      "context": "print/sets/first-flight-a4-en.pdf page 3"
+    },
+    {
+      "text": "Print at 100% (Actual size). Measure this line: it should be 50 mm.",
+      "context": "print/sets/first-flight-a4-en.pdf page 3"
+    },
+    {
+      "text": "Step pictures and more",
+      "context": "print/sets/first-flight-a4-en.pdf page 3"
+    },
+    {
+      "text": "Art and text © Open Flight · CC BY-NC 4.0 · Geometry CERN-OHL-W-2.0 · openflight.design",
+      "context": "print/sets/first-flight-a4-en.pdf page 3"
+    },
+    {
+      "text": "B1 · 3/3",
+      "context": "print/sets/first-flight-a4-en.pdf page 3"
+    },
+    {
+      "text": "A1 · 1/2",
+      "context": "print/sets/first-flight-a4-en.pdf page 4"
+    },
+    {
+      "text": "A broad paper glider after the Boeing 747",
+      "context": "print/sets/first-flight-a4-en.pdf page 5"
+    },
+    {
+      "text": "Glider · gentle throw · Open Flight fold",
+      "context": "print/sets/first-flight-a4-en.pdf page 5"
+    },
+    {
+      "text": "One sheet of paper and scissors. A paper clip for trimming.",
+      "context": "print/sets/first-flight-a4-en.pdf page 5"
+    },
+    {
+      "text": "Pinch the body under the wings, near the balance point. Hold it at shoulder height, nose level, and push it forward smoothly at walking speed. Do not throw hard: broad wings climb, slow down and drop when they go too fast.",
+      "context": "print/sets/first-flight-a4-en.pdf page 5"
+    },
+    {
+      "text": "Swoops up and drops",
+      "context": "print/sets/first-flight-a4-en.pdf page 5"
+    },
+    {
+      "text": "Slide one paper clip onto the nose before you touch the back edges. With one clip it should balance about 103 mm behind the nose (estimate).",
+      "context": "print/sets/first-flight-a4-en.pdf page 5"
+    },
+    {
+      "text": "Bend up the back 15 mm of each wing, next to the body, until the back corner sits 1 mm above the wing. Still diving: bend 1 mm more.",
+      "context": "print/sets/first-flight-a4-en.pdf page 5"
+    },
+    {
+      "text": "Rolls over and spirals down",
+      "context": "print/sets/first-flight-a4-en.pdf page 5"
+    },
+    {
+      "text": "Lift each tip to about 10 mm above the body fold, both at the same height.",
+      "context": "print/sets/first-flight-a4-en.pdf page 5"
+    },
+    {
+      "text": "A1 · 2/2",
+      "context": "print/sets/first-flight-a4-en.pdf page 5"
+    },
+    {
+      "text": "F1 · 1/2",
+      "context": "print/sets/first-flight-a4-en.pdf page 6"
+    },
+    {
+      "text": "A ring wing rolled from one sheet",
+      "context": "print/sets/first-flight-a4-en.pdf page 7"
+    },
+    {
+      "text": "Ring wing · overarm release · Classic design",
+      "context": "print/sets/first-flight-a4-en.pdf page 7"
+    },
+    {
+      "text": "No printing needed: one plain A4 or US Letter sheet (write down which) and a ruler. A small piece of tape is optional.",
+      "context": "print/sets/first-flight-a4-en.pdf page 7"
+    },
+    {
+      "text": "Find the V between the two peaks. Hold the ring at the bottom of the V, two fingers inside and your thumb outside, with the rolled rim forward. Reach your arm back, swing it up and let go gently when your hand is beside your ear.",
+      "context": "print/sets/first-flight-a4-en.pdf page 7"
+    },
+    {
+      "text": "Dives",
+      "context": "print/sets/first-flight-a4-en.pdf page 7"
+    },
+    {
+      "text": "The front is too heavy. Unroll one rim fold.",
+      "context": "print/sets/first-flight-a4-en.pdf page 7"
+    },
+    {
+      "text": "Climbs, slows and falls back",
+      "context": "print/sets/first-flight-a4-en.pdf page 7"
+    },
+    {
+      "text": "Launch more gently. Add a rim fold.",
+      "context": "print/sets/first-flight-a4-en.pdf page 7"
+    },
+    {
+      "text": "Wobbles or turns",
+      "context": "print/sets/first-flight-a4-en.pdf page 7"
+    },
+    {
+      "text": "Make the ring round. Smooth the tuck so nothing sticks out.",
+      "context": "print/sets/first-flight-a4-en.pdf page 7"
+    },
+    {
+      "text": "F1 · 2/2",
+      "context": "print/sets/first-flight-a4-en.pdf page 7"
+    },
+    {
+      "text": "One sheet of paper. No scissors. A paper clip for trimming.",
+      "context": "print/sets/no-scissors-a4-en.pdf page 2"
+    },
+    {
+      "text": "A2 · 1/2",
+      "context": "print/sets/no-scissors-a4-en.pdf page 3"
+    },
+    {
+      "text": "A slow, broad-winged glider after the Douglas DC-3",
+      "context": "print/sets/no-scissors-a4-en.pdf page 4"
+    },
+    {
+      "text": "Slow glider · gentle throw · Open Flight fold",
+      "context": "print/sets/no-scissors-a4-en.pdf page 4"
+    },
+    {
+      "text": "Pinch the body under the wings. Hold it at shoulder height with the nose level or a little down. Push it forward gently, at walking speed, and let it find its own speed.",
+      "context": "print/sets/no-scissors-a4-en.pdf page 4"
+    },
+    {
+      "text": "Swoops and stalls",
+      "context": "print/sets/no-scissors-a4-en.pdf page 4"
+    },
+    {
+      "text": "Slide one paper clip onto the nose. It should then balance about 110 mm behind the nose (estimate).",
+      "context": "print/sets/no-scissors-a4-en.pdf page 4"
+    },
+    {
+      "text": "Turns or drops a wing right after launch",
+      "context": "print/sets/no-scissors-a4-en.pdf page 4"
+    },
+    {
+      "text": "Sight along the front edge. A twisted cuff steers the plane, so flatten it before you bend anything else.",
+      "context": "print/sets/no-scissors-a4-en.pdf page 4"
+    },
+    {
+      "text": "A2 · 2/2",
+      "context": "print/sets/no-scissors-a4-en.pdf page 4"
+    },
+    {
+      "text": "F2 · 1/2",
+      "context": "print/sets/spin-and-glide-a4-en.pdf page 3"
+    },
+    {
+      "text": "A paper maple seed that spins as it falls",
+      "context": "print/sets/spin-and-glide-a4-en.pdf page 4"
+    },
+    {
+      "text": "Spinner · drop from high · Classic design",
+      "context": "print/sets/spin-and-glide-a4-en.pdf page 4"
+    },
+    {
+      "text": "The maple wing template, scissors and one small metal paper clip. A helper can cut the outline.",
+      "context": "print/sets/spin-and-glide-a4-en.pdf page 4"
+    },
+    {
+      "text": "An adult standing on the floor holds the wing tip with the clip pointing down. Release from the same height each time (at least 1.5 m) without pushing. Watch from the side, outside the drop zone. Count complete turns, including zero.",
+      "context": "print/sets/spin-and-glide-a4-en.pdf page 4"
+    },
+    {
+      "text": "Falls straight down",
+      "context": "print/sets/spin-and-glide-a4-en.pdf page 4"
+    },
+    {
+      "text": "Drop it from higher. Then curl the dotted edge a little more.",
+      "context": "print/sets/spin-and-glide-a4-en.pdf page 4"
+    },
+    {
+      "text": "Flutters or tumbles",
+      "context": "print/sets/spin-and-glide-a4-en.pdf page 4"
+    },
+    {
+      "text": "Put the clip at A, nearer the front edge.",
+      "context": "print/sets/spin-and-glide-a4-en.pdf page 4"
+    },
+    {
+      "text": "Spins but falls fast",
+      "context": "print/sets/spin-and-glide-a4-en.pdf page 4"
+    },
+    {
+      "text": "Use lighter paper or a smaller clip. Flatten the outer half of the wing.",
+      "context": "print/sets/spin-and-glide-a4-en.pdf page 4"
+    },
+    {
+      "text": "A · Full turns",
+      "context": "print/sets/spin-and-glide-a4-en.pdf page 4"
+    },
+    {
+      "text": "B · Full turns",
+      "context": "print/sets/spin-and-glide-a4-en.pdf page 4"
+    },
+    {
+      "text": "F2 · 2/2",
+      "context": "print/sets/spin-and-glide-a4-en.pdf page 4"
+    },
+    {
+      "text": "F3 · 1/2",
+      "context": "print/sets/spin-and-glide-a4-en.pdf page 5"
+    },
+    {
+      "text": "A two-winged glider from a 1918 book",
+      "context": "print/sets/spin-and-glide-a4-en.pdf page 6"
+    },
+    {
+      "text": "Tandem glider · gentle push · From a 1918 book",
+      "context": "print/sets/spin-and-glide-a4-en.pdf page 6"
+    },
+    {
+      "text": "One printed sheet of ordinary paper, scissors, a ruler and one small paper clip. Cutting is easier with a helper.",
+      "context": "print/sets/spin-and-glide-a4-en.pdf page 6"
+    },
+    {
+      "text": "Hold the keel at its middle between finger and thumb. Point the nose a little down. Push it gently forward and let go.",
+      "context": "print/sets/spin-and-glide-a4-en.pdf page 6"
+    },
+    {
+      "text": "Sinks almost flat or falls backwards",
+      "context": "print/sets/spin-and-glide-a4-en.pdf page 6"
+    },
+    {
+      "text": "It is tail-heavy. Slide a small paper clip onto the keel just behind the nose, and move it forward until it glides.",
+      "context": "print/sets/spin-and-glide-a4-en.pdf page 6"
+    },
+    {
+      "text": "Plunges nose-first",
+      "context": "print/sets/spin-and-glide-a4-en.pdf page 6"
+    },
+    {
+      "text": "It is nose-heavy. Move the clip back, or unroll one nose fold.",
+      "context": "print/sets/spin-and-glide-a4-en.pdf page 6"
+    },
+    {
+      "text": "Turns",
+      "context": "print/sets/spin-and-glide-a4-en.pdf page 6"
+    },
+    {
+      "text": "Look from behind. The back wings must line up with the front wings, left and right at the same height.",
+      "context": "print/sets/spin-and-glide-a4-en.pdf page 6"
+    },
+    {
+      "text": "F3 · 2/2",
+      "context": "print/sets/spin-and-glide-a4-en.pdf page 6"
+    },
+    {
+      "text": "A3 · 1/2",
+      "context": "print/singles/A3-a4-en.pdf page 1"
+    },
+    {
+      "text": "A swept, steady flyer after the Ilyushin Il-62",
+      "context": "print/singles/A3-a4-en.pdf page 2"
+    },
+    {
+      "text": "Straight flyer · steady throw · Open Flight fold",
+      "context": "print/singles/A3-a4-en.pdf page 2"
+    },
+    {
+      "text": "Pinch the body under the wings and hold it level at shoulder height. Throw at a steady, medium speed, as if you were passing a ball to someone 3 m away.",
+      "context": "print/singles/A3-a4-en.pdf page 2"
+    },
+    {
+      "text": "Turns either way",
+      "context": "print/singles/A3-a4-en.pdf page 2"
+    },
+    {
+      "text": "Look from behind first. Both tips should stand straight up and measure 10 mm. A leaning tip works like a rudder.",
+      "context": "print/singles/A3-a4-en.pdf page 2"
+    },
+    {
+      "text": "Swoops up, stops, then drops",
+      "context": "print/singles/A3-a4-en.pdf page 2"
+    },
+    {
+      "text": "Flatten the back edges a little and throw more gently. Still swooping: slide a paper clip onto the nose.",
+      "context": "print/singles/A3-a4-en.pdf page 2"
+    },
+    {
+      "text": "A3 · 2/2",
+      "context": "print/singles/A3-a4-en.pdf page 2"
+    },
+    {
+      "text": "A4 · 1/2",
+      "context": "print/singles/A4-a4-en.pdf page 1"
+    },
+    {
+      "text": "The classic paper dart, after the Tupolev Tu-144",
+      "context": "print/singles/A4-a4-en.pdf page 2"
+    },
+    {
+      "text": "Dart · gentle, level launch · Traditional dart",
+      "context": "print/singles/A4-a4-en.pdf page 2"
+    },
+    {
+      "text": "Use the same launcher, line and gentle, level push. A: flat back edges. B: bend up 15 mm of each back edge near the body by about 2 mm. Alternate for five flights each; mark first floor contact. Keep slips and wall hits.",
+      "context": "print/singles/A4-a4-en.pdf page 2"
+    },
+    {
+      "text": "Repeat the gentle, level launch. If it still dives, bend both back edges up 1 mm near the body and try again. Then try 2 mm.",
+      "context": "print/singles/A4-a4-en.pdf page 2"
+    },
+    {
+      "text": "Flutters or opens in flight",
+      "context": "print/singles/A4-a4-en.pdf page 2"
+    },
+    {
+      "text": "Crease the body fold hard again.",
+      "context": "print/singles/A4-a4-en.pdf page 2"
+    },
+    {
+      "text": "Turns left",
+      "context": "print/singles/A4-a4-en.pdf page 2"
+    },
+    {
+      "text": "Look from behind and make both wings, both tips and the V match. Then bend the back edge of the right wing up 1 mm.",
+      "context": "print/singles/A4-a4-en.pdf page 2"
+    },
+    {
+      "text": "A · Flat edges",
+      "context": "print/singles/A4-a4-en.pdf page 2"
+    },
+    {
+      "text": "B · Raised edges",
+      "context": "print/singles/A4-a4-en.pdf page 2"
+    },
+    {
+      "text": "A4 · 2/2",
+      "context": "print/singles/A4-a4-en.pdf page 2"
+    },
+    {
+      "text": "A5 · 1/2",
+      "context": "print/singles/A5-a4-en.pdf page 1"
+    },
+    {
+      "text": "A wrapped distance dart, after the Red Dart by Lazar Krstić",
+      "context": "print/singles/A5-a4-en.pdf page 2"
+    },
+    {
+      "text": "Distance dart · hard, level throw · Based on a record design",
+      "context": "print/singles/A5-a4-en.pdf page 2"
+    },
+    {
+      "text": "Hold it near the back, a finger on the back edge. Throw hard and level, like a javelin, never towards anyone.",
+      "context": "print/singles/A5-a4-en.pdf page 2"
+    },
+    {
+      "text": "Curves away",
+      "context": "print/singles/A5-a4-en.pdf page 2"
+    },
+    {
+      "text": "Make the two thin wings match. Press any loose wrap flat.",
+      "context": "print/singles/A5-a4-en.pdf page 2"
+    },
+    {
+      "text": "Art and text © Open Flight · CC BY-NC 4.0 · Folds derived from the original · openflight.design",
+      "context": "print/singles/A5-a4-en.pdf page 2"
+    },
+    {
+      "text": "A5 · 2/2",
+      "context": "print/singles/A5-a4-en.pdf page 2"
+    },
+    {
+      "text": "A6 · 1/2",
+      "context": "print/singles/A6-a4-en.pdf page 1"
+    },
+    {
+      "text": "A square airtime glider, after the Shaheen Shin by Shin Moo Joon",
+      "context": "print/singles/A6-a4-en.pdf page 2"
+    },
+    {
+      "text": "Airtime glider · steep throw · Based on a record design",
+      "context": "print/singles/A6-a4-en.pdf page 2"
+    },
+    {
+      "text": "Start with gentle throws at about 45°. Once it glides well, throw harder and steeper.",
+      "context": "print/singles/A6-a4-en.pdf page 2"
+    },
+    {
+      "text": "Dives after the climb",
+      "context": "print/singles/A6-a4-en.pdf page 2"
+    },
+    {
+      "text": "Curl the back edge up 1 mm, then 2 mm. Stand the fins straight.",
+      "context": "print/singles/A6-a4-en.pdf page 2"
+    },
+    {
+      "text": "Turns right",
+      "context": "print/singles/A6-a4-en.pdf page 2"
+    },
+    {
+      "text": "Make both sides match. Then bend the back edge of the left wing up 1 mm.",
+      "context": "print/singles/A6-a4-en.pdf page 2"
+    },
+    {
+      "text": "A6 · 2/2",
+      "context": "print/singles/A6-a4-en.pdf page 2"
+    },
+    {
+      "text": "A7 · 1/2",
+      "context": "print/singles/A7-a4-en.pdf page 1"
+    },
+    {
+      "text": "A returning plane, after the Crescent Boomerang flown by Seunghoon Lee",
+      "context": "print/singles/A7-a4-en.pdf page 2"
+    },
+    {
+      "text": "Boomerang · sideways throw · Based on a record design",
+      "context": "print/singles/A7-a4-en.pdf page 2"
+    },
+    {
+      "text": "Hold it with the wings vertical. Turn your body and release it sideways at chest height.",
+      "context": "print/singles/A7-a4-en.pdf page 2"
+    },
+    {
+      "text": "Does not come back",
+      "context": "print/singles/A7-a4-en.pdf page 2"
+    },
+    {
+      "text": "Bend both back edges up. More bend, smaller circle.",
+      "context": "print/singles/A7-a4-en.pdf page 2"
+    },
+    {
+      "text": "Flatten the wings, then bend the back edges up a little more.",
+      "context": "print/singles/A7-a4-en.pdf page 2"
+    },
+    {
+      "text": "A7 · 2/2",
+      "context": "print/singles/A7-a4-en.pdf page 2"
+    },
+    {
+      "text": "A8 · 1/2",
+      "context": "print/singles/A8-a4-en.pdf page 1"
+    },
+    {
+      "text": "A blunt-nosed glider, after the Sky King by Takuo Toda",
+      "context": "print/singles/A8-a4-en.pdf page 2"
+    },
+    {
+      "text": "Glider · gentle or steep throw · Based on a record design",
+      "context": "print/singles/A8-a4-en.pdf page 2"
+    },
+    {
+      "text": "Practise with a gentle, level push. For time, throw hard nearly straight up.",
+      "context": "print/singles/A8-a4-en.pdf page 2"
+    },
+    {
+      "text": "Curl both back edges up a little.",
+      "context": "print/singles/A8-a4-en.pdf page 2"
+    },
+    {
+      "text": "Climbs, stalls and drops",
+      "context": "print/singles/A8-a4-en.pdf page 2"
+    },
+    {
+      "text": "Flatten the back edges a little.",
+      "context": "print/singles/A8-a4-en.pdf page 2"
+    },
+    {
+      "text": "A8 · 2/2",
+      "context": "print/singles/A8-a4-en.pdf page 2"
+    },
+    {
+      "text": "B2 · 1/3",
+      "context": "print/singles/B2-a4-en.pdf page 1"
+    },
+    {
+      "text": "B2 · 2/3",
+      "context": "print/singles/B2-a4-en.pdf page 2"
+    },
+    {
+      "text": "A paper glider with a blue morpho’s wings",
+      "context": "print/singles/B2-a4-en.pdf page 3"
+    },
+    {
+      "text": "B2 · 3/3",
+      "context": "print/singles/B2-a4-en.pdf page 3"
+    },
+    {
+      "text": "B3 · 1/3",
+      "context": "print/singles/B3-a4-en.pdf page 1"
+    },
+    {
+      "text": "B3 · 2/3",
+      "context": "print/singles/B3-a4-en.pdf page 2"
+    },
+    {
+      "text": "A paper glider with a swallowtail’s wings",
+      "context": "print/singles/B3-a4-en.pdf page 3"
+    },
+    {
+      "text": "B3 · 3/3",
+      "context": "print/singles/B3-a4-en.pdf page 3"
+    },
+    {
+      "text": "Edition 02 · 1 model · A4",
+      "context": "trials/monarch-k1-k2-A4-en.pdf page 1"
+    },
+    {
+      "text": "Print both Monarchs at 100% on the same uncoated 120 g/m² paper. Check both 50 mm lines. Use scissors for both. K1 needs one small rounded clip. K2 needs two 33 mm clips, a ruler and an empty ballpoint pen.",
+      "context": "trials/monarch-k1-k2-A4-en.pdf page 2"
+    },
+    {
+      "text": "Use one launcher in still indoor air, with a clear path. From the same mark, give each model a gentle level push at shoulder height. Alternate K1 then K2 for five pairs of launches.",
+      "context": "trials/monarch-k1-k2-A4-en.pdf page 2"
+    },
+    {
+      "text": "Use page 7 whenever a folded-body butterfly (K1) asks for its illustrated steps. The guide works for all K1 species.",
+      "context": "trials/monarch-k1-k2-A4-en.pdf page 3"
+    },
+    {
+      "text": "Monarch · K1",
+      "context": "trials/monarch-k1-k2-A4-en.pdf page 3"
+    },
+    {
+      "text": "Folded body · Easy · 10–15 min · Paper, scissors, clip",
+      "context": "trials/monarch-k1-k2-A4-en.pdf page 3"
+    },
+    {
+      "text": "Monarch · K2",
+      "context": "trials/monarch-k1-k2-A4-en.pdf page 3"
+    },
+    {
+      "text": "Folded front edge · Easy · 10–15 min · Scissors, two 33 mm clips",
+      "context": "trials/monarch-k1-k2-A4-en.pdf page 3"
+    },
+    {
+      "text": "Flight atlas · 10",
+      "context": "trials/monarch-k1-k2-A4-en.pdf page 3"
+    },
+    {
+      "text": "Monarch flight trial · K1 and K2",
+      "context": "trials/monarch-k1-k2-A4-en.pdf page 4"
+    },
+    {
+      "text": "Paper brand and grain",
+      "context": "trials/monarch-k1-k2-A4-en.pdf page 4"
+    },
+    {
+      "text": "Clips and balance point",
+      "context": "trials/monarch-k1-k2-A4-en.pdf page 4"
+    },
+    {
+      "text": "Distance to first touchdown (cm) and flight outcome",
+      "context": "trials/monarch-k1-k2-A4-en.pdf page 4"
+    },
+    {
+      "text": "For every attempt, write the distance in cm and whether it glided, dived, stalled or rolled. Keep failed launches. Which build gave the more consistent glide?",
+      "context": "trials/monarch-k1-k2-A4-en.pdf page 4"
+    },
+    {
+      "text": "Edition 02 · 1 model · US Letter",
+      "context": "trials/monarch-k1-k2-US_LETTER-en.pdf page 1"
+    }
+  ],
+  "text_directions": []
+}

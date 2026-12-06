@@ -1,4 +1,4 @@
-import localizedCopy from "../../assets/copy/book/chapters/paper-balloons.json?v=f622ac1bf4f9" with { type: "json" }
+import localizedCopy from "../../assets/copy/book/chapters/paper-balloons.json?v=ce7d156b2efd" with { type: "json" }
 // The web activity and printable guide share these instructions.
 export const balloonRoute = 'flying-objects/paper-balloons'
 export const balloonArt = 'assets/objects/paper-balloon.svg'

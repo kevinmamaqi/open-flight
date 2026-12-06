@@ -165,9 +165,13 @@ if (process.argv.includes('--cloudflare')) {
 await (await import('./build_print_and_play.mjs')).buildPrintAndPlay(out, { assetKey })
 // The design catalog for agents and apps links to the PDFs above, so it is written last.
 const { buildAgentApi } = await import('./build_agent_api.mjs')
-buildAgentApi(out, { domain })
 await (await import('./build_maker.mjs')).buildMaker(out)
+if (process.env.OPEN_FLIGHT_PRINT_PACKS && !process.argv.includes('--localization-source')) {
+  const { publishPrintMaterials } = await import('./publish_print_materials.mjs')
+  publishPrintMaterials(out, resolve(process.env.OPEN_FLIGHT_PRINT_PACKS))
+}
 if (!process.argv.includes('--localization-source')) publishLocalized(out, assetKey)
+buildAgentApi(out, { domain })
 for (const path of ['llms.txt', 'llms-full.txt', 'api/v1/index.json', 'api/v1/models.json', 'api/v1/openapi.json', 'api/v1/models/tupolev-tu144.json', '.well-known/api-catalog', '_headers', 'use/index.html', 'es/use/index.html', 'ru/use/index.html'])
   if (!existsSync(join(out, path))) throw Error('Missing public file ' + path)
 console.log('Static workshop ready in ' + out)
