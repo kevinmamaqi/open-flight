@@ -7,6 +7,7 @@ import { coloredPacket, objectIds } from './assets/objects/appearance.js'
 import { sheetIdFor, sheetPath } from './family-sheets.js'
 import { singlePath } from './print-and-play.js'
 import { plateWords } from './plate-words.js'
+import { localePaper } from './book-model.js'
 import { mountZoom } from './viewer-zoom.js'
 import { deliverFile, exposeTools } from './agent-tools.js'
 import { labExportLocale } from './lab-print-browser.js'
@@ -282,7 +283,8 @@ export function mountPlate(root) {
   const activity = object && flightObjects(lang).activities.find(item => item.id === model)
   const paper = $('.size'), status = $('.stage-status'), prints = [...root.querySelectorAll('[data-print]')]
   let paint = choices.find(choice => choice.id === params.get('colors'))?.id ?? choices[0]?.id
-  if (params.get('paper') === 'US_LETTER') paper.value = 'US_LETTER'
+  // The address can choose the paper; otherwise the reader's region does (Carta/US Letter in most of the Americas).
+  paper.value = ['A4', 'US_LETTER'].includes(params.get('paper')) ? params.get('paper') : localePaper(navigator.languages)
 
   const turntable = mountTurntable(root, model, lang, () => ({ paint, paper: paper.value }))
 

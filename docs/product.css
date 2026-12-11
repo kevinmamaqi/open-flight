@@ -895,3 +895,50 @@
     padding: var(--space-5);
   }
 }
+
+/* For organisations: offer cards, licence groups, record status and undecided terms. */
+.org-doors { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: var(--space-4); margin: var(--space-5) 0; padding: 0; list-style: none; }
+.org-doors li { padding: var(--space-5); border: var(--line-hair) solid var(--color-rule); border-top: var(--space-1) solid var(--color-text); background: var(--color-surface); }
+.org-doors h2 { margin: 0 0 var(--space-2); font-size: var(--text-lg); }
+.org-doors p { margin: 0; }
+.offer-facts .need-list { margin: 0; }
+.licence-group h3 { margin-top: 0; }
+/* A tick only where a licence is possible: a dash while the source is checked, a cross where it is not. */
+.licence-group:not([data-commercial="available"]) .ready-list li::before {
+  width: var(--space-3);
+  height: auto;
+  border: 0;
+  transform: none;
+  color: var(--color-text-muted);
+  font-weight: var(--weight-bold);
+}
+.licence-group[data-commercial="after-source-check"] .ready-list li::before { content: '–' / ''; }
+.licence-group[data-commercial="not-available"] .ready-list li::before { content: '×' / ''; color: var(--color-text-danger); }
+.record-status { padding: var(--space-3) var(--space-4); border-inline-start: var(--space-1) solid var(--color-rule); }
+/* "A4" is two characters: keep the paper choice a full touch target. */
+.plate-paper-links .text-link { min-width: var(--size-target); justify-content: center; }
+/* An undecided price or term: visible in review builds; the release check refuses it. */
+.placeholder { padding-inline: var(--space-1); border: var(--line-hair) dashed currentColor; font-weight: var(--weight-bold); }
+
+/* An offer prints as one sheet a reader can hand on: a compact hero, the facts, the honest note and what stays free. */
+@media print {
+  .product-page:has(.offer-sheet) { gap: 2mm; padding-bottom: 0; }
+  .product-page:has(.offer-sheet) .product-hero h1 { font-size: var(--print-text-step); margin: 0; }
+  .product-page:has(.offer-sheet) .product-hero .lede { font-size: var(--print-text-body); margin: 1mm 0 0; }
+  .product-page:has(.offer-sheet) :is(section, .panel) { margin: 0; padding-block: 0; }
+  .offer-sheet h2, .product-page:has(.offer-sheet) section > h2 { margin: 2mm 0 1mm; font-size: var(--print-text-step); }
+  .product-page .offer-facts :is(dt, dd, li), .product-page:has(.offer-sheet) :is(p, li) { font-size: var(--print-text-min); line-height: var(--print-leading); }
+  .offer-facts li, .offer-facts dd { margin: 0; }
+  /* Labels are short ("Cost", "Coût"); a wider answer column keeps long languages on one US Letter sheet. */
+  .product-page .offer-facts > div { padding-block: 1mm; grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); }
+  .product-page:has(.offer-sheet) .ready-list { display: block; columns: 2; column-gap: 6mm; }
+  .product-page:has(.offer-sheet) .ready-list li { margin: 0 0 1mm; break-inside: avoid; }
+  .product-page:has(.offer-sheet) a { min-height: 0; }
+  .product-page:has(.offer-sheet) .org-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4mm; }
+  .product-page:has(.offer-sheet) .org-grid .ready-list { columns: 1; }
+  .product-page:has(.offer-sheet) .org-grid .ready-list li { display: inline-flex; margin: 0 3mm 1mm 0; }
+  .product-page:has(.offer-sheet) .licence-fields { columns: 3; }
+  .product-page:has(.offer-sheet) .teacher-orgs { padding: 2mm 3mm; break-inside: avoid; }
+  /* The licensing sheet prints its own free-use line (licensing.free), so it drops the panel to stay on one page. */
+  .product-page:has(.licence-fields) .teacher-orgs { display: none; }
+}

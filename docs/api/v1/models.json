@@ -44,11 +44,11 @@
         "es": "Dos pisos",
         "ru": "Две палубы",
         "pt-BR": "Upper Deck",
-        "zh-Hans": "上层甲板",
+        "zh-Hans": "Upper Deck",
         "de": "Upper Deck",
         "fr": "Upper Deck",
-        "it": "Ponte Superiore",
-        "ja": "アッパーデッキ",
+        "it": "Upper Deck",
+        "ja": "Upper Deck",
         "tr": "Upper Deck"
       },
       "summary": {
@@ -152,7 +152,8 @@
         "it": "Upper Deck (A1) di Open Flight. openflight.design/airplanes/boeing-747/ · CC BY-NC 4.0",
         "ja": "Upper Deck (A1) by Open Flight. openflight.design/airplanes/boeing-747/ · CC BY-NC 4.0",
         "tr": "Upper Deck (A1), Open Flight tarafından. openflight.design/airplanes/boeing-747/ · CC BY-NC 4.0"
-      }
+      },
+      "commercialLicensing": "available"
     },
     {
       "id": "A2",
@@ -164,11 +165,11 @@
         "es": "Planeador de la pradera",
         "ru": "Луговой планёр",
         "pt-BR": "Prairie Skipper",
-        "zh-Hans": "草原弄蝶",
+        "zh-Hans": "Prairie Skipper",
         "de": "Prairie Skipper",
         "fr": "Prairie Skipper",
-        "it": "Saltatore della Prateria",
-        "ja": "プレーリースキッパー",
+        "it": "Prairie Skipper",
+        "ja": "Prairie Skipper",
         "tr": "Prairie Skipper"
       },
       "summary": {
@@ -272,7 +273,8 @@
         "it": "Prairie Skipper (A2) di Open Flight. openflight.design/airplanes/douglas-dc3/ · CC BY-NC 4.0",
         "ja": "Prairie Skipper (A2) by Open Flight. openflight.design/airplanes/douglas-dc3/ · CC BY-NC 4.0",
         "tr": "Prairie Skipper (A2), Open Flight tarafından. openflight.design/airplanes/douglas-dc3/ · CC BY-NC 4.0"
-      }
+      },
+      "commercialLicensing": "available"
     },
     {
       "id": "A3",
@@ -284,11 +286,11 @@
         "es": "Viento de cola",
         "ru": "Попутный ветер",
         "pt-BR": "Tailwind",
-        "zh-Hans": "顺风",
+        "zh-Hans": "Tailwind",
         "de": "Tailwind",
         "fr": "Tailwind",
-        "it": "Vento in Coda",
-        "ja": "テイルウィンド",
+        "it": "Tailwind",
+        "ja": "Tailwind",
         "tr": "Tailwind"
       },
       "summary": {
@@ -392,7 +394,8 @@
         "it": "Tailwind (A3) di Open Flight. openflight.design/airplanes/ilyushin-il62/ · CC BY-NC 4.0",
         "ja": "Tailwind (A3) by Open Flight. openflight.design/airplanes/ilyushin-il62/ · CC BY-NC 4.0",
         "tr": "Tailwind (A3), Open Flight tarafından. openflight.design/airplanes/ilyushin-il62/ · CC BY-NC 4.0"
-      }
+      },
+      "commercialLicensing": "available"
     },
     {
       "id": "A4",
@@ -404,11 +407,11 @@
         "es": "Cometa delta",
         "ru": "Дельта-комета",
         "pt-BR": "Delta Comet",
-        "zh-Hans": "三角彗星",
+        "zh-Hans": "Delta Comet",
         "de": "Delta Comet",
         "fr": "Delta Comet",
-        "it": "Cometa Delta",
-        "ja": "デルタコメット",
+        "it": "Delta Comet",
+        "ja": "Delta Comet",
         "tr": "Delta Comet"
       },
       "summary": {
@@ -506,13 +509,14 @@
         "es": "«Cometa delta» (A4), de Open Flight. openflight.design/es/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
         "ru": "«Дельта-комета» (A4), Open Flight. openflight.design/ru/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
         "pt-BR": "Delta Comet (A4) por Open Flight. openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
-        "zh-Hans": "三角彗星 (A4) 作者 Open Flight。openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
+        "zh-Hans": "Delta Comet (A4) 作者 Open Flight。openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
         "de": "Delta Comet (A4) von Open Flight. openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
         "fr": "Delta Comet (A4) par Open Flight. openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
-        "it": "Cometa Delta (A4) di Open Flight. openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
+        "it": "Delta Comet (A4) di Open Flight. openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
         "ja": "Delta Comet (A4) by Open Flight. openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
         "tr": "Delta Comet (A4), Open Flight tarafından. openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0"
-      }
+      },
+      "commercialLicensing": "available"
     },
     {
       "id": "A5",
@@ -524,11 +528,11 @@
         "es": "Aguja",
         "ru": "Игла",
         "pt-BR": "Needle",
-        "zh-Hans": "银针",
+        "zh-Hans": "Needle",
         "de": "Needle",
         "fr": "Needle",
-        "it": "Ago",
-        "ja": "ニードル",
+        "it": "Needle",
+        "ja": "Needle",
         "tr": "Needle"
       },
       "summary": {
@@ -536,7 +540,7 @@
         "es": "Un dardo de distancia de núcleo envuelto, basado en el Red Dart de Lazar Krstić",
         "ru": "Дротик на дальность с обёрнутой сердцевиной по мотивам Red Dart Лазара Крстича",
         "pt-BR": "Um dardo de distância enrolado, inspirado no Red Dart de Lazar Krstić",
-        "zh-Hans": "一款卷折远距纸飞镖，灵感源自 Lazar Krstić 的“红镖”",
+        "zh-Hans": "一款卷折远距纸飞镖，灵感源自 Lazar Krstić 的“Red Dart”",
         "de": "Ein gewickelter Weitflugpfeil nach dem Red Dart von Lazar Krstić",
         "fr": "Une fléchette de distance enveloppée, inspirée du Red Dart de Lazar Krstić",
         "it": "Una freccia avvolta da distanza, ispirata al Red Dart di Lazar Krstić",
@@ -637,13 +641,14 @@
         "es": "«Aguja» (A5), de Open Flight, basado en el Red Dart de Lazar Krstić. openflight.design/es/airplanes/red-dart/ · CC BY-NC 4.0",
         "ru": "«Игла» (A5), Open Flight, по мотивам Red Dart Лазара Крстича. openflight.design/ru/airplanes/red-dart/ · CC BY-NC 4.0",
         "pt-BR": "Needle (A5) por Open Flight, baseado no Red Dart de Lazar Krstić. openflight.design/airplanes/red-dart/ · CC BY-NC 4.0",
-        "zh-Hans": "银针 (A5) 作者 Open Flight，基于 Lazar Krstić 的“红镖”。openflight.design/airplanes/red-dart/ · CC BY-NC 4.0",
+        "zh-Hans": "Needle (A5) 作者 Open Flight，基于 Lazar Krstić 的“Red Dart”。openflight.design/airplanes/red-dart/ · CC BY-NC 4.0",
         "de": "Needle (A5) von Open Flight, basierend auf dem Red Dart von Lazar Krstić. openflight.design/airplanes/red-dart/ · CC BY-NC 4.0",
         "fr": "Needle (A5) par Open Flight, d'après le Red Dart de Lazar Krstić. openflight.design/airplanes/red-dart/ · CC BY-NC 4.0",
-        "it": "Ago (A5) di Open Flight, basato su Red Dart di Lazar Krstić. openflight.design/airplanes/red-dart/ · CC BY-NC 4.0",
+        "it": "Needle (A5) di Open Flight, basato su Red Dart di Lazar Krstić. openflight.design/airplanes/red-dart/ · CC BY-NC 4.0",
         "ja": "Needle (A5) by Open Flight, based on the Red Dart by Lazar Krstić. openflight.design/airplanes/red-dart/ · CC BY-NC 4.0",
         "tr": "Needle (A5), Open Flight tarafından, Lazar Krstić'in Red Dart modelinden uyarlanmıştır. openflight.design/airplanes/red-dart/ · CC BY-NC 4.0"
-      }
+      },
+      "commercialLicensing": "not-available"
     },
     {
       "id": "A6",
@@ -655,11 +660,11 @@
         "es": "Balsa del cielo",
         "ru": "Небесный плот",
         "pt-BR": "Sky Raft",
-        "zh-Hans": "天空木筏",
+        "zh-Hans": "Sky Raft",
         "de": "Sky Raft",
         "fr": "Sky Raft",
-        "it": "Zattera del Cielo",
-        "ja": "スカイラフト",
+        "it": "Sky Raft",
+        "ja": "Sky Raft",
         "tr": "Sky Raft"
       },
       "summary": {
@@ -774,7 +779,8 @@
         "it": "Sky Raft (A6) di Open Flight, basato sullo Shaheen Shin di Shin Moo Joon. openflight.design/airplanes/shaheen-shin/ · CC BY-NC 4.0",
         "ja": "Sky Raft (A6) by Open Flight, Shin Moo JoonのShaheen Shinに基づく。openflight.design/airplanes/shaheen-shin/ · CC BY-NC 4.0",
         "tr": "Sky Raft (A6), Open Flight tarafından, Shin Moo Joon'un Shaheen Shin tasarımına dayanmaktadır. openflight.design/airplanes/shaheen-shin/ · CC BY-NC 4.0"
-      }
+      },
+      "commercialLicensing": "not-available"
     },
     {
       "id": "A7",
@@ -786,11 +792,11 @@
         "es": "Regreso",
         "ru": "Возвращение",
         "pt-BR": "Homecoming",
-        "zh-Hans": "归巢",
+        "zh-Hans": "Homecoming",
         "de": "Homecoming",
         "fr": "Homecoming",
-        "it": "Ritorno a Casa",
-        "ja": "ホームカミング",
+        "it": "Homecoming",
+        "ja": "Homecoming",
         "tr": "Homecoming"
       },
       "summary": {
@@ -798,7 +804,7 @@
         "es": "Un avión que vuelve, basado en el Crescent Boomerang que lanzó Seunghoon Lee",
         "ru": "Возвращающийся самолёт по мотивам Crescent Boomerang Сынхуна Ли",
         "pt-BR": "Um avião que retorna, inspirado no Crescent Boomerang pilotado por Seunghoon Lee",
-        "zh-Hans": "一款回旋纸飞机，灵感源自 Seunghoon Lee 放飞的“新月回旋镖”",
+        "zh-Hans": "一款回旋纸飞机，灵感源自 Seunghoon Lee 放飞的“Crescent Boomerang”",
         "de": "Ein Rückkehrflieger nach dem Crescent Boomerang von Seunghoon Lee",
         "fr": "Un avion qui revient, inspiré du Crescent Boomerang piloté par Seunghoon Lee",
         "it": "Un aereo che ritorna, ispirato al Crescent Boomerang volato da Seunghoon Lee",
@@ -905,7 +911,8 @@
         "it": "Homecoming (A7) di Open Flight, basato sul Crescent Boomerang volato da Seunghoon Lee. openflight.design/airplanes/crescent-boomerang/ · CC BY-NC 4.0",
         "ja": "Homecoming (A7) by Open Flight, Seunghoon Leeが飛ばしたCrescent Boomerangに基づく。openflight.design/airplanes/crescent-boomerang/ · CC BY-NC 4.0",
         "tr": "Homecoming (A7), Open Flight tarafından, Seunghoon Lee tarafından uçurulan Crescent Boomerang'a dayanmaktadır. openflight.design/airplanes/crescent-boomerang/ · CC BY-NC 4.0"
-      }
+      },
+      "commercialLicensing": "not-available"
     },
     {
       "id": "A8",
@@ -917,11 +924,11 @@
         "es": "Nariz chata",
         "ru": "Курносик",
         "pt-BR": "Snub Nose",
-        "zh-Hans": "钝鼻",
+        "zh-Hans": "Snub Nose",
         "de": "Snub Nose",
         "fr": "Snub Nose",
-        "it": "Naso Corto",
-        "ja": "スナブノーズ",
+        "it": "Snub Nose",
+        "ja": "Snub Nose",
         "tr": "Snub Nose"
       },
       "summary": {
@@ -929,7 +936,7 @@
         "es": "Un planeador de punta roma, basado en el Sky King de Takuo Toda",
         "ru": "Планёр с тупым носом по мотивам Sky King Такуо Тоды",
         "pt-BR": "Um planador de nariz rombudo, inspirado no Sky King de Takuo Toda",
-        "zh-Hans": "一款平头滑翔机，灵感源自户田拓夫（Takuo Toda）的“天空之王”",
+        "zh-Hans": "一款平头滑翔机，灵感源自户田拓夫（Takuo Toda）的“Sky King”",
         "de": "Ein stumpfnasiger Gleiter nach dem Sky King von Takuo Toda",
         "fr": "Un planeur à nez plat, inspiré du Sky King de Takuo Toda",
         "it": "Un aliante dal muso smussato, ispirato allo Sky King di Takuo Toda",
@@ -1036,7 +1043,8 @@
         "it": "Snub Nose (A8) di Open Flight, basato sullo Sky King di Takuo Toda. openflight.design/airplanes/sky-king/ · CC BY-NC 4.0",
         "ja": "Snub Nose (A8) by Open Flight, 戸田拓夫のSky Kingに基づく。openflight.design/airplanes/sky-king/ · CC BY-NC 4.0",
         "tr": "Snub Nose (A8), Open Flight tarafından, Takuo Toda'nın Sky King tasarımına dayanmaktadır. openflight.design/airplanes/sky-king/ · CC BY-NC 4.0"
-      }
+      },
+      "commercialLicensing": "not-available"
     },
     {
       "id": "B1",
@@ -1150,13 +1158,14 @@
         "es": "«Monarca» (B1), de Open Flight. openflight.design/es/butterflies/monarch/ · CC BY-NC 4.0",
         "ru": "«Монарх» (B1), Open Flight. openflight.design/ru/butterflies/monarch/ · CC BY-NC 4.0",
         "pt-BR": "Monarca (B1) por Open Flight. openflight.design/butterflies/monarch/ · CC BY-NC 4.0",
-        "zh-Hans": "黑脉金斑蝶 (B1)，作者 Open Flight。openflight.design/butterflies/monarch/ · CC BY-NC 4.0",
-        "de": "Monarch (B1) von Open Flight. openflight.design/butterflies/monarch/ · CC BY-NC 4.0",
+        "zh-Hans": "帝王蝶 (B1)，作者 Open Flight。openflight.design/butterflies/monarch/ · CC BY-NC 4.0",
+        "de": "Monarchfalter (B1) von Open Flight. openflight.design/butterflies/monarch/ · CC BY-NC 4.0",
         "fr": "Monarque (B1) par Open Flight. openflight.design/butterflies/monarch/ · CC BY-NC 4.0",
         "it": "Monarca (B1) di Open Flight. openflight.design/butterflies/monarch/ · CC BY-NC 4.0",
-        "ja": "Monarch (B1) by Open Flight. openflight.design/butterflies/monarch/ · CC BY-NC 4.0",
-        "tr": "Kral Kelebek (B1), Open Flight tarafından. openflight.design/butterflies/monarch/ · CC BY-NC 4.0"
-      }
+        "ja": "オオカバマダラ (B1) by Open Flight. openflight.design/butterflies/monarch/ · CC BY-NC 4.0",
+        "tr": "Kral kelebeği (B1), Open Flight tarafından. openflight.design/butterflies/monarch/ · CC BY-NC 4.0"
+      },
+      "commercialLicensing": "available"
     },
     {
       "id": "B2",
@@ -1171,7 +1180,7 @@
         "zh-Hans": "大蓝闪蝶",
         "de": "Blauer Morphofalter",
         "fr": "Morpho bleu",
-        "it": "Farfalla morfo blu",
+        "it": "Morfo blu",
         "ja": "モルフォチョウ",
         "tr": "Mavi morfo"
       },
@@ -1274,9 +1283,10 @@
         "de": "Blauer Morphofalter (B2) von Open Flight. openflight.design/butterflies/morpho/ · CC BY-NC 4.0",
         "fr": "Morpho bleu (B2) par Open Flight. openflight.design/butterflies/morpho/ · CC BY-NC 4.0",
         "it": "Morfo blu (B2) di Open Flight. openflight.design/butterflies/morpho/ · CC BY-NC 4.0",
-        "ja": "Blue morpho (B2) by Open Flight. openflight.design/butterflies/morpho/ · CC BY-NC 4.0",
+        "ja": "モルフォチョウ (B2) by Open Flight. openflight.design/butterflies/morpho/ · CC BY-NC 4.0",
         "tr": "Mavi morfo (B2), Open Flight tarafından. openflight.design/butterflies/morpho/ · CC BY-NC 4.0"
-      }
+      },
+      "commercialLicensing": "available"
     },
     {
       "id": "B3",
@@ -1394,9 +1404,10 @@
         "de": "Schwalbenschwanz (B3) von Open Flight. openflight.design/butterflies/swallowtail/ · CC BY-NC 4.0",
         "fr": "Machaon (B3) par Open Flight. openflight.design/butterflies/swallowtail/ · CC BY-NC 4.0",
         "it": "Macaone (B3) di Open Flight. openflight.design/butterflies/swallowtail/ · CC BY-NC 4.0",
-        "ja": "Old World swallowtail (B3) by Open Flight. openflight.design/butterflies/swallowtail/ · CC BY-NC 4.0",
+        "ja": "キアゲハ (B3) by Open Flight. openflight.design/butterflies/swallowtail/ · CC BY-NC 4.0",
         "tr": "Kırlangıçkuyruk (B3), Open Flight tarafından. openflight.design/butterflies/swallowtail/ · CC BY-NC 4.0"
-      }
+      },
+      "commercialLicensing": "available"
     },
     {
       "id": "F1",
@@ -1456,7 +1467,7 @@
         "es": "basado en la actividad del planeador de anillo de NASA/JPL Education",
         "ru": "по мотивам занятия NASA/JPL Education о кольцевом планёре",
         "pt-BR": "inspirado na atividade do planador em anel da NASA/JPL Education",
-        "zh-Hans": "仿自 NASA/JPL 教育部的环翼滑翔机活动",
+        "zh-Hans": "仿自 NASA/JPL 教育部的环形滑翔机活动",
         "de": "nach der Ringgleiter-Aktivität von NASA/JPL Education",
         "fr": "d’après l’activité planeur annulaire de NASA/JPL Education",
         "it": "da un'attività sull'aliante ad anello di NASA/JPL Education",
@@ -1509,14 +1520,15 @@
         "en": "Ring glider (F1) by Open Flight, after the ring glider activity by NASA/JPL Education. openflight.design/flying-objects/ring/ · CC BY-NC 4.0",
         "es": "«Planeador de anillo» (F1), de Open Flight, basado en la actividad del planeador de anillo de NASA/JPL Education. openflight.design/es/flying-objects/ring/ · CC BY-NC 4.0",
         "ru": "«Кольцеплан» (F1), Open Flight, по мотивам занятия NASA/JPL Education о кольцевом планёре. openflight.design/ru/flying-objects/ring/ · CC BY-NC 4.0",
-        "pt-BR": "Planador anel (F1) por Open Flight, inspirado na atividade do planador anel da NASA/JPL Education. openflight.design/flying-objects/ring/ · CC BY-NC 4.0",
+        "pt-BR": "Planador anelar (F1) por Open Flight, inspirado na atividade do planador anel da NASA/JPL Education. openflight.design/flying-objects/ring/ · CC BY-NC 4.0",
         "zh-Hans": "环形滑翔机（F1），作者 Open Flight，改编自 NASA/JPL Education 的环形滑翔机活动。openflight.design/flying-objects/ring/ · CC BY-NC 4.0",
         "de": "Ringgleiter (F1) von Open Flight, nach der Ringgleiter-Aktivität von NASA/JPL Education. openflight.design/flying-objects/ring/ · CC BY-NC 4.0",
         "fr": "Planeur anneau (F1) par Open Flight, d’après l’activité du planeur anneau de NASA/JPL Education. openflight.design/flying-objects/ring/ · CC BY-NC 4.0",
         "it": "Aliante ad anello (F1) di Open Flight, ispirato all'attività sull'aliante ad anello della NASA/JPL Education. openflight.design/flying-objects/ring/ · CC BY-NC 4.0",
         "ja": "リンググライダー (F1) 作成: Open Flight（NASA/JPL Education のリンググライダー・アクティビティに基づく）。openflight.design/flying-objects/ring/ · CC BY-NC 4.0",
         "tr": "Halka planör (F1), Open Flight tarafından, NASA/JPL Education'ın halka planör etkinliğinden esinlenerek. openflight.design/flying-objects/ring/ · CC BY-NC 4.0"
-      }
+      },
+      "commercialLicensing": "after-source-check"
     },
     {
       "id": "F2",
@@ -1528,7 +1540,7 @@
         "es": "Semilla giratoria",
         "ru": "Кленовая крылатка",
         "pt-BR": "Semente de bordo giratória",
-        "zh-Hans": "枫叶旋翼",
+        "zh-Hans": "枫树旋翼",
         "de": "Ahorn-Wirbler",
         "fr": "Samare d'érable",
         "it": "Elica d'acero",
@@ -1629,14 +1641,15 @@
         "en": "Maple spinner (F2) by Open Flight, after the maple seed activity by Gregory Vogt, NASA Glenn. openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
         "es": "«Semilla giratoria» (F2), de Open Flight, basado en la actividad de la semilla de arce de Gregory Vogt, NASA Glenn. openflight.design/es/flying-objects/samara/ · CC BY-NC 4.0",
         "ru": "«Кленовая крылатка» (F2), Open Flight, по мотивам занятия Грегори Вогта (NASA Glenn) о крылатке клёна. openflight.design/ru/flying-objects/samara/ · CC BY-NC 4.0",
-        "pt-BR": "Rotor de bordo (F2) por Open Flight, inspirado na atividade de semente de bordo por Gregory Vogt, NASA Glenn. openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
-        "zh-Hans": "枫树旋转翼（F2），作者 Open Flight，改编自 NASA Glenn 的 Gregory Vogt 设计的枫树种子活动。openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
+        "pt-BR": "Semente de bordo giratória (F2) por Open Flight, inspirada na atividade de semente de bordo por Gregory Vogt, NASA Glenn. openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
+        "zh-Hans": "枫树旋翼（F2），作者 Open Flight，改编自 NASA Glenn 的 Gregory Vogt 设计的枫树种子活动。openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
         "de": "Ahorn-Wirbler (F2) von Open Flight, nach der Ahornsamen-Aktivität von Gregory Vogt, NASA Glenn. openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
-        "fr": "Graine d’érable tournante (F2) par Open Flight, d’après l’activité graine d’érable de Gregory Vogt, NASA Glenn. openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
+        "fr": "Samare d'érable (F2) par Open Flight, d’après l’activité graine d’érable de Gregory Vogt, NASA Glenn. openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
         "it": "Elica d'acero (F2) di Open Flight, ispirata all'attività sul seme d'acero di Gregory Vogt, NASA Glenn. openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
-        "ja": "カエデスピナー (F2) 作成: Open Flight（Gregory Vogt, NASA Glenn のカエデの種アクティビティに基づく）。openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
+        "ja": "カエデの種スピナー (F2) 作成: Open Flight（Gregory Vogt, NASA Glenn のカエデの種アクティビティに基づく）。openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
         "tr": "Akçaağaç fırıldağı (F2), Open Flight tarafından, Gregory Vogt, NASA Glenn'in akçaağaç tohumu etkinliğinden esinlenerek. openflight.design/flying-objects/samara/ · CC BY-NC 4.0"
-      }
+      },
+      "commercialLicensing": "after-source-check"
     },
     {
       "id": "F3",
@@ -1749,14 +1762,15 @@
         "en": "Williams tandem glider (F3) by Open Flight, after Model B in Archibald Williams’s Things To Make (1918). openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
         "es": "«Planeador tándem de Williams» (F3), de Open Flight, basado en el modelo B de «Things To Make», de Archibald Williams (1918). openflight.design/es/flying-objects/tandem/ · CC BY-NC 4.0",
         "ru": "«Планёр-тандем Уильямса» (F3), Open Flight, по мотивам модели B из книги Арчибальда Уильямса «Things To Make» (1918). openflight.design/ru/flying-objects/tandem/ · CC BY-NC 4.0",
-        "pt-BR": "Planador tandem Williams (F3) por Open Flight, inspirado no Model B em Things To Make de Archibald Williams (1918). openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
-        "zh-Hans": "威廉姆斯串列翼滑翔机（F3），作者 Open Flight，改编自 Archibald Williams 的《Things To Make》（1918）中的 Model B。openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
+        "pt-BR": "Planador tandem de Williams (F3) por Open Flight, inspirado no Model B em Things To Make de Archibald Williams (1918). openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
+        "zh-Hans": "威廉姆斯串联滑翔机（F3），作者 Open Flight，改编自 Archibald Williams 的《Things To Make》（1918）中的 Model B。openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
         "de": "Williams-Tandemgleiter (F3) von Open Flight, nach Model B in Archibald Williams’ Things To Make (1918). openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
-        "fr": "Planeur tandem de Williams (F3) par Open Flight, d’après le Modèle B dans Things To Make d’Archibald Williams (1918). openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
+        "fr": "Planeur tandem Williams (F3) par Open Flight, d’après le Modèle B dans Things To Make d’Archibald Williams (1918). openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
         "it": "Aliante tandem di Williams (F3) di Open Flight, ispirato al Model B in Things To Make di Archibald Williams (1918). openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
-        "ja": "ウィリアムズのタンデムグライダー (F3) 作成: Open Flight（Archibald Williams『Things To Make』(1918) の Model B に基づく）。openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
-        "tr": "Williams tandem planör (F3), Open Flight tarafından, Archibald Williams'ın Things To Make (1918) kitabındaki Model B'den esinlenerek. openflight.design/flying-objects/tandem/ · CC BY-NC 4.0"
-      }
+        "ja": "ウィリアムズ・タンデムグライダー (F3) 作成: Open Flight（Archibald Williams『Things To Make』(1918) の Model B に基づく）。openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
+        "tr": "Williams tandem planörü (F3), Open Flight tarafından, Archibald Williams'ın Things To Make (1918) kitabındaki Model B'den esinlenerek. openflight.design/flying-objects/tandem/ · CC BY-NC 4.0"
+      },
+      "commercialLicensing": "after-source-check"
     }
   ]
 }

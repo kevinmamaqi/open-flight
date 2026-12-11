@@ -2,13 +2,11 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 
 import { dirname, join } from 'node:path'
 import { productRoutes } from '../apps/editor/site-pages.js'
 import { workshopHome } from '../apps/editor/assets/workshop-address.js'
-import { escapeHtml as escape } from '../apps/editor/site-navigation.js'
+import { escapeHtml as escape, languageNames, webLocales } from '../apps/editor/site-navigation.js'
 import labels from '../apps/editor/assets/copy/web-interface.json' with { type: 'json' }
 
-export const webLocales = ['pt-BR', 'zh-Hans', 'de', 'fr', 'it', 'ja', 'tr']
+export { webLocales }
 export const localePath = locale => locale.toLowerCase()
-const languageNames = { en:'English', es:'Español', ru:'Русский', 'pt-BR':'Português (Brasil)', 'zh-Hans':'简体中文',
-  de:'Deutsch', fr:'Français', it:'Italiano', ja:'日本語', tr:'Türkçe' }
 const existingLocales = ['en', 'es', 'ru']
 const openGraphLocales = { es:'es_ES', ru:'ru_RU', 'pt-BR':'pt_BR', 'zh-Hans':'zh_CN', de:'de_DE', fr:'fr_FR', it:'it_IT', ja:'ja_JP', tr:'tr_TR' }
 const domain = new URL(workshopHome).origin
@@ -168,6 +166,8 @@ function decorate(html, { locale, source, paths, urls, indexed, translate, asset
     .on('meta[property="og:url"]', { element(el) { el.setAttribute('content', domain + canonical) } })
     .on('meta[property="og:locale"]', { element(el) { el.setAttribute('content', openGraphLocales[locale]) } })
     .on('meta[property="og:locale:alternate"]', { element(el) { el.remove() } })
+    // The contact form's human check speaks the page's language; Turnstile takes a region, not a script, for Chinese.
+    .on('.cf-turnstile[data-language]', { element(el) { el.setAttribute('data-language', locale === 'zh-Hans' ? 'zh-CN' : locale) } })
     .on('meta[http-equiv="refresh"]', { element(el) {
       const content = el.getAttribute('content')
       if (content) el.setAttribute('content', content.replace(/(url\s*=\s*)(.*)$/i,

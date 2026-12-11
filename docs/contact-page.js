@@ -12,6 +12,8 @@ if (form) {
   const topics = form.querySelector('#contact-topic')
   if (topic && [...topics.options].some(option => option.value === topic)) topics.value = topic
   if (topic === 'copy') form.querySelector('#contact-message').value ||= form.dataset.copyMessage
+  // Translated editions reuse the English form: report the language the visitor reads.
+  form.querySelector('[data-page-lang]').value = document.documentElement.lang
   form.addEventListener('submit', async event => {
     event.preventDefault()
     const data = Object.fromEntries(new FormData(form))

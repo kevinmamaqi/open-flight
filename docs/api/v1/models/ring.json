@@ -56,7 +56,7 @@
     "es": "basado en la actividad del planeador de anillo de NASA/JPL Education",
     "ru": "по мотивам занятия NASA/JPL Education о кольцевом планёре",
     "pt-BR": "inspirado na atividade do planador em anel da NASA/JPL Education",
-    "zh-Hans": "仿自 NASA/JPL 教育部的环翼滑翔机活动",
+    "zh-Hans": "仿自 NASA/JPL 教育部的环形滑翔机活动",
     "de": "nach der Ringgleiter-Aktivität von NASA/JPL Education",
     "fr": "d’après l’activité planeur annulaire de NASA/JPL Education",
     "it": "da un'attività sull'aliante ad anello di NASA/JPL Education",
@@ -109,7 +109,7 @@
     "en": "Ring glider (F1) by Open Flight, after the ring glider activity by NASA/JPL Education. openflight.design/flying-objects/ring/ · CC BY-NC 4.0",
     "es": "«Planeador de anillo» (F1), de Open Flight, basado en la actividad del planeador de anillo de NASA/JPL Education. openflight.design/es/flying-objects/ring/ · CC BY-NC 4.0",
     "ru": "«Кольцеплан» (F1), Open Flight, по мотивам занятия NASA/JPL Education о кольцевом планёре. openflight.design/ru/flying-objects/ring/ · CC BY-NC 4.0",
-    "pt-BR": "Planador anel (F1) por Open Flight, inspirado na atividade do planador anel da NASA/JPL Education. openflight.design/flying-objects/ring/ · CC BY-NC 4.0",
+    "pt-BR": "Planador anelar (F1) por Open Flight, inspirado na atividade do planador anel da NASA/JPL Education. openflight.design/flying-objects/ring/ · CC BY-NC 4.0",
     "zh-Hans": "环形滑翔机（F1），作者 Open Flight，改编自 NASA/JPL Education 的环形滑翔机活动。openflight.design/flying-objects/ring/ · CC BY-NC 4.0",
     "de": "Ringgleiter (F1) von Open Flight, nach der Ringgleiter-Aktivität von NASA/JPL Education. openflight.design/flying-objects/ring/ · CC BY-NC 4.0",
     "fr": "Planeur anneau (F1) par Open Flight, d’après l’activité du planeur anneau de NASA/JPL Education. openflight.design/flying-objects/ring/ · CC BY-NC 4.0",
@@ -117,6 +117,7 @@
     "ja": "リンググライダー (F1) 作成: Open Flight（NASA/JPL Education のリンググライダー・アクティビティに基づく）。openflight.design/flying-objects/ring/ · CC BY-NC 4.0",
     "tr": "Halka planör (F1), Open Flight tarafından, NASA/JPL Education'ın halka planör etkinliğinden esinlenerek. openflight.design/flying-objects/ring/ · CC BY-NC 4.0"
   },
+  "commercialLicensing": "after-source-check",
   "materials": {
     "en": "No printing needed: one plain A4 or US Letter sheet (write down which) and a ruler. A small piece of tape is optional.",
     "es": "No hace falta imprimir: una hoja normal A4 o Carta (apunta cuál) y una regla. Un trocito de cinta adhesiva es opcional.",
@@ -570,7 +571,7 @@
       ]
     },
     "pt-BR": {
-      "lead": "O planador em anel é uma asa dobrada em círculo. A borda enrolada deixa a frente mais pesada, e o papel atrás dela guia como as penas de uma peteca.",
+      "lead": "O planador anelar é uma asa dobrada em círculo. A borda enrolada deixa a frente mais pesada, e o papel atrás dela guia como as penas de uma peteca.",
       "body": [
         "A borda enrolada na frente é a parte mais grossa, então o anel se equilibra perto da frente. O papel que vem atrás funciona como as penas de uma peteca de badminton: se o nariz inclinar para cima, para baixo ou para os lados, o ar empurra a cauda e o alinha de novo.",
         "Enquanto voa com o nariz um pouco para cima, a parte de cima e a de baixo do anel empurram o ar para baixo, e o ar empurra o anel para cima. Os lados agem como estabilizadores e o mantêm reto."
@@ -795,7 +796,7 @@
     "zh-Hans": {
       "title": "课堂经典",
       "body": [
-        "环形滑翔机是课堂上的经典项目。NASA 喷气推进实验室（JPL）用它来探究开口更小还是更大的圆环飞得更远。早在 1990 年的教师指南《Of Wings and Things》中就已有环形翼活动。",
+        "环形滑翔机是课堂上的经典项目。NASA 喷气推进实验室（JPL）用它来探究开口更小还是更大的圆环飞得更远。早在 1990 年的教师指南《Of Wings and Things》中就已有环形机翼活动。",
         "像 X-Zylo 这样的旋转飞环靠旋转保持稳定。你的圆环不旋转，因此由尾部来完成这项工作。"
       ],
       "borrows": "我们的圆环沿用了 JPL 的折法与投掷方式，并增加了第二层前缘折边供尝试。"
@@ -1154,7 +1155,7 @@
         "es": "Una actividad temprana de ala en anillo para docentes. Enlazado.",
         "ru": "Раннее задание с кольцевым крылом для учителей. Ссылка.",
         "pt-BR": "Uma atividade antiga de asa em anel para professores. Com link.",
-        "zh-Hans": "面向教师的早期环形翼活动。已链接。",
+        "zh-Hans": "面向教师的早期环形机翼活动。已链接。",
         "de": "Eine frühe Ringflügel-Aktivität für Lehrkräfte. Verlinkt.",
         "fr": "Une première activité d'aile annulaire pour les enseignants. Lien.",
         "it": "Una prima attività sull'ala ad anello per insegnanti. Collegata.",
@@ -1186,7 +1187,7 @@
         "es": "Un ala en anillo que gira, modelada y probada. CC BY 4.0.",
         "ru": "Вращающееся кольцевое крыло: модель и опыты. CC BY 4.0.",
         "pt-BR": "Uma asa em anel giratória, modelada e testada. CC BY 4.0.",
-        "zh-Hans": "经过建模和测试的旋转环形翼。CC BY 4.0。",
+        "zh-Hans": "经过建模和测试的旋转环形机翼。CC BY 4.0。",
         "de": "Ein drehender Ringflügel, modelliert und getestet. CC BY 4.0.",
         "fr": "Une aile annulaire tournante, modélisée et testée. CC BY 4.0.",
         "it": "Un'ala ad anello rotante, modellata e testata. CC BY 4.0.",
@@ -1368,13 +1369,13 @@
     "en": "<a href=\"https://openflight.design/flying-objects/ring/\">Ring glider</a> (F1) by <a href=\"https://openflight.design/\">Open Flight</a>, after the ring glider activity by NASA/JPL Education · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
     "es": "<a href=\"https://openflight.design/es/flying-objects/ring/\">«Planeador de anillo»</a> (F1), de <a href=\"https://openflight.design/\">Open Flight</a>, basado en la actividad del planeador de anillo de NASA/JPL Education · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
     "ru": "<a href=\"https://openflight.design/ru/flying-objects/ring/\">«Кольцеплан»</a> (F1), <a href=\"https://openflight.design/\">Open Flight</a>, по мотивам занятия NASA/JPL Education о кольцевом планёре · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "pt-BR": "<a href=\"https://openflight.design/flying-objects/ring/\">Ring glider</a> (F1) por <a href=\"https://openflight.design/\">Open Flight</a>, inspirado na atividade do planador em anel da NASA/JPL Education · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "zh-Hans": "<a href=\"https://openflight.design/flying-objects/ring/\">Ring glider</a>（F1），作者 <a href=\"https://openflight.design/\">Open Flight</a>，仿自 NASA/JPL 教育部的环翼滑翔机活动 · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "pt-BR": "<a href=\"https://openflight.design/flying-objects/ring/\">Planador anelar</a> (F1) por <a href=\"https://openflight.design/\">Open Flight</a>, inspirado na atividade do planador em anel da NASA/JPL Education · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "zh-Hans": "<a href=\"https://openflight.design/flying-objects/ring/\">环形滑翔机</a>（F1），作者 <a href=\"https://openflight.design/\">Open Flight</a>，仿自 NASA/JPL 教育部的环形滑翔机活动 · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
     "de": "<a href=\"https://openflight.design/flying-objects/ring/\">Ring glider</a> (F1) von <a href=\"https://openflight.design/\">Open Flight</a>, nach der Ringgleiter-Aktivität von NASA/JPL Education · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "fr": "<a href=\"https://openflight.design/flying-objects/ring/\">Ring glider</a> (F1) par <a href=\"https://openflight.design/\">Open Flight</a>, d’après l’activité planeur annulaire de NASA/JPL Education · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "it": "<a href=\"https://openflight.design/flying-objects/ring/\">Ring glider</a> (F1) di <a href=\"https://openflight.design/\">Open Flight</a>, da un'attività sull'aliante ad anello di NASA/JPL Education · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "ja": "<a href=\"https://openflight.design/flying-objects/ring/\">Ring glider</a> (F1) 作：<a href=\"https://openflight.design/\">Open Flight</a>（NASA/JPL Educationのリンググライダー教材をもとに設計） · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "tr": "<a href=\"https://openflight.design/flying-objects/ring/\">Ring glider</a> (F1) · Tasarım: <a href=\"https://openflight.design/\">Open Flight</a>, NASA/JPL Education'ın halka planör etkinliğinden uyarlanmıştır · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
+    "fr": "<a href=\"https://openflight.design/flying-objects/ring/\">Planeur anneau</a> (F1) par <a href=\"https://openflight.design/\">Open Flight</a>, d’après l’activité planeur annulaire de NASA/JPL Education · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "it": "<a href=\"https://openflight.design/flying-objects/ring/\">Aliante ad anello</a> (F1) di <a href=\"https://openflight.design/\">Open Flight</a>, da un'attività sull'aliante ad anello di NASA/JPL Education · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "ja": "<a href=\"https://openflight.design/flying-objects/ring/\">リンググライダー</a> (F1) 作：<a href=\"https://openflight.design/\">Open Flight</a>（NASA/JPL Educationのリンググライダー教材をもとに設計） · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "tr": "<a href=\"https://openflight.design/flying-objects/ring/\">Halka planör</a> (F1) · Tasarım: <a href=\"https://openflight.design/\">Open Flight</a>, NASA/JPL Education'ın halka planör etkinliğinden uyarlanmıştır · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
   },
   "evidence": {
     "en": "No Open Flight design has a recorded test flight yet. Performance figures are model estimates. Build it, launch it and record what happens before you describe how it flies.",

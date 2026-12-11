@@ -8,11 +8,11 @@
     "es": "Aguja",
     "ru": "Игла",
     "pt-BR": "Needle",
-    "zh-Hans": "银针",
+    "zh-Hans": "Needle",
     "de": "Needle",
     "fr": "Needle",
-    "it": "Ago",
-    "ja": "ニードル",
+    "it": "Needle",
+    "ja": "Needle",
     "tr": "Needle"
   },
   "summary": {
@@ -20,7 +20,7 @@
     "es": "Un dardo de distancia de núcleo envuelto, basado en el Red Dart de Lazar Krstić",
     "ru": "Дротик на дальность с обёрнутой сердцевиной по мотивам Red Dart Лазара Крстича",
     "pt-BR": "Um dardo de distância enrolado, inspirado no Red Dart de Lazar Krstić",
-    "zh-Hans": "一款卷折远距纸飞镖，灵感源自 Lazar Krstić 的“红镖”",
+    "zh-Hans": "一款卷折远距纸飞镖，灵感源自 Lazar Krstić 的“Red Dart”",
     "de": "Ein gewickelter Weitflugpfeil nach dem Red Dart von Lazar Krstić",
     "fr": "Une fléchette de distance enveloppée, inspirée du Red Dart de Lazar Krstić",
     "it": "Una freccia avvolta da distanza, ispirata al Red Dart di Lazar Krstić",
@@ -121,13 +121,14 @@
     "es": "«Aguja» (A5), de Open Flight, basado en el Red Dart de Lazar Krstić. openflight.design/es/airplanes/red-dart/ · CC BY-NC 4.0",
     "ru": "«Игла» (A5), Open Flight, по мотивам Red Dart Лазара Крстича. openflight.design/ru/airplanes/red-dart/ · CC BY-NC 4.0",
     "pt-BR": "Needle (A5) por Open Flight, baseado no Red Dart de Lazar Krstić. openflight.design/airplanes/red-dart/ · CC BY-NC 4.0",
-    "zh-Hans": "银针 (A5) 作者 Open Flight，基于 Lazar Krstić 的“红镖”。openflight.design/airplanes/red-dart/ · CC BY-NC 4.0",
+    "zh-Hans": "Needle (A5) 作者 Open Flight，基于 Lazar Krstić 的“Red Dart”。openflight.design/airplanes/red-dart/ · CC BY-NC 4.0",
     "de": "Needle (A5) von Open Flight, basierend auf dem Red Dart von Lazar Krstić. openflight.design/airplanes/red-dart/ · CC BY-NC 4.0",
     "fr": "Needle (A5) par Open Flight, d'après le Red Dart de Lazar Krstić. openflight.design/airplanes/red-dart/ · CC BY-NC 4.0",
-    "it": "Ago (A5) di Open Flight, basato su Red Dart di Lazar Krstić. openflight.design/airplanes/red-dart/ · CC BY-NC 4.0",
+    "it": "Needle (A5) di Open Flight, basato su Red Dart di Lazar Krstić. openflight.design/airplanes/red-dart/ · CC BY-NC 4.0",
     "ja": "Needle (A5) by Open Flight, based on the Red Dart by Lazar Krstić. openflight.design/airplanes/red-dart/ · CC BY-NC 4.0",
     "tr": "Needle (A5), Open Flight tarafından, Lazar Krstić'in Red Dart modelinden uyarlanmıştır. openflight.design/airplanes/red-dart/ · CC BY-NC 4.0"
   },
+  "commercialLicensing": "not-available",
   "materials": {
     "en": "One rectangular sheet and a ruler. You can start with plain paper.",
     "es": "Una hoja rectangular y una regla. Puedes usar papel sin imprimir.",
@@ -1176,7 +1177,7 @@
     "zh-Hans": {
       "title": "设计由来",
       "body": [
-        "来自塞尔维亚的 Lazar Krstić 于 2022 年 14 月在萨尔茨堡 Hangar-7 举办的 Red Bull Paper Wings 纸飞机大赛掷远项目决赛中，以 61.11 米的成绩夺冠。吉尼斯世界纪录将其列为该届锦标赛的最远投掷纪录；而总掷远世界纪录则属于其他机型。Foldable Flight 将他的这架飞机称为“Red Dart”进行教学。",
+        "来自塞尔维亚的 Lazar Krstić 于 2022 年 5 月 14 日在萨尔茨堡 Hangar-7 举办的 Red Bull Paper Wings 纸飞机大赛掷远项目决赛中，以 61.11 米的成绩夺冠。吉尼斯世界纪录将其列为该届锦标赛的最远投掷纪录；而总掷远世界纪录则属于其他机型。Foldable Flight 将他的这架飞机称为“Red Dart”进行教学。",
         "Needle 是 Open Flight 推出的改良版本。折叠步骤源自 Krstić 的设计；图表、文字和插画均为我们根据折纸几何结构独立绘制。未从视频中复制任何内容。文中提及 Red Bull 和 Guinness 仅作事实陈述，不代表任何赞助或背书。"
       ],
       "borrows": "它沿用了 Red Dart 的整套折法：第一道折痕之后的每一道折痕都围绕同一个点旋转，这个点最终成为机头。"
@@ -1208,7 +1209,7 @@
     "ja": {
       "title": "デザインの由来",
       "body": [
-        "セルビアのLazar Krstićは、2022年14月にザルツブルクのHangar-7で行われたRed Bull Paper Wingsの飛距離部門決勝で、61.11 mを記録して優勝しました。ギネス世界記録ではその大会の最長記録として登録されていますが、全体の飛距離記録は別の機体によるものです。Foldable Flightでは、彼の飛行機を「Red Dart」として紹介しています。",
+        "セルビアのLazar Krstićは、2022年5月14日にザルツブルクのHangar-7で行われたRed Bull Paper Wingsの飛距離部門決勝で、61.11 mを記録して優勝しました。ギネス世界記録ではその大会の最長記録として登録されていますが、全体の飛距離記録は別の機体によるものです。Foldable Flightでは、彼の飛行機を「Red Dart」として紹介しています。",
         "NeedleはOpen Flightによるその機体のバージョンです。折り順はKrstićのデザインをもとにしていますが、図や文章、イラストは折り方の幾何学から独自に作成したものです。動画からのコピーは一切ありません。Red BullとGuinnessは事実として記載しているだけで、推奨や提携はありません。"
       ],
       "borrows": "Red Dartの折り方をそのまま取り入れています。最初の折り目のあとのすべての折り目が1つの点を軸にしており、そこが機首になります。"
@@ -1617,11 +1618,11 @@
         "es": "61,11 m, 14 de mayo de 2022.",
         "ru": "61,11 м, 14 мая 2022 года.",
         "pt-BR": "61.11 m, 14 de maio de 2022.",
-        "zh-Hans": "61.11 米，2022年14月。",
+        "zh-Hans": "61.11 米，2022年5月14日。",
         "de": "61.11 m, 14. Mai 2022.",
         "fr": "61.11 m, 14 mai 2022.",
         "it": "61.11 m, 14 maggio 2022.",
-        "ja": "61.11 m、2022 年5月 14 日。",
+        "ja": "61.11 m、2022年5月14日。",
         "tr": "61.11 m, 14 Mayıs 2022."
       }
     },

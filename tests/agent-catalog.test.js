@@ -107,6 +107,13 @@ test('the catalog writes llms.txt, the API files and CORS headers', () => {
     for (const plate of plates) assert.ok(llms.includes('[' + plate.id + ' '), plate.id)
     for (const name of Object.keys(toolSpecs)) assert.ok(llms.includes(name), name)
     assert.match(llms, /CC BY-NC 4\.0/)
+    // Agents learn the commercial status of every design and how to ask, without crawling the pages.
+    assert.match(llms, /A5, A6, A7, A8 are not available/)
+    assert.match(llms, /F1, F2, F3 can be licensed only after a source check/)
+    for (const topic of ['sponsor', 'academy', 'licence', 'unit', 'pilot', 'publishing']) assert.ok(llms.includes('`' + topic + '`'), topic)
+    const { organizations } = JSON.parse(readFileSync(join(out, 'api/v1/index.json'), 'utf8'))
+    assert.equal(organizations.contact.en, domain + 'contact/')
+    for (const topic of ['sponsor', 'academy', 'licence', 'unit', 'pilot', 'publishing']) assert.ok(organizations.topics[topic], topic)
     const full = readFileSync(join(out, 'llms-full.txt'), 'utf8')
     assert.equal(full.match(/^## [ABF]\d /gm).length, 14)
     const catalog = JSON.parse(readFileSync(join(out, '.well-known/api-catalog'), 'utf8'))

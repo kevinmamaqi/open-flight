@@ -7,9 +7,15 @@ import { languageAlternates, sitemapRoutes } from '../apps/editor/site-pages.js'
 import { publicPath, siteLocales } from '../apps/editor/site-navigation.js'
 import { balloonGuidePath, balloonRoute } from '../apps/editor/book/chapters/paper-balloons.js'
 import { workshopRoutes } from '../apps/editor/workshops.js'
+import { organizationRoutes, printableRoutes } from '../apps/editor/organizations.js'
 import { localePath, sourcePages, webLocales } from './localize_site.mjs'
+import { assertNoPlaceholders, findPlaceholders } from './placeholders.mjs'
 
-const output = resolve(process.argv[2] ?? 'dist/site')
+const args = process.argv.slice(2)
+const output = resolve(args.find(arg => !arg.startsWith('--')) ?? 'dist/site')
+// A review build may show undecided commercial terms; the release check (public CI) refuses them.
+if (args.includes('--release')) assertNoPlaceholders(output)
+const placeholders = findPlaceholders(output).length
 const sitemap = readFileSync(join(output, 'sitemap.xml'), 'utf8')
 assert.match(readFileSync(join(output, 'robots.txt'), 'utf8'), /^Sitemap: https:\/\/openflight\.design\/sitemap\.xml$/m)
 const agentGuide = readFileSync(join(output, 'llms.txt'), 'utf8')
@@ -86,9 +92,9 @@ for (const route of routes) {
       assert.ok(sitemapEntries.get(canonical).includes(`hreflang="${locale}" href="${href}"`), canonical)
     if (route !== 'home' && route !== 'print') {
       // Every page loads the navigation script; a plate adds its own.
-      const isPlate = route.includes('/') && route !== balloonRoute && !workshopRoutes.includes(route)
+      const isPlate = route.includes('/') && route !== balloonRoute && !workshopRoutes.includes(route) && !organizationRoutes.includes(route)
       assert.equal(got.externalScripts, (webRelease ? 1 : 0) +
-        (route === 'contact' ? 3 : isPlate || route === 'contest-scorecard' || workshopRoutes.includes(route) ? 2 : 1), canonical + ' unexpected script count')
+        (route === 'contact' ? 3 : isPlate || route === 'contest-scorecard' || workshopRoutes.includes(route) || printableRoutes.includes(route) ? 2 : 1), canonical + ' unexpected script count')
       if (workshopRoutes.includes(route)) {
         assert.ok(document.includes('data-print-page') && document.includes('workshop-tally'), canonical + ' needs the printable team log')
         assert.ok(got.resources.some(href => href.includes('print/singles/')), canonical + ' needs its build sheet')
@@ -179,3 +185,4 @@ for (const path of ['api/v1/index.json', 'api/v1/openapi.json', '.well-known/api
 assert.match(readFileSync(join(output, '_headers'), 'utf8'), /\/api\/v1\/\*\n\s+Access-Control-Allow-Origin: \*/)
 assert.match(readFileSync(join(output, 'llms-full.txt'), 'utf8'), /^## A1 /m)
 console.log(`${sitemapEntries.size} localised indexable pages have matching metadata, crawlable navigation and valid release links; the design catalog lists ${models.length} licensed designs`)
+if (placeholders) console.log(`Review build: ${placeholders} commercial placeholders remain. The release check (--release) will refuse this site until Kevin decides them.`)

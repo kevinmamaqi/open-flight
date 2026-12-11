@@ -325,9 +325,9 @@
     "ru": "Права"
   },
   "bookWords.facts.5.1": {
-    "en": "© Open Flight. The web edition is free to read and print at home and in class. The fourteen model designs are CC BY-NC 4.0: free for non-commercial use with credit. Rights in the printed edition, its new material and its translations are available to license.",
-    "es": "© Open Flight. La edición digital se puede leer e imprimir gratis en casa y en el aula. Los catorce diseños de modelos tienen licencia CC BY-NC 4.0: libres para usos no comerciales citando la fuente. Los derechos de la edición impresa, de su material nuevo y de sus traducciones están disponibles para licenciar.",
-    "ru": "© Open Flight. Веб-издание можно бесплатно читать и печатать дома и в классе. Четырнадцать моделей распространяются по лицензии CC BY-NC 4.0: свободно для некоммерческого использования с указанием авторства. Права на печатное издание, его новые материалы и переводы свободны."
+    "en": "© Open Flight. The web edition is free to read and print at home and in class. The fourteen model designs are CC BY-NC 4.0: free for non-commercial use with credit. Rights in the printed edition, its new material and its translations are available to license. Some pages still wait for permission or a rights review: the record planes A5–A8, two adapted activities and some photographs. The rights sheet lists them.",
+    "es": "© Open Flight. La edición digital se puede leer e imprimir gratis en casa y en el aula. Los catorce diseños de modelos tienen licencia CC BY-NC 4.0: libres para usos no comerciales citando la fuente. Los derechos de la edición impresa, de su material nuevo y de sus traducciones están disponibles para licenciar. Algunas páginas aún esperan un permiso o una revisión de derechos: los aviones de récord A5–A8, dos actividades adaptadas y algunas fotografías. La hoja de derechos las detalla.",
+    "ru": "© Open Flight. Веб-издание можно бесплатно читать и печатать дома и в классе. Четырнадцать моделей распространяются по лицензии CC BY-NC 4.0: свободно для некоммерческого использования с указанием авторства. Права на печатное издание, его новые материалы и переводы свободны. Некоторые страницы ещё ждут разрешения или проверки прав: рекордные самолёты A5–A8, два адаптированных занятия и часть фотографий. Они перечислены в листе прав."
   },
   "bookWords.write": {
     "en": "Write to us →",
@@ -390,9 +390,9 @@
     "ru": "Четырнадцать моделей для печати, у каждой 3D-вид и пошаговая инструкция"
   },
   "partnerWords.ready.3": {
-    "en": "Rights in the printed edition and its translations available to license",
-    "es": "Derechos de la edición impresa y de sus traducciones disponibles para licenciar",
-    "ru": "Права на печатное издание и переводы свободны"
+    "en": "Rights in the printed edition and its translations available to license; the rights sheet lists the pages that wait for permission",
+    "es": "Derechos de la edición impresa y de sus traducciones disponibles para licenciar; la hoja de derechos detalla las páginas que esperan permiso",
+    "ru": "Права на печатное издание и переводы свободны; в листе прав перечислены страницы, которые ждут разрешения"
   },
   "partnerWords.publishing": {
     "en": "Write about publishing",
@@ -490,9 +490,9 @@
     "ru": "Школа или класс"
   },
   "contactWords.topics.3.1": {
-    "en": "A museum or science centre",
-    "es": "Un museo o centro de ciencia",
-    "ru": "Музей или научный центр"
+    "en": "A library, museum or science centre",
+    "es": "Una biblioteca, un museo o un centro de ciencia",
+    "ru": "Библиотека, музей или научный центр"
   },
   "contactWords.topics.4.1": {
     "en": "Press",
@@ -610,9 +610,9 @@
     "ru": "На первый может ответить каждый, даже тот, чья модель не полетела. Второй делает сравнение честным. Третий делает вывод собственным выводом ребёнка."
   },
   "teacherWords.whyTitle": {
-    "en": "Why it works",
-    "es": "Por qué funciona",
-    "ru": "Почему это работает"
+    "en": "The research behind the design",
+    "es": "La investigación detrás del diseño",
+    "ru": "Исследования, на которых построены занятия"
   },
   "teacherWords.principles.0.0": {
     "en": "A surprise worth predicting",
@@ -835,8 +835,8 @@
     "ru": "Отправить отзыв о задании"
   },
   "teacherWords.invite": {
-    "en": "Try the sheet yourself first. Which numbered step would you show rather than read aloud? Reply to your invitation or send Kevin the model and step. No class booking, names or photos of children needed.",
-    "es": "Prueba primero la ficha por tu cuenta. ¿Qué paso numerado mostrarías en vez de leerlo en voz alta? Responde a la invitación o indica a Kevin el modelo y el paso. No hace falta reservar una clase ni enviar nombres o fotos de menores.",
-    "ru": "Сначала попробуйте сами. Какой шаг вы бы показали, а не прочитали вслух? Ответьте на приглашение или напишите Кевину название модели и номер шага. Записывать класс, присылать имена или фотографии детей не нужно."
+    "en": "Try the sheet yourself first. Which numbered step would you show rather than read aloud? Send Kevin the model and step. No class booking, names or photos of children needed.",
+    "es": "Prueba primero la ficha por tu cuenta. ¿Qué paso numerado mostrarías en vez de leerlo en voz alta? Indica a Kevin el modelo y el paso. No hace falta reservar una clase ni enviar nombres o fotos de menores.",
+    "ru": "Сначала попробуйте сами. Какой шаг вы бы показали, а не прочитали вслух? Напишите Кевину название модели и номер шага. Записывать класс, присылать имена или фотографии детей не нужно."
   }
 }

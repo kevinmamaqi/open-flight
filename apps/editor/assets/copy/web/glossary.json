@@ -1,0 +1,181 @@
+{
+  "policy": "One name per model in each translated edition. Airplane names A1–A8 stay in English in every translated edition, so a class can match the page, the printed sheet and the agent catalog. Butterflies and flying objects use the names below. Spanish and Russian names come from the source pages. Translations are model drafts awaiting native review; this glossary records the choice, not native approval.",
+  "reviewed": false,
+  "terms": {
+    "Upper Deck": {
+      "pt-BR": "Upper Deck",
+      "zh-Hans": "Upper Deck",
+      "de": "Upper Deck",
+      "fr": "Upper Deck",
+      "it": "Upper Deck",
+      "ja": "Upper Deck",
+      "tr": "Upper Deck"
+    },
+    "Prairie Skipper": {
+      "pt-BR": "Prairie Skipper",
+      "zh-Hans": "Prairie Skipper",
+      "de": "Prairie Skipper",
+      "fr": "Prairie Skipper",
+      "it": "Prairie Skipper",
+      "ja": "Prairie Skipper",
+      "tr": "Prairie Skipper"
+    },
+    "Tailwind": {
+      "pt-BR": "Tailwind",
+      "zh-Hans": "Tailwind",
+      "de": "Tailwind",
+      "fr": "Tailwind",
+      "it": "Tailwind",
+      "ja": "Tailwind",
+      "tr": "Tailwind"
+    },
+    "Delta Comet": {
+      "pt-BR": "Delta Comet",
+      "zh-Hans": "Delta Comet",
+      "de": "Delta Comet",
+      "fr": "Delta Comet",
+      "it": "Delta Comet",
+      "ja": "Delta Comet",
+      "tr": "Delta Comet"
+    },
+    "Needle": {
+      "pt-BR": "Needle",
+      "zh-Hans": "Needle",
+      "de": "Needle",
+      "fr": "Needle",
+      "it": "Needle",
+      "ja": "Needle",
+      "tr": "Needle"
+    },
+    "Sky Raft": {
+      "pt-BR": "Sky Raft",
+      "zh-Hans": "Sky Raft",
+      "de": "Sky Raft",
+      "fr": "Sky Raft",
+      "it": "Sky Raft",
+      "ja": "Sky Raft",
+      "tr": "Sky Raft"
+    },
+    "Homecoming": {
+      "pt-BR": "Homecoming",
+      "zh-Hans": "Homecoming",
+      "de": "Homecoming",
+      "fr": "Homecoming",
+      "it": "Homecoming",
+      "ja": "Homecoming",
+      "tr": "Homecoming"
+    },
+    "Snub Nose": {
+      "pt-BR": "Snub Nose",
+      "zh-Hans": "Snub Nose",
+      "de": "Snub Nose",
+      "fr": "Snub Nose",
+      "it": "Snub Nose",
+      "ja": "Snub Nose",
+      "tr": "Snub Nose"
+    },
+    "Monarch": {
+      "pt-BR": "Monarca",
+      "zh-Hans": "帝王蝶",
+      "de": "Monarchfalter",
+      "fr": "Monarque",
+      "it": "Monarca",
+      "ja": "オオカバマダラ",
+      "tr": "Kral kelebeği"
+    },
+    "Blue morpho": {
+      "pt-BR": "Morfo-azul",
+      "zh-Hans": "大蓝闪蝶",
+      "de": "Blauer Morphofalter",
+      "fr": "Morpho bleu",
+      "it": "Morfo blu",
+      "ja": "モルフォチョウ",
+      "tr": "Mavi morfo"
+    },
+    "Old World swallowtail": {
+      "pt-BR": "Cauda-de-andorinha",
+      "zh-Hans": "金凤蝶",
+      "de": "Schwalbenschwanz",
+      "fr": "Machaon",
+      "it": "Macaone",
+      "ja": "キアゲハ",
+      "tr": "Kırlangıçkuyruk"
+    },
+    "Ring glider": {
+      "pt-BR": "Planador anelar",
+      "zh-Hans": "环形滑翔机",
+      "de": "Ringgleiter",
+      "fr": "Planeur anneau",
+      "it": "Aliante ad anello",
+      "ja": "リンググライダー",
+      "tr": "Halka planör"
+    },
+    "Maple spinner": {
+      "pt-BR": "Semente de bordo giratória",
+      "zh-Hans": "枫树旋翼",
+      "de": "Ahorn-Wirbler",
+      "fr": "Samare d'érable",
+      "it": "Elica d'acero",
+      "ja": "カエデの種スピナー",
+      "tr": "Akçaağaç fırıldağı"
+    },
+    "Williams tandem glider": {
+      "pt-BR": "Planador tandem de Williams",
+      "zh-Hans": "威廉姆斯串联滑翔机",
+      "de": "Williams-Tandemgleiter",
+      "fr": "Planeur tandem Williams",
+      "it": "Aliante tandem di Williams",
+      "ja": "ウィリアムズ・タンデムグライダー",
+      "tr": "Williams tandem planörü"
+    }
+  },
+  "variants": {
+    "zh-Hans": {
+      "圆环滑翔机": "环形滑翔机",
+      "环翼滑翔机": "环形滑翔机",
+      "纸环滑翔机": "环形滑翔机",
+      "枫叶旋翼": "枫树旋翼",
+      "枫树旋转翼": "枫树旋翼",
+      "草原弄蝶": "Prairie Skipper",
+      "草原跳跃者": "Prairie Skipper"
+    }
+  },
+  "exceptions": [
+    "16 · Blue morpho · Dart butterfly (K3)",
+    "17 · Blue morpho · Dart butterfly (K3)",
+    "57 · Where it comes from · Blue morpho",
+    "<a href=\"https://openflight.design/butterflies/morpho/\">Blue morpho</a> (B2) by <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "A yellow and black swallowtail rests among yellow flowers. The scalloped hindwings have blue marks, red accents and long tails.",
+    "Almost the whole sheet becomes body. Squeeze the needle’s nose to feel how many layers are wrapped there.",
+    "B · Blue morpho",
+    "B2 Blue morpho",
+    "Blue morpho (B2) by Open Flight. openflight.design/butterflies/morpho/ · CC BY-NC 4.0",
+    "Blue morpho (sheet and folding guide)",
+    "Blue morpho · 3D model. Drag or use the arrow keys to turn it. Pinch, Ctrl and scroll, or + and − to zoom.",
+    "Blue morpho · Back of the sheet",
+    "Blue morpho · Dart butterfly (K3)",
+    "Blue morpho · Guanacaste, Costa Rica",
+    "Blue morpho · Morpho peleides",
+    "Blue morpho. Tropical forest. Guanacaste, Costa Rica.",
+    "Blue morpho: printable paper butterfly glider · Open Flight",
+    "Build Blue morpho ↗",
+    "Build, balance and trim · Blue morpho",
+    "CONABIO · Monarch migration",
+    "CONABIO · Monarch migration · biomx.biodiversidad.gob.mx",
+    "Delta Comet paper airplane: printable template and experiment",
+    "Fold, balance and trim · Blue morpho",
+    "Move down · Blue morpho · Dart butterfly (K3)",
+    "Move up · Blue morpho · Dart butterfly (K3)",
+    "Natural History Museum · Blue morpho",
+    "Natural History Museum · Blue morpho · nhm.ac.uk",
+    "Natural History Museum · Blue morpho ↗",
+    "Paper airplane fair test lesson plan: a 45-minute Delta Comet workshop",
+    "Paper airplane fair test lesson plan: a 45-minute Delta Comet workshop · Open Flight",
+    "Remove sheet · Blue morpho · Dart butterfly (K3)",
+    "Ring glider sheet F1, or one plain sheet",
+    "See the dark rim around the blue? On a living morpho the blue flashes as the light changes. When its wings close, the brown undersides show a row of eyespots.",
+    "Side view of the Williams tandem glider: nose roll, keel, front wings and back wings. Both pairs lift. Measured from the end of the printed blank, our estimate puts the lift point 63–72 mm back and the paper-only balance point about 79 mm back, which is tail-heavy. About 0.1–0.38 g of clip near the nose would bring the balance ahead of the lift point. With the clip, the balance sits nearer the front wings and the front wings carry more of the weight. The front wings push air down onto the back wings. Tail view: raised tips roll the glider back to level. Reviewer estimate from the printed pattern on 80 g/m² paper. Not measured.",
+    "The Old World swallowtail lives across much of temperate Europe and Asia, and in parts of North Africa and North America. Its caterpillars eat plants of the carrot family, such as wild angelica.",
+    "U.S. Fish & Wildlife Service, Monarch (Danaus plexippus)"
+  ]
+}

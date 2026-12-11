@@ -318,5 +318,30 @@
     "en": "en_US",
     "es": "es_ES",
     "ru": "ru_RU"
+  },
+  "copy.organizations": {
+    "en": "Schools, academies and sponsors",
+    "es": "Escuelas, academias y patrocinadores",
+    "ru": "Школы, кружки и спонсоры"
+  },
+  "copy.organizationsTitle": {
+    "en": "Bring Flight Lab to more children",
+    "es": "Lleva Flight Lab a más niñas y niños",
+    "ru": "Flight Lab для большего числа детей"
+  },
+  "copy.organizationsText": {
+    "en": "Sponsor class packs for a school, run the sessions in your academy or camp, or license a design for your product. Each option says who it is for, what it needs and how to ask.",
+    "es": "Patrocina paquetes de aula para una escuela, organiza las sesiones en tu academia o campamento, o licencia un diseño para tu producto. Cada opción explica a quién se dirige, qué necesita y cómo pedirla.",
+    "ru": "Оплатите наборы для класса в школе, проводите занятия в своём кружке или лагере или лицензируйте модель для своего продукта. Для каждого варианта указано, для кого он, что для него нужно и как его запросить."
+  },
+  "copy.organizationsAction": {
+    "en": "See the options for organisations",
+    "es": "Ver las opciones para organizaciones",
+    "ru": "Варианты для организаций"
+  },
+  "copy.pilotAction": {
+    "en": "Pilot a class with us",
+    "es": "Haz un piloto con nosotros",
+    "ru": "Провести пилотное занятие с нами"
   }
 }

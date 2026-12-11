@@ -8,11 +8,11 @@
     "es": "Nariz chata",
     "ru": "Курносик",
     "pt-BR": "Snub Nose",
-    "zh-Hans": "钝鼻",
+    "zh-Hans": "Snub Nose",
     "de": "Snub Nose",
     "fr": "Snub Nose",
-    "it": "Naso Corto",
-    "ja": "スナブノーズ",
+    "it": "Snub Nose",
+    "ja": "Snub Nose",
     "tr": "Snub Nose"
   },
   "summary": {
@@ -20,7 +20,7 @@
     "es": "Un planeador de punta roma, basado en el Sky King de Takuo Toda",
     "ru": "Планёр с тупым носом по мотивам Sky King Такуо Тоды",
     "pt-BR": "Um planador de nariz rombudo, inspirado no Sky King de Takuo Toda",
-    "zh-Hans": "一款平头滑翔机，灵感源自户田拓夫（Takuo Toda）的“天空之王”",
+    "zh-Hans": "一款平头滑翔机，灵感源自户田拓夫（Takuo Toda）的“Sky King”",
     "de": "Ein stumpfnasiger Gleiter nach dem Sky King von Takuo Toda",
     "fr": "Un planeur à nez plat, inspiré du Sky King de Takuo Toda",
     "it": "Un aliante dal muso smussato, ispirato allo Sky King di Takuo Toda",
@@ -128,6 +128,7 @@
     "ja": "Snub Nose (A8) by Open Flight, 戸田拓夫のSky Kingに基づく。openflight.design/airplanes/sky-king/ · CC BY-NC 4.0",
     "tr": "Snub Nose (A8), Open Flight tarafından, Takuo Toda'nın Sky King tasarımına dayanmaktadır. openflight.design/airplanes/sky-king/ · CC BY-NC 4.0"
   },
+  "commercialLicensing": "not-available",
   "materials": {
     "en": "One rectangular sheet and a ruler. You can start with plain paper.",
     "es": "Una hoja rectangular y una regla. Puedes usar papel sin imprimir.",

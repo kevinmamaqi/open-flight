@@ -1,4 +1,4 @@
-import localizedCopy from "../../assets/copy/book/chapters/history.json?v=b38fc8f0b44e" with { type: "json" }
+import localizedCopy from "../../assets/copy/book/chapters/history.json?v=7724033ed62a" with { type: "json" }
 // Chapter 7 · A short history of flight. One source for the chapter page and the book.
 // Same contract as how-it-flies.js, plus:
 // - `timeline` in a section's text is a list of { when, what } short dated entries;

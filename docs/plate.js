@@ -1,25 +1,26 @@
 // A design page is a plate of the book: what it is, how to print it, how it
 // flies, how to make, launch and trim it, why it exists and one experiment.
 // Rendered at build time; plate-page.js adds colours, paper and figure controls.
-import { zoomMarkup, zoomWords } from './viewer-zoom.js?v=b38fc8f0b44e'
-import { diagrams, instructions } from './assets/atlas/k3-lessons.js?v=b38fc8f0b44e'
-import { makePlane } from './assets/planes/core.js?v=b38fc8f0b44e'
-import { foldSvg } from './assets/planes/guide.js?v=b38fc8f0b44e'
-import { flightObjects } from './assets/objects/activities.js?v=b38fc8f0b44e'
-import { fieldModel, studioLink } from './atlas-guide.js?v=b38fc8f0b44e'
-import { chapterById, plateFor, plateNeighbours } from './book/catalog.js?v=b38fc8f0b44e'
-import { flightNoteLabels, flightNotesFor } from './book/flight-notes.js?v=b38fc8f0b44e'
-import { plateContent, plateFigure } from './book/content.js?v=b38fc8f0b44e'
-import { sheetIdFor, sheetPath } from './family-sheets.js?v=b38fc8f0b44e'
-import { workshops } from './workshops.js?v=b38fc8f0b44e'
-import { appearanceChoices, specimenPath } from './model-appearance.js?v=b38fc8f0b44e'
-import { modelOrigin } from './model-origins.js?v=b38fc8f0b44e'
-import { escapeHtml as e, publicPath } from './site-navigation.js?v=b38fc8f0b44e'
-import { k3Facts } from './assets/atlas/k3-facts.js?v=b38fc8f0b44e'
-import { plateWords } from './plate-words.js?v=b38fc8f0b44e'
-import { balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=b38fc8f0b44e'
-import { creditLine, designLicense, licenseScope } from './design-license.js?v=b38fc8f0b44e'
-import { singlePath } from './print-and-play.js?v=b38fc8f0b44e'
+import { zoomMarkup, zoomWords } from './viewer-zoom.js?v=7724033ed62a'
+import { diagrams, instructions } from './assets/atlas/k3-lessons.js?v=7724033ed62a'
+import { makePlane } from './assets/planes/core.js?v=7724033ed62a'
+import { foldSvg } from './assets/planes/guide.js?v=7724033ed62a'
+import { flightObjects } from './assets/objects/activities.js?v=7724033ed62a'
+import { fieldModel, studioLink } from './atlas-guide.js?v=7724033ed62a'
+import { chapterById, plateFor, plateNeighbours } from './book/catalog.js?v=7724033ed62a'
+import { flightNoteLabels, flightNotesFor } from './book/flight-notes.js?v=7724033ed62a'
+import { plateContent, plateFigure } from './book/content.js?v=7724033ed62a'
+import { sheetIdFor, sheetPath } from './family-sheets.js?v=7724033ed62a'
+import { workshops } from './workshops.js?v=7724033ed62a'
+import { appearanceChoices, specimenPath } from './model-appearance.js?v=7724033ed62a'
+import { modelOrigin } from './model-origins.js?v=7724033ed62a'
+import { escapeHtml as e, publicPath } from './site-navigation.js?v=7724033ed62a'
+import { k3Facts } from './assets/atlas/k3-facts.js?v=7724033ed62a'
+import { plateWords } from './plate-words.js?v=7724033ed62a'
+import { balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=7724033ed62a'
+import { commercialNote, creditLine, designLicense, licenseScope } from './design-license.js?v=7724033ed62a'
+import orgCopy from './assets/copy/organizations.json?v=7724033ed62a' with { type: 'json' }
+import { singlePath } from './print-and-play.js?v=7724033ed62a'
 
 export { plateWords }
 
@@ -160,9 +161,11 @@ function grownUpsBlock(model, lang, base, content) {
 // The copy button appears only with JavaScript; the line itself is plain selectable text.
 function useBlock(model, lang, base) {
   const credit = creditLine(model, lang)
+  const note = commercialNote(model, lang)
   return `<section class="plate-section plate-use" id="use" aria-labelledby="use-title">
     <h2 id="use-title">${t('use', lang)}</h2>
-    <p>${e(licenseScope.summary[lang])}</p>
+    <p>${e(note ? orgCopy['records.summary'][lang] : licenseScope.summary[lang])}</p>
+    ${note ? `<p class="record-status"><strong>${e(orgCopy['records.statusTitle'][lang])}.</strong> ${e(note)}</p>` : ''}
     <div class="credit-box">
       <p class="credit-label" id="credit-label">${t('credit', lang)}</p>
       <p class="credit-text" data-credit-text aria-labelledby="credit-label">${e(credit)}</p>
@@ -174,7 +177,7 @@ function useBlock(model, lang, base) {
       <li><a class="text-link" href="${e(base + publicPath('use', lang))}">${t('howToCredit', lang)}</a></li>
       <li><a class="text-link" rel="license" href="${designLicense.url}" hreflang="${lang}">${designLicense.short} ↗</a></li>
       <li><a class="text-link" type="application/json" href="${e(base + 'api/v1/models/' + model + '.json')}">${t('data', lang)}</a></li>
-      <li><a class="text-link" href="${e(base + publicPath('contact', lang) + '?topic=other')}">${t('commercial', lang)}</a></li>
+      ${note ? '' : `<li><a class="text-link" href="${e(base + publicPath('organizations/licensing', lang))}">${t('commercial', lang)}</a></li>`}
     </ul>
   </section>`
 }
@@ -212,6 +215,7 @@ export function plateMarkup(model, lang, base) {
       ${choices.length > 1 ? `<fieldset class="model-palette"><legend>${t('colors', lang)}</legend><div class="paint-grid">${choices.map(({ id, label, colors }, i) => `<button type="button" data-paint="${e(id)}" aria-pressed="${i === 0}"><span class="palette-chip" aria-hidden="true" style="background:linear-gradient(120deg,${colors[0]} 48%,${colors[1]} 48% 76%,${colors[2]} 76%)"></span>${e(label)}</button>`).join('')}</div></fieldset>` : ''}
       <label class="plate-paper">${t('paper', lang)}<select class="size"><option value="A4">A4</option><option value="US_LETTER">${t('letter', lang)}</option></select></label>
       <a class="button primary model-print" data-print href="${e(print)}">${t('print', lang)}</a>
+      <p class="plate-paper-links"><span>${t('paper', lang)}</span>: <a class="text-link" href="${e(print)}">A4</a> · <a class="text-link" href="${e(base + defaultPrintPath(model, 'US_LETTER', lang))}">${t('letter', lang)}</a></p>
       ${classWorkshop ? `<p><a class="text-link" href="${base}${publicPath('teachers/' + classWorkshop.slug, lang)}">${w('Classroom workshop guide', 'Guía del taller para clase', 'Сценарий занятия для класса')[lang]}: ${classWorkshop.name[lang]}</a></p>` : ''}
       <p class="print-reminder" data-print-reminder></p>
       <p class="plate-add"><a class="text-link" data-add-print href="${e(base + publicPath('print', lang) + '#add=' + plate.id)}">+ ${t('add', lang)}</a></p>

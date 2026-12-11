@@ -2,6 +2,10 @@ import localizedCopy from "./assets/copy/site-navigation.json" with { type: "jso
 import { appendix, chapterLabel, chapters } from './book/catalog.js'
 
 export const siteLocales = ['en', 'es', 'ru']
+// The seven languages translated from the English pages at build time (scripts/localize_site.mjs).
+export const webLocales = ['pt-BR', 'zh-Hans', 'de', 'fr', 'it', 'ja', 'tr']
+export const languageNames = { en: 'English', es: 'Español', ru: 'Русский', 'pt-BR': 'Português (Brasil)', 'zh-Hans': '简体中文',
+  de: 'Deutsch', fr: 'Français', it: 'Italiano', ja: '日本語', tr: 'Türkçe' }
 const chapter = id => chapters.find(item => item.id === id)
 
 export const siteLabels = {
@@ -12,6 +16,9 @@ export const siteLabels = {
   printShort: localizedCopy["siteLabels.printShort"],
   'flight-book': localizedCopy["siteLabels.flight-book"],
   teachers: localizedCopy["siteLabels.teachers"],
+  organizations: localizedCopy["siteLabels.organizations"],
+  evidence: localizedCopy["siteLabels.evidence"],
+  availableIn: localizedCopy["siteLabels.availableIn"],
   contact: localizedCopy["siteLabels.contact"],
   // Reserving the printed book: no payment and no stored list, one email when it can be ordered.
   reserve: localizedCopy["siteLabels.reserve"],
@@ -61,7 +68,7 @@ const toolParents = {
 const chapterRoutes = ['how-it-flies', 'nature', 'airplanes', 'butterflies', 'flying-objects', 'history', 'space', 'contests', 'experiments']
 const languages = localizedCopy["languages"]
 const primary = ['print', 'teachers', 'flight-book']
-const menuMore = ['print', 'flight-book', 'teachers', 'use', 'references', 'motor-lab', 'contact']
+const menuMore = ['print', 'flight-book', 'teachers', 'organizations', 'use', 'references', 'motor-lab', 'contact']
 
 export const escapeHtml = (value) => String(value).replace(/[&<>"']/g, c =>
   ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c],
@@ -133,6 +140,16 @@ export function toolTrail(page, lang, base = './') {
   ]
 }
 
+/**
+ * The same page in all ten languages. The links carry `lang` and `hreflang`, so the translated
+ * editions keep the native names and the addresses as written here.
+ */
+export function availableIn(route, lang) {
+  const href = code => '/' + (siteLocales.includes(code) ? publicPath(route, code) : code.toLowerCase() + '/' + publicPath(route, 'en'))
+  return `<nav class="available-in" aria-labelledby="available-in"><p id="available-in">${escapeHtml(siteLabels.availableIn[lang])}</p>` +
+    `<ul>${Object.entries(languageNames).map(([code, name]) => `<li><a lang="${code}" hreflang="${code}" href="${href(code)}">${name}</a></li>`).join('')}</ul></nav>`
+}
+
 export function breadcrumbs(items, lang) {
   return '<nav class="breadcrumbs wrap" aria-label="' + siteLabels.breadcrumb[lang] + '"><ol>' +
     items.map(({ label, href }) => href
@@ -150,8 +167,11 @@ export function siteFooter(lang, base = './') {
     link(navHref('print', lang, base), siteLabels.print[lang]) +
     link(navHref('flight-book', lang, base), siteLabels['flight-book'][lang]) +
     link(navHref('teachers', lang, base), siteLabels.teachers[lang]) +
+    link(navHref('organizations', lang, base), siteLabels.organizations[lang]) +
+    link(navHref('evidence', lang, base), siteLabels.evidence[lang]) +
     link(navHref('use', lang, base), siteLabels.use[lang]) +
-    link('/agents/', {en:'Make with your AI',es:'Crea con tu IA',ru:'Создайте с ИИ'}[lang]) +
+    // Spanish and Russian have their own agent pages; translated editions rewrite /agents/ to theirs.
+    link(lang === 'en' ? '/agents/' : '/' + lang + '/agents/', {en:'Make with your AI',es:'Crea con tu IA',ru:'Создайте с ИИ'}[lang]) +
     link(navHref('references', lang, base), siteLabels.references[lang]) +
     link(navHref('contact', lang, base), siteLabels.contact[lang]) +
     link(repository, siteLabels.source[lang] + ' ↗') +

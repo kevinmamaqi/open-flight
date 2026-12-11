@@ -315,7 +315,7 @@
       ],
       "tryIt": {
         "steps": [
-          "Pliega tu mejor avión con una hoja A4 lisa. Sin cortes ni cinta.",
+          "Pliega tu mejor avión con una hoja lisa, A4 o Carta. Sin cortes ni cinta.",
           "Lanza dos veces para Airtime sin moverte y con ambos pies en el suelo.",
           "Un ayudante mide cada tiempo, del lanzamiento al primer toque."
         ],
@@ -686,7 +686,7 @@
       "tryIt": {
         "steps": [
           "Un ayudante sostiene un cronómetro y dice ya.",
-          "Pliega un dardo sencillo con una hoja A4 plana, lo más rápido que puedas.",
+          "Pliega un dardo sencillo con una hoja plana, A4 o Carta, lo más rápido que puedas.",
           "Lánzalo más allá de una línea a 2 m. El ayudante para el reloj cuando la cruza.",
           "Prueba tres veces con el mismo diseño."
         ],
@@ -856,7 +856,7 @@
         {
           "name": "Distancia",
           "rules": [
-            "Una hoja lisa por persona: papel de oficina A4 o US Letter de 80 g/m². Solo plegar, sin cortes ni cinta.",
+            "Una hoja lisa por persona: papel de oficina A4 o Carta de 80 g/m². Solo plegar, sin cortes ni cinta.",
             "Lanza desde detrás de una línea de cinta de carrocero. Si un pie pasa la línea, el lanzamiento no cuenta.",
             "Dos lanzamientos cada uno; vale el más largo.",
             "Mide hasta el punto donde el avión toca el suelo por primera vez."

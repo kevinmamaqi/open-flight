@@ -2,7 +2,7 @@
 // tool to the same functions their buttons and controls use (agent-tools.js registers them with
 // WebMCP where the browser offers it and always as window.openflight). The build reads this file
 // for llms.txt, llms-full.txt and /api/v1/index.json, so the published list matches the pages.
-import { labPrintLocales } from './assets/lab-print.js?v=b38fc8f0b44e'
+import { labPrintLocales } from './assets/lab-print.js?v=7724033ed62a'
 export const toolLocales = ['en', 'es', 'ru', ...labPrintLocales]
 const paper = { type: 'string', enum: ['A4', 'US_LETTER'], description: 'Paper size. Print at 100% (actual size).' }
 const lang = { type: 'string', enum: toolLocales, description: 'Language of the returned text. Defaults to the page language.' }

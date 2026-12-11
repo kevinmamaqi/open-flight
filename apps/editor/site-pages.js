@@ -8,12 +8,14 @@ import { chapterBody as writtenChapter, contestScorecard, contestWords } from '.
 import { singlePath } from './print-and-play.js'
 import { balloonArt, balloonRoute, balloonText } from './book/chapters/paper-balloons.js'
 import { balloonBody } from './book/render-paper-balloons.js'
-import { breadcrumbs, escapeHtml as e, navHref, pageLabel, publicPath, siteFooter, siteHeader, siteLabels, siteLocales } from './site-navigation.js'
+import { availableIn, breadcrumbs, escapeHtml as e, navHref, pageLabel, publicPath, siteFooter, siteHeader, siteLabels, siteLocales } from './site-navigation.js'
 import { readingTogether } from './site-home.js'
 import { useBody, useWords } from './use-page.js'
 import { basedOn, creditLine, designLicense, designPage } from './design-license.js'
 import { specimenPath as specimen } from './model-appearance.js'
 import { workshopBody, workshopCard, workshopFor, workshopRoutes, workshops, workshopWords, hostQuestions } from './workshops.js'
+import { organizationPage, organizationRoutes, printableRoutes } from './organizations.js'
+import orgCopy from './assets/copy/organizations.json' with { type: 'json' }
 
 const w = (en, es, ru) => ({ en, es, ru })
 
@@ -111,6 +113,7 @@ export const productRoutes = [
   ...plates.map(plate => plate.chapter + '/' + plate.model),
   balloonRoute,
   ...workshopRoutes,
+  ...organizationRoutes,
 ]
 /** Routes that belong in the sitemap: redirects are left out. */
 export const sitemapRoutes = productRoutes.filter(route => !products[route]?.redirect)
@@ -287,7 +290,8 @@ function partnerBand(lang, base) {
   const contact = topic => base + publicPath('contact', lang) + '?topic=' + topic
   return `<section class="partner-band" aria-labelledby="partner-title">
     <div><h2 id="partner-title">${partnerWords.title[lang]}</h2><p>${e(bookWords.partners[lang])}</p>
-      <div class="actions">${link(contact('publishing'), partnerWords.publishing[lang], 'button secondary')}${link(contact('press'), partnerWords.press[lang], 'button secondary')}</div></div>
+      <div class="actions">${link(contact('publishing'), partnerWords.publishing[lang], 'button secondary')}${link(contact('press'), partnerWords.press[lang], 'button secondary')}</div>
+      <p>${link(contact('publishing'), orgCopy['book.publishers'][lang] + ' →', 'text-link')}</p></div>
     <ul class="ready-list">${partnerWords.ready.map(item => '<li>' + e(item[lang]) + '</li>').join('')}</ul>
   </section>`
 }
@@ -312,7 +316,8 @@ function bookBody(lang, base) {
       <p class="plate-lineage">${e(t('subtitle'))}</p>
       <p class="lede">${e(book.promise[lang])}</p>
       <div class="actions">${link(base + publicPath('contact', lang) + '?topic=copy', siteLabels.reserve[lang], 'button primary')}${link(base + publicPath('home', lang) + '#contents', t('read'), 'button secondary')}</div>
-      <p class="hint">${e(siteLabels.reserveNote[lang])}</p></div>
+      <p class="hint">${e(siteLabels.reserveNote[lang])}</p>
+      ${availableIn('flight-book', lang)}</div>
     <div class="product-art book-cover-art"><img src="${base}assets/book/preview/cover.webp" alt="${e(book.title[lang])}" decoding="async"></div>
   </section>
   ${partnerBand(lang, base)}
@@ -343,6 +348,7 @@ const contactWords = {
   topics: [
     ['publishing', localizedCopy["contactWords.topics.0.1"]],
     ['copy', siteLabels.reserve],
+    ...['sponsor', 'academy', 'licence', 'unit', 'pilot'].map(topic => [topic, orgCopy['contact.' + topic]]),
     ['school', localizedCopy["contactWords.topics.2.1"]],
     ['museum', localizedCopy["contactWords.topics.3.1"]],
     ['press', localizedCopy["contactWords.topics.4.1"]],
@@ -365,6 +371,8 @@ const contactWords = {
   kids: localizedCopy["contactWords.kids"],
   privacy: localizedCopy["contactWords.privacy"],
 }
+/** The contact form's topics, value → English label, for the agent catalog: `/contact/?topic=<value>` preselects one. */
+export const contactTopics = Object.fromEntries(contactWords.topics.map(([value, label]) => [value, label.en]))
 
 function contactBody(lang, base) {
   const t = (key, fallback) => contactWords[key]?.[lang] ?? fallback
@@ -372,9 +380,9 @@ function contactBody(lang, base) {
   const field = (id, label, input, hint = '') => `<p class="contact-field"><label class="form-label" for="contact-${id}">${e(label)}</label>${hint ? `<span class="hint" id="contact-${id}-hint">${e(hint)}</span>` : ''}${input}${t(id + 'Error', null) ? `<span class="field-error" id="contact-${id}-error" hidden>${e(t(id + 'Error'))}</span>` : ''}</p>`
   return `<section class="product-hero product-hero-text"><div>
     <h1>${e(t('title'))}</h1><p class="lede">${e(t('lede'))}</p></div></section>
-  <form class="contact-form panel" id="contact-form" method="post" action="/api/contact" lang="${lang}" novalidate
+  <form class="contact-form panel" id="contact-form" method="post" action="/api/contact" novalidate
     data-sending="${e(t('sending'))}" data-sent="${e(t('sent'))}" data-invalid="${e(t('invalid'))}" data-failed="${e(t('failed'))}" data-challenge="${e(t('challenge'))}" data-copy-message="${e(t('copyMessage'))}">
-    <input type="hidden" name="lang" value="${lang}">
+    <input type="hidden" name="lang" value="${lang}" data-page-lang>
     <p class="contact-trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></p>
     ${field('name', t('name'), '<input id="contact-name" name="name" autocomplete="name" maxlength="120" required aria-describedby="contact-name-error">')}
     ${field('email', t('email'), '<input id="contact-email" name="email" type="email" autocomplete="email" maxlength="200" required aria-describedby="contact-email-error">')}
@@ -474,7 +482,7 @@ function teachersBody(lang, base) {
   const t = key => teacherWords[key][lang]
   const chapterLink = id => link(base + publicPath(id, lang), pageLabel(id, lang), 'button secondary')
   const sources = items => items.map(([label, url]) => `<a href="${e(url)}">${e(label)}</a>`).join('')
-  return `<header class="product-hero product-hero-text"><div><p class="eyebrow">${siteLabels.teachers[lang]} · 5–14</p><h1>${t('title')}</h1><p class="lede">${products.teachers.description[lang]}</p></div></header>
+  return `<header class="product-hero product-hero-text"><div><p class="eyebrow">${siteLabels.teachers[lang]} · 5–14</p><h1>${t('title')}</h1><p class="lede">${products.teachers.description[lang]}</p>${availableIn('teachers', lang)}</div></header>
   <section aria-labelledby="packet-title"><h2 id="packet-title">${t('chooseTitle')}</h2><p>${t('chooseLede')}</p>
     <ul class="workshop-chooser">${workshops.map(item => `<li><a href="#${plateById(item.plate).model}"><img src="${base}${specimen(plateById(item.plate).model)}" alt="" width="56" height="40"><span><strong>${e(item.choose[lang])}</strong> ${e(item.name[lang])}</span></a></li>`).join('')}</ul>
     <div class="teacher-packets">${workshops.map(item => workshopCard(item, lang, base)).join('')}</div>
@@ -495,10 +503,11 @@ function teachersBody(lang, base) {
     <div class="org-grid"><ul class="need-list">${teacherWords.orgItems.map(item => '<li>' + e(item[lang]) + '</li>').join('')}</ul>
     <div><h3>${t('listingTitle')}</h3><blockquote class="workshop-sample listing-copy"><p>${t('listing')}</p></blockquote><p class="workshop-plan-note">${t('listingHint')}</p>
     <p>${t('orgTerms')}</p>
-    <p class="org-links">${link(base + publicPath('contact', lang) + '?topic=museum', t('orgContact') + ' →', 'button secondary')}${link(base + publicPath('use', lang), siteLabels.use[lang], 'text-link')}</p></div></div></section>
+    <p class="org-links">${link(base + publicPath('contact', lang) + '?topic=museum', t('orgContact') + ' →', 'button secondary')}${link(base + publicPath('use', lang), siteLabels.use[lang], 'text-link')}${link(base + publicPath('organizations', lang), orgCopy['teachers.orgs'][lang] + ' →', 'text-link')}</p></div></div></section>
   <section class="teacher-print panel" aria-labelledby="print-title"><h2 id="print-title">${t('printTitle')}</h2><p>${t('printText')}</p>
     <div class="actions">${products.teachers.links.map(([label, path]) => link(base + path(lang), label[lang], 'button secondary')).join('')}${chapterLink('experiments')}${chapterLink('contests')}</div>
-    <p>${t('invite')}</p><p>${link(base + publicPath('contact', lang) + '?topic=school', t('report') + ' →', 'text-link')}</p></section>`
+    <p>${t('invite')}</p><p>${link(base + publicPath('contact', lang) + '?topic=school', t('report') + ' →', 'text-link')}</p>
+    <p>${link(base + publicPath('evidence', lang), orgCopy['hub.pilotTitle'][lang] + ' →', 'text-link')}</p></section>`
 }
 
 function redirectPage(lang, base) {
@@ -517,7 +526,7 @@ function redirectPage(lang, base) {
 </html>`
 }
 
-export function renderProduct(route, lang, assetKey = '') {
+export function renderProduct(route, lang, assetKey = '', evidence = { sessions: 0, flights: 0 }) {
   if (!productRoutes.includes(route) || !siteLocales.includes(lang)) throw new RangeError('Unknown workshop page')
   const [category, model] = route.split('/')
   const base = '../'.repeat(route.split('/').length + (lang === 'en' ? 0 : 1))
@@ -526,7 +535,15 @@ export function renderProduct(route, lang, assetKey = '') {
   const plate = model ? plateFor(model) : null
   const trail = [{ label: siteLabels.home[lang], route: 'home' }]
   let title, description, body, styles = ['product.css'], script = null
-  if (route === balloonRoute) {
+  if (organizationRoutes.includes(route)) {
+    const page = organizationPage(route, lang, base, evidence)
+    trail.push(...page.trail)
+    title = page.title + ' · Open Flight'
+    description = page.description
+    body = page.body
+    styles = ['product.css', 'plate.css']
+    if (printableRoutes.includes(route)) script = 'contest-print.js'
+  } else if (route === balloonRoute) {
     const t = balloonText[lang]
     trail.push({ label: chapterLabel(chapter, lang), route: category }, { label: t.title, route })
     title = w('Origami paper balloon instructions: A4 & US Letter PDF', 'Globo de papel de origami: instrucciones en PDF A4 y Carta', 'Бумажный шар оригами: инструкция в PDF для A4 и US Letter')[lang] + ' · Open Flight'

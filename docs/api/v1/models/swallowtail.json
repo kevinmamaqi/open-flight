@@ -114,9 +114,10 @@
     "de": "Schwalbenschwanz (B3) von Open Flight. openflight.design/butterflies/swallowtail/ · CC BY-NC 4.0",
     "fr": "Machaon (B3) par Open Flight. openflight.design/butterflies/swallowtail/ · CC BY-NC 4.0",
     "it": "Macaone (B3) di Open Flight. openflight.design/butterflies/swallowtail/ · CC BY-NC 4.0",
-    "ja": "Old World swallowtail (B3) by Open Flight. openflight.design/butterflies/swallowtail/ · CC BY-NC 4.0",
+    "ja": "キアゲハ (B3) by Open Flight. openflight.design/butterflies/swallowtail/ · CC BY-NC 4.0",
     "tr": "Kırlangıçkuyruk (B3), Open Flight tarafından. openflight.design/butterflies/swallowtail/ · CC BY-NC 4.0"
   },
+  "commercialLicensing": "available",
   "materials": {
     "en": "120 g/m² paper, scissors, ruler, one 33 mm clip and a spare, and a glue stick",
     "es": "Papel de 120 g/m², tijeras, regla, un clip de 33 mm y otro de repuesto, y pegamento de barra",
@@ -1008,7 +1009,7 @@
         "对于无尾滑翔机，当平衡点位于中性点（鼻端上仰时额外升力作用的位置）前方时，飞行才会稳定。在平板机翼上，该点大约位于前缘向后四分之一弦长处（按机翼面积平均）。这两点之间的距离占机翼平均深度的比例，称为静稳定裕度。我们的平板机翼模型显示，第一版折法（K1）在 80 g/m² 纸张上夹一个回形针时裕度为 -9%：不稳定。而这一版飞镖式折法（K3）在 120 g/m² 纸张上夹一个 33 mm 回形针时为 +5%。这几乎完全来自后掠角；折入的鼻端和较深的机身也有一点贡献，双层前缘则用于增强后掠翼的刚度。",
         "光有稳定性还不够。平衡点在中性点前方的纯平板机翼，只能在完全不产生升力的角度下稳定，因此会一路俯冲。把后缘小片略微向上折（工程师称之为“上反尾缘”或“反弯”），气流就会向下压尾部，使机翼保持微仰角滑翔并产生升力。无尾飞机也是用上翘的后缘、后掠翼和扭转机翼来解决同样的问题。航空史早期，Igo Etrich 和 Franz Wels 就曾仿照当时被称为 Zanonia 的翅葫芦（Alsomitra macrocarpa）带翅种子，建造过一架无尾滑翔机。",
         "每平方米机翼大约承受 2.3 牛顿的重量（2.3 N/m²）。在升力系数为 0.6（衡量机翼出力程度的指标）时，模型预测滑翔速度接近 2.5 m/s，大约相当于慢跑速度——这也是为什么投掷时要以慢跑速度平稳推出，而不是步行速度。纸张会弯曲：当纸纹沿翼展方向时，模型预测在平稳滑翔（1 g）状态下，120 g/m² 纸张的翼尖弯曲约 7 mm，80 g/m² 纸张约 22 mm。这里的所有数字均为模型估算，并非实测。",
-        "展弦比是衡量机翼有多修长的指标，等于翼展的平方除以机翼面积。模型算出这里的展弦比为 4.4，而黑脉金斑蝶为 4.0，大蓝闪蝶为 3.4。在相同升力下，更高的展弦比意味着更小的诱导阻力（翼尖涡流产生的阻力）。在这些较低的速度和尺寸下，空气摩擦纸面产生的摩擦阻力也很大，因此这种优势可能并不明显。可以用同一种纸对比这三只蝴蝶。"
+        "展弦比是衡量机翼有多修长的指标，等于翼展的平方除以机翼面积。模型算出这里的展弦比为 4.4，而帝王蝶为 4.0，大蓝闪蝶为 3.4。在相同升力下，更高的展弦比意味着更小的诱导阻力（翼尖涡流产生的阻力）。在这些较低的速度和尺寸下，空气摩擦纸面产生的摩擦阻力也很大，因此这种优势可能并不明显。可以用同一种纸对比这三只蝴蝶。"
       ]
     },
     "de": {
@@ -1083,7 +1084,7 @@
         "Kuyruksuz bir planör, denge noktası nötr noktasının (burun yukarı kalktığında ek kaldırma kuvvetinin etki ettiği yer) önünde olduğunda kararlı uçar. Düz bir kanatta bu nokta, kanat alanı üzerinden ortalandığında ön kenardan yaklaşık dörtte bir geride yer alır. İki nokta arasındaki boşluğun kanadın ortalama derinliğine oranına statik marj denir. Düz kanat modelimiz, tek ataşlı 80 g/m² kâğıtta ilk katlamaya (K1) %-9 marj verir: kararlı değil. Bu ok versiyonuna (K3) ise 120 g/m² kâğıtta tek 33 mm ataşla %+5 verir. Bunun neredeyse tamamı geriye eğimden gelir; katlanmış burun ve derin gövde biraz katkı sağlar ve iki katlı ön kenarlar geriye eğimli kanatları sertleştirmek içindir.",
         "Kararlı olmak yeterli değildir. Nötr noktasının önünde dengelenmiş tamamen düz bir kanat, yalnızca kaldırma kuvveti üretmediği bir açıda durabilir, bu yüzden dalar. Mühendislerin refleks adını verdiği şekilde arkadaki kulakçıkları biraz yukarı bükmek, havanın kuyruğu aşağı itmesini sağlar; böylece kanat burnu yukarıda süzülür ve kaldırma kuvveti üretir. Kuyruksuz uçaklar aynı sorunu yukarı bükülmüş arka kenarlar, geriye eğimli kanatlar ve burulmuş kanatlarla çözer. Havacılığın ilk dönemlerinde Igo Etrich ve Franz Wels, o zamanlar Zanonia olarak adlandırılan Alsomitra macrocarpa sarmaşığının kanatlı tohumunu model alan kuyruksuz bir planör inşa etmişlerdir.",
         "Kanadın her metrekaresi yaklaşık 2.3 newton ağırlık taşır (2.3 N/m²). Kanadın ne kadar sıkı çalıştığının bir ölçüsü olan 0.6 kaldırma katsayısında bu, yürüyüş değil hafif koşu hızına yakın olan yaklaşık 2.5 m/s'lik bir süzülme öngörür; fırlatmanın hafif koşu hızında yumuşak bir itiş olmasının nedeni budur. Kâğıt bükülür: lif yönü kanat açıklığı boyunca olduğunda model, kararlı bir süzülmede (1 g) uçların 120 g/m² kâğıtta yaklaşık 7 mm ve 80 g/m² kâğıtta yaklaşık 22 mm büküldüğünü öngörür. Buradaki her sayı bir ölçüm değil, model tahminidir.",
-        "Bir kanadın ne kadar uzun ve ince olduğunun ölçüsü olan açıklık oranı, kanat açıklığının karesinin kanat alanına bölünmesidir. Model burada 4.4 verir; kral kelebek için 4.0 ve morfo için 3.4'dir. Daha yüksek bir açıklık oranı, aynı kaldırma kuvveti için daha az indüklenmiş sürükleme (kanat uçlarındaki girdaplardan kaynaklanan sürükleme) anlamına gelir. Bu düşük hızlarda ve boyutlarda, havanın kâğıda sürtünmesinden kaynaklanan sürtünme sürüklemesi de büyüktür, bu yüzden avantaj küçük olabilir. Üçünü aynı kâğıtta karşılaştır."
+        "Bir kanadın ne kadar uzun ve ince olduğunun ölçüsü olan açıklık oranı, kanat açıklığının karesinin kanat alanına bölünmesidir. Model burada 4.4 verir; kral kelebeği için 4.0 ve morfo için 3.4'dir. Daha yüksek bir açıklık oranı, aynı kaldırma kuvveti için daha az indüklenmiş sürükleme (kanat uçlarındaki girdaplardan kaynaklanan sürükleme) anlamına gelir. Bu düşük hızlarda ve boyutlarda, havanın kâğıda sürtünmesinden kaynaklanan sürtünme sürüklemesi de büyüktür, bu yüzden avantaj küçük olabilir. Üçünü aynı kâğıtta karşılaştır."
       ]
     }
   },
@@ -2021,13 +2022,13 @@
     "en": "<a href=\"https://openflight.design/butterflies/swallowtail/\">Old World swallowtail</a> (B3) by <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
     "es": "<a href=\"https://openflight.design/es/butterflies/swallowtail/\">«Macaón»</a> (B3), de <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
     "ru": "<a href=\"https://openflight.design/ru/butterflies/swallowtail/\">«Махаон»</a> (B3), <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "pt-BR": "<a href=\"https://openflight.design/butterflies/swallowtail/\">Old World swallowtail</a> (B3) por <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "zh-Hans": "<a href=\"https://openflight.design/butterflies/swallowtail/\">Old World swallowtail</a>（B3），作者 <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "de": "<a href=\"https://openflight.design/butterflies/swallowtail/\">Old World swallowtail</a> (B3) von <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "fr": "<a href=\"https://openflight.design/butterflies/swallowtail/\">Old World swallowtail</a> (B3) par <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "it": "<a href=\"https://openflight.design/butterflies/swallowtail/\">Old World swallowtail</a> (B3) di <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "ja": "<a href=\"https://openflight.design/butterflies/swallowtail/\">Old World swallowtail</a> (B3) 作：<a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "tr": "<a href=\"https://openflight.design/butterflies/swallowtail/\">Old World swallowtail</a> (B3) · Tasarım: <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
+    "pt-BR": "<a href=\"https://openflight.design/butterflies/swallowtail/\">Cauda-de-andorinha</a> (B3) por <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "zh-Hans": "<a href=\"https://openflight.design/butterflies/swallowtail/\">金凤蝶</a>（B3），作者 <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "de": "<a href=\"https://openflight.design/butterflies/swallowtail/\">Schwalbenschwanz</a> (B3) von <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "fr": "<a href=\"https://openflight.design/butterflies/swallowtail/\">Machaon</a> (B3) par <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "it": "<a href=\"https://openflight.design/butterflies/swallowtail/\">Macaone</a> (B3) di <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "ja": "<a href=\"https://openflight.design/butterflies/swallowtail/\">キアゲハ</a> (B3) 作：<a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "tr": "<a href=\"https://openflight.design/butterflies/swallowtail/\">Kırlangıçkuyruk</a> (B3) · Tasarım: <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
   },
   "evidence": {
     "en": "No Open Flight design has a recorded test flight yet. Performance figures are model estimates. Build it, launch it and record what happens before you describe how it flies.",

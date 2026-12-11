@@ -206,6 +206,8 @@ a:hover {
   line-height: var(--leading-snug);
   text-transform: uppercase;
 }
+/* Turkish capitals dot every i, so CSS capitals print English names as "FLİGHT LAB": Turkish text stays as written. */
+:lang(tr) * { text-transform: none !important; }
 .lede {
   font-size: var(--text-lg);
   line-height: var(--leading-body);
@@ -342,6 +344,33 @@ a:hover {
 }
 .lang a:focus-visible {
   outline-offset: calc(-1 * var(--line-focus));
+}
+
+/* The same page in all ten languages, under the page title. */
+.available-in {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 var(--space-3);
+  margin-top: var(--space-4);
+  font-size: var(--text-xs);
+}
+.available-in p {
+  margin: 0;
+  font-weight: var(--weight-bold);
+}
+.available-in ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.available-in a {
+  display: inline-block;
+  min-width: var(--size-target);
+  padding-block: var(--space-1);
 }
 
 /* Workshop menu */
@@ -928,6 +957,7 @@ dialog::backdrop {
   .site-footer,
   .skip-link,
   .workshop-menu,
+  .available-in,
   .actions {
     display: none !important;
   }

@@ -1,4 +1,4 @@
-import { color, dash } from './assets/brand/tokens.js?v=b38fc8f0b44e';
+import { color, dash } from './assets/brand/tokens.js?v=7724033ed62a';
 const ids = ['cut', 'center', 'wings', 'table', 'clip', 'launch'];
 const copy = {
   en: [

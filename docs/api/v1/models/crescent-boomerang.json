@@ -8,11 +8,11 @@
     "es": "Regreso",
     "ru": "Возвращение",
     "pt-BR": "Homecoming",
-    "zh-Hans": "归巢",
+    "zh-Hans": "Homecoming",
     "de": "Homecoming",
     "fr": "Homecoming",
-    "it": "Ritorno a Casa",
-    "ja": "ホームカミング",
+    "it": "Homecoming",
+    "ja": "Homecoming",
     "tr": "Homecoming"
   },
   "summary": {
@@ -20,7 +20,7 @@
     "es": "Un avión que vuelve, basado en el Crescent Boomerang que lanzó Seunghoon Lee",
     "ru": "Возвращающийся самолёт по мотивам Crescent Boomerang Сынхуна Ли",
     "pt-BR": "Um avião que retorna, inspirado no Crescent Boomerang pilotado por Seunghoon Lee",
-    "zh-Hans": "一款回旋纸飞机，灵感源自 Seunghoon Lee 放飞的“新月回旋镖”",
+    "zh-Hans": "一款回旋纸飞机，灵感源自 Seunghoon Lee 放飞的“Crescent Boomerang”",
     "de": "Ein Rückkehrflieger nach dem Crescent Boomerang von Seunghoon Lee",
     "fr": "Un avion qui revient, inspiré du Crescent Boomerang piloté par Seunghoon Lee",
     "it": "Un aereo che ritorna, ispirato al Crescent Boomerang volato da Seunghoon Lee",
@@ -128,6 +128,7 @@
     "ja": "Homecoming (A7) by Open Flight, Seunghoon Leeが飛ばしたCrescent Boomerangに基づく。openflight.design/airplanes/crescent-boomerang/ · CC BY-NC 4.0",
     "tr": "Homecoming (A7), Open Flight tarafından, Seunghoon Lee tarafından uçurulan Crescent Boomerang'a dayanmaktadır. openflight.design/airplanes/crescent-boomerang/ · CC BY-NC 4.0"
   },
+  "commercialLicensing": "not-available",
   "materials": {
     "en": "One rectangular sheet and a ruler. You can start with plain paper.",
     "es": "Una hoja rectangular y una regla. Puedes usar papel sin imprimir.",
@@ -1126,7 +1127,7 @@
     "zh-Hans": {
       "title": "设计由来",
       "body": [
-        "来自韩国的科学老师 Seunghoon Lee 于 2022 年 14 月凭借一套一分钟的特技飞行表演赢得了 Red Bull Paper Wings 特技飞行项目决赛冠军，这架回旋纸飞机飞回到了他的手中。我们未找到明确的设计者署名：他的频道 WePlay 在 2018 年发布了相同的折法，而“Crescent Boomerang”似乎是 Foldable Flight 为它起的名字。",
+        "来自韩国的科学老师 Seunghoon Lee 于 2022 年 5 月 14 日凭借一套一分钟的特技飞行表演赢得了 Red Bull Paper Wings 特技飞行项目决赛冠军，这架回旋纸飞机飞回到了他的手中。我们未找到明确的设计者署名：他的频道 WePlay 在 2018 年发布了相同的折法，而“Crescent Boomerang”似乎是 Foldable Flight 为它起的名字。",
         "Homecoming 是 Open Flight 推出的改良版本。折叠步骤源自该设计；图表、文字和插画均为我们根据折纸几何结构独立绘制。未从视频中复制任何内容。文中提及 Red Bull 仅作事实陈述，不代表任何赞助或背书。"
       ],
       "borrows": "它借鉴了 Crescent Boomerang 的锁定双层机头、倾斜翼根和翼梢小翼。"
@@ -1158,7 +1159,7 @@
     "ja": {
       "title": "デザインの由来",
       "body": [
-        "韓国の理科教師であるSeunghoon Leeは、2022年14月のRed Bull Paper Wings曲技飛行部門決勝で1分間の演技を披露して優勝し、このブーメランは彼の手元に戻ってきました。デザイナーの名前は見つかりませんでした。彼のチャンネルWePlayが2018年に同じ折り方を公開しており、「Crescent Boomerang」はFoldable Flightがつけた名前のようです。",
+        "韓国の理科教師であるSeunghoon Leeは、2022年5月14日のRed Bull Paper Wings曲技飛行部門決勝で1分間の演技を披露して優勝し、このブーメランは彼の手元に戻ってきました。デザイナーの名前は見つかりませんでした。彼のチャンネルWePlayが2018年に同じ折り方を公開しており、「Crescent Boomerang」はFoldable Flightがつけた名前のようです。",
         "HomecomingはOpen Flightによるその機体のバージョンです。折り順はそのデザインをもとにしていますが、図や文章、イラストは折り方の幾何学から独自に作成したものです。動画からのコピーは一切ありません。Red Bullは事実として記載しているだけで、推奨や提携はありません。"
       ],
       "borrows": "Crescent Boomerangの固定された二重の機首、斜めのつばさの付け根、ウィングレットを取り入れています。"

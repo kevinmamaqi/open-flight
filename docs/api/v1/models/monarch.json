@@ -110,13 +110,14 @@
     "es": "«Monarca» (B1), de Open Flight. openflight.design/es/butterflies/monarch/ · CC BY-NC 4.0",
     "ru": "«Монарх» (B1), Open Flight. openflight.design/ru/butterflies/monarch/ · CC BY-NC 4.0",
     "pt-BR": "Monarca (B1) por Open Flight. openflight.design/butterflies/monarch/ · CC BY-NC 4.0",
-    "zh-Hans": "黑脉金斑蝶 (B1)，作者 Open Flight。openflight.design/butterflies/monarch/ · CC BY-NC 4.0",
-    "de": "Monarch (B1) von Open Flight. openflight.design/butterflies/monarch/ · CC BY-NC 4.0",
+    "zh-Hans": "帝王蝶 (B1)，作者 Open Flight。openflight.design/butterflies/monarch/ · CC BY-NC 4.0",
+    "de": "Monarchfalter (B1) von Open Flight. openflight.design/butterflies/monarch/ · CC BY-NC 4.0",
     "fr": "Monarque (B1) par Open Flight. openflight.design/butterflies/monarch/ · CC BY-NC 4.0",
     "it": "Monarca (B1) di Open Flight. openflight.design/butterflies/monarch/ · CC BY-NC 4.0",
-    "ja": "Monarch (B1) by Open Flight. openflight.design/butterflies/monarch/ · CC BY-NC 4.0",
-    "tr": "Kral Kelebek (B1), Open Flight tarafından. openflight.design/butterflies/monarch/ · CC BY-NC 4.0"
+    "ja": "オオカバマダラ (B1) by Open Flight. openflight.design/butterflies/monarch/ · CC BY-NC 4.0",
+    "tr": "Kral kelebeği (B1), Open Flight tarafından. openflight.design/butterflies/monarch/ · CC BY-NC 4.0"
   },
+  "commercialLicensing": "available",
   "materials": {
     "en": "120 g/m² paper, scissors, ruler, one 33 mm clip and a spare, and a glue stick",
     "es": "Papel de 120 g/m², tijeras, regla, un clip de 33 mm y otro de repuesto, y pegamento de barra",
@@ -1124,9 +1125,9 @@
     },
     "zh-Hans": {
       "question": "更大的蝴蝶能滑翔得更远吗？",
-      "prediction": "哪一只落地更远：150 mm 还是 180 mm 的黑脉金斑蝶？我们的模型显示，大号蝴蝶翼尖的弯曲程度大约是小号的两倍。",
+      "prediction": "哪一只落地更远：150 mm 还是 180 mm 的帝王蝶？我们的模型显示，大号蝴蝶翼尖的弯曲程度大约是小号的两倍。",
       "steps": [
-        "用同一种纸打印两只黑脉金斑蝶：一只 150 mm，一只 180 mm。",
+        "用同一种纸打印两只帝王蝶：一只 150 mm，一只 180 mm。",
         "在各自的圆点处调好平衡。",
         "站在同一位置，用同样平稳的推力各投掷五次。",
         "记下每一次的首次落地点，包括飞得不好的。"
@@ -1179,9 +1180,9 @@
     },
     "tr": {
       "question": "Daha büyük bir kelebek daha uzağa süzülür mü?",
-      "prediction": "Hangisi daha uzağa iner: 150 mm'lik mi yoksa 180 mm'lik kral kelebek mi? Modelimiz büyük olanın uç kısmında yaklaşık iki kat daha fazla büküldüğünü söylüyor.",
+      "prediction": "Hangisi daha uzağa iner: 150 mm'lik mi yoksa 180 mm'lik kral kelebeği mi? Modelimiz büyük olanın uç kısmında yaklaşık iki kat daha fazla büküldüğünü söylüyor.",
       "steps": [
-        "Aynı kâğıda iki kral kelebek yazdır: biri 150 mm, diğeri 180 mm.",
+        "Aynı kâğıda iki kral kelebeği yazdır: biri 150 mm, diğeri 180 mm.",
         "İkisini de noktaları üzerinde dengele.",
         "Her birini aynı noktadan, aynı yumuşak itişle beş kez fırlat.",
         "Kötü olanlar dahil her ilk yere inişi işaretle."
@@ -1225,10 +1226,10 @@
     "zh-Hans": {
       "title": "长途滑翔者",
       "body": [
-        "黑脉金斑蝶是长途飞行健将。每年秋天，许多来自北美东部的黑脉金斑蝶会飞行数千公里，前往墨西哥中部的冷杉林。它们的幼虫以马利筋为食。",
+        "帝王蝶是长途飞行健将。每年秋天，许多来自北美东部的帝王蝶会飞行数千公里，前往墨西哥中部的冷杉林。它们的幼虫以马利筋为食。",
         "在迁徙途中，它们常常停止拍打翅膀，借助上升的暖气流滑翔或翱翔，以节省体力。安大略省的研究人员发现，在天气晴好时，翱翔是它们主要的飞行方式。"
       ],
-      "borrows": "我们的纸制黑脉金斑蝶借鉴了迁徙蝶种修长的前翅。"
+      "borrows": "我们的纸制帝王蝶借鉴了迁徙蝶种修长的前翅。"
     },
     "de": {
       "title": "Ein Langstreckengleiter",
@@ -2043,13 +2044,13 @@
     "en": "<a href=\"https://openflight.design/butterflies/monarch/\">Monarch</a> (B1) by <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
     "es": "<a href=\"https://openflight.design/es/butterflies/monarch/\">«Monarca»</a> (B1), de <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
     "ru": "<a href=\"https://openflight.design/ru/butterflies/monarch/\">«Монарх»</a> (B1), <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "pt-BR": "<a href=\"https://openflight.design/butterflies/monarch/\">Monarch</a> (B1) por <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "zh-Hans": "<a href=\"https://openflight.design/butterflies/monarch/\">Monarch</a>（B1），作者 <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "de": "<a href=\"https://openflight.design/butterflies/monarch/\">Monarch</a> (B1) von <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "fr": "<a href=\"https://openflight.design/butterflies/monarch/\">Monarch</a> (B1) par <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "it": "<a href=\"https://openflight.design/butterflies/monarch/\">Monarch</a> (B1) di <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "ja": "<a href=\"https://openflight.design/butterflies/monarch/\">Monarch</a> (B1) 作：<a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "tr": "<a href=\"https://openflight.design/butterflies/monarch/\">Monarch</a> (B1) · Tasarım: <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
+    "pt-BR": "<a href=\"https://openflight.design/butterflies/monarch/\">Monarca</a> (B1) por <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "zh-Hans": "<a href=\"https://openflight.design/butterflies/monarch/\">帝王蝶</a>（B1），作者 <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "de": "<a href=\"https://openflight.design/butterflies/monarch/\">Monarchfalter</a> (B1) von <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "fr": "<a href=\"https://openflight.design/butterflies/monarch/\">Monarque</a> (B1) par <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "it": "<a href=\"https://openflight.design/butterflies/monarch/\">Monarca</a> (B1) di <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "ja": "<a href=\"https://openflight.design/butterflies/monarch/\">オオカバマダラ</a> (B1) 作：<a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "tr": "<a href=\"https://openflight.design/butterflies/monarch/\">Kral kelebeği</a> (B1) · Tasarım: <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
   },
   "evidence": {
     "en": "No Open Flight design has a recorded test flight yet. Performance figures are model estimates. Build it, launch it and record what happens before you describe how it flies.",

@@ -168,5 +168,20 @@
     "en": "English",
     "es": "Español",
     "ru": "Русский"
+  },
+  "siteLabels.organizations": {
+    "en": "For organisations",
+    "es": "Para organizaciones",
+    "ru": "Для организаций"
+  },
+  "siteLabels.evidence": {
+    "en": "Evidence and pilots",
+    "es": "Evidencias y pilotos",
+    "ru": "Данные и пилотные занятия"
+  },
+  "siteLabels.availableIn": {
+    "en": "Available in",
+    "es": "Disponible en",
+    "ru": "Доступно на языках"
   }
 }

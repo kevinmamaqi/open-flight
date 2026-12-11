@@ -1,8 +1,8 @@
-import localizedCopy from "../../assets/copy/book/plates/A5.json?v=b38fc8f0b44e" with { type: "json" }
+import localizedCopy from "../../assets/copy/book/plates/A5.json?v=7724033ed62a" with { type: "json" }
 // Plate A5 · Needle, Open Flight's version of the Red Dart by Lazar Krstić. Content contract: ../README.md.
 // Numbers come from figures/airplane-balance.js (A4, cut border, 80 g/m²): estimates, not measurements.
 // Facts and sources: docs/research/unusual-flyer-sources.md. Spanish (tú) and Russian (вы) need a native read.
-import { references as shared } from './A-references.js?v=b38fc8f0b44e'
+import { references as shared } from './A-references.js?v=7724033ed62a'
 
 export default {
   id: 'A5',

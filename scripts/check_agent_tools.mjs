@@ -11,7 +11,8 @@ const results = []
 // Fix: render Turnstile explicitly with size "compact" below 360 px (needs a production check).
 const known = new Set(['no overflow at 320px on /contact/'])
 const ok = (name, cond, detail = '') => { results.push([cond ? 'PASS' : known.has(name) ? 'KNOWN' : 'FAIL', name, detail]) }
-const context = await browser.newContext({ acceptDownloads: true })
+// A reader in Spain: plate pages pick the paper from the browser's region (A4 here, US Letter in most of the Americas).
+const context = await browser.newContext({ acceptDownloads: true, locale: 'es-ES' })
 // A stand-in for document.modelContext, recording what the page registers.
 await context.addInitScript(() => {
   const tools = new Map()
@@ -42,6 +43,12 @@ const bad = await call('openflight_get_model', { model: 'Z9' })
 ok('unknown model returns an error, not a throw', /No design Z9/.test(bad.error ?? ''), bad.error)
 const design = await call('openflight_page_get_design')
 ok('page_get_design reads the plate', design.id === 'A4' && design.paper === 'A4' && design.steps.length > 3 && design.credit.includes('CC BY-NC'), design.print?.url)
+const mexico = await (await browser.newContext({ locale: 'es-MX' })).newPage()
+await mexico.goto(base + 'es/airplanes/tupolev-tu144/', { waitUntil: 'load' })
+await mexico.waitForFunction(() => document.documentElement.dataset.agentTools?.includes('openflight_page_get_design'))
+const letter = await mexico.evaluate(() => window.openflight.call('openflight_page_get_design', {}))
+ok('a reader in Mexico gets US Letter without asking', letter.paper === 'US_LETTER', letter.print?.url)
+await mexico.context().close()
 const set = await call('openflight_page_set_options', { colors: 'festival', paper: 'US_LETTER' })
 ok('page_set_options updates the page address and print mode', page.url().includes('colors=festival') && page.url().includes('paper=US_LETTER') && set.print.drawnInBrowser === true, page.url())
 const pressed = await page.locator('[data-paint="festival"]').getAttribute('aria-pressed')

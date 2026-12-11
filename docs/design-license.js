@@ -3,11 +3,12 @@
 // print, share, adapt and translate a design for a non-commercial purpose if they credit Open
 // Flight; commercial use needs permission. Book chapters and other text keep the © terms in
 // NOTICES.md. The website, the JSON catalog, JSON-LD and the agent tools all read this module.
-import { plateFor, plates } from './book/catalog.js?v=b38fc8f0b44e'
-import { makePlane } from './assets/planes/core.js?v=b38fc8f0b44e'
-import { fieldModel } from './atlas-guide.js?v=b38fc8f0b44e'
-import { publicPath } from './site-navigation.js?v=b38fc8f0b44e'
-import { workshopHome } from './assets/workshop-address.js?v=b38fc8f0b44e'
+import { plateFor, plates } from './book/catalog.js?v=7724033ed62a'
+import { makePlane } from './assets/planes/core.js?v=7724033ed62a'
+import { fieldModel } from './atlas-guide.js?v=7724033ed62a'
+import { publicPath } from './site-navigation.js?v=7724033ed62a'
+import { workshopHome } from './assets/workshop-address.js?v=7724033ed62a'
+import orgCopy from './assets/copy/organizations.json?v=7724033ed62a' with { type: 'json' }
 
 const w = (en, es, ru) => ({ en, es, ru })
 
@@ -94,3 +95,23 @@ export function creditHtml(model, lang = 'en', escape = String) {
 
 /** Every design's credit, for the catalog and the guide for agents. */
 export const designModels = () => plates.map(plate => plate.model)
+
+// Which designs Open Flight may offer under a commercial licence. Free non-commercial use with
+// credit is a separate question and covers all fourteen. Attribution, ownership and permission
+// differ: a credited designer has not given permission, and silence or contact is not consent.
+// The record planes stay out until their designers' credit and permission are settled in writing.
+export const commercialRights = Object.freeze({
+  available: Object.freeze(['boeing-747', 'douglas-dc3', 'ilyushin-il62', 'tupolev-tu144', 'monarch', 'morpho', 'swallowtail']),
+  'after-source-check': Object.freeze(['ring', 'samara', 'tandem']),
+  'not-available': Object.freeze(['red-dart', 'shaheen-shin', 'crescent-boomerang', 'sky-king']),
+})
+
+/** available, after-source-check or not-available. */
+export function commercialStatus(model) {
+  const status = Object.keys(commercialRights).find(key => commercialRights[key].includes(model))
+  if (!status) throw new RangeError('No commercial status for ' + model)
+  return status
+}
+
+/** For a design we cannot license: who is credited and whether permission was given. */
+export const commercialNote = (model, lang) => orgCopy['records.' + model]?.[lang] ?? null

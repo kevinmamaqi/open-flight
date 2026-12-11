@@ -1,4 +1,4 @@
-import localizedCopy from "../../assets/copy/book/chapters/experiments.json?v=b38fc8f0b44e" with { type: "json" }
+import localizedCopy from "../../assets/copy/book/chapters/experiments.json?v=7724033ed62a" with { type: "json" }
 // Chapter 10 · The flight lab. One source for the chapter page (/experiments/) and the
 // book (One Sheet; spreads in packages/one-sheet/flatplan.json). Same contract as how-it-flies.js.
 //

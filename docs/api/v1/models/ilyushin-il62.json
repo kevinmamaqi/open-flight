@@ -8,11 +8,11 @@
     "es": "Viento de cola",
     "ru": "Попутный ветер",
     "pt-BR": "Tailwind",
-    "zh-Hans": "顺风",
+    "zh-Hans": "Tailwind",
     "de": "Tailwind",
     "fr": "Tailwind",
-    "it": "Vento in Coda",
-    "ja": "テイルウィンド",
+    "it": "Tailwind",
+    "ja": "Tailwind",
     "tr": "Tailwind"
   },
   "summary": {
@@ -117,6 +117,7 @@
     "ja": "Tailwind (A3) by Open Flight. openflight.design/airplanes/ilyushin-il62/ · CC BY-NC 4.0",
     "tr": "Tailwind (A3), Open Flight tarafından. openflight.design/airplanes/ilyushin-il62/ · CC BY-NC 4.0"
   },
+  "commercialLicensing": "available",
   "materials": {
     "en": "One rectangular sheet and a ruler. You can start with plain paper.",
     "es": "Una hoja rectangular y una regla. Puedes usar papel sin imprimir.",

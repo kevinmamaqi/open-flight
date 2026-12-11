@@ -8,11 +8,11 @@
     "es": "Cometa delta",
     "ru": "Дельта-комета",
     "pt-BR": "Delta Comet",
-    "zh-Hans": "三角彗星",
+    "zh-Hans": "Delta Comet",
     "de": "Delta Comet",
     "fr": "Delta Comet",
-    "it": "Cometa Delta",
-    "ja": "デルタコメット",
+    "it": "Delta Comet",
+    "ja": "Delta Comet",
     "tr": "Delta Comet"
   },
   "summary": {
@@ -110,13 +110,14 @@
     "es": "«Cometa delta» (A4), de Open Flight. openflight.design/es/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
     "ru": "«Дельта-комета» (A4), Open Flight. openflight.design/ru/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
     "pt-BR": "Delta Comet (A4) por Open Flight. openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
-    "zh-Hans": "三角彗星 (A4) 作者 Open Flight。openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
+    "zh-Hans": "Delta Comet (A4) 作者 Open Flight。openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
     "de": "Delta Comet (A4) von Open Flight. openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
     "fr": "Delta Comet (A4) par Open Flight. openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
-    "it": "Cometa Delta (A4) di Open Flight. openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
+    "it": "Delta Comet (A4) di Open Flight. openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
     "ja": "Delta Comet (A4) by Open Flight. openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0",
     "tr": "Delta Comet (A4), Open Flight tarafından. openflight.design/airplanes/tupolev-tu144/ · CC BY-NC 4.0"
   },
+  "commercialLicensing": "available",
   "materials": {
     "en": "One rectangular sheet and a ruler. You can start with plain paper.",
     "es": "Una hoja rectangular y una regla. Puedes usar papel sin imprimir.",
@@ -996,7 +997,7 @@
       "title": "设计渊源",
       "body": [
         "这是大多数人最先学会的飞镖机，没有人知道最初是谁发明了它。Open Flight 测量了它的尺寸，按比例绘制了每一条折痕，并加上了 4 毫米高的翼尖。",
-        "它的名字致敬图波列夫 Tu-144——世界上第一款首飞的超音速客机。它于 1968 年 31 月在莫斯科附近起飞。两者都是无尾三角翼飞机，都没有水平尾翼，因此都依靠机翼后缘的活动面来保持平衡。在 Tu-144 上，这些活动面叫做升降副翼；在纸飞机上，它们就是你弯折的后缘。后来的图--144 在机头附近增加了可收放的小翼，以改善低速性能。这架纸飞镖机并没有模仿 Tu-144 弯曲的双后掠机翼。"
+        "它的名字致敬图波列夫 Tu-144——世界上第一款首飞的超音速客机。它于 1968 年 12 月 31 日在莫斯科附近起飞。两者都是无尾三角翼飞机，都没有水平尾翼，因此都依靠机翼后缘的活动面来保持平衡。在 Tu-144 上，这些活动面叫做升降副翼；在纸飞机上，它们就是你弯折的后缘。后来的图--144 在机头附近增加了可收放的小翼，以改善低速性能。这架纸飞镖机并没有模仿 Tu-144 弯曲的双后掠机翼。"
       ],
       "borrows": "它借鉴了 Tu-144 的无尾三角翼及其升降副翼——也就是你弯折的后缘。"
     },

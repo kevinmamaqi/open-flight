@@ -11,7 +11,7 @@
     "zh-Hans": "大蓝闪蝶",
     "de": "Blauer Morphofalter",
     "fr": "Morpho bleu",
-    "it": "Farfalla morfo blu",
+    "it": "Morfo blu",
     "ja": "モルフォチョウ",
     "tr": "Mavi morfo"
   },
@@ -114,9 +114,10 @@
     "de": "Blauer Morphofalter (B2) von Open Flight. openflight.design/butterflies/morpho/ · CC BY-NC 4.0",
     "fr": "Morpho bleu (B2) par Open Flight. openflight.design/butterflies/morpho/ · CC BY-NC 4.0",
     "it": "Morfo blu (B2) di Open Flight. openflight.design/butterflies/morpho/ · CC BY-NC 4.0",
-    "ja": "Blue morpho (B2) by Open Flight. openflight.design/butterflies/morpho/ · CC BY-NC 4.0",
+    "ja": "モルフォチョウ (B2) by Open Flight. openflight.design/butterflies/morpho/ · CC BY-NC 4.0",
     "tr": "Mavi morfo (B2), Open Flight tarafından. openflight.design/butterflies/morpho/ · CC BY-NC 4.0"
   },
+  "commercialLicensing": "available",
   "materials": {
     "en": "120 g/m² paper, scissors, ruler, one 33 mm clip and a spare, and a glue stick",
     "es": "Papel de 120 g/m², tijeras, regla, un clip de 33 mm y otro de repuesto, y pegamento de barra",
@@ -2043,13 +2044,13 @@
     "en": "<a href=\"https://openflight.design/butterflies/morpho/\">Blue morpho</a> (B2) by <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
     "es": "<a href=\"https://openflight.design/es/butterflies/morpho/\">«Morfo azul»</a> (B2), de <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
     "ru": "<a href=\"https://openflight.design/ru/butterflies/morpho/\">«Голубой морфо»</a> (B2), <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "pt-BR": "<a href=\"https://openflight.design/butterflies/morpho/\">Blue morpho</a> (B2) por <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "zh-Hans": "<a href=\"https://openflight.design/butterflies/morpho/\">Blue morpho</a>（B2），作者 <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "de": "<a href=\"https://openflight.design/butterflies/morpho/\">Blue morpho</a> (B2) von <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "fr": "<a href=\"https://openflight.design/butterflies/morpho/\">Blue morpho</a> (B2) par <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "it": "<a href=\"https://openflight.design/butterflies/morpho/\">Blue morpho</a> (B2) di <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "ja": "<a href=\"https://openflight.design/butterflies/morpho/\">Blue morpho</a> (B2) 作：<a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "tr": "<a href=\"https://openflight.design/butterflies/morpho/\">Blue morpho</a> (B2) · Tasarım: <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
+    "pt-BR": "<a href=\"https://openflight.design/butterflies/morpho/\">Morfo-azul</a> (B2) por <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "zh-Hans": "<a href=\"https://openflight.design/butterflies/morpho/\">大蓝闪蝶</a>（B2），作者 <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "de": "<a href=\"https://openflight.design/butterflies/morpho/\">Blauer Morphofalter</a> (B2) von <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "fr": "<a href=\"https://openflight.design/butterflies/morpho/\">Morpho bleu</a> (B2) par <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "it": "<a href=\"https://openflight.design/butterflies/morpho/\">Morfo blu</a> (B2) di <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "ja": "<a href=\"https://openflight.design/butterflies/morpho/\">モルフォチョウ</a> (B2) 作：<a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "tr": "<a href=\"https://openflight.design/butterflies/morpho/\">Mavi morfo</a> (B2) · Tasarım: <a href=\"https://openflight.design/\">Open Flight</a> · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
   },
   "evidence": {
     "en": "No Open Flight design has a recorded test flight yet. Performance figures are model estimates. Build it, launch it and record what happens before you describe how it flies.",

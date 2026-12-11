@@ -280,8 +280,8 @@
   },
   "sizes": {
     "/assets/book/samples/flight-book-A4-ru.pdf": 5058520,
-    "/downloads/ru/assets/motor/OF-M0-r1-A4-ru.pdf": 41631,
-    "/downloads/ru/assets/motor/OF-M0-r1-Letter-ru.pdf": 41623,
+    "/downloads/ru/assets/motor/OF-M0-r1-A4-ru.pdf": 41615,
+    "/downloads/ru/assets/motor/OF-M0-r1-Letter-ru.pdf": 41607,
     "/assets/objects/flight-lab-A4-ru-indigo.pdf": 492212,
     "/assets/objects/flight-lab-A4-ru-sunset.pdf": 492837,
     "/assets/objects/flight-lab-A4-ru.pdf": 488900,
@@ -368,8 +368,8 @@
     "/trials/monarch-k1-k2-US_LETTER-ru.pdf": 979096,
     "/downloads/ru/workshops/spin-detectives-A4-ru.pdf": 128368,
     "/downloads/ru/workshops/spin-detectives-Letter-ru.pdf": 129929,
-    "/downloads/ru/workshops/comet-lane-A4-ru.pdf": 127126,
-    "/downloads/ru/workshops/comet-lane-Letter-ru.pdf": 128037,
+    "/downloads/ru/workshops/comet-lane-A4-ru.pdf": 127153,
+    "/downloads/ru/workshops/comet-lane-Letter-ru.pdf": 128066,
     "/downloads/ru/workshops/ring-lane-A4-ru.pdf": 127035,
     "/downloads/ru/workshops/ring-lane-Letter-ru.pdf": 127018,
     "/downloads/ru/workshops/butterfly-turn-A4-ru.pdf": 128573,
@@ -377,7 +377,7 @@
     "/downloads/ru/classroom/contest-scorecard-A4-ru.pdf": 32069,
     "/downloads/ru/classroom/contest-scorecard-Letter-ru.pdf": 32063,
     "/downloads/ru/classroom/family-lesson-A4-ru.pdf": 30012,
-    "/downloads/ru/classroom/family-lesson-Letter-ru.pdf": 30063,
+    "/downloads/ru/classroom/family-lesson-Letter-ru.pdf": 30066,
     "/downloads/ru/agent-example/delta-comet-kit-ru.zip": 28483,
     "/downloads/ru/index.html": 13636
   }

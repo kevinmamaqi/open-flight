@@ -217,7 +217,8 @@
           "image",
           "printable",
           "license",
-          "credit"
+          "credit",
+          "commercialLicensing"
         ],
         "properties": {
           "id": {
@@ -470,6 +471,13 @@
               "ja": {},
               "tr": {}
             }
+          },
+          "commercialLicensing": {
+            "enum": [
+              "available",
+              "after-source-check",
+              "not-available"
+            ]
           }
         }
       },

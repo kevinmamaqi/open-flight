@@ -8,7 +8,7 @@
     "es": "Semilla giratoria",
     "ru": "Кленовая крылатка",
     "pt-BR": "Semente de bordo giratória",
-    "zh-Hans": "枫叶旋翼",
+    "zh-Hans": "枫树旋翼",
     "de": "Ahorn-Wirbler",
     "fr": "Samare d'érable",
     "it": "Elica d'acero",
@@ -109,14 +109,15 @@
     "en": "Maple spinner (F2) by Open Flight, after the maple seed activity by Gregory Vogt, NASA Glenn. openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
     "es": "«Semilla giratoria» (F2), de Open Flight, basado en la actividad de la semilla de arce de Gregory Vogt, NASA Glenn. openflight.design/es/flying-objects/samara/ · CC BY-NC 4.0",
     "ru": "«Кленовая крылатка» (F2), Open Flight, по мотивам занятия Грегори Вогта (NASA Glenn) о крылатке клёна. openflight.design/ru/flying-objects/samara/ · CC BY-NC 4.0",
-    "pt-BR": "Rotor de bordo (F2) por Open Flight, inspirado na atividade de semente de bordo por Gregory Vogt, NASA Glenn. openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
-    "zh-Hans": "枫树旋转翼（F2），作者 Open Flight，改编自 NASA Glenn 的 Gregory Vogt 设计的枫树种子活动。openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
+    "pt-BR": "Semente de bordo giratória (F2) por Open Flight, inspirada na atividade de semente de bordo por Gregory Vogt, NASA Glenn. openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
+    "zh-Hans": "枫树旋翼（F2），作者 Open Flight，改编自 NASA Glenn 的 Gregory Vogt 设计的枫树种子活动。openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
     "de": "Ahorn-Wirbler (F2) von Open Flight, nach der Ahornsamen-Aktivität von Gregory Vogt, NASA Glenn. openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
-    "fr": "Graine d’érable tournante (F2) par Open Flight, d’après l’activité graine d’érable de Gregory Vogt, NASA Glenn. openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
+    "fr": "Samare d'érable (F2) par Open Flight, d’après l’activité graine d’érable de Gregory Vogt, NASA Glenn. openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
     "it": "Elica d'acero (F2) di Open Flight, ispirata all'attività sul seme d'acero di Gregory Vogt, NASA Glenn. openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
-    "ja": "カエデスピナー (F2) 作成: Open Flight（Gregory Vogt, NASA Glenn のカエデの種アクティビティに基づく）。openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
+    "ja": "カエデの種スピナー (F2) 作成: Open Flight（Gregory Vogt, NASA Glenn のカエデの種アクティビティに基づく）。openflight.design/flying-objects/samara/ · CC BY-NC 4.0",
     "tr": "Akçaağaç fırıldağı (F2), Open Flight tarafından, Gregory Vogt, NASA Glenn'in akçaağaç tohumu etkinliğinden esinlenerek. openflight.design/flying-objects/samara/ · CC BY-NC 4.0"
   },
+  "commercialLicensing": "after-source-check",
   "materials": {
     "en": "The maple wing template, scissors and one small metal paper clip. A helper can cut the outline.",
     "es": "La plantilla del ala de arce, tijeras y un clip metálico pequeño. Pide ayuda para recortar el contorno.",
@@ -818,7 +819,7 @@
         "枫树、槭树和白蜡树都会结出带翅膀的种子，叫做翅果。枫树种子在下落时会旋转，因此落得很慢，风就能把它带离母树。",
         "科学家发现，旋转机翼的前缘有一小团空气旋涡。它能提高升力，就像悬停的昆虫翅膀上的旋涡一样。真实的翅果即使失去高达约 40% 的翼面，依然能继续旋转。"
       ],
-      "borrows": "我们的旋转翼借鉴了枫树翅果沉重的翼根和单片弧形机翼。"
+      "borrows": "我们的旋翼借鉴了枫树种子沉重的翼根和单片弧形机翼。"
     },
     "de": {
       "title": "Ein Samen, der reist",
@@ -1372,13 +1373,13 @@
     "en": "<a href=\"https://openflight.design/flying-objects/samara/\">Maple spinner</a> (F2) by <a href=\"https://openflight.design/\">Open Flight</a>, after the maple seed activity by Gregory Vogt, NASA Glenn · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
     "es": "<a href=\"https://openflight.design/es/flying-objects/samara/\">«Semilla giratoria»</a> (F2), de <a href=\"https://openflight.design/\">Open Flight</a>, basado en la actividad de la semilla de arce de Gregory Vogt, NASA Glenn · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
     "ru": "<a href=\"https://openflight.design/ru/flying-objects/samara/\">«Кленовая крылатка»</a> (F2), <a href=\"https://openflight.design/\">Open Flight</a>, по мотивам занятия Грегори Вогта (NASA Glenn) о крылатке клёна · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "pt-BR": "<a href=\"https://openflight.design/flying-objects/samara/\">Maple spinner</a> (F2) por <a href=\"https://openflight.design/\">Open Flight</a>, inspirado na atividade da semente de bordo de Gregory Vogt, NASA Glenn · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "zh-Hans": "<a href=\"https://openflight.design/flying-objects/samara/\">Maple spinner</a>（F2），作者 <a href=\"https://openflight.design/\">Open Flight</a>，仿自 NASA 格伦研究中心 Gregory Vogt 的枫树种子活动 · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "de": "<a href=\"https://openflight.design/flying-objects/samara/\">Maple spinner</a> (F2) von <a href=\"https://openflight.design/\">Open Flight</a>, nach der Ahornsamen-Aktivität von Gregory Vogt, NASA Glenn · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "fr": "<a href=\"https://openflight.design/flying-objects/samara/\">Maple spinner</a> (F2) par <a href=\"https://openflight.design/\">Open Flight</a>, d’après l’activité samare d’érable de Gregory Vogt, NASA Glenn · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "it": "<a href=\"https://openflight.design/flying-objects/samara/\">Maple spinner</a> (F2) di <a href=\"https://openflight.design/\">Open Flight</a>, da un'attività sul seme d'acero di Gregory Vogt, NASA Glenn · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "ja": "<a href=\"https://openflight.design/flying-objects/samara/\">Maple spinner</a> (F2) 作：<a href=\"https://openflight.design/\">Open Flight</a>（NASAグレンのGregory Vogtによるカエデの種アクティビティをもとに設計） · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "tr": "<a href=\"https://openflight.design/flying-objects/samara/\">Maple spinner</a> (F2) · Tasarım: <a href=\"https://openflight.design/\">Open Flight</a>, Gregory Vogt, NASA Glenn'in akçaağaç tohumu etkinliğinden uyarlanmıştır · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
+    "pt-BR": "<a href=\"https://openflight.design/flying-objects/samara/\">Semente de bordo giratória</a> (F2) por <a href=\"https://openflight.design/\">Open Flight</a>, inspirada na atividade da semente de bordo de Gregory Vogt, NASA Glenn · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "zh-Hans": "<a href=\"https://openflight.design/flying-objects/samara/\">枫树旋翼</a>（F2），作者 <a href=\"https://openflight.design/\">Open Flight</a>，仿自 NASA 格伦研究中心 Gregory Vogt 的枫树种子活动 · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "de": "<a href=\"https://openflight.design/flying-objects/samara/\">Ahorn-Wirbler</a> (F2) von <a href=\"https://openflight.design/\">Open Flight</a>, nach der Ahornsamen-Aktivität von Gregory Vogt, NASA Glenn · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "fr": "<a href=\"https://openflight.design/flying-objects/samara/\">Samare d'érable</a> (F2) par <a href=\"https://openflight.design/\">Open Flight</a>, d’après l’activité samare d’érable de Gregory Vogt, NASA Glenn · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "it": "<a href=\"https://openflight.design/flying-objects/samara/\">Elica d'acero</a> (F2) di <a href=\"https://openflight.design/\">Open Flight</a>, da un'attività sul seme d'acero di Gregory Vogt, NASA Glenn · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "ja": "<a href=\"https://openflight.design/flying-objects/samara/\">カエデの種スピナー</a> (F2) 作：<a href=\"https://openflight.design/\">Open Flight</a>（NASAグレンのGregory Vogtによるカエデの種アクティビティをもとに設計） · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "tr": "<a href=\"https://openflight.design/flying-objects/samara/\">Akçaağaç fırıldağı</a> (F2) · Tasarım: <a href=\"https://openflight.design/\">Open Flight</a>, Gregory Vogt, NASA Glenn'in akçaağaç tohumu etkinliğinden uyarlanmıştır · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
   },
   "evidence": {
     "en": "No Open Flight design has a recorded test flight yet. Performance figures are model estimates. Build it, launch it and record what happens before you describe how it flies.",

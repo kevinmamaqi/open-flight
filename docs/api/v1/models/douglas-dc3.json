@@ -8,11 +8,11 @@
     "es": "Planeador de la pradera",
     "ru": "Луговой планёр",
     "pt-BR": "Prairie Skipper",
-    "zh-Hans": "草原弄蝶",
+    "zh-Hans": "Prairie Skipper",
     "de": "Prairie Skipper",
     "fr": "Prairie Skipper",
-    "it": "Saltatore della Prateria",
-    "ja": "プレーリースキッパー",
+    "it": "Prairie Skipper",
+    "ja": "Prairie Skipper",
     "tr": "Prairie Skipper"
   },
   "summary": {
@@ -117,6 +117,7 @@
     "ja": "Prairie Skipper (A2) by Open Flight. openflight.design/airplanes/douglas-dc3/ · CC BY-NC 4.0",
     "tr": "Prairie Skipper (A2), Open Flight tarafından. openflight.design/airplanes/douglas-dc3/ · CC BY-NC 4.0"
   },
+  "commercialLicensing": "available",
   "materials": {
     "en": "One rectangular sheet and a ruler. You can start with plain paper.",
     "es": "Una hoja rectangular y una regla. Puedes usar papel sin imprimir.",
@@ -1046,7 +1047,7 @@
       "title": "设计渊源",
       "body": [
         "将前缘反复卷折是纸滑翔机常用的技巧，能做出又硬又重的机头前缘。Prairie Skipper 还向内折出了机肩，从而形成一片宽阔、几乎呈正方形的机翼。",
-        "它的名字致敬道格拉斯 DC-3——一款在 1930 年代帮助航空公司通过客运盈利的经典客机。它的首款机型于 1935 年 17 月首飞，机上甚至设有供夜间乘客休息的卧铺。两者的相似之处仅在于精神层面。DC-3 的机翼修长，长度约为宽度的九倍；而这架纸飞机的机翼宽度比机身长度还要短。"
+        "它的名字致敬道格拉斯 DC-3——一款在 1930 年代帮助航空公司通过客运盈利的经典客机。它的首款机型于 1935 年 12 月 17 日首飞，机上甚至设有供夜间乘客休息的卧铺。两者的相似之处仅在于精神层面。DC-3 的机翼修长，长度约为宽度的九倍；而这架纸飞机的机翼宽度比机身长度还要短。"
       ],
       "borrows": "它借鉴的是 DC-3 温和、稳重的飞行特性，而非其修长的机翼。"
     },

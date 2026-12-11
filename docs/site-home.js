@@ -1,17 +1,17 @@
-import localizedCopy from "./assets/copy/site-home.json?v=b38fc8f0b44e" with { type: "json" }
+import localizedCopy from "./assets/copy/site-home.json?v=7724033ed62a" with { type: "json" }
 // The home page is the book's cover and front door. It shows the book, how a sheet becomes a
 // flight, where each reader starts (families, teachers, publishers and press, the curious), every
 // model, and the chapters. Chapter 1, "One sheet", is set on the page itself. The header comes
 // from site-navigation.js at build time.
-import { appendix, book, chapterLabel, chapters, plates } from './book/catalog.js?v=b38fc8f0b44e'
-import { balloonArt, balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=b38fc8f0b44e'
-import { openerPhoto } from './book/render-chapter.js?v=b38fc8f0b44e'
-import { photoCredit, photoFor, photoPath } from './book/photos.js?v=b38fc8f0b44e'
-import { fieldModel } from './atlas-guide.js?v=b38fc8f0b44e'
-import { specimenPath } from './model-appearance.js?v=b38fc8f0b44e'
-import { readySetById } from './print-and-play.js?v=b38fc8f0b44e'
-import { workshopHome } from './assets/workshop-address.js?v=b38fc8f0b44e'
-import { escapeHtml as e, publicPath, siteFooter, siteLabels, siteLocales } from './site-navigation.js?v=b38fc8f0b44e'
+import { appendix, book, chapterLabel, chapters, plates } from './book/catalog.js?v=7724033ed62a'
+import { balloonArt, balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=7724033ed62a'
+import { openerPhoto } from './book/render-chapter.js?v=7724033ed62a'
+import { photoCredit, photoFor, photoPath } from './book/photos.js?v=7724033ed62a'
+import { fieldModel } from './atlas-guide.js?v=7724033ed62a'
+import { specimenPath } from './model-appearance.js?v=7724033ed62a'
+import { readySetById } from './print-and-play.js?v=7724033ed62a'
+import { workshopHome } from './assets/workshop-address.js?v=7724033ed62a'
+import { availableIn, escapeHtml as e, publicPath, siteFooter, siteLabels, siteLocales } from './site-navigation.js?v=7724033ed62a'
 
 const copy = {
   // Cover
@@ -54,6 +54,11 @@ const copy = {
   publishers: localizedCopy["copy.publishers"],
   publishersTitle: localizedCopy["copy.publishersTitle"],
   publishersText: localizedCopy["copy.publishersText"],
+  organizations: localizedCopy["copy.organizations"],
+  organizationsTitle: localizedCopy["copy.organizationsTitle"],
+  organizationsText: localizedCopy["copy.organizationsText"],
+  organizationsAction: localizedCopy["copy.organizationsAction"],
+  pilotAction: localizedCopy["copy.pilotAction"],
   curious: localizedCopy["copy.curious"],
   curiousTitle: localizedCopy["copy.curiousTitle"],
   curiousText: localizedCopy["copy.curiousText"],
@@ -178,6 +183,8 @@ function doors(lang) {
       [['./' + publicPath('teachers', lang), copy.teachersAction[lang]]]),
     door(copy.publishers[lang], copy.publishersTitle[lang], e(copy.publishersText[lang]).replace('{title}', titleMarkup(lang)),
       [['./' + publicPath('flight-book', lang), copy.bookAction[lang]], ['./' + publicPath('contact', lang) + '?topic=publishing', copy.bookWrite[lang]]]),
+    door(copy.organizations[lang], copy.organizationsTitle[lang], e(copy.organizationsText[lang]),
+      [['./' + publicPath('organizations', lang), copy.organizationsAction[lang]], ['./' + publicPath('evidence', lang), copy.pilotAction[lang]]]),
     door(copy.curious[lang], copy.curiousTitle[lang], e(copy.curiousText[lang]),
       [['./' + publicPath('how-it-flies', lang), chapterLabel(chapters[1], lang)]]),
   ].join('')
@@ -286,6 +293,7 @@ export function renderHome(lang) {
           <p class="hint">${copy.printHelp[lang]}</p>
           <p><a class="text-link" href="${reserve}">${siteLabels.reserve[lang]} →</a></p>
           <ul class="hero-facts">${copy.facts.map((fact, index) => '<li' + (index === copy.facts.length - 1 ? ' data-language-count' : '') + '>' + e(fact[lang]) + '</li>').join('')}</ul>
+          ${availableIn('home', lang)}
         </div>
         ${cover(lang)}
       </div>

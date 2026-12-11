@@ -157,7 +157,7 @@ const server = http.createServer(async (req, res) => {
           res.end()
         } else {
           res.writeHead(200, { 'Content-Type': publicTypes['.html'] })
-          res.end(renderProduct(page, lang, '', 'https://openflight.design/'))
+          res.end(renderProduct(page, lang))
         }
         return
       }

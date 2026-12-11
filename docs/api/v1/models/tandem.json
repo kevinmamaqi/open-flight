@@ -109,14 +109,15 @@
     "en": "Williams tandem glider (F3) by Open Flight, after Model B in Archibald Williams’s Things To Make (1918). openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
     "es": "«Planeador tándem de Williams» (F3), de Open Flight, basado en el modelo B de «Things To Make», de Archibald Williams (1918). openflight.design/es/flying-objects/tandem/ · CC BY-NC 4.0",
     "ru": "«Планёр-тандем Уильямса» (F3), Open Flight, по мотивам модели B из книги Арчибальда Уильямса «Things To Make» (1918). openflight.design/ru/flying-objects/tandem/ · CC BY-NC 4.0",
-    "pt-BR": "Planador tandem Williams (F3) por Open Flight, inspirado no Model B em Things To Make de Archibald Williams (1918). openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
-    "zh-Hans": "威廉姆斯串列翼滑翔机（F3），作者 Open Flight，改编自 Archibald Williams 的《Things To Make》（1918）中的 Model B。openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
+    "pt-BR": "Planador tandem de Williams (F3) por Open Flight, inspirado no Model B em Things To Make de Archibald Williams (1918). openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
+    "zh-Hans": "威廉姆斯串联滑翔机（F3），作者 Open Flight，改编自 Archibald Williams 的《Things To Make》（1918）中的 Model B。openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
     "de": "Williams-Tandemgleiter (F3) von Open Flight, nach Model B in Archibald Williams’ Things To Make (1918). openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
-    "fr": "Planeur tandem de Williams (F3) par Open Flight, d’après le Modèle B dans Things To Make d’Archibald Williams (1918). openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
+    "fr": "Planeur tandem Williams (F3) par Open Flight, d’après le Modèle B dans Things To Make d’Archibald Williams (1918). openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
     "it": "Aliante tandem di Williams (F3) di Open Flight, ispirato al Model B in Things To Make di Archibald Williams (1918). openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
-    "ja": "ウィリアムズのタンデムグライダー (F3) 作成: Open Flight（Archibald Williams『Things To Make』(1918) の Model B に基づく）。openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
-    "tr": "Williams tandem planör (F3), Open Flight tarafından, Archibald Williams'ın Things To Make (1918) kitabındaki Model B'den esinlenerek. openflight.design/flying-objects/tandem/ · CC BY-NC 4.0"
+    "ja": "ウィリアムズ・タンデムグライダー (F3) 作成: Open Flight（Archibald Williams『Things To Make』(1918) の Model B に基づく）。openflight.design/flying-objects/tandem/ · CC BY-NC 4.0",
+    "tr": "Williams tandem planörü (F3), Open Flight tarafından, Archibald Williams'ın Things To Make (1918) kitabındaki Model B'den esinlenerek. openflight.design/flying-objects/tandem/ · CC BY-NC 4.0"
   },
+  "commercialLicensing": "after-source-check",
   "materials": {
     "en": "One printed sheet of ordinary paper, scissors, a ruler and one small paper clip. Cutting is easier with a helper.",
     "es": "Una hoja de papel normal impresa, tijeras, una regla y un clip pequeño. Recortar es más fácil con alguien que ayude.",
@@ -876,7 +877,7 @@
       "title": "源自 1918 年书籍的滑翔机",
       "body": [
         "Archibald Williams 在面向青少年的手工书《Things To Make》中刊登了这架滑翔机。他写道，它的外形让人联想到兰利的蒸汽动力飞机，而且一架好的滑翔机即使倒扣着投出，“也会立刻自行翻转回正”。",
-        "1896 年 6 月，塞缪尔·兰利的无人驾驶蒸汽动力“航空器 5 号”在波托马克河上空飞行了约 1,000 米，它采用的正是像这样的串列双翼。"
+        "1896 年 5 月 6 日，塞缪尔·兰利的无人驾驶蒸汽动力“航空器 5 号”在波托马克河上空飞行了约 1,000 米，它采用的正是像这样的串列双翼。"
       ],
       "borrows": "我们重绘的图纸保留了威廉姆斯的两对机翼和折叠机头设计，并固定了打印尺寸。"
     },
@@ -908,7 +909,7 @@
       "title": "1918 年の本に載っていたグライダー",
       "body": [
         "Archibald Williams は、若者向けの工作本『Things To Make』にこのグライダーを掲載しました。彼はその形がラングレーの蒸気飛行機を思わせると書き、うまく作られたものは逆さまに投げても「すぐに元の向きに戻る」と述べています。",
-        "1896 年 6 月、Samuel Langley の無人蒸気飛行機「エアロドローム5号」は、これと同じように前後に2組の翼を持つタンデム翼で、ポトマック川の上空を約 1,000 m 飛びました。（5 号機）"
+        "1896 年 5 月 6 日、Samuel Langley の無人蒸気飛行機「エアロドローム5号」は、これと同じように前後に2組の翼を持つタンデム翼で、ポトマック川の上空を約 1,000 m 飛びました。（5 号機）"
       ],
       "borrows": "この描き直し版では、ウィリアムズの2組の翼と折りたたんだ機首を残しつつ、印刷用にサイズを固定しています。"
     },
@@ -1284,7 +1285,7 @@
         "es": "Los vuelos del 6 de mayo de 1896. Enlazado y parafraseado.",
         "ru": "Полёты 6 мая 1896 года. Ссылка и пересказ.",
         "pt-BR": "Os voos de 6 de maio de 1896. Com link e parafraseado.",
-        "zh-Hans": "1896年6月的飞行记录。已链接并改写。",
+        "zh-Hans": "1896年5月6日的飞行记录。已链接并改写。",
         "de": "Die Flüge vom 6. Mai 1896. Verlinkt und zusammengefasst.",
         "fr": "Les vols du 6 mai 1896. Lien et paraphrase.",
         "it": "I voli del 6 maggio 1896. Collegati e parafrasati.",
@@ -1466,13 +1467,13 @@
     "en": "<a href=\"https://openflight.design/flying-objects/tandem/\">Williams tandem glider</a> (F3) by <a href=\"https://openflight.design/\">Open Flight</a>, after Model B in Archibald Williams’s Things To Make (1918) · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
     "es": "<a href=\"https://openflight.design/es/flying-objects/tandem/\">«Planeador tándem de Williams»</a> (F3), de <a href=\"https://openflight.design/\">Open Flight</a>, basado en el modelo B de «Things To Make», de Archibald Williams (1918) · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
     "ru": "<a href=\"https://openflight.design/ru/flying-objects/tandem/\">«Планёр-тандем Уильямса»</a> (F3), <a href=\"https://openflight.design/\">Open Flight</a>, по мотивам модели B из книги Арчибальда Уильямса «Things To Make» (1918) · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "pt-BR": "<a href=\"https://openflight.design/flying-objects/tandem/\">Williams tandem glider</a> (F3) por <a href=\"https://openflight.design/\">Open Flight</a>, inspirado no Modelo B em Things To Make de Archibald Williams (1918) · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "zh-Hans": "<a href=\"https://openflight.design/flying-objects/tandem/\">Williams tandem glider</a>（F3），作者 <a href=\"https://openflight.design/\">Open Flight</a>，仿自 Archibald Williams 所著《Things To Make》（1918）中的 Model B · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "de": "<a href=\"https://openflight.design/flying-objects/tandem/\">Williams tandem glider</a> (F3) von <a href=\"https://openflight.design/\">Open Flight</a>, nach Modell B in Archibald Williams’ Things To Make (1918) · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "fr": "<a href=\"https://openflight.design/flying-objects/tandem/\">Williams tandem glider</a> (F3) par <a href=\"https://openflight.design/\">Open Flight</a>, d’après le Modèle B dans Things To Make d’Archibald Williams (1918) · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "it": "<a href=\"https://openflight.design/flying-objects/tandem/\">Williams tandem glider</a> (F3) di <a href=\"https://openflight.design/\">Open Flight</a>, dal Modello B in Things To Make di Archibald Williams (1918) · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "ja": "<a href=\"https://openflight.design/flying-objects/tandem/\">Williams tandem glider</a> (F3) 作：<a href=\"https://openflight.design/\">Open Flight</a>（Archibald Williams『Things To Make』（1918年）のModel Bをもとに設計） · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
-    "tr": "<a href=\"https://openflight.design/flying-objects/tandem/\">Williams tandem glider</a> (F3) · Tasarım: <a href=\"https://openflight.design/\">Open Flight</a>, Archibald Williams'ın Things To Make (1918) kitabındaki Model B'den uyarlanmıştır · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
+    "pt-BR": "<a href=\"https://openflight.design/flying-objects/tandem/\">Planador tandem de Williams</a> (F3) por <a href=\"https://openflight.design/\">Open Flight</a>, inspirado no Modelo B em Things To Make de Archibald Williams (1918) · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "zh-Hans": "<a href=\"https://openflight.design/flying-objects/tandem/\">威廉姆斯串联滑翔机</a>（F3），作者 <a href=\"https://openflight.design/\">Open Flight</a>，仿自 Archibald Williams 所著《Things To Make》（1918）中的 Model B · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "de": "<a href=\"https://openflight.design/flying-objects/tandem/\">Williams-Tandemgleiter</a> (F3) von <a href=\"https://openflight.design/\">Open Flight</a>, nach Modell B in Archibald Williams’ Things To Make (1918) · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "fr": "<a href=\"https://openflight.design/flying-objects/tandem/\">Planeur tandem Williams</a> (F3) par <a href=\"https://openflight.design/\">Open Flight</a>, d’après le Modèle B dans Things To Make d’Archibald Williams (1918) · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "it": "<a href=\"https://openflight.design/flying-objects/tandem/\">Aliante tandem di Williams</a> (F3) di <a href=\"https://openflight.design/\">Open Flight</a>, dal Modello B in Things To Make di Archibald Williams (1918) · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "ja": "<a href=\"https://openflight.design/flying-objects/tandem/\">ウィリアムズ・タンデムグライダー</a> (F3) 作：<a href=\"https://openflight.design/\">Open Flight</a>（Archibald Williams『Things To Make』（1918年）のModel Bをもとに設計） · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>",
+    "tr": "<a href=\"https://openflight.design/flying-objects/tandem/\">Williams tandem planörü</a> (F3) · Tasarım: <a href=\"https://openflight.design/\">Open Flight</a>, Archibald Williams'ın Things To Make (1918) kitabındaki Model B'den uyarlanmıştır · <a rel=\"license\" href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>"
   },
   "evidence": {
     "en": "No Open Flight design has a recorded test flight yet. Performance figures are model estimates. Build it, launch it and record what happens before you describe how it flies.",

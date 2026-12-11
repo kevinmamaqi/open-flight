@@ -67,6 +67,13 @@ On every page, `window.openflight` lists and runs tools: `await openflight.call(
 - For a changed design, say "Adapted from" and list your changes. Do not imply that Open Flight endorses it.
 - No Open Flight design has a recorded test flight yet. Performance figures are model estimates. Build it, launch it and record what happens before you describe how it flies.
 
+## For organisations
+
+- [Work with Open Flight](https://openflight.design/organizations/): sponsorship, a licence for academies and camps, design licensing, the classroom unit and the book. Each offer says who it is for, what it includes, what it needs and how to ask. The designs stay free for non-commercial use.
+- [License a design](https://openflight.design/organizations/licensing/): which designs can be licensed commercially. A5, A6, A7, A8 are not available: their original designers' credit or permission is not settled. F1, F2, F3 can be licensed only after a source check of the activity or book they follow. Each model's `commercialLicensing` field says the same.
+- [Ask us](https://openflight.design/contact/): add `?topic=` with `sponsor`, `academy`, `licence`, `unit`, `pilot`, `publishing` to preselect the subject. Never send children's names or photos.
+- [Evidence and pilots](https://openflight.design/evidence/): observed group sessions, counted only from reviewed records, and how a school, library or museum can run a pilot of two or three classes.
+
 ## Run it yourself
 
 - [Source and setup](https://github.com/kevinmamaqi/open-flight#run-it-yourself): the local HTTP API and MCP server (stdio) add design revisions, forks and durable export jobs.

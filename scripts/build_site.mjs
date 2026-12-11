@@ -1,4 +1,5 @@
 import { languageAlternates, productRoutes, renderProduct, sitemapRoutes } from '../apps/editor/site-pages.js'
+import { evidenceCounts } from '../apps/editor/organizations.js'
 import { renderHome } from '../apps/editor/site-home.js'
 import { breadcrumbs, publicPath, siteHeader, siteLabels, toolTrail } from '../apps/editor/site-navigation.js'
 import { monarchTrialSheets } from '../apps/editor/book-model.js'
@@ -109,11 +110,15 @@ writeFileSync(
   "location.replace(document.getElementById('route').href+location.search+location.hash)\n",
 )
 writeFileSync(join(out, '.nojekyll'), '')
+// Reviewed real records (evidence/records/README.md). The public source has none, so it shows zero.
+const recordsDir = join(root, 'evidence/records')
+const evidence = evidenceCounts(existsSync(recordsDir) ? readdirSync(recordsDir).filter(name => name.endsWith('.json'))
+  .map(name => JSON.parse(readFileSync(join(recordsDir, name), 'utf8'))) : [])
 for (const route of productRoutes) {
   for (const lang of sheetLocales) {
     const directory = join(out, publicPath(route, lang))
     mkdirSync(directory, { recursive: true })
-    writeFileSync(join(directory, 'index.html'), renderProduct(route, lang, assetKey))
+    writeFileSync(join(directory, 'index.html'), renderProduct(route, lang, assetKey, evidence))
   }
 }
 const sitemap = ['home', ...sitemapRoutes].flatMap(route => {
@@ -174,6 +179,6 @@ if (process.env.OPEN_FLIGHT_PRINT_PACKS && !process.argv.includes('--localizatio
 if (!process.argv.includes('--localization-source')) publishLocalized(out, assetKey)
 buildAgentApi(out, { domain })
 await buildMaker(out)
-for (const path of ['llms.txt', 'llms-full.txt', 'api/v1/index.json', 'api/v1/models.json', 'api/v1/openapi.json', 'api/v1/models/tupolev-tu144.json', '.well-known/api-catalog', '_headers', 'use/index.html', 'es/use/index.html', 'ru/use/index.html'])
+for (const path of ['llms.txt', 'llms-full.txt', 'api/v1/index.json', 'api/v1/models.json', 'api/v1/openapi.json', 'api/v1/models/tupolev-tu144.json', '.well-known/api-catalog', '_headers', 'use/index.html', 'es/use/index.html', 'ru/use/index.html', 'organizations/licensing/index.html', 'evidence/index.html'])
   if (!existsSync(join(out, path))) throw Error('Missing public file ' + path)
 console.log('Static workshop ready in ' + out)

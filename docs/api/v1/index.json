@@ -563,5 +563,70 @@
     "it": "Nessun progetto Open Flight ha ancora un volo di prova registrato. I dati sulle prestazioni sono stime del modello. Costruiscilo, lancialo e annota cosa succede prima di descrivere come vola.",
     "ja": "Open Flightの機体には、まだ記録されたテスト飛行がありません。性能の数値はモデルの推定値です。飛び方を説明する前に、まず作って飛ばし、どう飛んだかを記録しましょう。",
     "tr": "Henüz hiçbir Open Flight tasarımının kayıtlı bir deneme uçuşu yok. Performans değerleri model tahminleridir. Nasıl uçtuğunu tanımlamadan önce onu yapın, fırlatın ve ne olduğunu kaydedin."
+  },
+  "organizations": {
+    "page": {
+      "en": "https://openflight.design/organizations/",
+      "es": "https://openflight.design/es/organizations/",
+      "ru": "https://openflight.design/ru/organizations/",
+      "pt-BR": "https://openflight.design/pt-br/organizations/",
+      "zh-Hans": "https://openflight.design/zh-hans/organizations/",
+      "de": "https://openflight.design/de/organizations/",
+      "fr": "https://openflight.design/fr/organizations/",
+      "it": "https://openflight.design/it/organizations/",
+      "ja": "https://openflight.design/ja/organizations/",
+      "tr": "https://openflight.design/tr/organizations/"
+    },
+    "licensing": {
+      "en": "https://openflight.design/organizations/licensing/",
+      "es": "https://openflight.design/es/organizations/licensing/",
+      "ru": "https://openflight.design/ru/organizations/licensing/",
+      "pt-BR": "https://openflight.design/pt-br/organizations/licensing/",
+      "zh-Hans": "https://openflight.design/zh-hans/organizations/licensing/",
+      "de": "https://openflight.design/de/organizations/licensing/",
+      "fr": "https://openflight.design/fr/organizations/licensing/",
+      "it": "https://openflight.design/it/organizations/licensing/",
+      "ja": "https://openflight.design/ja/organizations/licensing/",
+      "tr": "https://openflight.design/tr/organizations/licensing/"
+    },
+    "evidence": {
+      "en": "https://openflight.design/evidence/",
+      "es": "https://openflight.design/es/evidence/",
+      "ru": "https://openflight.design/ru/evidence/",
+      "pt-BR": "https://openflight.design/pt-br/evidence/",
+      "zh-Hans": "https://openflight.design/zh-hans/evidence/",
+      "de": "https://openflight.design/de/evidence/",
+      "fr": "https://openflight.design/fr/evidence/",
+      "it": "https://openflight.design/it/evidence/",
+      "ja": "https://openflight.design/ja/evidence/",
+      "tr": "https://openflight.design/tr/evidence/"
+    },
+    "contact": {
+      "en": "https://openflight.design/contact/",
+      "es": "https://openflight.design/es/contact/",
+      "ru": "https://openflight.design/ru/contact/",
+      "pt-BR": "https://openflight.design/pt-br/contact/",
+      "zh-Hans": "https://openflight.design/zh-hans/contact/",
+      "de": "https://openflight.design/de/contact/",
+      "fr": "https://openflight.design/fr/contact/",
+      "it": "https://openflight.design/it/contact/",
+      "ja": "https://openflight.design/ja/contact/",
+      "tr": "https://openflight.design/tr/contact/"
+    },
+    "topics": {
+      "publishing": "Publishing the book",
+      "copy": "Reserve the printed book",
+      "sponsor": "Sponsorship",
+      "academy": "Academies and camps",
+      "licence": "Licensing a design",
+      "unit": "The classroom unit",
+      "pilot": "A pilot or an observed session",
+      "school": "A school or classroom",
+      "museum": "A library, museum or science centre",
+      "press": "Press",
+      "flight": "How a model flew",
+      "other": "Something else"
+    },
+    "note": "Paid options for organisations: sponsorship, an academy licence, design licensing, the classroom unit and the book. The designs stay free for non-commercial use. Only designs whose commercialLicensing is \"available\" (or \"after-source-check\", once confirmed) can be licensed; record planes are \"not-available\". To ask, open the contact page with ?topic= and one of the topics keys, such as ?topic=licence. Never send children's names or photos."
   }
 }

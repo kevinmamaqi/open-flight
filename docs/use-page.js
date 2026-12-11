@@ -1,7 +1,8 @@
 // /use/: how people, groups and agents may use the fourteen designs, and how to credit them.
 // The licence (CC BY-NC 4.0) and its scope come from design-license.js.
-import { creditHtml, creditLine, designLicense, licenseScope } from './design-license.js?v=b38fc8f0b44e'
-import { escapeHtml as e, publicPath } from './site-navigation.js?v=b38fc8f0b44e'
+import { creditHtml, creditLine, designLicense, licenseScope } from './design-license.js?v=7724033ed62a'
+import { escapeHtml as e, publicPath } from './site-navigation.js?v=7724033ed62a'
+import orgCopy from './assets/copy/organizations.json?v=7724033ed62a' with { type: 'json' }
 
 const w = (en, es, ru) => ({ en, es, ru })
 const example = 'tupolev-tu144'
@@ -96,7 +97,8 @@ export function useBody(lang, base) {
   <section class="product-sections">
     <div><h2>${t('canTitle')}</h2>${list(useWords.can)}</div>
     <div><h2>${t('askTitle')}</h2>${list(useWords.ask)}<p>${e(t('askNote'))}</p>
-      <p>${link(base + publicPath('contact', lang) + '?topic=other', t('write') + ' →')}</p></div>
+      <p>${link(base + publicPath('contact', lang) + '?topic=other', t('write') + ' →')}</p>
+      <p>${e(orgCopy['use.licensing'][lang])} ${link(base + publicPath('organizations/licensing', lang), orgCopy['licensing.title'][lang] + ' →')}</p></div>
   </section>
   <section class="use-credit" aria-labelledby="credit-title">
     <h2 id="credit-title">${t('creditTitle')}</h2>

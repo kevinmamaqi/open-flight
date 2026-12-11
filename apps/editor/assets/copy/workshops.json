@@ -221,7 +221,7 @@
   },
   "workshopWords.feedback": {
     "en": "Ran it? Tell us the first step where someone needed help",
-    "es": "Lo habéis hecho? Cuéntanos el primer paso en el que alguien necesitó ayuda",
+    "es": "¿Lo habéis hecho? Cuéntanos el primer paso en el que alguien necesitó ayuda",
     "ru": "Провели занятие? Напишите, на каком шаге впервые понадобилась помощь"
   },
   "workshopWords.back": {
@@ -685,9 +685,9 @@
     "ru": "«Большинство бумажек B легли кучкой позади большинства A. B3 сорвался при запуске и ушёл вбок — мы его оставили, но пометили. Мы думаем, что подогнутые кромки изменили полёт, но A2 и B4 упали рядом, так что не каждый раз.»"
   },
   "workshops.comet-lane.later": {
-    "en": "Maya bent the back edges and also threw harder. Her dart went farther. What should she change about her test?",
-    "es": "Maya levantó los bordes y además lanzó más fuerte. Su avión llegó más lejos. ¿Qué debería cambiar en su prueba?",
-    "ru": "Маша подогнула кромки и заодно бросила сильнее. Самолёт улетел дальше. Что ей нужно изменить в опыте?"
+    "en": "Team C bent the back edges and also threw harder. Their dart went farther. What should they change about their test?",
+    "es": "El equipo C levantó los bordes y además lanzó más fuerte. Su avión llegó más lejos. ¿Qué debería cambiar en su prueba?",
+    "ru": "Команда C подогнула кромки и заодно бросила сильнее. Самолёт улетел дальше. Что ей нужно изменить в опыте?"
   },
   "workshops.comet-lane.adapt.0": {
     "en": "Short of floor space? Mark landings left, ahead or right instead of distance.",

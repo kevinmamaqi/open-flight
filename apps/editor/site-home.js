@@ -11,7 +11,7 @@ import { fieldModel } from './atlas-guide.js'
 import { specimenPath } from './model-appearance.js'
 import { readySetById } from './print-and-play.js'
 import { workshopHome } from './assets/workshop-address.js'
-import { escapeHtml as e, publicPath, siteFooter, siteLabels, siteLocales } from './site-navigation.js'
+import { availableIn, escapeHtml as e, publicPath, siteFooter, siteLabels, siteLocales } from './site-navigation.js'
 
 const copy = {
   // Cover
@@ -54,6 +54,11 @@ const copy = {
   publishers: localizedCopy["copy.publishers"],
   publishersTitle: localizedCopy["copy.publishersTitle"],
   publishersText: localizedCopy["copy.publishersText"],
+  organizations: localizedCopy["copy.organizations"],
+  organizationsTitle: localizedCopy["copy.organizationsTitle"],
+  organizationsText: localizedCopy["copy.organizationsText"],
+  organizationsAction: localizedCopy["copy.organizationsAction"],
+  pilotAction: localizedCopy["copy.pilotAction"],
   curious: localizedCopy["copy.curious"],
   curiousTitle: localizedCopy["copy.curiousTitle"],
   curiousText: localizedCopy["copy.curiousText"],
@@ -178,6 +183,8 @@ function doors(lang) {
       [['./' + publicPath('teachers', lang), copy.teachersAction[lang]]]),
     door(copy.publishers[lang], copy.publishersTitle[lang], e(copy.publishersText[lang]).replace('{title}', titleMarkup(lang)),
       [['./' + publicPath('flight-book', lang), copy.bookAction[lang]], ['./' + publicPath('contact', lang) + '?topic=publishing', copy.bookWrite[lang]]]),
+    door(copy.organizations[lang], copy.organizationsTitle[lang], e(copy.organizationsText[lang]),
+      [['./' + publicPath('organizations', lang), copy.organizationsAction[lang]], ['./' + publicPath('evidence', lang), copy.pilotAction[lang]]]),
     door(copy.curious[lang], copy.curiousTitle[lang], e(copy.curiousText[lang]),
       [['./' + publicPath('how-it-flies', lang), chapterLabel(chapters[1], lang)]]),
   ].join('')
@@ -286,6 +293,7 @@ export function renderHome(lang) {
           <p class="hint">${copy.printHelp[lang]}</p>
           <p><a class="text-link" href="${reserve}">${siteLabels.reserve[lang]} →</a></p>
           <ul class="hero-facts">${copy.facts.map((fact, index) => '<li' + (index === copy.facts.length - 1 ? ' data-language-count' : '') + '>' + e(fact[lang]) + '</li>').join('')}</ul>
+          ${availableIn('home', lang)}
         </div>
         ${cover(lang)}
       </div>

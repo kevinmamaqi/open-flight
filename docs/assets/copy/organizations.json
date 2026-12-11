@@ -1,0 +1,942 @@
+{
+  "org.who": {
+    "en": "Who it is for",
+    "es": "Para quién es",
+    "ru": "Для кого"
+  },
+  "org.receive": {
+    "en": "What you receive",
+    "es": "Qué recibes",
+    "ru": "Что вы получаете"
+  },
+  "org.needs": {
+    "en": "What it needs",
+    "es": "Qué necesita",
+    "ru": "Что для этого нужно"
+  },
+  "org.cost": {
+    "en": "Cost",
+    "es": "Coste",
+    "ru": "Стоимость"
+  },
+  "org.start": {
+    "en": "How to start",
+    "es": "Cómo empezar",
+    "ru": "С чего начать"
+  },
+  "org.print": {
+    "en": "Print this page",
+    "es": "Imprimir esta página",
+    "ru": "Распечатать страницу"
+  },
+  "org.offer": {
+    "en": "The offer",
+    "es": "La propuesta",
+    "ru": "Предложение"
+  },
+  "org.freeTitle": {
+    "en": "What stays free",
+    "es": "Lo que sigue siendo gratis",
+    "ru": "Что остаётся бесплатным"
+  },
+  "org.free": {
+    "en": "The 14 models, the four workshop guides, the contests and every translation stay free for non-commercial use. Paying for a session, a licence or the book never takes anything away from them.",
+    "es": "Los 14 modelos, las cuatro guías de taller, los concursos y todas las traducciones siguen siendo gratis para uso no comercial. Pagar por una sesión, una licencia o el libro nunca les quita nada.",
+    "ru": "14 моделей, четыре руководства для занятий, конкурсы и все переводы остаются бесплатными для некоммерческого использования. Оплата занятия, лицензии или книги ничего у них не отнимает."
+  },
+  "org.write": {
+    "en": "Write to us",
+    "es": "Escríbenos",
+    "ru": "Написать нам"
+  },
+  "hub.title": {
+    "en": "Work with Open Flight",
+    "es": "Trabaja con Open Flight",
+    "ru": "Работайте с Open Flight"
+  },
+  "hub.searchTitle": {
+    "en": "Open Flight for organisations: sponsorship, academies and licensing",
+    "es": "Open Flight para organizaciones: patrocinio, academias y licencias",
+    "ru": "Open Flight для организаций: спонсорство, кружки и лицензии"
+  },
+  "hub.description": {
+    "en": "Fund a Flight Lab for a school, run paper-flight sessions in your academy or camp, license a design or publish the book. The models stay free.",
+    "es": "Financia un Flight Lab para una escuela, organiza sesiones de vuelo con papel en tu academia o campamento, licencia un diseño o publica el libro. Los modelos siguen siendo gratis.",
+    "ru": "Оплатите Flight Lab для школы, проводите занятия с бумажными моделями в кружке или лагере, лицензируйте модель или издайте книгу. Модели остаются бесплатными."
+  },
+  "hub.lede": {
+    "en": "The 14 paper models and the workshop guides are free and stay free. Organisations can also work with us on a ready-to-run session, a licence or the book. Each option says who it is for, what you receive, what it needs and how to ask.",
+    "es": "Los 14 modelos de papel y las guías de taller son gratis y lo seguirán siendo. Las organizaciones también pueden trabajar con nosotros en una sesión lista para usar, una licencia o el libro. Cada opción explica para quién es, qué recibes, qué necesita y cómo pedirla.",
+    "ru": "14 бумажных моделей и руководства для занятий бесплатны и останутся бесплатными. Организации могут также работать с нами: заказать готовое занятие, лицензию или книгу. Для каждого варианта указано, для кого он, что вы получаете, что нужно и как запросить."
+  },
+  "hub.sponsors": {
+    "en": "For companies and foundations. Fund class packs and a workshop for a school or non-profit you choose with us.",
+    "es": "Para empresas y fundaciones. Financia paquetes de aula y un taller para una escuela o entidad sin ánimo de lucro que elijamos juntos.",
+    "ru": "Для компаний и фондов. Оплатите наборы для класса и занятие для школы или некоммерческой организации, которую мы выберем вместе."
+  },
+  "hub.academies": {
+    "en": "For centres that charge fees. A licence to run the sessions, with plans, instructor notes and parent sheets. Start with a free trial session.",
+    "es": "Para centros que cobran sus actividades. Una licencia para impartir las sesiones, con planes, notas para monitores y hojas para las familias. Empieza con una sesión de prueba gratis.",
+    "ru": "Для платных кружков и центров. Лицензия на проведение занятий с планами, заметками для педагогов и памятками для родителей. Начните с бесплатного пробного занятия."
+  },
+  "hub.licensing": {
+    "en": "For publishers, kit makers, brands and events. A written licence for named designs.",
+    "es": "Para editoriales, fabricantes de kits, marcas y eventos. Una licencia por escrito para diseños concretos.",
+    "ru": "Для издательств, производителей наборов, брендов и мероприятий. Письменная лицензия на конкретные модели."
+  },
+  "hub.unit": {
+    "en": "For teachers and schools. Four lessons with slides, student sheets and assessment, in English and Spanish. Not on sale yet.",
+    "es": "Para docentes y escuelas. Cuatro sesiones con diapositivas, hojas para el alumnado y evaluación, en inglés y español. Todavía no está a la venta.",
+    "ru": "Для учителей и школ. Четыре урока со слайдами, рабочими листами и оцениванием, на английском и испанском. Пока не продаётся."
+  },
+  "hub.book": {
+    "en": "For publishers. The Shape of Flight: 136 pages, with proofs in English, Spanish and Russian. Ask for the rights sheet and sample spreads.",
+    "es": "Para editoriales. La forma del vuelo: 136 páginas, con pruebas en inglés, español y ruso. Pide la hoja de derechos y las dobles páginas de muestra.",
+    "ru": "Для издательств. «Форма полёта»: 136 страниц, корректура на английском, испанском и русском. Запросите описание прав и образцы разворотов."
+  },
+  "hub.pilot": {
+    "en": "For schools, libraries and museums. Run two or three classes with the free guides and help us measure what happens.",
+    "es": "Para escuelas, bibliotecas y museos. Imparte dos o tres clases con las guías gratuitas y ayúdanos a medir lo que ocurre.",
+    "ru": "Для школ, библиотек и музеев. Проведите два-три занятия по бесплатным руководствам и помогите нам измерить, что получилось."
+  },
+  "hub.bookTitle": {
+    "en": "Publish the book",
+    "es": "Publica el libro",
+    "ru": "Издайте книгу"
+  },
+  "hub.pilotTitle": {
+    "en": "Pilot with us",
+    "es": "Haz un piloto con nosotros",
+    "ru": "Пилотное занятие с нами"
+  },
+  "hub.unsure": {
+    "en": "Not sure which fits? Tell us what you have in mind.",
+    "es": "¿No sabes cuál encaja? Cuéntanos qué tienes en mente.",
+    "ru": "Не знаете, что подойдёт? Расскажите, что вы задумали."
+  },
+  "sponsors.title": {
+    "en": "Sponsor a Flight Lab",
+    "es": "Patrocina un Flight Lab",
+    "ru": "Станьте спонсором Flight Lab"
+  },
+  "sponsors.short": {
+    "en": "Sponsorship",
+    "es": "Patrocinio",
+    "ru": "Спонсорство"
+  },
+  "sponsors.searchTitle": {
+    "en": "Sponsor a paper-flight science lab for a school",
+    "es": "Patrocina un laboratorio de vuelo con papel para una escuela",
+    "ru": "Спонсорство научной лаборатории бумажного полёта для школы"
+  },
+  "sponsors.description": {
+    "en": "Fund printed Flight Lab class packs and a workshop for a school or non-profit you choose with us, with your name on the packs and a short report.",
+    "es": "Financia paquetes de aula Flight Lab impresos y un taller para una escuela o entidad sin ánimo de lucro que elijamos juntos, con tu nombre en los paquetes y un breve informe.",
+    "ru": "Оплатите печатные наборы Flight Lab и занятие для школы или некоммерческой организации, выбранной вместе с нами, с вашим именем на наборах и коротким отчётом."
+  },
+  "sponsors.lede": {
+    "en": "Fund paper-flight science for children at a school or non-profit you choose with us. You get a clear plan, your name on the class packs and a short report.",
+    "es": "Financia ciencia del vuelo con papel para niñas y niños de una escuela o entidad sin ánimo de lucro que elijamos juntos. Recibes un plan claro, tu nombre en los paquetes de aula y un breve informe.",
+    "ru": "Оплатите занятия наукой о полёте для детей в школе или некоммерческой организации, которую мы выберем вместе. Вы получите понятный план, ваше имя на наборах и короткий отчёт."
+  },
+  "sponsors.who": {
+    "en": "Companies, foundations, airlines, airports and engineering firms with a community or education budget.",
+    "es": "Empresas, fundaciones, aerolíneas, aeropuertos e ingenierías con presupuesto para la comunidad o la educación.",
+    "ru": "Компании, фонды, авиакомпании, аэропорты и инженерные фирмы с бюджетом на образование или местные сообщества."
+  },
+  "sponsors.receive.0": {
+    "en": "Printed Flight Lab class packs for one named school or non-profit: guides, team logs and a sheet for every child.",
+    "es": "Paquetes de aula Flight Lab impresos para una escuela o entidad concreta: guías, registros de equipo y una hoja para cada niña y niño.",
+    "ru": "Печатные наборы Flight Lab для одной названной школы или организации: руководства, журналы команд и лист для каждого ребёнка."
+  },
+  "sponsors.receive.1": {
+    "en": "One Open Flight workshop with the group, in person or online.",
+    "es": "Un taller de Open Flight con el grupo, presencial o en línea.",
+    "ru": "Одно занятие Open Flight с группой, очно или онлайн."
+  },
+  "sponsors.receive.2": {
+    "en": "Your name on the pack cover and on our website, with your approval. Never on children’s sheets.",
+    "es": "Tu nombre en la portada del paquete y en nuestra web, con tu aprobación. Nunca en las hojas de los niños.",
+    "ru": "Ваше имя на обложке набора и на нашем сайте — с вашего согласия. Никогда — на детских листах."
+  },
+  "sponsors.receive.3": {
+    "en": "A short report: sessions run, builds completed and first flights, taken from our observation records. No data about any child.",
+    "es": "Un breve informe: sesiones realizadas, modelos terminados y primeros vuelos, a partir de nuestros registros de observación. Ningún dato sobre ningún niño.",
+    "ru": "Короткий отчёт: проведённые занятия, собранные модели и первые полёты по нашим записям наблюдений. Никаких данных о детях."
+  },
+  "sponsors.needs.0": {
+    "en": "A school or non-profit that we both confirm.",
+    "es": "Una escuela o entidad sin ánimo de lucro que confirmemos ambas partes.",
+    "ru": "Школа или некоммерческая организация, которую подтверждают обе стороны."
+  },
+  "sponsors.needs.1": {
+    "en": "One contact person and the dates.",
+    "es": "Una persona de contacto y las fechas.",
+    "ru": "Контактное лицо и даты."
+  },
+  "sponsors.needs.2": {
+    "en": "Agreement that no child’s name or photo is collected or published.",
+    "es": "El acuerdo de que no se recoge ni se publica el nombre ni la foto de ningún niño.",
+    "ru": "Согласие с тем, что имена и фотографии детей не собираются и не публикуются."
+  },
+  "sponsors.start": {
+    "en": "Write to us. We reply with the proposal, an illustrative budget, a delivery plan and the report template.",
+    "es": "Escríbenos. Te respondemos con la propuesta, un presupuesto orientativo, un plan de trabajo y la plantilla del informe.",
+    "ru": "Напишите нам. В ответ мы пришлём предложение, примерный бюджет, план работ и шаблон отчёта."
+  },
+  "sponsors.honest": {
+    "en": "We have not run a sponsored Flight Lab yet. The first sponsor helps shape it, and the report says only what was observed.",
+    "es": "Todavía no hemos realizado ningún Flight Lab patrocinado. El primer patrocinador ayuda a darle forma, y el informe dice solo lo que se observó.",
+    "ru": "Мы ещё не проводили Flight Lab со спонсором. Первый спонсор поможет его сформировать, а в отчёте будет только то, что действительно наблюдалось."
+  },
+  "sponsors.action": {
+    "en": "Ask about sponsorship",
+    "es": "Pregunta por el patrocinio",
+    "ru": "Спросить о спонсорстве"
+  },
+  "academies.title": {
+    "en": "Flight Lab for academies and camps",
+    "es": "Flight Lab para academias y campamentos",
+    "ru": "Flight Lab для кружков и лагерей"
+  },
+  "academies.short": {
+    "en": "Academies and camps",
+    "es": "Academias y campamentos",
+    "ru": "Кружки и лагеря"
+  },
+  "academies.searchTitle": {
+    "en": "Paper-flight science sessions for STEM academies and holiday camps",
+    "es": "Sesiones de ciencia del vuelo con papel para academias STEM y campamentos",
+    "ru": "Занятия по науке о полёте с бумажными моделями для кружков и лагерей"
+  },
+  "academies.description": {
+    "en": "A licence to run Flight Lab sessions in your academy, club or camp, with session plans, instructor notes and parent sheets. Start with a free trial session.",
+    "es": "Una licencia para impartir sesiones Flight Lab en tu academia, club o campamento, con planes de sesión, notas para monitores y hojas para las familias. Empieza con una sesión de prueba gratis.",
+    "ru": "Лицензия на занятия Flight Lab в вашем кружке, клубе или лагере: планы занятий, заметки для педагогов и памятки для родителей. Начните с бесплатного пробного занятия."
+  },
+  "academies.lede": {
+    "en": "Run paper-flight science sessions that your instructors can lead without an aerodynamics background. Start with one free trial session.",
+    "es": "Imparte sesiones de ciencia del vuelo con papel que tus monitores pueden dirigir sin saber de aerodinámica. Empieza con una sesión de prueba gratis.",
+    "ru": "Проводите занятия по науке о полёте, которые ваши педагоги смогут вести без знаний аэродинамики. Начните с одного бесплатного пробного занятия."
+  },
+  "academies.who": {
+    "en": "STEM academies, after-school centres, clubs and holiday camps that charge families.",
+    "es": "Academias STEM, centros extraescolares, clubes y campamentos que cobran a las familias.",
+    "ru": "Кружки и школы STEM, центры продлённого дня, клубы и каникулярные лагеря, где занятия платные."
+  },
+  "academies.receive.0": {
+    "en": "A licence to run the Flight Lab sessions at one centre.",
+    "es": "Una licencia para impartir las sesiones Flight Lab en un centro.",
+    "ru": "Лицензия на проведение занятий Flight Lab в одном центре."
+  },
+  "academies.receive.1": {
+    "en": "The academy pack: a four-session plan and a holiday-week plan, instructor notes, preparation and materials lists, troubleshooting, parent take-home sheets and group progress observations.",
+    "es": "El paquete para academias: un plan de cuatro sesiones y otro para una semana de vacaciones, notas para monitores, listas de preparación y materiales, solución de problemas, hojas para llevar a casa y observaciones del progreso del grupo.",
+    "ru": "Пакет для кружков: план из четырёх занятий и план каникулярной недели, заметки для педагогов, списки подготовки и материалов, решение проблем, памятки для родителей и наблюдения за прогрессом группы."
+  },
+  "academies.receive.2": {
+    "en": "The Flight Lab student sheets for every participant.",
+    "es": "Las hojas del alumnado de Flight Lab para cada participante.",
+    "ru": "Рабочие листы Flight Lab для каждого участника."
+  },
+  "academies.receive.3": {
+    "en": "All materials are in English and Spanish.",
+    "es": "Todos los materiales están en inglés y español.",
+    "ru": "Все материалы на английском и испанском."
+  },
+  "academies.term": {
+    "en": "Licence term",
+    "es": "Duración de la licencia",
+    "ru": "Срок лицензии"
+  },
+  "academies.needs.0": {
+    "en": "An instructor for each group. No aerodynamics knowledge is needed.",
+    "es": "Un monitor o monitora por grupo. No hace falta saber de aerodinámica.",
+    "ru": "Один педагог на группу. Знания аэродинамики не нужны."
+  },
+  "academies.needs.1": {
+    "en": "A printer for A4 or US Letter paper, scissors, paper clips and a clear space for launches.",
+    "es": "Una impresora para papel A4 o Carta, tijeras, clips y un espacio despejado para lanzar.",
+    "ru": "Принтер для бумаги A4 или US Letter, ножницы, скрепки и свободное место для запусков."
+  },
+  "academies.start": {
+    "en": "First, a free trial session. We send the plan for one session; you run it and answer five short questions. Then you decide.",
+    "es": "Primero, una sesión de prueba gratis. Te enviamos el plan de una sesión; la impartes y respondes a cinco preguntas breves. Después decides.",
+    "ru": "Сначала — бесплатное пробное занятие. Мы присылаем план одного занятия, вы проводите его и отвечаете на пять коротких вопросов. Потом решаете."
+  },
+  "academies.whyTitle": {
+    "en": "Why a licence?",
+    "es": "¿Por qué una licencia?",
+    "ru": "Зачем лицензия?"
+  },
+  "academies.why": {
+    "en": "The free sheets are licensed CC BY-NC 4.0: free for non-commercial use. Classes that families pay for are commercial use, so they need our permission. The licence gives it, together with everything above.",
+    "es": "Las hojas gratuitas tienen licencia CC BY-NC 4.0: son gratis para uso no comercial. Las clases que pagan las familias son un uso comercial y necesitan nuestro permiso. La licencia lo concede, junto con todo lo anterior.",
+    "ru": "Бесплатные листы распространяются по лицензии CC BY-NC 4.0: свободно для некоммерческого использования. Занятия, за которые платят семьи, — это коммерческое использование, и для них нужно наше разрешение. Лицензия даёт его вместе со всем перечисленным выше."
+  },
+  "academies.honest": {
+    "en": "The session timings are planning figures. No group session has been observed yet, so your trial helps us check them.",
+    "es": "Los tiempos de las sesiones son estimaciones de planificación. Aún no se ha observado ninguna sesión con un grupo, así que tu prueba nos ayuda a comprobarlos.",
+    "ru": "Длительность занятий — плановые оценки. Мы ещё не наблюдали ни одного занятия с группой, поэтому ваша проба поможет их проверить."
+  },
+  "academies.action": {
+    "en": "Ask for a free trial session",
+    "es": "Pide una sesión de prueba gratis",
+    "ru": "Запросить бесплатное пробное занятие"
+  },
+  "licensing.title": {
+    "en": "License a design",
+    "es": "Licencia un diseño",
+    "ru": "Лицензия на модель"
+  },
+  "licensing.short": {
+    "en": "Licensing",
+    "es": "Licencias",
+    "ru": "Лицензии"
+  },
+  "licensing.searchTitle": {
+    "en": "License a paper airplane or butterfly design for your product",
+    "es": "Licencia un diseño de avión o mariposa de papel para tu producto",
+    "ru": "Лицензия на модель бумажного самолёта или бабочки для вашего продукта"
+  },
+  "licensing.description": {
+    "en": "A written licence to print Open Flight designs in a book, kit, product or event. See which designs are available and what each licence covers.",
+    "es": "Una licencia por escrito para imprimir diseños de Open Flight en un libro, kit, producto o evento. Consulta qué diseños están disponibles y qué cubre cada licencia.",
+    "ru": "Письменная лицензия на печать моделей Open Flight в книге, наборе, продукте или на мероприятии. Какие модели доступны и что покрывает каждая лицензия."
+  },
+  "licensing.lede": {
+    "en": "Print our paper models in your book, kit, product or event. Each licence is written for one use and names everything it covers.",
+    "es": "Imprime nuestros modelos de papel en tu libro, kit, producto o evento. Cada licencia se redacta para un uso y nombra todo lo que cubre.",
+    "ru": "Печатайте наши бумажные модели в своей книге, наборе, продукте или на мероприятии. Каждая лицензия пишется для одного использования и перечисляет всё, что она покрывает."
+  },
+  "licensing.who": {
+    "en": "Activity-book publishers, kit and toy makers, brands, event organisers, museum shops and airlines.",
+    "es": "Editoriales de libros de actividades, fabricantes de kits y juguetes, marcas, organizadores de eventos, tiendas de museos y aerolíneas.",
+    "ru": "Издатели книг с заданиями, производители наборов и игрушек, бренды, организаторы мероприятий, музейные магазины и авиакомпании."
+  },
+  "licensing.receive.0": {
+    "en": "A written licence for the designs you name.",
+    "es": "Una licencia por escrito para los diseños que elijas.",
+    "ru": "Письменная лицензия на выбранные вами модели."
+  },
+  "licensing.receive.1": {
+    "en": "Print-ready files for the agreed sizes and languages.",
+    "es": "Archivos listos para imprenta en los tamaños e idiomas acordados.",
+    "ru": "Файлы для печати в согласованных форматах и на согласованных языках."
+  },
+  "licensing.coversTitle": {
+    "en": "Each licence states",
+    "es": "Cada licencia indica",
+    "ru": "В каждой лицензии указаны"
+  },
+  "licensing.covers.0": {
+    "en": "Designs",
+    "es": "Diseños",
+    "ru": "Модели"
+  },
+  "licensing.covers.1": {
+    "en": "Territory",
+    "es": "Territorio",
+    "ru": "Территория"
+  },
+  "licensing.covers.2": {
+    "en": "Languages",
+    "es": "Idiomas",
+    "ru": "Языки"
+  },
+  "licensing.covers.3": {
+    "en": "Term",
+    "es": "Duración",
+    "ru": "Срок"
+  },
+  "licensing.covers.4": {
+    "en": "Quantity",
+    "es": "Cantidad",
+    "ru": "Тираж"
+  },
+  "licensing.covers.5": {
+    "en": "Adaptations",
+    "es": "Adaptaciones",
+    "ru": "Изменения"
+  },
+  "licensing.covers.6": {
+    "en": "Attribution",
+    "es": "Atribución",
+    "ru": "Указание авторства"
+  },
+  "licensing.covers.7": {
+    "en": "Approval of samples",
+    "es": "Aprobación de muestras",
+    "ru": "Согласование образцов"
+  },
+  "licensing.covers.8": {
+    "en": "Distribution",
+    "es": "Distribución",
+    "ru": "Распространение"
+  },
+  "licensing.covers.9": {
+    "en": "Fee",
+    "es": "Tarifa",
+    "ru": "Плата"
+  },
+  "licensing.needs.0": {
+    "en": "Answers to our short questionnaire.",
+    "es": "Respuestas a nuestro breve cuestionario.",
+    "ru": "Ответы на нашу короткую анкету."
+  },
+  "licensing.needs.1": {
+    "en": "Our approval of a sample before you print.",
+    "es": "Nuestra aprobación de una muestra antes de imprimir.",
+    "ru": "Наше согласование образца перед печатью."
+  },
+  "licensing.start": {
+    "en": "Write to us with the designs and the use. We send the questionnaire, then a written proposal.",
+    "es": "Escríbenos con los diseños y el uso. Te enviamos el cuestionario y después una propuesta por escrito.",
+    "ru": "Напишите нам, какие модели и для чего. Мы пришлём анкету, а затем письменное предложение."
+  },
+  "licensing.catalogTitle": {
+    "en": "Which designs we license",
+    "es": "Qué diseños licenciamos",
+    "ru": "Какие модели мы лицензируем"
+  },
+  "licensing.available": {
+    "en": "Available on request",
+    "es": "Disponibles a petición",
+    "ru": "Доступны по запросу"
+  },
+  "licensing.availableNote": {
+    "en": "Open Flight’s own designs.",
+    "es": "Diseños propios de Open Flight.",
+    "ru": "Собственные модели Open Flight."
+  },
+  "licensing.conditional": {
+    "en": "After a source check",
+    "es": "Tras revisar la fuente",
+    "ru": "После проверки источника"
+  },
+  "licensing.conditionalNote": {
+    "en": "These follow a published activity or a 1918 book. We confirm the source terms before we license them.",
+    "es": "Se basan en una actividad publicada o en un libro de 1918. Confirmamos las condiciones de la fuente antes de licenciarlos.",
+    "ru": "Эти модели основаны на опубликованном занятии или книге 1918 года. Перед лицензированием мы проверяем условия источника."
+  },
+  "licensing.unavailable": {
+    "en": "Not available",
+    "es": "No disponibles",
+    "ru": "Недоступны"
+  },
+  "licensing.unavailableNote": {
+    "en": "Our versions of record planes. The original designer’s credit or permission is not settled, so we do not license them.",
+    "es": "Nuestras versiones de aviones de récord. La autoría o el permiso del diseñador original no están resueltos, así que no los licenciamos.",
+    "ru": "Наши версии рекордных самолётов. Авторство или разрешение автора оригинала не подтверждены, поэтому мы их не лицензируем."
+  },
+  "licensing.traditional": {
+    "en": "{model} follows the traditional paper dart. A licence covers our diagrams, artwork and sheets, not the fold itself.",
+    "es": "{model} sigue el dardo de papel tradicional. Una licencia cubre nuestros diagramas, ilustraciones y hojas, no el plegado en sí.",
+    "ru": "{model} повторяет традиционный бумажный дротик. Лицензия покрывает наши схемы, рисунки и листы, но не сам способ складывания."
+  },
+  "licensing.marks": {
+    "en": "Aircraft names appear only as references. A licence includes no aircraft maker’s name, logo or mark.",
+    "es": "Los nombres de aeronaves aparecen solo como referencia. Una licencia no incluye el nombre, el logotipo ni la marca de ningún fabricante.",
+    "ru": "Названия самолётов приводятся только как справка. Лицензия не включает названий, логотипов и знаков производителей."
+  },
+  "licensing.watermark": {
+    "en": "A watermarked sample is not permission to print.",
+    "es": "Una muestra con marca de agua no es un permiso para imprimir.",
+    "ru": "Образец с водяным знаком — не разрешение на печать."
+  },
+  "licensing.free": {
+    "en": "School lessons, non-profit clubs and free events need no licence: credit Open Flight with the model’s credit line.",
+    "es": "Las clases en la escuela, los clubes sin ánimo de lucro y los eventos gratuitos no necesitan licencia: cita a Open Flight con el texto de atribución del modelo.",
+    "ru": "Для школьных уроков, некоммерческих кружков и бесплатных мероприятий лицензия не нужна: укажите Open Flight по образцу из карточки модели."
+  },
+  "licensing.action": {
+    "en": "Ask for a licence",
+    "es": "Pide una licencia",
+    "ru": "Запросить лицензию"
+  },
+  "unit.title": {
+    "en": "Flight Lab classroom unit",
+    "es": "Unidad didáctica Flight Lab",
+    "ru": "Учебный модуль Flight Lab"
+  },
+  "unit.short": {
+    "en": "The classroom unit",
+    "es": "La unidad didáctica",
+    "ru": "Учебный модуль"
+  },
+  "unit.searchTitle": {
+    "en": "Flight Lab: a four-lesson paper-flight science unit for ages 8–12",
+    "es": "Flight Lab: unidad de cuatro sesiones de ciencia del vuelo con papel para 8–12 años",
+    "ru": "Flight Lab: модуль из четырёх уроков о полёте с бумажными моделями для 8–12 лет"
+  },
+  "unit.description": {
+    "en": "Four ready-to-teach lessons of paper-flight science for ages 8 to 12: slides, student sheets, fair-test data sheets, assessment and a certificate, in English and Spanish.",
+    "es": "Cuatro sesiones listas para dar de ciencia del vuelo con papel para 8 a 12 años: diapositivas, hojas del alumnado, hojas de datos para pruebas justas, evaluación y un diploma, en inglés y español.",
+    "ru": "Четыре готовых урока о полёте с бумажными моделями для 8–12 лет: слайды, рабочие листы, листы для честного опыта, оценивание и сертификат на английском и испанском."
+  },
+  "unit.lede": {
+    "en": "Four lessons of paper-flight science for ages 8 to 12, ready to teach. In English and Spanish, for A4 or US Letter paper.",
+    "es": "Cuatro sesiones de ciencia del vuelo con papel para 8 a 12 años, listas para dar. En inglés y español, para papel A4 o Carta.",
+    "ru": "Четыре урока о полёте с бумажными моделями для 8–12 лет, готовые к проведению. На английском и испанском, для бумаги A4 или US Letter."
+  },
+  "unit.who": {
+    "en": "Teachers and schools with classes aged 8 to 12.",
+    "es": "Docentes y escuelas con grupos de 8 a 12 años.",
+    "ru": "Учителя и школы с классами 8–12 лет."
+  },
+  "unit.receive.0": {
+    "en": "A teacher guide: objectives, preparation, timings, differentiation and troubleshooting.",
+    "es": "Una guía docente: objetivos, preparación, tiempos, atención a la diversidad y solución de problemas.",
+    "ru": "Руководство для учителя: цели, подготовка, время, дифференциация и решение проблем."
+  },
+  "unit.receive.1": {
+    "en": "Student sheets: predict, observe, record a fair test and reflect.",
+    "es": "Hojas del alumnado: predecir, observar, registrar una prueba justa y reflexionar.",
+    "ru": "Рабочие листы: предсказать, наблюдать, записать честный опыт и подвести итог."
+  },
+  "unit.receive.2": {
+    "en": "Slides for each lesson.",
+    "es": "Diapositivas para cada sesión.",
+    "ru": "Слайды к каждому уроку."
+  },
+  "unit.receive.3": {
+    "en": "Assessment guidance and a participation certificate.",
+    "es": "Orientaciones para evaluar y un diploma de participación.",
+    "ru": "Рекомендации по оцениванию и сертификат участника."
+  },
+  "unit.needs.0": {
+    "en": "A printer, paper, scissors and paper clips.",
+    "es": "Una impresora, papel, tijeras y clips.",
+    "ru": "Принтер, бумага, ножницы и скрепки."
+  },
+  "unit.needs.1": {
+    "en": "About ten minutes to prepare each lesson. We will confirm this in a class.",
+    "es": "Unos diez minutos para preparar cada sesión. Lo confirmaremos en un aula.",
+    "ru": "Около десяти минут на подготовку к каждому уроку. Мы проверим это в классе."
+  },
+  "unit.teacher": {
+    "en": "Teacher licence",
+    "es": "Licencia docente",
+    "ru": "Лицензия для учителя"
+  },
+  "unit.school": {
+    "en": "School licence",
+    "es": "Licencia de centro",
+    "ru": "Лицензия для школы"
+  },
+  "unit.start": {
+    "en": "The unit is not on sale yet. Ask us and we will write when it is ready, or try it first in a pilot.",
+    "es": "La unidad aún no está a la venta. Pregúntanos y te escribiremos cuando esté lista, o pruébala antes en un piloto.",
+    "ru": "Модуль пока не продаётся. Напишите нам — мы сообщим, когда он будет готов, или попробуйте его сначала в пилотном занятии."
+  },
+  "unit.free": {
+    "en": "The four workshop guides it builds on are free today.",
+    "es": "Las cuatro guías de taller en las que se basa ya son gratis.",
+    "ru": "Четыре руководства для занятий, на которых он основан, уже бесплатны."
+  },
+  "unit.freeLink": {
+    "en": "Free workshop guides",
+    "es": "Guías de taller gratuitas",
+    "ru": "Бесплатные руководства для занятий"
+  },
+  "unit.action": {
+    "en": "Ask about the unit",
+    "es": "Pregunta por la unidad",
+    "ru": "Спросить о модуле"
+  },
+  "evidence.title": {
+    "en": "Evidence and pilots",
+    "es": "Evidencias y pilotos",
+    "ru": "Данные и пилотные занятия"
+  },
+  "evidence.searchTitle": {
+    "en": "Open Flight evidence: observed sessions and how to run a pilot",
+    "es": "Evidencias de Open Flight: sesiones observadas y cómo hacer un piloto",
+    "ru": "Данные Open Flight: наблюдавшиеся занятия и как провести пилот"
+  },
+  "evidence.description": {
+    "en": "What has been observed with Open Flight’s paper models so far, how we record it, and how a school, library or museum can run a pilot of two or three classes.",
+    "es": "Lo que se ha observado hasta ahora con los modelos de papel de Open Flight, cómo lo registramos y cómo una escuela, biblioteca o museo puede hacer un piloto de dos o tres clases.",
+    "ru": "Что уже наблюдалось с бумажными моделями Open Flight, как мы это записываем и как школа, библиотека или музей может провести пилот из двух-трёх занятий."
+  },
+  "evidence.lede": {
+    "en": "We publish what has been observed, and nothing more. The counts below come from reviewed records.",
+    "es": "Publicamos lo que se ha observado, y nada más. Las cifras de abajo salen de registros revisados.",
+    "ru": "Мы публикуем только то, что наблюдалось, и ничего сверх этого. Цифры ниже взяты из проверенных записей."
+  },
+  "evidence.sessions": {
+    "en": "Group sessions observed and reviewed",
+    "es": "Sesiones con grupos observadas y revisadas",
+    "ru": "Наблюдавшиеся и проверенные занятия с группами"
+  },
+  "evidence.flights": {
+    "en": "Measured flight tests",
+    "es": "Pruebas de vuelo medidas",
+    "ru": "Измеренные лётные испытания"
+  },
+  "evidence.none": {
+    "en": "No group session has been observed yet. Run one with us.",
+    "es": "Todavía no se ha observado ninguna sesión con un grupo. Haz una con nosotros.",
+    "ru": "Ни одного занятия с группой ещё не наблюдалось. Проведите его вместе с нами."
+  },
+  "evidence.some": {
+    "en": "Each counted session has an observation record that we reviewed. Help us add the next one.",
+    "es": "Cada sesión contada tiene un registro de observación que hemos revisado. Ayúdanos a sumar la siguiente.",
+    "ru": "У каждого учтённого занятия есть запись наблюдения, которую мы проверили. Помогите нам добавить следующее."
+  },
+  "evidence.kindsTitle": {
+    "en": "Three kinds of evidence, kept apart",
+    "es": "Tres tipos de evidencia, por separado",
+    "ru": "Три вида данных, которые мы не смешиваем"
+  },
+  "evidence.kinds.0.0": {
+    "en": "Design tests",
+    "es": "Pruebas de diseño",
+    "ru": "Проверки конструкции"
+  },
+  "evidence.kinds.0.1": {
+    "en": "Our own folding and test flights while we design. Notes, not measurements.",
+    "es": "Nuestros propios plegados y vuelos de prueba mientras diseñamos. Notas, no mediciones.",
+    "ru": "Наши собственные складывания и пробные запуски во время разработки. Заметки, а не измерения."
+  },
+  "evidence.kinds.1.0": {
+    "en": "Informal feedback",
+    "es": "Comentarios informales",
+    "ru": "Неформальные отзывы"
+  },
+  "evidence.kinds.1.1": {
+    "en": "Replies from teachers, librarians and scientists who read or tried the materials. Useful, but not an observed session.",
+    "es": "Respuestas de docentes, bibliotecarios y científicos que leyeron o probaron los materiales. Útiles, pero no son una sesión observada.",
+    "ru": "Ответы учителей, библиотекарей и учёных, которые прочитали или попробовали материалы. Полезно, но это не наблюдавшееся занятие."
+  },
+  "evidence.kinds.2.0": {
+    "en": "Structured group observations",
+    "es": "Observaciones estructuradas de grupos",
+    "ru": "Структурированные наблюдения за группами"
+  },
+  "evidence.kinds.2.1": {
+    "en": "An adult records one group session on the observation sheet below. We count it here only after we review the record.",
+    "es": "Una persona adulta registra una sesión con un grupo en la hoja de observación de abajo. Solo la contamos aquí después de revisar el registro.",
+    "ru": "Взрослый записывает одно занятие с группой в лист наблюдения ниже. Мы учитываем его здесь только после проверки записи."
+  },
+  "evidence.pilotTitle": {
+    "en": "Pilot with us: two or three classes",
+    "es": "Haz un piloto con nosotros: dos o tres clases",
+    "ru": "Пилот с нами: два-три занятия"
+  },
+  "evidence.steps.0": {
+    "en": "Choose one free workshop guide and print it on A4 or US Letter. Use the same guide for every class.",
+    "es": "Elige una guía de taller gratuita e imprímela en A4 o Carta. Usa la misma guía con todas las clases.",
+    "ru": "Выберите одно бесплатное руководство и распечатайте его на A4 или US Letter. Используйте одно и то же руководство во всех классах."
+  },
+  "evidence.steps.1": {
+    "en": "Before the first class, read the guide, set up the launch space and write on the observation sheet the success rule we agree with you.",
+    "es": "Antes de la primera clase, lee la guía, prepara el espacio de lanzamiento y escribe en la hoja de observación la regla de éxito que acordemos contigo.",
+    "ru": "Перед первым занятием прочитайте руководство, подготовьте место для запусков и запишите в лист наблюдения критерий успеха, о котором мы договоримся."
+  },
+  "evidence.steps.2": {
+    "en": "Run the workshop as written. One adult watches with the observation sheet and notes the time of the first launch.",
+    "es": "Imparte el taller tal como está escrito. Una persona adulta observa con la hoja y anota la hora del primer lanzamiento.",
+    "ru": "Проведите занятие строго по руководству. Один взрослый наблюдает с листом наблюдения и отмечает время первого запуска."
+  },
+  "evidence.steps.3": {
+    "en": "Fill in one sheet per class straight after the session.",
+    "es": "Rellena una hoja por clase justo después de la sesión.",
+    "ru": "Заполните один лист на каждый класс сразу после занятия."
+  },
+  "evidence.steps.4": {
+    "en": "Run two or three classes within about four weeks. Change nothing between classes, or write down what changed.",
+    "es": "Haz dos o tres clases en unas cuatro semanas. No cambies nada entre una clase y otra, o anota lo que cambió.",
+    "ru": "Проведите два-три занятия примерно за четыре недели. Ничего не меняйте между занятиями или запишите, что изменилось."
+  },
+  "evidence.steps.5": {
+    "en": "Send us each sheet’s answers through the contact form. Never include children’s names or photos.",
+    "es": "Envíanos las respuestas de cada hoja por el formulario de contacto. Nunca incluyas nombres ni fotos de niños.",
+    "ru": "Пришлите ответы с каждого листа через форму обратной связи. Никогда не указывайте имена детей и не присылайте их фотографии."
+  },
+  "evidence.steps.6": {
+    "en": "We review each sheet, send you a short summary and count the reviewed sessions on this page.",
+    "es": "Revisamos cada hoja, te enviamos un breve resumen y contamos en esta página las sesiones revisadas.",
+    "ru": "Мы проверяем каждый лист, присылаем вам короткую сводку и учитываем проверенные занятия на этой странице."
+  },
+  "evidence.time": {
+    "en": "Time: one workshop of 30 to 60 minutes, as planned in its guide, and a few minutes for the sheet. The timings are planning figures.",
+    "es": "Tiempo: un taller de 30 a 60 minutos, según su guía, y unos minutos para la hoja. Los tiempos son estimaciones de planificación.",
+    "ru": "Время: одно занятие на 30–60 минут по руководству и несколько минут на лист. Длительность — плановые оценки."
+  },
+  "evidence.sheetTitle": {
+    "en": "Observation sheet",
+    "es": "Hoja de observación",
+    "ru": "Лист наблюдения"
+  },
+  "evidence.sheetIntro": {
+    "en": "One sheet per class. Do not write any child’s name.",
+    "es": "Una hoja por clase. No escribas el nombre de ningún niño.",
+    "ru": "Один лист на класс. Не пишите имена детей."
+  },
+  "evidence.fields.0": {
+    "en": "Date",
+    "es": "Fecha",
+    "ru": "Дата"
+  },
+  "evidence.fields.1": {
+    "en": "Setting",
+    "es": "Lugar",
+    "ru": "Где проходило"
+  },
+  "evidence.fields.2": {
+    "en": "Country and language",
+    "es": "País e idioma",
+    "ru": "Страна и язык"
+  },
+  "evidence.fields.3": {
+    "en": "Youngest and oldest age",
+    "es": "Edad menor y mayor",
+    "ru": "Возраст младшего и старшего"
+  },
+  "evidence.fields.4": {
+    "en": "Group size",
+    "es": "Tamaño del grupo",
+    "ru": "Число участников"
+  },
+  "evidence.fields.5": {
+    "en": "Workshop guide",
+    "es": "Guía de taller",
+    "ru": "Руководство"
+  },
+  "evidence.fields.6": {
+    "en": "Model and sheet version",
+    "es": "Modelo y versión de la hoja",
+    "ru": "Модель и версия листа"
+  },
+  "evidence.fields.7": {
+    "en": "Paper size and weight",
+    "es": "Tamaño y gramaje del papel",
+    "ru": "Формат и плотность бумаги"
+  },
+  "evidence.fields.8": {
+    "en": "Minutes from handing out sheets to the first launch",
+    "es": "Minutos desde que se reparten las hojas hasta el primer lanzamiento",
+    "ru": "Минут от раздачи листов до первого запуска"
+  },
+  "evidence.fields.9": {
+    "en": "Builds started",
+    "es": "Modelos empezados",
+    "ru": "Начато моделей"
+  },
+  "evidence.fields.10": {
+    "en": "Builds completed",
+    "es": "Modelos terminados",
+    "ru": "Собрано моделей"
+  },
+  "evidence.fields.11": {
+    "en": "First flights that met the success rule",
+    "es": "Primeros vuelos que cumplieron la regla de éxito",
+    "ru": "Первые полёты, отвечающие критерию успеха"
+  },
+  "evidence.fields.12": {
+    "en": "Success rule used",
+    "es": "Regla de éxito usada",
+    "ru": "Критерий успеха"
+  },
+  "evidence.fields.13": {
+    "en": "Changes the group made",
+    "es": "Cambios que hizo el grupo",
+    "ru": "Что группа изменила"
+  },
+  "evidence.fields.14": {
+    "en": "Where people needed help",
+    "es": "Dónde hizo falta ayuda",
+    "ru": "Где понадобилась помощь"
+  },
+  "evidence.fields.15": {
+    "en": "Observer (teacher, host or other adult)",
+    "es": "Observador (docente, anfitrión u otra persona adulta)",
+    "ru": "Наблюдатель (учитель, ведущий или другой взрослый)"
+  },
+  "evidence.settings": {
+    "en": "School class · library · museum · academy or camp · club · family event · other",
+    "es": "Clase · biblioteca · museo · academia o campamento · club · evento familiar · otro",
+    "ru": "Класс · библиотека · музей · кружок или лагерь · клуб · семейное мероприятие · другое"
+  },
+  "evidence.quoteTitle": {
+    "en": "Optional quote from an adult",
+    "es": "Cita opcional de una persona adulta",
+    "ru": "Отзыв взрослого (по желанию)"
+  },
+  "evidence.quoteConsent": {
+    "en": "I agree that Open Flight may publish this quote without my name. My role:",
+    "es": "Acepto que Open Flight publique esta cita sin mi nombre. Mi función:",
+    "ru": "Я согласен(на), чтобы Open Flight опубликовал этот отзыв без моего имени. Моя роль:"
+  },
+  "evidence.privacy": {
+    "en": "We never ask for children’s names, photos or school records. Quotes come from adults and are published only with their consent.",
+    "es": "Nunca pedimos nombres, fotos ni expedientes de niños. Las citas son de personas adultas y solo se publican con su consentimiento.",
+    "ru": "Мы никогда не запрашиваем имена, фотографии или школьные данные детей. Отзывы дают взрослые, и мы публикуем их только с их согласия."
+  },
+  "evidence.printSheets": {
+    "en": "Print the protocol and the observation sheet",
+    "es": "Imprimir el protocolo y la hoja de observación",
+    "ru": "Распечатать порядок пилота и лист наблюдения"
+  },
+  "evidence.action": {
+    "en": "Offer a pilot",
+    "es": "Ofrece un piloto",
+    "ru": "Предложить пилот"
+  },
+  "pilot.who": {
+    "en": "Schools, libraries, museums and science centres that run sessions for children aged 8 to 12.",
+    "es": "Escuelas, bibliotecas, museos y centros de ciencia que organizan sesiones para niños y niñas de 8 a 12 años.",
+    "ru": "Школы, библиотеки, музеи и научные центры, которые проводят занятия для детей 8–12 лет."
+  },
+  "pilot.receive.0": {
+    "en": "A free workshop guide with its printable sheets, on A4 or US Letter.",
+    "es": "Una guía de taller gratuita con sus hojas para imprimir, en A4 o Carta.",
+    "ru": "Бесплатное руководство для занятия с листами для печати, A4 или US Letter."
+  },
+  "pilot.receive.1": {
+    "en": "The observation sheet and the steps below.",
+    "es": "La hoja de observación y los pasos de abajo.",
+    "ru": "Лист наблюдения и шаги ниже."
+  },
+  "pilot.receive.2": {
+    "en": "A short summary of each reviewed session. Your sessions are counted on this page.",
+    "es": "Un breve resumen de cada sesión revisada. Tus sesiones se cuentan en esta página.",
+    "ru": "Краткий отчёт по каждому проверенному занятию. Ваши занятия учитываются на этой странице."
+  },
+  "pilot.needs.0": {
+    "en": "Two or three groups within about four weeks, all with the same guide.",
+    "es": "Dos o tres grupos en unas cuatro semanas, todos con la misma guía.",
+    "ru": "Две или три группы примерно за четыре недели, все по одному руководству."
+  },
+  "pilot.needs.1": {
+    "en": "One adult who watches and fills in one sheet per group.",
+    "es": "Una persona adulta que observa y rellena una hoja por grupo.",
+    "ru": "Один взрослый, который наблюдает и заполняет один лист на группу."
+  },
+  "pilot.needs.2": {
+    "en": "No names or photos of children.",
+    "es": "Ningún nombre ni foto de menores.",
+    "ru": "Никаких имён и фотографий детей."
+  },
+  "pilot.cost": {
+    "en": "Free",
+    "es": "Gratis",
+    "ru": "Бесплатно"
+  },
+  "pilot.start": {
+    "en": "Write to us with your setting, the age group and the weeks that suit you.",
+    "es": "Escríbenos con tu centro, la edad del grupo y las semanas que te vienen bien.",
+    "ru": "Напишите нам, где вы проводите занятия, возраст группы и удобные недели."
+  },
+  "records.statusTitle": {
+    "en": "Credit and permission",
+    "es": "Autoría y permiso",
+    "ru": "Авторство и разрешение"
+  },
+  "records.summary": {
+    "en": "Print it, share it, adapt it or translate it for any non-commercial purpose, with the credit line below. It is not available for commercial use.",
+    "es": "Imprímelo, compártelo, adáptalo o tradúcelo con cualquier fin no comercial, con el texto de atribución de abajo. No está disponible para uso comercial.",
+    "ru": "Печатайте, распространяйте, изменяйте и переводите модель для любых некоммерческих целей, указывая авторство, как ниже. Для коммерческого использования она недоступна."
+  },
+  "records.red-dart": {
+    "en": "Foldable Flight credits the Red Dart to Lazar Krstić, and Red Bull reports that he refined his plane design. Permission: not given. We do not offer this design for commercial use.",
+    "es": "Foldable Flight atribuye el Red Dart a Lazar Krstić, y Red Bull informa de que él perfeccionó el diseño de su avión. Permiso: no concedido. No ofrecemos este diseño para uso comercial.",
+    "ru": "Foldable Flight называет автором Red Dart Лазара Крстича, а Red Bull сообщает, что он дорабатывал конструкцию своего самолёта. Разрешение: не получено. Мы не предлагаем эту модель для коммерческого использования."
+  },
+  "records.shaheen-shin": {
+    "en": "One secondary source, Foldable Flight, credits the Shaheen Shin to Shin Moo Joon. We have not confirmed the name elsewhere. Permission: not given. We do not offer this design for commercial use.",
+    "es": "Una fuente secundaria, Foldable Flight, atribuye el Shaheen Shin a Shin Moo Joon. No hemos confirmado el nombre en otra fuente. Permiso: no concedido. No ofrecemos este diseño para uso comercial.",
+    "ru": "Один вторичный источник, Foldable Flight, называет автором Shaheen Shin Шина Му Джуна. Подтверждения этого имени в других источниках мы не нашли. Разрешение: не получено. Мы не предлагаем эту модель для коммерческого использования."
+  },
+  "records.crescent-boomerang": {
+    "en": "The Crescent Boomerang’s designer is not established. Seunghoon Lee flew it, and his channel WePlay published the fold in 2018. Permission: not given. We do not offer this design for commercial use.",
+    "es": "No consta quién diseñó el Crescent Boomerang. Seunghoon Lee lo hizo volar, y su canal WePlay publicó el plegado en 2018. Permiso: no concedido. No ofrecemos este diseño para uso comercial.",
+    "ru": "Автор Crescent Boomerang не установлен. Его запускал Сынхун Ли, а его канал WePlay опубликовал схему складывания в 2018 году. Разрешение: не получено. Мы не предлагаем эту модель для коммерческого использования."
+  },
+  "records.sky-king": {
+    "en": "Takuo Toda’s association names him as the Sky King’s creator in its published profile. Permission: not given. We do not offer this design for commercial use.",
+    "es": "La asociación de Takuo Toda lo presenta como creador del Sky King en su perfil publicado. Permiso: no concedido. No ofrecemos este diseño para uso comercial.",
+    "ru": "Ассоциация Такуо Тоды в своём опубликованном профиле называет его создателем Sky King. Разрешение: не получено. Мы не предлагаем эту модель для коммерческого использования."
+  },
+  "records.licenseLink": {
+    "en": "License this design",
+    "es": "Licencia este diseño",
+    "ru": "Лицензировать модель"
+  },
+  "book.publishers": {
+    "en": "Publishers: request the rights sheet and sample spreads",
+    "es": "Editoriales: pidan la hoja de derechos y las dobles páginas de muestra",
+    "ru": "Издательствам: запросите описание прав и образцы разворотов"
+  },
+  "teachers.orgs": {
+    "en": "Academies, camps, sponsors and licences",
+    "es": "Academias, campamentos, patrocinio y licencias",
+    "ru": "Кружки, лагеря, спонсорство и лицензии"
+  },
+  "use.licensing": {
+    "en": "To sell or print our designs commercially, see the designs we license and how to ask.",
+    "es": "Para vender o imprimir nuestros diseños con fines comerciales, consulta qué diseños licenciamos y cómo pedirlo.",
+    "ru": "Чтобы продавать или печатать наши модели в коммерческих целях, посмотрите, какие модели мы лицензируем и как запросить лицензию."
+  },
+  "contact.sponsor": {
+    "en": "Sponsorship",
+    "es": "Patrocinio",
+    "ru": "Спонсорство"
+  },
+  "contact.academy": {
+    "en": "Academies and camps",
+    "es": "Academias y campamentos",
+    "ru": "Кружки и лагеря"
+  },
+  "contact.licence": {
+    "en": "Licensing a design",
+    "es": "Licencia de un diseño",
+    "ru": "Лицензия на модель"
+  },
+  "contact.unit": {
+    "en": "The classroom unit",
+    "es": "La unidad didáctica",
+    "ru": "Учебный модуль"
+  },
+  "contact.pilot": {
+    "en": "A pilot or an observed session",
+    "es": "Un piloto o una sesión observada",
+    "ru": "Пилот или наблюдение за занятием"
+  },
+  "terms.sponsors.price": {
+    "en": "About €1,000 for one school, or from €2,000 for three to five schools.",
+    "es": "Unos 1000 € para una escuela, o desde 2000 € para entre tres y cinco escuelas.",
+    "ru": "Около 1000 € за одну школу или от 2000 € за три–пять школ."
+  },
+  "terms.academies.price": {
+    "en": "€250 per centre per term, for one to three groups.",
+    "es": "250 € por centro y trimestre, para entre uno y tres grupos.",
+    "ru": "250 € за центр на триместр, для одной–трёх групп."
+  },
+  "terms.academies.term": {
+    "en": "One term, renewed in writing.",
+    "es": "Un trimestre, renovable por escrito.",
+    "ru": "Один триместр с письменным продлением."
+  },
+  "terms.licensing.price": {
+    "en": "A flat fee: from €500 for one use, from €2,000 for a campaign.",
+    "es": "Una tarifa fija: desde 500 € por un uso y desde 2000 € por una campaña.",
+    "ru": "Фиксированная плата: от 500 € за одно использование, от 2000 € за кампанию."
+  },
+  "terms.unit.teacher": {
+    "en": "€9 (planned price)",
+    "es": "9 € (precio previsto)",
+    "ru": "9 € (планируемая цена)"
+  },
+  "terms.unit.school": {
+    "en": "€19 (planned price)",
+    "es": "19 € (precio previsto)",
+    "ru": "19 € (планируемая цена)"
+  },
+  "org.sourceCheck": {
+    "en": "Two of the four sessions, the ring glider and the maple spinner, follow activities published by NASA. We will confirm their terms before we sell or license them.",
+    "es": "Dos de las cuatro sesiones, el planeador de anillo y la semilla giratoria, siguen actividades publicadas por la NASA. Confirmaremos sus condiciones antes de venderlas o licenciarlas.",
+    "ru": "Два из четырёх занятий, кольцеплан и кленовая крылатка, основаны на заданиях, опубликованных NASA. Мы уточним их условия, прежде чем продавать или лицензировать их."
+  }
+}

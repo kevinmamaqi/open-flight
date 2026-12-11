@@ -13,7 +13,7 @@
 import { workshops } from '../apps/editor/workshops.js'
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
-import { book, plates } from '../apps/editor/book/catalog.js'
+import { book, plateFor, plates } from '../apps/editor/book/catalog.js'
 import { fieldModel } from '../apps/editor/atlas-guide.js'
 import { liveries, makePlane, planeCatalog, sheetEdges, sheetSizes } from '../apps/editor/assets/planes/core.js'
 import { appearanceChoices, specimenPath } from '../apps/editor/model-appearance.js'
@@ -22,8 +22,9 @@ import { flightNoteLabels, flightNotesFor } from '../apps/editor/book/flight-not
 import { defaultPrintPath, plateSteps } from '../apps/editor/plate.js'
 import { selectionHash, singlePath } from '../apps/editor/print-and-play.js'
 import { publicPath, siteLocales } from '../apps/editor/site-navigation.js'
+import { contactTopics } from '../apps/editor/site-pages.js'
 import { localePath, webLocales } from './localize_site.mjs'
-import { basedOn, creditHtml, creditLine, designLicense, licenseScope } from '../apps/editor/design-license.js'
+import { basedOn, commercialRights, commercialStatus, creditHtml, creditLine, designLicense, licenseScope } from '../apps/editor/design-license.js'
 import { pageTools } from '../apps/editor/agent-tool-specs.js'
 import { balloonRoute } from '../apps/editor/book/chapters/paper-balloons.js'
 import { k3DefaultSpan, k3SpanRange } from '../packages/folded-butterfly/k3-dart.ts'
@@ -103,6 +104,8 @@ function summary(plate, domain) {
     lab: family === 'airplane' ? airplaneLab(model, domain).url : family === 'butterfly' ? butterflyLab(model, domain).url : null,
     license: designLicense.spdx,
     credit: L(lang => creditLine(model, lang)),
+    // Free non-commercial use covers every design; this says whether a commercial licence can be asked for.
+    commercialLicensing: commercialStatus(model),
   }
 }
 
@@ -181,6 +184,14 @@ function index(domain) {
       mcpTools: repository + '/blob/main/api/mcp-tools.json',
     },
     evidence: catalogEvidence,
+    organizations: {
+      page: L(lang => domain + publicPath('organizations', lang)),
+      licensing: L(lang => domain + publicPath('organizations/licensing', lang)),
+      evidence: L(lang => domain + publicPath('evidence', lang)),
+      contact: L(lang => domain + publicPath('contact', lang)),
+      topics: contactTopics,
+      note: 'Paid options for organisations: sponsorship, an academy licence, design licensing, the classroom unit and the book. The designs stay free for non-commercial use. Only designs whose commercialLicensing is "available" (or "after-source-check", once confirmed) can be licensed; record planes are "not-available". To ask, open the contact page with ?topic= and one of the topics keys, such as ?topic=licence. Never send children\'s names or photos.',
+    },
   }
 }
 
@@ -224,13 +235,14 @@ export function catalogOpenApi(domain, locales = siteLocales) {
         Parameter: parameter,
         ModelSummary: {
           type: 'object',
-          required: ['id', 'slug', 'family', 'chapter', 'name', 'summary', 'page', 'detail', 'image', 'printable', 'license', 'credit'],
+          required: ['id', 'slug', 'family', 'chapter', 'name', 'summary', 'page', 'detail', 'image', 'printable', 'license', 'credit', 'commercialLicensing'],
           properties: {
             id: { type: 'string', pattern: '^[ABF][1-9]$' }, slug: { type: 'string' }, family: { enum: ['airplane', 'butterfly', 'object'] },
             chapter: { type: 'string' }, name: localized, summary: localized, flight: localized, provenance: localized,
             basedOn: { oneOf: [{ type: 'null' }, localized] }, page: localized, detail: { type: 'string', format: 'uri' },
             image: { type: 'string', format: 'uri' }, printable: { type: 'object', required: papers, properties: Object.fromEntries(papers.map(p => [p, localized])) },
             lab: { oneOf: [{ type: 'null' }, localized] }, license: { const: designLicense.spdx }, credit: localized,
+            commercialLicensing: { enum: Object.keys(commercialRights) },
           },
         },
         ModelList: {
@@ -308,6 +320,13 @@ On every page, \`window.openflight\` lists and runs tools: \`await openflight.ca
 - Credit each design with its credit line, for example: ${creditLine('tupolev-tu144', 'en')}
 - For a changed design, say "Adapted from" and list your changes. Do not imply that Open Flight endorses it.
 - ${catalogEvidence.en}
+
+## For organisations
+
+- [Work with Open Flight](${domain}${publicPath('organizations', 'en')}): sponsorship, a licence for academies and camps, design licensing, the classroom unit and the book. Each offer says who it is for, what it includes, what it needs and how to ask. The designs stay free for non-commercial use.
+- [License a design](${domain}${publicPath('organizations/licensing', 'en')}): which designs can be licensed commercially. ${commercialRights['not-available'].map(model => plateFor(model).id).join(', ')} are not available: their original designers' credit or permission is not settled. ${commercialRights['after-source-check'].map(model => plateFor(model).id).join(', ')} can be licensed only after a source check of the activity or book they follow. Each model's \`commercialLicensing\` field says the same.
+- [Ask us](${domain}${publicPath('contact', 'en')}): add \`?topic=\` with ${['sponsor', 'academy', 'licence', 'unit', 'pilot', 'publishing'].map(topic => '`' + topic + '`').join(', ')} to preselect the subject. Never send children's names or photos.
+- [Evidence and pilots](${domain}${publicPath('evidence', 'en')}): observed group sessions, counted only from reviewed records, and how a school, library or museum can run a pilot of two or three classes.
 
 ## Run it yourself
 
