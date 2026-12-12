@@ -1,7 +1,7 @@
-import { planeCredits, creditText, creditLinks } from './credits.js?v=3049aef22306'
-import { backFaceWords, backKind, printSafeMm } from '../print-faces.js?v=3049aef22306'
-import { keelAt } from './geometry.js?v=3049aef22306'
-import { atLeastText, calibration, calibrationShort, ink as paperInk, lineStyle, muted as paperMuted, textMm } from '../brand/print.js?v=3049aef22306'
+import { planeCredits, creditText, creditLinks } from './credits.js?v=b8a09c3b1924'
+import { backFaceWords, backKind, printSafeMm } from '../print-faces.js?v=b8a09c3b1924'
+import { keelAt } from './geometry.js?v=b8a09c3b1924'
+import { atLeastText, calibration, calibrationShort, ink as paperInk, lineStyle, muted as paperMuted, textMm } from '../brand/print.js?v=b8a09c3b1924'
 
 export const esc = (value) =>
   String(value).replace(

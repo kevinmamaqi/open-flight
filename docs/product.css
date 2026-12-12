@@ -966,3 +966,38 @@
 .look-page .gallery-credit {
   display: none;
 }
+/* Branded kits (organizations.js): a looping turntable, then the concept renders. */
+.kit-video {
+  margin: var(--space-4) 0;
+}
+.kit-video video {
+  display: block;
+  width: 100%;
+  max-width: 60rem;
+  height: auto;
+  border: var(--line-hair) solid var(--color-rule);
+  background: var(--color-surface-sunken);
+}
+.kit-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+  gap: var(--space-4);
+  margin: var(--space-4) 0 0;
+  padding: 0;
+  list-style: none;
+}
+.kit-figure {
+  margin: 0;
+}
+.kit-grid img {
+  width: 100%;
+  border: var(--line-hair) solid var(--color-rule);
+}
+:is(.kit-figure, .kit-video) figcaption {
+  margin-top: var(--space-2);
+  color: var(--color-text-muted);
+  font-size: var(--text-xs);
+}
+:is(.kit-figure, .kit-video) .gallery-credit {
+  display: block;
+}

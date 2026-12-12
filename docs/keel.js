@@ -1,7 +1,7 @@
-import { foldArtwork, showFoldStep } from './fold-lesson.js?v=3049aef22306';
-import { currentLocale, localizedLinks } from "./atlas-nav.js?v=3049aef22306";
-import { keelSteps } from "./keel-guide.js?v=3049aef22306";
-import * as api from "./browser-workshop.js?v=3049aef22306";
+import { foldArtwork, showFoldStep } from './fold-lesson.js?v=b8a09c3b1924';
+import { currentLocale, localizedLinks } from "./atlas-nav.js?v=b8a09c3b1924";
+import { keelSteps } from "./keel-guide.js?v=b8a09c3b1924";
+import * as api from "./browser-workshop.js?v=b8a09c3b1924";
 
 const copy = {
   skip: [

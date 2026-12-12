@@ -1,5 +1,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { escapeHtml as e } from '../apps/editor/site-navigation.js'
 import { plates } from '../apps/editor/book/catalog.js'
 import { commercialRights, commercialStatus } from '../apps/editor/design-license.js'
 import { evidenceCounts, organizationRoutes } from '../apps/editor/organizations.js'
@@ -99,4 +101,49 @@ test('the pilot is an offer: who, what the host receives, what it needs, the cos
 test('Spanish and Russian pages link their own agent page', () => {
   for (const lang of ['es', 'ru']) assert.ok(renderProduct('organizations', lang).includes(`href="/${lang}/agents/"`), lang)
   assert.ok(renderProduct('organizations', 'en').includes('href="/agents/"'))
+})
+
+test('the branded-kit page shows fictional brands in the gallery, with credit and image data', () => {
+  for (const lang of ['en', 'es', 'ru']) {
+    const html = renderProduct('organizations/branded-kits', lang)
+    const figures = [...html.matchAll(/<figure class="gallery-figure kit-figure">([\s\S]*?)<\/figure><script type="application\/ld\+json">([^<]+)<\/script>/g)]
+    assert.equal(figures.length, 6, lang)
+    assert.ok(html.includes('<template id="gallery-ui">'), lang)
+    for (const [, inner, json] of figures) {
+      assert.match(inner, /<a class="gallery-link" href="(?:\.\.\/)+assets\/branded-kits\/[\w-]+\.webp" data-gallery="branded-kits"><img [^>]*alt="[^"]{40,}" width="\d+" height="\d+" loading="lazy"/, lang)
+      const data = JSON.parse(json)
+      assert.equal(data['@type'], 'ImageObject')
+      assert.ok([orgCopy['kits.credit.brand'][lang], orgCopy['kits.credit.placeholder'][lang]].includes(data.creditText), lang)
+      assert.ok(inner.includes(data.creditText), lang)
+      assert.ok(data.acquireLicensePage.includes('/organizations/licensing/'), lang)
+    }
+    assert.ok(html.includes(orgCopy['kits.galleryNote'][lang]), lang + ' says the brands are fictional')
+  }
+})
+
+test('the branded-kit video loads nothing until it plays and never autoplays by itself', () => {
+  const html = renderProduct('organizations/branded-kits', 'en')
+  const video = html.match(/<video[^>]*>/)[0]
+  for (const attr of ['controls', 'muted', 'loop', 'playsinline', 'preload="none"', 'data-motion-autoplay', 'poster="']) assert.ok(video.includes(attr), attr)
+  assert.doesNotMatch(video, /\sautoplay/)
+  assert.match(html, /<source src="[^"]+\.webm" type="video\/webm"><source src="[^"]+\.mp4" type="video\/mp4">/)
+  const nav = readFileSync(new URL('../apps/editor/atlas-nav.js', import.meta.url), 'utf8')
+  assert.match(nav, /prefers-reduced-motion: reduce/)
+})
+
+test('the branded-kit page uses the offer prices, asks through licence and sponsor, and stays honest', () => {
+  for (const lang of ['en', 'es', 'ru']) {
+    const html = renderProduct('organizations/branded-kits', lang)
+    for (const key of ['terms.licensing.price', 'terms.sponsors.price']) assert.ok(html.includes(orgCopy[key][lang]), key + ' ' + lang)
+    assert.match(html, /contact\/\?topic=licence/)
+    assert.match(html, /contact\/\?topic=sponsor/)
+    for (const key of ['kits.honest.0', 'kits.honest.1', 'kits.honest.2', 'kits.honest.3', 'kits.science']) assert.ok(html.includes(e(orgCopy[key][lang])), key + ' ' + lang)
+  }
+  // Visible words only: the alt text describes the render, the page copy makes no claim about sheet faces.
+  const text = renderProduct('organizations/branded-kits', 'en').replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<[^>]+>/g, ' ')
+  // Which face of the sheet becomes the wing tops is unsettled until a physical fold; say nothing about it.
+  assert.doesNotMatch(text, /wing tops?|underside|double-sided|page 2/i)
+  assert.doesNotMatch(text, /\b(?:flew|tested|measured|proven)\b/i)
+  for (const lang of ['en', 'es', 'ru']) for (const route of ['organizations', 'organizations/licensing', 'organizations/sponsors'])
+    assert.match(renderProduct(route, lang), /href="[./]*(?:es\/|ru\/)?organizations\/branded-kits\/"/, route + ' ' + lang + ' links to the branded-kit page')
 })

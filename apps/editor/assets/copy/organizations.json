@@ -1,4 +1,7 @@
 {
+  "_review": {
+    "note": "Branded-kits copy (kits.*, hub.kits, licensing.kits, sponsors.kits), added 12 December 2026. English is the source. The Spanish and Russian values here and the seven web-edition values in assets/copy/web are model drafts awaiting native review, like the rest of the added editions (web/glossary.json, reviewed: false). Olvara Air and Brightmoss Science Centre are fictional example brands and stay untranslated; airplane names stay in English."
+  },
   "org.who": {
     "en": "Who it is for",
     "es": "Para quién es",
@@ -83,6 +86,11 @@
     "en": "For publishers, kit makers, brands and events. A written licence for named designs.",
     "es": "Para editoriales, fabricantes de kits, marcas y eventos. Una licencia por escrito para diseños concretos.",
     "ru": "Для издательств, производителей наборов, брендов и мероприятий. Письменная лицензия на конкретные модели."
+  },
+  "hub.kits": {
+    "en": "For airlines, airports and brands. See a paper airplane in a fictional livery and ask for a render of yours.",
+    "es": "Para aerolíneas, aeropuertos y marcas. Mira un avión de papel con los colores de una marca ficticia y pide un render con los tuyos.",
+    "ru": "Для авиакомпаний, аэропортов и брендов. Посмотрите бумажный самолёт в цветах вымышленного бренда и запросите визуализацию в ваших."
   },
   "hub.unit": {
     "en": "For teachers and schools. Four lessons with slides, student sheets and assessment, in English and Spanish. Not on sale yet.",
@@ -193,6 +201,11 @@
     "en": "Ask about sponsorship",
     "es": "Pregunta por el patrocinio",
     "ru": "Спросить о спонсорстве"
+  },
+  "sponsors.kits": {
+    "en": "For events and campaigns, a branded kit puts your livery on the plane itself.",
+    "es": "Para eventos y campañas, un kit con tu marca pone tus colores en el propio avión.",
+    "ru": "Для мероприятий и кампаний брендированный набор переносит ваши цвета на сам самолёт."
   },
   "academies.title": {
     "en": "Flight Lab for academies and camps",
@@ -454,6 +467,11 @@
     "es": "Pide una licencia",
     "ru": "Запросить лицензию"
   },
+  "licensing.kits": {
+    "en": "Want your livery on the plane itself? A branded kit puts your logo and colours on a printable A1–A4 airplane.",
+    "es": "¿Quieres tus colores en el propio avión? Un kit con tu marca pone tu logotipo y tus colores en un avión A1–A4 imprimible.",
+    "ru": "Хотите ваши цвета на самом самолёте? Брендированный набор переносит ваш логотип и цвета на печатный самолёт A1–A4."
+  },
   "unit.title": {
     "en": "Flight Lab classroom unit",
     "es": "Unidad didáctica Flight Lab",
@@ -543,6 +561,266 @@
     "en": "Ask about the unit",
     "es": "Pregunta por la unidad",
     "ru": "Спросить о модуле"
+  },
+  "kits.title": {
+    "en": "Your brand on a paper plane people fold and fly",
+    "es": "Tu marca en un avión de papel que la gente dobla y lanza",
+    "ru": "Ваш бренд на бумажном самолёте, который люди складывают и запускают"
+  },
+  "kits.short": {
+    "en": "Branded kits",
+    "es": "Kits con tu marca",
+    "ru": "Брендированные наборы"
+  },
+  "kits.searchTitle": {
+    "en": "Branded paper airplane kits for airlines, airports and brands",
+    "es": "Kits de aviones de papel con tu marca para aerolíneas, aeropuertos y marcas",
+    "ru": "Брендированные наборы бумажных самолётов для авиакомпаний, аэропортов и брендов"
+  },
+  "kits.description": {
+    "en": "See a co-branded Open Flight paper airplane: a printable A4 Delta Comet in your livery for events, in-flight and in-store kits, sponsored school packs and campaigns.",
+    "es": "Mira un avión de papel de Open Flight con tu marca: un Delta Comet A4 imprimible con tus colores para eventos, kits a bordo y en tienda, paquetes escolares patrocinados y campañas.",
+    "ru": "Посмотрите, как выглядит бумажный самолёт Open Flight с вашим брендом: печатный A4 Delta Comet в ваших цветах для мероприятий, наборов на борту и в магазинах, спонсорских школьных комплектов и кампаний."
+  },
+  "kits.lede": {
+    "en": "We put your livery on a printable Open Flight airplane. People fold it from one sheet, fly it and learn why it flies. The examples below use fictional brands.",
+    "es": "Ponemos tus colores en un avión imprimible de Open Flight. La gente lo dobla a partir de una hoja, lo lanza y aprende por qué vuela. Los ejemplos de abajo usan marcas ficticias.",
+    "ru": "Мы наносим ваши цвета и логотип на печатный самолёт Open Flight. Его складывают из одного листа, запускают и узнают, почему он летит. В примерах ниже — вымышленные бренды."
+  },
+  "kits.action": {
+    "en": "Ask for a concept render of your brand",
+    "es": "Pide un render conceptual con tu marca",
+    "ru": "Запросить концепт-визуализацию с вашим брендом"
+  },
+  "kits.galleryTitle": {
+    "en": "What a branded kit looks like",
+    "es": "Así se ve un kit con tu marca",
+    "ru": "Как выглядит брендированный набор"
+  },
+  "kits.galleryNote": {
+    "en": "Concept renders of the A4 Delta Comet. Olvara Air and Brightmoss Science Centre are fictional example brands, not real companies.",
+    "es": "Renders conceptuales del Delta Comet A4. Olvara Air y Brightmoss Science Centre son marcas de ejemplo ficticias, no empresas reales.",
+    "ru": "Концепт-визуализации A4 Delta Comet. Olvara Air и Brightmoss Science Centre — вымышленные бренды для примера, а не настоящие компании."
+  },
+  "kits.videoFile": {
+    "en": "Download the video (MP4)",
+    "es": "Descarga el vídeo (MP4)",
+    "ru": "Скачать видео (MP4)"
+  },
+  "kits.whatTitle": {
+    "en": "What it is",
+    "es": "Qué es",
+    "ru": "Что это"
+  },
+  "kits.what": {
+    "en": "A printable Open Flight airplane in your colours, with your logo and name. We start from the A4 Delta Comet; the A1 Upper Deck, A2 Prairie Skipper and A3 Tailwind are also available.",
+    "es": "Un avión imprimible de Open Flight con tus colores, tu logotipo y tu nombre. Empezamos por el Delta Comet A4; también están disponibles el A1 Upper Deck, el A2 Prairie Skipper y el A3 Tailwind.",
+    "ru": "Печатный самолёт Open Flight в ваших цветах, с вашим логотипом и названием. Мы начинаем с A4 Delta Comet; также доступны A1 Upper Deck, A2 Prairie Skipper и A3 Tailwind."
+  },
+  "kits.uses.0": {
+    "en": "Events and stands: fold and launch on the spot.",
+    "es": "Eventos y stands: doblar y lanzar allí mismo.",
+    "ru": "Мероприятия и стенды: сложить и запустить прямо на месте."
+  },
+  "kits.uses.1": {
+    "en": "In-flight and in-store kits for children and families.",
+    "es": "Kits a bordo y en tienda para niños y familias.",
+    "ru": "Наборы на борту и в магазинах для детей и семей."
+  },
+  "kits.uses.2": {
+    "en": "Sponsored school packs that come with the free lessons.",
+    "es": "Paquetes escolares patrocinados que incluyen las lecciones gratuitas.",
+    "ru": "Спонсорские школьные комплекты вместе с бесплатными уроками."
+  },
+  "kits.uses.3": {
+    "en": "Campaigns, gifts and open days.",
+    "es": "Campañas, regalos y jornadas de puertas abiertas.",
+    "ru": "Кампании, подарки и дни открытых дверей."
+  },
+  "kits.science": {
+    "en": "Children still learn the science. Your brand appears on the plane and the pack cover, never on children’s worksheets.",
+    "es": "Los niños siguen aprendiendo la ciencia. Tu marca aparece en el avión y en la portada del paquete, nunca en las fichas de trabajo de los niños.",
+    "ru": "Дети по-прежнему изучают науку. Ваш бренд — на самолёте и на обложке набора, но никогда — на рабочих листах детей."
+  },
+  "kits.howTitle": {
+    "en": "How it works",
+    "es": "Cómo funciona",
+    "ru": "Как это работает"
+  },
+  "kits.steps.0": {
+    "en": "Send your logo (SVG or PNG) and two or three brand colours.",
+    "es": "Envía tu logotipo (SVG o PNG) y dos o tres colores de marca.",
+    "ru": "Пришлите логотип (SVG или PNG) и два-три фирменных цвета."
+  },
+  "kits.steps.1": {
+    "en": "We make a concept render and a proof sheet of your plane.",
+    "es": "Preparamos un render conceptual y una hoja de prueba de tu avión.",
+    "ru": "Мы делаем концепт-визуализацию и пробный лист вашего самолёта."
+  },
+  "kits.steps.2": {
+    "en": "You approve a printed sample before any print run.",
+    "es": "Apruebas una muestra impresa antes de cualquier tirada.",
+    "ru": "Вы утверждаете печатный образец до любого тиража."
+  },
+  "kits.steps.3": {
+    "en": "We agree a licence for your own printing, or a sponsorship of school packs.",
+    "es": "Acordamos una licencia para que imprimas tú, o un patrocinio de paquetes escolares.",
+    "ru": "Мы оформляем лицензию на вашу собственную печать или спонсорство школьных комплектов."
+  },
+  "kits.who": {
+    "en": "Airlines, airports, brands, museums and event organisers who want a hands-on giveaway with a science story.",
+    "es": "Aerolíneas, aeropuertos, marcas, museos y organizadores de eventos que quieren un obsequio práctico con una historia de ciencia.",
+    "ru": "Авиакомпании, аэропорты, бренды, музеи и организаторы мероприятий, которым нужен подарок, который можно сделать своими руками и в котором есть наука."
+  },
+  "kits.receive.0": {
+    "en": "A printable Open Flight airplane in your livery, with its folding guide.",
+    "es": "Un avión imprimible de Open Flight con tus colores, con su guía de plegado.",
+    "ru": "Печатный самолёт Open Flight в ваших цветах с инструкцией по складыванию."
+  },
+  "kits.receive.1": {
+    "en": "A concept render and a proof sheet before anything is printed.",
+    "es": "Un render conceptual y una hoja de prueba antes de imprimir nada.",
+    "ru": "Концепт-визуализацию и пробный лист до того, как что-либо будет напечатано."
+  },
+  "kits.receive.2": {
+    "en": "Print-ready files under a written licence, or printed class packs through a sponsorship.",
+    "es": "Archivos listos para imprimir con una licencia por escrito, o paquetes de aula impresos mediante un patrocinio.",
+    "ru": "Готовые к печати файлы по письменной лицензии или напечатанные комплекты для классов по спонсорскому соглашению."
+  },
+  "kits.needs.0": {
+    "en": "Your logo and colours, and the right to use them.",
+    "es": "Tu logotipo y tus colores, y el derecho a usarlos.",
+    "ru": "Ваш логотип и цвета, а также право их использовать."
+  },
+  "kits.needs.1": {
+    "en": "Your approval of a printed sample before any run.",
+    "es": "Tu aprobación de una muestra impresa antes de cualquier tirada.",
+    "ru": "Ваше утверждение печатного образца до любого тиража."
+  },
+  "kits.start": {
+    "en": "Send us your logo and colours. We reply with a concept render and a written proposal.",
+    "es": "Envíanos tu logotipo y tus colores. Te respondemos con un render conceptual y una propuesta por escrito.",
+    "ru": "Пришлите нам логотип и цвета. Мы ответим концепт-визуализацией и письменным предложением."
+  },
+  "kits.licence": {
+    "en": "Licence for kits you print",
+    "es": "Licencia para kits que imprimes tú",
+    "ru": "Лицензия на наборы, которые печатаете вы"
+  },
+  "kits.sponsor": {
+    "en": "Sponsored school packs",
+    "es": "Paquetes escolares patrocinados",
+    "ru": "Спонсорские школьные комплекты"
+  },
+  "kits.honestTitle": {
+    "en": "Good to know",
+    "es": "Conviene saber",
+    "ru": "Важно знать"
+  },
+  "kits.honest.0": {
+    "en": "These pictures are concept renders, not photographs of printed kits.",
+    "es": "Estas imágenes son renders conceptuales, no fotografías de kits impresos.",
+    "ru": "Эти изображения — концепт-визуализации, а не фотографии напечатанных наборов."
+  },
+  "kits.honest.1": {
+    "en": "We proof the sheet, and you approve a printed sample before any run.",
+    "es": "Revisamos la hoja con una prueba y apruebas una muestra impresa antes de cualquier tirada.",
+    "ru": "Мы проверяем лист на пробном оттиске, а вы утверждаете печатный образец до любого тиража."
+  },
+  "kits.honest.2": {
+    "en": "Branded kits use the A1–A4 airplanes only.",
+    "es": "Los kits con tu marca usan solo los aviones A1–A4.",
+    "ru": "Для брендированных наборов доступны только самолёты A1–A4."
+  },
+  "kits.honest.3": {
+    "en": "No Open Flight design has a recorded flight test or measurement yet.",
+    "es": "Ningún diseño de Open Flight tiene todavía una prueba de vuelo ni una medición registradas.",
+    "ru": "Ни у одной модели Open Flight пока нет записанного лётного испытания или измерения."
+  },
+  "kits.see": {
+    "en": "See what a branded kit looks like",
+    "es": "Mira cómo es un kit con tu marca",
+    "ru": "Посмотреть, как выглядит брендированный набор"
+  },
+  "kits.credit.brand": {
+    "en": "Concept render by Open Flight · fictional example brand",
+    "es": "Render conceptual de Open Flight · marca de ejemplo ficticia",
+    "ru": "Концепт-визуализация Open Flight · вымышленный бренд для примера"
+  },
+  "kits.credit.placeholder": {
+    "en": "Concept render by Open Flight · placeholder logo",
+    "es": "Render conceptual de Open Flight · logotipo de muestra",
+    "ru": "Концепт-визуализация Open Flight · логотип-заглушка"
+  },
+  "kits.caption.olvara-air-hero": {
+    "en": "Olvara Air on the A4 Delta Comet",
+    "es": "Olvara Air en el Delta Comet A4",
+    "ru": "Olvara Air на A4 Delta Comet"
+  },
+  "kits.caption.olvara-air-top": {
+    "en": "From above: the logo on each wing",
+    "es": "Desde arriba: el logotipo en cada ala",
+    "ru": "Вид сверху: логотип на каждом крыле"
+  },
+  "kits.caption.olvara-air-flying": {
+    "en": "From below: the name along the body",
+    "es": "Desde abajo: el nombre a lo largo del cuerpo",
+    "ru": "Вид снизу: название вдоль корпуса"
+  },
+  "kits.caption.olvara-air-sheet-a4": {
+    "en": "The printable A4 sheet, proofed before printing",
+    "es": "La hoja A4 imprimible, revisada con una prueba antes de imprimir",
+    "ru": "Печатный лист A4, проверяемый на пробном оттиске перед печатью"
+  },
+  "kits.caption.brightmoss-hero": {
+    "en": "A science centre example: Brightmoss",
+    "es": "Un ejemplo de centro de ciencia: Brightmoss",
+    "ru": "Пример научного центра: Brightmoss"
+  },
+  "kits.caption.your-logo-here-hero": {
+    "en": "The neutral template we start from",
+    "es": "La plantilla neutra de la que partimos",
+    "ru": "Нейтральный шаблон, с которого мы начинаем"
+  },
+  "kits.caption.olvara-air-turntable": {
+    "en": "Olvara Air, one slow turn (6-second loop, no sound)",
+    "es": "Olvara Air, un giro lento (bucle de 6 segundos, sin sonido)",
+    "ru": "Olvara Air, один медленный оборот (6-секундный цикл, без звука)"
+  },
+  "kits.alt.olvara-air-hero": {
+    "en": "A folded white paper delta-wing airplane on a pale floor, seen from the front left. Each wing carries a teal ring logo with a coral dot and a yellow bar; the fin edges are teal.",
+    "es": "Un avión de papel blanco de ala delta, doblado, sobre un suelo claro, visto desde delante a la izquierda. Cada ala lleva un logotipo de anillo verde azulado con un punto coral y una barra amarilla; los bordes de las aletas son verde azulado.",
+    "ru": "Сложенный белый бумажный самолёт с треугольным крылом на светлом полу, вид спереди слева. На каждом крыле — бирюзовое кольцо с коралловой точкой и жёлтой полоской; края килей бирюзовые."
+  },
+  "kits.alt.olvara-air-top": {
+    "en": "The same paper airplane seen from directly above: a long pointed nose and a ring logo near the back of each wing.",
+    "es": "El mismo avión de papel visto desde justo encima: un morro largo y puntiagudo y un logotipo de anillo cerca de la parte trasera de cada ala.",
+    "ru": "Тот же бумажный самолёт строго сверху: длинный острый нос и логотип-кольцо у задней части каждого крыла."
+  },
+  "kits.alt.olvara-air-flying": {
+    "en": "The paper airplane against a pale blue sky, seen from below and to the side. The underside is teal, and the body reads Olvara Air in front of a dark tail band with a coral stripe.",
+    "es": "El avión de papel sobre un cielo azul claro, visto desde abajo y de lado. La parte inferior es verde azulado y en el cuerpo se lee Olvara Air delante de una banda oscura en la cola con una franja coral.",
+    "ru": "Бумажный самолёт на фоне бледно-голубого неба, вид снизу и сбоку. Низ бирюзовый, на корпусе надпись Olvara Air перед тёмной полосой у хвоста с коралловой линией."
+  },
+  "kits.alt.olvara-air-sheet-a4": {
+    "en": "The front of the printable A4 sheet: dashed fold lines, numbered steps, a teal lower part, Olvara Air printed twice along the middle strip, a credit box and a 50 mm print check line.",
+    "es": "El anverso de la hoja A4 imprimible: líneas de plegado discontinuas, pasos numerados, una parte inferior verde azulado, Olvara Air impreso dos veces a lo largo de la franja central, un recuadro de créditos y una línea de 50 mm para comprobar la impresión.",
+    "ru": "Лицевая сторона печатного листа A4: пунктирные линии сгибов, пронумерованные шаги, бирюзовая нижняя часть, дважды напечатанное Olvara Air вдоль средней полосы, блок с указанием авторства и линия 50 мм для проверки масштаба печати."
+  },
+  "kits.alt.brightmoss-hero": {
+    "en": "The same paper airplane in green: each wing carries a hexagon logo with three dark dots and a lime leaf.",
+    "es": "El mismo avión de papel en verde: cada ala lleva un logotipo hexagonal con tres puntos oscuros y una hoja verde lima.",
+    "ru": "Тот же бумажный самолёт в зелёном цвете: на каждом крыле — шестиугольный логотип с тремя тёмными точками и листом цвета лайма."
+  },
+  "kits.alt.your-logo-here-hero": {
+    "en": "The same paper airplane with a dashed blue box reading Your logo here on each wing and blue fin edges.",
+    "es": "El mismo avión de papel con un recuadro azul discontinuo que dice Your logo here en cada ala y bordes de aletas azules.",
+    "ru": "Тот же бумажный самолёт с синей пунктирной рамкой с надписью Your logo here на каждом крыле и синими краями килей."
+  },
+  "kits.alt.olvara-air-turntable": {
+    "en": "A slow turn of the Olvara Air paper airplane on a pale floor.",
+    "es": "El avión de papel de Olvara Air gira despacio sobre un suelo claro.",
+    "ru": "Бумажный самолёт Olvara Air медленно поворачивается на светлом полу."
   },
   "evidence.title": {
     "en": "Evidence and pilots",

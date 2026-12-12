@@ -1,15 +1,15 @@
-import { mountZoom, zoomMarkup, zoomWords } from './viewer-zoom.js?v=3049aef22306'
-import { specimenPath, appearanceChoices } from './model-appearance.js?v=3049aef22306'
-import { bookFromStudio, studioForBookSheet } from './model-studio.js?v=3049aef22306'
-import { sheetIdFor, sheetPath } from './family-sheets.js?v=3049aef22306'
-import { flightObjects } from './assets/objects/activities.js?v=3049aef22306'
-import { objectIds, coloredPacket } from './assets/objects/appearance.js?v=3049aef22306'
-import { escapeHtml as e } from './site-navigation.js?v=3049aef22306'
+import { mountZoom, zoomMarkup, zoomWords } from './viewer-zoom.js?v=b8a09c3b1924'
+import { specimenPath, appearanceChoices } from './model-appearance.js?v=b8a09c3b1924'
+import { bookFromStudio, studioForBookSheet } from './model-studio.js?v=b8a09c3b1924'
+import { sheetIdFor, sheetPath } from './family-sheets.js?v=b8a09c3b1924'
+import { flightObjects } from './assets/objects/activities.js?v=b8a09c3b1924'
+import { objectIds, coloredPacket } from './assets/objects/appearance.js?v=b8a09c3b1924'
+import { escapeHtml as e } from './site-navigation.js?v=b8a09c3b1924'
 
-import { sketchMarkup, mountSketch } from './model-sketch.js?v=3049aef22306'
-import { studioOrigins } from './studio-origins.js?v=3049aef22306'
-import { k3Facts, k3SpanRange } from './assets/atlas/k3-facts.js?v=3049aef22306'
-import { browserK3Pdf, labExportLocale } from './lab-print-browser.js?v=3049aef22306'
+import { sketchMarkup, mountSketch } from './model-sketch.js?v=b8a09c3b1924'
+import { studioOrigins } from './studio-origins.js?v=b8a09c3b1924'
+import { k3Facts, k3SpanRange } from './assets/atlas/k3-facts.js?v=b8a09c3b1924'
+import { browserK3Pdf, labExportLocale } from './lab-print-browser.js?v=b8a09c3b1924'
 
 const benchLabels = {
   en: ['Model', 'Flight path', 'Customize', 'Wingspan', 'Book uses the standard span', 'Build settings'],
@@ -239,8 +239,8 @@ export function mountWorkbench(root) {
     if (!steps.length || !id.includes('-') || lessonPaper === paper.value) return
     const requested = paper.value
     const [{ makePlane }, { foldSvg }] = await Promise.all([
-      import('./assets/planes/core.js?v=3049aef22306'),
-      import('./assets/planes/guide.js?v=3049aef22306'),
+      import('./assets/planes/core.js?v=b8a09c3b1924'),
+      import('./assets/planes/guide.js?v=b8a09c3b1924'),
     ])
     if (paper.value !== requested) return
     const plan = makePlane({ model_id: id, paper: requested }, lang)
@@ -284,7 +284,7 @@ export function mountWorkbench(root) {
     const version = ++revision
     mode = 'orbit'
     try {
-      opening ??= import('./model-viewer.js?v=3049aef22306').then(({ createViewer }) =>
+      opening ??= import('./model-viewer.js?v=b8a09c3b1924').then(({ createViewer }) =>
         createViewer($('.model-canvas'), id, lang, (fraction, active) => {
           slider.value = Math.round(fraction * 100)
           slider.setAttribute('aria-valuetext', slider.value + ' %')
@@ -310,7 +310,7 @@ export function mountWorkbench(root) {
     const version = ++posterRevision
     let url = base + specimenPath(id, paint)
     if (customSpan()) {
-      const api = await import('./browser-workshop.js?v=3049aef22306')
+      const api = await import('./browser-workshop.js?v=b8a09c3b1924')
       if (version !== posterRevision) return
       const plan = api.makeK3({ species: id, appearance_id: paint, span_mm: +span.value })
       url = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(api.k3FinishedSvg(plan))
@@ -396,12 +396,12 @@ export function mountWorkbench(root) {
     event.preventDefault()
     status.textContent = t[15]
     try {
-      const { loadAppearanceSheet } = await import('./appearance-sheet-browser.js?v=3049aef22306')
+      const { loadAppearanceSheet } = await import('./appearance-sheet-browser.js?v=b8a09c3b1924')
       const name =
         [sheet, paint, ...(customSpan() ? [span.value + 'mm'] : []), paper.value, labExportLocale ?? lang].join('-') + '.pdf'
       let bytes
       if (customSpan()) {
-        const api = await import('./browser-workshop.js?v=3049aef22306')
+        const api = await import('./browser-workshop.js?v=b8a09c3b1924')
         const plan = api.makeK3({
           species: id,
           span_mm: +span.value,

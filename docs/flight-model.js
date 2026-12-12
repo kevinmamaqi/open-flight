@@ -1,4 +1,4 @@
-import { circuitWords } from './flight-circuit-copy.js?v=3049aef22306'
+import { circuitWords } from './flight-circuit-copy.js?v=b8a09c3b1924'
 
 const radians = Math.PI / 180
 const clamp = (value, min, max) => Math.min(max, Math.max(min, value))

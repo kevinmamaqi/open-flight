@@ -1,12 +1,33 @@
-import { breadcrumbs, navHref, navigationLinks, siteHeader, siteLabels, siteLocales, toolTrail } from './site-navigation.js?v=3049aef22306'
-import { movedPage, previousHome, workshopHome } from './assets/workshop-address.js?v=3049aef22306'
-import { exposeSiteTools } from './agent-tools.js?v=3049aef22306'
+import { breadcrumbs, navHref, navigationLinks, siteHeader, siteLabels, siteLocales, toolTrail } from './site-navigation.js?v=b8a09c3b1924'
+import { movedPage, previousHome, workshopHome } from './assets/workshop-address.js?v=b8a09c3b1924'
+import { exposeSiteTools } from './agent-tools.js?v=b8a09c3b1924'
 
 // Agents can list, read and credit every design from any page (llms.txt explains how).
 exposeSiteTools()
 
 // Pages with a picture gallery load the lightbox; every other page skips its code and styles.
-if (document.querySelector('a[data-gallery]') && document.getElementById('gallery-ui')) import('./lightbox.js?v=3049aef22306')
+if (document.querySelector('a[data-gallery]') && document.getElementById('gallery-ui')) import('./lightbox.js?v=b8a09c3b1924')
+
+// A muted demo loop (preload="none") starts only on screen and only without a reduced-motion
+// preference. Once the reader pauses it, it stays under their control.
+const stillPlease = matchMedia('(prefers-reduced-motion: reduce)')
+for (const video of document.querySelectorAll('video[data-motion-autoplay]')) {
+  if (stillPlease.matches || !('IntersectionObserver' in window)) continue
+  let autoPause = false
+  const watch = new IntersectionObserver(([entry]) => {
+    if (stillPlease.matches) return
+    if (entry.isIntersecting) video.play().catch(() => {})
+    else if (!video.paused) {
+      autoPause = true
+      video.pause()
+    }
+  }, { threshold: 0.5 })
+  video.addEventListener('pause', () => {
+    if (autoPause) autoPause = false
+    else watch.disconnect()
+  })
+  watch.observe(video)
+}
 
 if (location.href.startsWith(previousHome)) {
   let keepPrevious = new URLSearchParams(location.search).get('previous') === '1'

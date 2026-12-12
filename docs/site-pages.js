@@ -1,22 +1,22 @@
-import localizedCopy from "./assets/copy/site-pages.json?v=3049aef22306" with { type: "json" }
-import { book, chapterById, chapterLabel, chapters, plateById, plateFor, plates } from './book/catalog.js?v=3049aef22306'
-import { fieldModel } from './atlas-guide.js?v=3049aef22306'
-import { specimenPath } from './model-appearance.js?v=3049aef22306'
-import { workshopHome } from './assets/workshop-address.js?v=3049aef22306'
-import { defaultPrintPath, plateMarkup, plateSteps } from './plate.js?v=3049aef22306'
-import { chapterBody as writtenChapter, contestScorecard, contestWords } from './book/render-chapter.js?v=3049aef22306'
-import { singlePath } from './print-and-play.js?v=3049aef22306'
-import { balloonArt, balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=3049aef22306'
-import { balloonBody } from './book/render-paper-balloons.js?v=3049aef22306'
-import { availableIn, breadcrumbs, escapeHtml as e, navHref, pageLabel, publicPath, siteFooter, siteHeader, siteLabels, siteLocales } from './site-navigation.js?v=3049aef22306'
-import { readingTogether } from './site-home.js?v=3049aef22306'
-import { useBody, useWords } from './use-page.js?v=3049aef22306'
-import { basedOn, creditLine, designLicense, designPage } from './design-license.js?v=3049aef22306'
-import { specimenPath as specimen } from './model-appearance.js?v=3049aef22306'
-import { workshopBody, workshopCard, workshopFor, workshopRoutes, workshops, workshopWords, hostQuestions } from './workshops.js?v=3049aef22306'
-import { organizationPage, organizationRoutes, printableRoutes } from './organizations.js?v=3049aef22306'
-import orgCopy from './assets/copy/organizations.json?v=3049aef22306' with { type: 'json' }
-import { galleryDialog, galleryFigure, galleryText, ownCredit, ownRights } from './image-gallery.js?v=3049aef22306'
+import localizedCopy from "./assets/copy/site-pages.json?v=b8a09c3b1924" with { type: "json" }
+import { book, chapterById, chapterLabel, chapters, plateById, plateFor, plates } from './book/catalog.js?v=b8a09c3b1924'
+import { fieldModel } from './atlas-guide.js?v=b8a09c3b1924'
+import { specimenPath } from './model-appearance.js?v=b8a09c3b1924'
+import { workshopHome } from './assets/workshop-address.js?v=b8a09c3b1924'
+import { defaultPrintPath, plateMarkup, plateSteps } from './plate.js?v=b8a09c3b1924'
+import { chapterBody as writtenChapter, contestScorecard, contestWords } from './book/render-chapter.js?v=b8a09c3b1924'
+import { singlePath } from './print-and-play.js?v=b8a09c3b1924'
+import { balloonArt, balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=b8a09c3b1924'
+import { balloonBody } from './book/render-paper-balloons.js?v=b8a09c3b1924'
+import { availableIn, breadcrumbs, escapeHtml as e, navHref, pageLabel, publicPath, siteFooter, siteHeader, siteLabels, siteLocales } from './site-navigation.js?v=b8a09c3b1924'
+import { readingTogether } from './site-home.js?v=b8a09c3b1924'
+import { useBody, useWords } from './use-page.js?v=b8a09c3b1924'
+import { basedOn, creditLine, designLicense, designPage } from './design-license.js?v=b8a09c3b1924'
+import { specimenPath as specimen } from './model-appearance.js?v=b8a09c3b1924'
+import { workshopBody, workshopCard, workshopFor, workshopRoutes, workshops, workshopWords, hostQuestions } from './workshops.js?v=b8a09c3b1924'
+import { organizationPage, organizationRoutes, printableRoutes } from './organizations.js?v=b8a09c3b1924'
+import orgCopy from './assets/copy/organizations.json?v=b8a09c3b1924' with { type: 'json' }
+import { galleryDialog, galleryFigure, galleryText, ownCredit, ownRights } from './image-gallery.js?v=b8a09c3b1924'
 
 const w = (en, es, ru) => ({ en, es, ru })
 

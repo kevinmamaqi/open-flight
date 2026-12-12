@@ -1,6 +1,6 @@
-import localizedCopy from "../../assets/copy/book/plates/F1.json?v=3049aef22306" with { type: "json" }
+import localizedCopy from "../../assets/copy/book/plates/F1.json?v=b8a09c3b1924" with { type: "json" }
 // Plate F1, Ring glider (NASA/JPL classroom design). Spanish and Russian need a native read.
-import { objectData } from '../figures/object-data.js?v=3049aef22306'
+import { objectData } from '../figures/object-data.js?v=b8a09c3b1924'
 
 const w = (en, es, ru) => ({ en, es, ru })
 const r = objectData.ring.letter

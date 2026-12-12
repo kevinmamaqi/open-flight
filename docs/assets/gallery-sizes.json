@@ -74,5 +74,12 @@
  "assets/planes/field/tupolev-tu144.svg": [470, 210],
  "assets/objects/ring.svg": [522, 150],
  "assets/objects/samara.svg": [132, 42],
- "assets/objects/tandem.svg": [162, 90]
+ "assets/objects/tandem.svg": [162, 90],
+ "assets/branded-kits/brightmoss-hero.webp": [1600, 1067],
+ "assets/branded-kits/olvara-air-flying.webp": [1600, 1067],
+ "assets/branded-kits/olvara-air-hero.webp": [1600, 1067],
+ "assets/branded-kits/olvara-air-sheet-a4.webp": [1131, 1600],
+ "assets/branded-kits/olvara-air-top.webp": [1200, 1600],
+ "assets/branded-kits/olvara-air-turntable.webp": [960, 600],
+ "assets/branded-kits/your-logo-here-hero.webp": [1600, 1067]
 }

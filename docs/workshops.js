@@ -1,12 +1,12 @@
-import localizedCopy from "./assets/copy/workshops.json?v=3049aef22306" with { type: "json" }
+import localizedCopy from "./assets/copy/workshops.json?v=b8a09c3b1924" with { type: "json" }
 // Four ready-to-run workshops for teachers, librarians, museum educators and club leaders.
 // Each has a printable guide (host sheet, team log, talk and follow-up) at /teachers/<slug>/.
 // Timings, group sizes and preparation are planning figures: no session has been observed yet.
-import { plateById } from './book/catalog.js?v=3049aef22306'
-import { specimenPath } from './model-appearance.js?v=3049aef22306'
-import { singlePath } from './print-and-play.js?v=3049aef22306'
-import { escapeHtml as e, publicPath, siteLabels } from './site-navigation.js?v=3049aef22306'
-import { creditLine } from './design-license.js?v=3049aef22306'
+import { plateById } from './book/catalog.js?v=b8a09c3b1924'
+import { specimenPath } from './model-appearance.js?v=b8a09c3b1924'
+import { singlePath } from './print-and-play.js?v=b8a09c3b1924'
+import { escapeHtml as e, publicPath, siteLabels } from './site-navigation.js?v=b8a09c3b1924'
+import { creditLine } from './design-license.js?v=b8a09c3b1924'
 
 const link = (href, label, cls = '') => `<a href="${e(href)}"${cls ? ' class="' + cls + '"' : ''}>${e(label)}</a>`
 
