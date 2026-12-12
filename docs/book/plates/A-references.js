@@ -1,4 +1,4 @@
-import localizedCopy from "../../assets/copy/book/plates/A-references.json?v=ece76a4d22c3" with { type: "json" }
+import localizedCopy from "../../assets/copy/book/plates/A-references.json?v=3049aef22306" with { type: "json" }
 // Sources shared by the airplane plates A1–A8. Cite and link; never reproduce third-party diagrams.
 // Reuse status per evidence/2026-11-25-book-orientation/02-references.md §3.
 // Editor: confirm the Torres and Mueller DOI and the Polhamus NTRS record before print.

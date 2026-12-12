@@ -7,10 +7,10 @@
 // assets/copy/web). Intrinsic sizes come from assets/gallery-sizes.json
 // (bun scripts/build_gallery_sizes.mjs). Captions, credits and licences come from the data that
 // already owns them: book/photos.js, model-origins.js, design-license.js and the SVG notices.
-import copy from './assets/copy/gallery.json?v=ece76a4d22c3' with { type: 'json' }
-import sizes from './assets/gallery-sizes.json?v=ece76a4d22c3' with { type: 'json' }
-import { workshopHome } from './assets/workshop-address.js?v=ece76a4d22c3'
-import { publicPath } from './site-navigation.js?v=ece76a4d22c3'
+import copy from './assets/copy/gallery.json?v=3049aef22306' with { type: 'json' }
+import sizes from './assets/gallery-sizes.json?v=3049aef22306' with { type: 'json' }
+import { workshopHome } from './assets/workshop-address.js?v=3049aef22306'
+import { publicPath } from './site-navigation.js?v=3049aef22306'
 
 const e = value => String(value).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c])
 const formats = { webp: 'image/webp', jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png', svg: 'image/svg+xml' }

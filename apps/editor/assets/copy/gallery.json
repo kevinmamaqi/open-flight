@@ -1,6 +1,6 @@
 {
   "_review": {
-    "note": "Image gallery copy, added 12 December 2026. English is the source. The Spanish and Russian values here and the seven web-edition values in assets/copy/web are model drafts awaiting native review, like the rest of the added editions (web/glossary.json, reviewed: false). Book titles inside the alt text stay in English because the preview pages are in English."
+    "note": "Image gallery copy, added 12 December 2026. English is the source. The Spanish and Russian values here and the seven web-edition values in assets/copy/web are model drafts awaiting native review, like the rest of the added editions (web/glossary.json, reviewed: false). Book titles inside the alt text stay in English because the preview pages are in English. The four alt.photo entries (aircraft photographs on A1–A4, added the same day) describe only what the photograph shows and name no aircraft type; the visible caption names it."
   },
   "ui.viewer": {
     "en": "Image viewer",
@@ -126,5 +126,25 @@
     "en": "Full-size maple spinner pattern with two clip positions and a dotted edge to curl.",
     "es": "Plantilla a tamaño real de la semilla giratoria, con dos posiciones para el clip y un borde punteado para curvar.",
     "ru": "Шаблон кленовой крылатки в натуральную величину: два места для скрепки и пунктирный край, который нужно подогнуть."
+  },
+  "alt.photo.boeing-747": {
+    "en": "A large four-engined jet airliner seen head-on on a runway, with a hump above the cockpit and two engines under each wing.",
+    "es": "Un gran avión de pasajeros de cuatro motores visto de frente en una pista, con una joroba sobre la cabina de mando y dos motores bajo cada ala.",
+    "ru": "Большой четырёхмоторный реактивный лайнер на взлётной полосе, вид спереди: горб над кабиной и по два двигателя под каждым крылом."
+  },
+  "alt.photo.douglas-dc3": {
+    "en": "A silver twin-propeller airliner in a blue sky above white clouds, seen from below with its long, tapered wings spread.",
+    "es": "Un avión plateado de dos hélices en un cielo azul sobre nubes blancas, visto desde abajo con sus alas largas y estrechas extendidas.",
+    "ru": "Серебристый двухвинтовой самолёт в синем небе над белыми облаками, вид снизу с раскинутыми длинными сужающимися крыльями."
+  },
+  "alt.photo.ilyushin-il62": {
+    "en": "A long silver jet airliner parked on grass, with a T-shaped tail and two pairs of engines mounted beside the tail.",
+    "es": "Un largo avión de pasajeros plateado aparcado sobre la hierba, con cola en T y dos pares de motores junto a la cola.",
+    "ru": "Длинный серебристый реактивный лайнер на траве: Т-образный хвост и две пары двигателей по бокам у хвоста."
+  },
+  "alt.photo.tupolev-tu144": {
+    "en": "A white supersonic airliner with a long pointed nose and a delta wing, displayed on grass among other parked airliners.",
+    "es": "Un avión de pasajeros supersónico blanco con morro largo y puntiagudo y ala delta, expuesto sobre la hierba entre otros aviones aparcados.",
+    "ru": "Белый сверхзвуковой лайнер с длинным заострённым носом и треугольным крылом стоит на траве среди других самолётов."
   }
 }

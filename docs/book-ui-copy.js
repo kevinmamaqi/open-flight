@@ -1,4 +1,4 @@
-import copy from './assets/copy/book-ui-copy.json?v=ece76a4d22c3' with { type: 'json' }
+import copy from './assets/copy/book-ui-copy.json?v=3049aef22306' with { type: 'json' }
 
 export const builderCopy = {
   en: {

@@ -1,8 +1,8 @@
-import localizedCopy from "../../assets/copy/book/plates/A6.json?v=ece76a4d22c3" with { type: "json" }
+import localizedCopy from "../../assets/copy/book/plates/A6.json?v=3049aef22306" with { type: "json" }
 // Plate A6 · Sky Raft, Open Flight's version of the Shaheen Shin credited to Shin Moo Joon. Content contract: ../README.md.
 // Numbers come from figures/airplane-balance.js (A4, cut border, 80 g/m²): estimates, not measurements.
 // Facts and sources: docs/research/unusual-flyer-sources.md. Spanish (tú) and Russian (вы) need a native read.
-import { references as shared } from './A-references.js?v=ece76a4d22c3'
+import { references as shared } from './A-references.js?v=3049aef22306'
 
 export default {
   id: 'A6',

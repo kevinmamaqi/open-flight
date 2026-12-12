@@ -1,17 +1,17 @@
-import localizedCopy from "./assets/copy/site-home.json?v=ece76a4d22c3" with { type: "json" }
+import localizedCopy from "./assets/copy/site-home.json?v=3049aef22306" with { type: "json" }
 // The home page is the book's cover and front door. It shows the book, how a sheet becomes a
 // flight, where each reader starts (families, teachers, publishers and press, the curious), every
 // model, and the chapters. Chapter 1, "One sheet", is set on the page itself. The header comes
 // from site-navigation.js at build time.
-import { appendix, book, chapterLabel, chapters, plates } from './book/catalog.js?v=ece76a4d22c3'
-import { balloonArt, balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=ece76a4d22c3'
-import { openerPhoto } from './book/render-chapter.js?v=ece76a4d22c3'
-import { photoCredit, photoFor, photoPath } from './book/photos.js?v=ece76a4d22c3'
-import { fieldModel } from './atlas-guide.js?v=ece76a4d22c3'
-import { specimenPath } from './model-appearance.js?v=ece76a4d22c3'
-import { readySetById } from './print-and-play.js?v=ece76a4d22c3'
-import { workshopHome } from './assets/workshop-address.js?v=ece76a4d22c3'
-import { availableIn, escapeHtml as e, publicPath, siteFooter, siteLabels, siteLocales } from './site-navigation.js?v=ece76a4d22c3'
+import { appendix, book, chapterLabel, chapters, plates } from './book/catalog.js?v=3049aef22306'
+import { balloonArt, balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=3049aef22306'
+import { openerPhoto } from './book/render-chapter.js?v=3049aef22306'
+import { photoCredit, photoFor, photoPath } from './book/photos.js?v=3049aef22306'
+import { fieldModel } from './atlas-guide.js?v=3049aef22306'
+import { specimenPath } from './model-appearance.js?v=3049aef22306'
+import { readySetById } from './print-and-play.js?v=3049aef22306'
+import { workshopHome } from './assets/workshop-address.js?v=3049aef22306'
+import { availableIn, escapeHtml as e, publicPath, siteFooter, siteLabels, siteLocales } from './site-navigation.js?v=3049aef22306'
 
 const copy = {
   // Cover

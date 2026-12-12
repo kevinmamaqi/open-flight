@@ -66,6 +66,7 @@ workshop_files = {
     'model-origins.js', 'model-map.js', 'model-map.css', 'model-appearance.js', 'model-studio.js',
     'studio-origins.js', 'appearance-sheet-browser.js', 'book-reader.js', 'assets/book/art-catalog.json', 'assets/origins/world-land.png',
     'assets/origins/world-land.svg', 'assets/origins/NOTICES.txt', 'assets/origins/orenburg-mig-15bis.jpg', 'assets/origins/rf-8a-crusader.jpg',
+    *[f'assets/origins/{model}.webp' for model in ('boeing-747', 'douglas-dc3', 'ilyushin-il62', 'tupolev-tu144')],
     'book-model.js', 'book-metrics.js', 'book-size.js', 'book-size-data.js', 'book-ui-copy.js',
     'classroom.html', 'classroom.js', 'classroom-plan.js', 'classroom.css',
     'assets/book/pdf.min.mjs', 'assets/book/pdf.worker.min.mjs', 'assets/book/pdfjs-dist-LICENSE.txt',

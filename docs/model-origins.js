@@ -1,6 +1,6 @@
-import localizedCopy from "./assets/copy/model-origins.json?v=ece76a4d22c3" with { type: "json" }
-import flyingObjectCopy from './assets/copy/flying-object-map.json?v=ece76a4d22c3' with { type: 'json' };
-import { aircraftHeritage } from './assets/planes/heritage.js?v=ece76a4d22c3';
+import localizedCopy from "./assets/copy/model-origins.json?v=3049aef22306" with { type: "json" }
+import flyingObjectCopy from './assets/copy/flying-object-map.json?v=3049aef22306' with { type: 'json' };
+import { aircraftHeritage } from './assets/planes/heritage.js?v=3049aef22306';
 
 const location = (id, kind, lat, lon, label, place, date) => ({
   id, kind, lat, lon, label, place, date,
@@ -93,6 +93,13 @@ const origins = {
     model: localizedCopy["origins.boeing-747.model"],
     story: localizedCopy["origins.boeing-747.story"],
     discovery: localizedCopy["origins.boeing-747.discovery"],
+    // A photograph of the real aircraft type (assets/origins); downloaded 12 December 2026.
+    illustration: {
+      file: 'boeing-747.webp',
+      caption: localizedCopy["origins.boeing-747.illustration.caption"],
+      credit: 'Steve001 · Pixabay Content License',
+      url: 'https://pixabay.com/photos/flight-boeing-747-aircraft-airport-3979719/',
+    },
     people: [
       person(localizedCopy["origins.boeing-747.people.0.0"], designLead),
       person(localizedCopy["origins.boeing-747.people.1.0"], testPilot),
@@ -112,6 +119,12 @@ const origins = {
     model: localizedCopy["origins.douglas-dc3.model"],
     story: localizedCopy["origins.douglas-dc3.story"],
     discovery: localizedCopy["origins.douglas-dc3.discovery"],
+    illustration: {
+      file: 'douglas-dc3.webp',
+      caption: localizedCopy["origins.douglas-dc3.illustration.caption"],
+      credit: 'TitusStaunton · Pixabay Content License',
+      url: 'https://pixabay.com/photos/dc-3-aircraft-vintage-airplane-4500304/',
+    },
     people: [
       person(localizedCopy["origins.douglas-dc3.people.0.0"],
         localizedCopy["origins.douglas-dc3.people.0.1"]),
@@ -130,6 +143,13 @@ const origins = {
     model: localizedCopy["origins.ilyushin-il62.model"],
     story: localizedCopy["origins.ilyushin-il62.story"],
     discovery: localizedCopy["origins.ilyushin-il62.discovery"],
+    // Neither Pixabay nor Pexels had an Il-62 on 12 December 2026, so this one is from Commons.
+    illustration: {
+      file: 'ilyushin-il62.webp',
+      caption: localizedCopy["origins.ilyushin-il62.illustration.caption"],
+      credit: 'Leremin · CC BY-SA 4.0',
+      url: 'https://commons.wikimedia.org/wiki/File:Il62_Monino.jpg',
+    },
     people: [
       person(localizedCopy["origins.ilyushin-il62.people.0.0"], designLead),
       person(localizedCopy["origins.ilyushin-il62.people.1.0"], testPilot),
@@ -148,6 +168,12 @@ const origins = {
     model: localizedCopy["origins.tupolev-tu144.model"],
     story: localizedCopy["origins.tupolev-tu144.story"],
     discovery: localizedCopy["origins.tupolev-tu144.discovery"],
+    illustration: {
+      file: 'tupolev-tu144.webp',
+      caption: localizedCopy["origins.tupolev-tu144.illustration.caption"],
+      credit: 'Nik Oak · Pexels License',
+      url: 'https://www.pexels.com/photo/supersonic-passenger-airliner-in-a-museum-19390224/',
+    },
     people: [
       person(localizedCopy["origins.tupolev-tu144.people.0.0"], testPilot),
     ],

@@ -70,7 +70,7 @@ test('chapter photographs carry their credit and licence', () => {
 })
 
 test('model pages show their picture with credit and licence', () => {
-  const plane = figures(renderProduct('airplanes/boeing-747', 'en'))[0]
+  const plane = figures(renderProduct('airplanes/boeing-747', 'en'))[1]
   assert.match(plane.inner, /alt="Boeing 747-121"/)
   assert.match(plane.inner, /Drawing © Open Flight/)
   const ring = figures(renderProduct('flying-objects/ring', 'en'))[0]
@@ -78,6 +78,36 @@ test('model pages show their picture with credit and licence', () => {
   assert.equal(ring.data.license, 'https://creativecommons.org/licenses/by-nc/4.0/')
   const butterfly = figures(renderProduct('butterflies/monarch', 'es'))[0]
   assert.equal(butterfly.data.license, licenseUrls.CC0)
+})
+
+test('A1–A4 show a credited photograph of the real aircraft before the drawing; A5–A8 keep the drawing', () => {
+  const photos = {
+    'boeing-747': ['Boeing 747', 'Steve001', 'Pixabay Content License'],
+    'douglas-dc3': ['Douglas DC-3', 'TitusStaunton', 'Pixabay Content License'],
+    'ilyushin-il62': ['Ilyushin Il-62', 'Leremin', 'CC BY-SA 4.0'],
+    'tupolev-tu144': ['Tupolev Tu-144', 'Nik Oak', 'Pexels License'],
+  }
+  for (const [model, [name, author, license]] of Object.entries(photos)) for (const lang of ['en', 'es', 'ru']) {
+    const html = renderProduct('airplanes/' + model, lang)
+    const why = html.slice(html.indexOf('plate-why-grid'))
+    const [photo, drawing] = figures(why)
+    assert.match(photo.inner, new RegExp(`href="(?:\\.\\./)+assets/origins/${model}\\.webp" data-gallery="plate"`), `${model} ${lang}`)
+    assert.match(drawing.inner, new RegExp(`href="(?:\\.\\./)+assets/planes/field/${model}\\.svg" data-gallery="plate"`), `${model} ${lang}`)
+    assert.match(photo.inner, new RegExp(`<span translate="no">${name}</span> · `), `${model} ${lang} keeps the type name in English`)
+    assert.match(photo.inner, new RegExp(`translate="no">${author}</a> · <a rel="license" href="https://[^"]+" lang="en">${license}</a>`))
+    assert.equal(photo.data.license, licenseUrls[license])
+    assert.equal(photo.data.creditText, `${author} · ${license}`)
+    assert.equal(photo.data.copyrightNotice, author)
+    assert.equal(photo.data.description, copy['alt.photo.' + model][lang])
+    assert.ok(photo.data.acquireLicensePage.startsWith('https://'), model)
+    assert.ok(why.indexOf('plate-origin-stack') < why.indexOf('<h3>'), `${model} ${lang}: both pictures share the first column`)
+  }
+  for (const model of ['red-dart', 'shaheen-shin', 'crescent-boomerang', 'sky-king']) {
+    const html = renderProduct('airplanes/' + model, 'en')
+    const pictures = figures(html.slice(html.indexOf('plate-why-grid'), html.indexOf('</section>', html.indexOf('plate-why-grid'))))
+    assert.equal(pictures.length, 1, model)
+    assert.match(pictures[0].inner, /Drawing © Open Flight/, model)
+  }
 })
 
 test('pages without pictures do not load the gallery', () => {

@@ -1,4 +1,4 @@
-import { currentLocale, homeURL, localizedLinks } from "./atlas-nav.js?v=ece76a4d22c3";
+import { currentLocale, homeURL, localizedLinks } from "./atlas-nav.js?v=3049aef22306";
 
 const lang = currentLocale();
 const assetVersion = new URL(import.meta.url).search;

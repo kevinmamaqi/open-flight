@@ -1,8 +1,8 @@
-import { planePdfBytes } from './pdf.js?v=ece76a4d22c3'
-import { fontFiles } from '../brand/print.js?v=ece76a4d22c3'
-import { makePlane } from './core.js?v=ece76a4d22c3'
-import { localizePlanePrint } from '../lab-print.js?v=ece76a4d22c3'
-import { loadLabPrint } from '../../lab-print-browser.js?v=ece76a4d22c3'
+import { planePdfBytes } from './pdf.js?v=3049aef22306'
+import { fontFiles } from '../brand/print.js?v=3049aef22306'
+import { makePlane } from './core.js?v=3049aef22306'
+import { localizePlanePrint } from '../lab-print.js?v=3049aef22306'
+import { loadLabPrint } from '../../lab-print-browser.js?v=3049aef22306'
 
 let pdfLibrary, typeface
 

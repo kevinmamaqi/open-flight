@@ -2,12 +2,12 @@
 // offer says who it is for, what they receive, what it needs, what it costs and how to start.
 // Prices and terms live in organizations.json (terms.*), translated like any other copy. An undecided one is a
 // visible PRICE, TERM or DECISION placeholder in square brackets; `bun scripts/check_site.mjs --release` refuses it.
-import copy from './assets/copy/organizations.json?v=ece76a4d22c3' with { type: 'json' }
-import { escapeHtml as e, publicPath, siteLabels } from './site-navigation.js?v=ece76a4d22c3'
-import { commercialRights } from './design-license.js?v=ece76a4d22c3'
-import { plateFor } from './book/catalog.js?v=ece76a4d22c3'
-import { fieldModel } from './atlas-guide.js?v=ece76a4d22c3'
-import { workshops } from './workshops.js?v=ece76a4d22c3'
+import copy from './assets/copy/organizations.json?v=3049aef22306' with { type: 'json' }
+import { escapeHtml as e, publicPath, siteLabels } from './site-navigation.js?v=3049aef22306'
+import { commercialRights } from './design-license.js?v=3049aef22306'
+import { plateFor } from './book/catalog.js?v=3049aef22306'
+import { fieldModel } from './atlas-guide.js?v=3049aef22306'
+import { workshops } from './workshops.js?v=3049aef22306'
 
 export const organizationRoutes = ['organizations', 'organizations/sponsors', 'organizations/academies',
   'organizations/licensing', 'organizations/classroom-unit', 'evidence']

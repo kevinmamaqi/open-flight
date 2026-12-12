@@ -488,6 +488,12 @@
 .plate-origin {
   margin: 0;
 }
+/* A1–A4: the photograph of the real aircraft above the Open Flight drawing, in one grid column. */
+.plate-origin-stack {
+  display: grid;
+  gap: var(--space-5);
+  align-content: start;
+}
 .plate-origin img {
   width: 100%;
   border-radius: var(--radius-md);

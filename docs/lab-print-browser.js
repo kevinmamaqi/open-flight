@@ -1,4 +1,4 @@
-import { labPrintFont, labPrintLocales, labPrintTranslation } from './assets/lab-print.js?v=ece76a4d22c3'
+import { labPrintFont, labPrintLocales, labPrintTranslation } from './assets/lab-print.js?v=3049aef22306'
 
 export const labExportLocale = typeof document === 'undefined' ? undefined
   : labPrintLocales.find((locale) => locale === document.documentElement.dataset.webLocale)

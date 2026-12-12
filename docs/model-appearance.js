@@ -1,8 +1,8 @@
-import { butterflySwatches, k3DesignSwatches } from './assets/atlas/swatches.js?v=ece76a4d22c3'
-import { planeCatalog, planeColors, liveries, planeFinish } from './assets/planes/catalog.js?v=ece76a4d22c3'
-import { currentConstruction, sheetCatalog, sheetLocales } from './family-sheets.js?v=ece76a4d22c3'
+import { butterflySwatches, k3DesignSwatches } from './assets/atlas/swatches.js?v=3049aef22306'
+import { planeCatalog, planeColors, liveries, planeFinish } from './assets/planes/catalog.js?v=3049aef22306'
+import { currentConstruction, sheetCatalog, sheetLocales } from './family-sheets.js?v=3049aef22306'
 
-import { objectIds, objectPalettes } from './assets/objects/appearance.js?v=ece76a4d22c3'
+import { objectIds, objectPalettes } from './assets/objects/appearance.js?v=3049aef22306'
 export { k3DesignSwatches }
 
 const labels = {

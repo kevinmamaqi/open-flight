@@ -1,6 +1,6 @@
-import { currentLocale, localizedLinks } from './atlas-nav.js?v=ece76a4d22c3'
-import { studioLink } from './atlas-guide.js?v=ece76a4d22c3'
-import { planeCatalog } from './assets/planes/catalog.js?v=ece76a4d22c3'
+import { currentLocale, localizedLinks } from './atlas-nav.js?v=3049aef22306'
+import { studioLink } from './atlas-guide.js?v=3049aef22306'
+import { planeCatalog } from './assets/planes/catalog.js?v=3049aef22306'
 const $ = (id) => document.getElementById(id)
 const lang = currentLocale()
 const ru = lang === 'ru'

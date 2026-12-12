@@ -102,6 +102,29 @@ function figureBlock(model, lang, family) {
 function originFigure(model, lang, base, family, origin, activity) {
   const photo = origin?.illustration
   const figure = image => galleryFigure({ group: 'plate', figureClass: 'plate-origin', ...image }, base, lang)
+  // An Open Flight drawing of the real aircraft or record plane, © Open Flight (the SVG's own notice).
+  const drawing = () => {
+    const { variant, landmark } = makePlane({ model_id: model }, lang).field
+    return figure({
+      path: `assets/planes/field/${model}.svg`, alt: variant,
+      caption: `<span class="gallery-caption"><span translate="no">${e(variant)}</span> · <span>${e(landmark)}</span></span> ${ownCredit('drawing', lang, base)}`,
+      rights: { caption: variant + ' · ' + landmark, ...ownRights('drawing', lang) },
+    })
+  }
+  if (photo && family === 'airplane') {
+    // A photograph of the real aircraft type first, then the drawing; both page through in the
+    // lightbox. Origin credits read "author · licence". The type keeps its English name in every
+    // language (translate="no", as in the drawing caption); the author is a name, not copy.
+    const [author, license] = photo.credit.split(' · ')
+    const name = modelOrigin(origin.id, 'en').model
+    const licenseUrl = licenseUrls[license]
+    return `<div class="plate-origin-stack">${figure({
+      path: 'assets/origins/' + photo.file, alt: galleryText('alt.photo.' + origin.id, lang),
+      caption: `<span class="gallery-caption"><span translate="no">${e(name)}</span> · <span>${e(photo.caption)}</span></span> ` +
+        `<span class="gallery-credit"><a class="credit" href="${e(photo.url)}" rel="noopener" translate="no">${e(author)}</a> · <a rel="license" href="${e(licenseUrl)}" lang="en">${e(license)}</a></span>`,
+      rights: { caption: name + ' · ' + photo.caption, credit: photo.credit, copyright: author, license: licenseUrl, acquire: photo.url },
+    })}${drawing()}</div>`
+  }
   if (photo) {
     // Field-guide credits read "author · licence".
     const [author, license] = photo.credit.split(' · ')
@@ -112,15 +135,7 @@ function originFigure(model, lang, base, family, origin, activity) {
       rights: { caption: photo.caption, credit: photo.credit, copyright: /^(?:CC0|Public domain)$/.test(license) ? undefined : author, license: licenseUrls[license], acquire: photo.url },
     })
   }
-  if (family === 'airplane') {
-    // An Open Flight drawing of the real aircraft or record plane, © Open Flight (the SVG's own notice).
-    const { variant, landmark } = makePlane({ model_id: model }, lang).field
-    return figure({
-      path: `assets/planes/field/${model}.svg`, alt: variant,
-      caption: `<span class="gallery-caption"><span translate="no">${e(variant)}</span> · <span>${e(landmark)}</span></span> ${ownCredit('drawing', lang, base)}`,
-      rights: { caption: variant + ' · ' + landmark, ...ownRights('drawing', lang) },
-    })
-  }
+  if (family === 'airplane') return drawing()
   if (!activity) return ''
   // The fold diagram or pattern is part of the design, so it carries the design's credit line,
   // which names the licence; its link is in "Use this design" below and in the structured data.

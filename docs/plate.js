@@ -1,28 +1,28 @@
 // A design page is a plate of the book: what it is, how to print it, how it
 // flies, how to make, launch and trim it, why it exists and one experiment.
 // Rendered at build time; plate-page.js adds colours, paper and figure controls.
-import { zoomMarkup, zoomWords } from './viewer-zoom.js?v=ece76a4d22c3'
-import { diagrams, instructions } from './assets/atlas/k3-lessons.js?v=ece76a4d22c3'
-import { makePlane } from './assets/planes/core.js?v=ece76a4d22c3'
-import { foldSvg } from './assets/planes/guide.js?v=ece76a4d22c3'
-import { flightObjects } from './assets/objects/activities.js?v=ece76a4d22c3'
-import { fieldModel, studioLink } from './atlas-guide.js?v=ece76a4d22c3'
-import { chapterById, plateFor, plateNeighbours } from './book/catalog.js?v=ece76a4d22c3'
-import { flightNoteLabels, flightNotesFor } from './book/flight-notes.js?v=ece76a4d22c3'
-import { plateContent, plateFigure } from './book/content.js?v=ece76a4d22c3'
-import { sheetIdFor, sheetPath } from './family-sheets.js?v=ece76a4d22c3'
-import { workshops } from './workshops.js?v=ece76a4d22c3'
-import { appearanceChoices, specimenPath } from './model-appearance.js?v=ece76a4d22c3'
-import { modelOrigin } from './model-origins.js?v=ece76a4d22c3'
-import { escapeHtml as e, publicPath } from './site-navigation.js?v=ece76a4d22c3'
-import { k3Facts } from './assets/atlas/k3-facts.js?v=ece76a4d22c3'
-import { plateWords } from './plate-words.js?v=ece76a4d22c3'
-import { balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=ece76a4d22c3'
-import { commercialNote, creditLine, designLicense, licenseScope } from './design-license.js?v=ece76a4d22c3'
-import { galleryFigure, galleryText, ownCredit, ownRights, termsUrl } from './image-gallery.js?v=ece76a4d22c3'
-import { licenseUrls } from './book/photos.js?v=ece76a4d22c3'
-import orgCopy from './assets/copy/organizations.json?v=ece76a4d22c3' with { type: 'json' }
-import { singlePath } from './print-and-play.js?v=ece76a4d22c3'
+import { zoomMarkup, zoomWords } from './viewer-zoom.js?v=3049aef22306'
+import { diagrams, instructions } from './assets/atlas/k3-lessons.js?v=3049aef22306'
+import { makePlane } from './assets/planes/core.js?v=3049aef22306'
+import { foldSvg } from './assets/planes/guide.js?v=3049aef22306'
+import { flightObjects } from './assets/objects/activities.js?v=3049aef22306'
+import { fieldModel, studioLink } from './atlas-guide.js?v=3049aef22306'
+import { chapterById, plateFor, plateNeighbours } from './book/catalog.js?v=3049aef22306'
+import { flightNoteLabels, flightNotesFor } from './book/flight-notes.js?v=3049aef22306'
+import { plateContent, plateFigure } from './book/content.js?v=3049aef22306'
+import { sheetIdFor, sheetPath } from './family-sheets.js?v=3049aef22306'
+import { workshops } from './workshops.js?v=3049aef22306'
+import { appearanceChoices, specimenPath } from './model-appearance.js?v=3049aef22306'
+import { modelOrigin } from './model-origins.js?v=3049aef22306'
+import { escapeHtml as e, publicPath } from './site-navigation.js?v=3049aef22306'
+import { k3Facts } from './assets/atlas/k3-facts.js?v=3049aef22306'
+import { plateWords } from './plate-words.js?v=3049aef22306'
+import { balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=3049aef22306'
+import { commercialNote, creditLine, designLicense, licenseScope } from './design-license.js?v=3049aef22306'
+import { galleryFigure, galleryText, ownCredit, ownRights, termsUrl } from './image-gallery.js?v=3049aef22306'
+import { licenseUrls } from './book/photos.js?v=3049aef22306'
+import orgCopy from './assets/copy/organizations.json?v=3049aef22306' with { type: 'json' }
+import { singlePath } from './print-and-play.js?v=3049aef22306'
 
 export { plateWords }
 
@@ -102,6 +102,29 @@ function figureBlock(model, lang, family) {
 function originFigure(model, lang, base, family, origin, activity) {
   const photo = origin?.illustration
   const figure = image => galleryFigure({ group: 'plate', figureClass: 'plate-origin', ...image }, base, lang)
+  // An Open Flight drawing of the real aircraft or record plane, © Open Flight (the SVG's own notice).
+  const drawing = () => {
+    const { variant, landmark } = makePlane({ model_id: model }, lang).field
+    return figure({
+      path: `assets/planes/field/${model}.svg`, alt: variant,
+      caption: `<span class="gallery-caption"><span translate="no">${e(variant)}</span> · <span>${e(landmark)}</span></span> ${ownCredit('drawing', lang, base)}`,
+      rights: { caption: variant + ' · ' + landmark, ...ownRights('drawing', lang) },
+    })
+  }
+  if (photo && family === 'airplane') {
+    // A photograph of the real aircraft type first, then the drawing; both page through in the
+    // lightbox. Origin credits read "author · licence". The type keeps its English name in every
+    // language (translate="no", as in the drawing caption); the author is a name, not copy.
+    const [author, license] = photo.credit.split(' · ')
+    const name = modelOrigin(origin.id, 'en').model
+    const licenseUrl = licenseUrls[license]
+    return `<div class="plate-origin-stack">${figure({
+      path: 'assets/origins/' + photo.file, alt: galleryText('alt.photo.' + origin.id, lang),
+      caption: `<span class="gallery-caption"><span translate="no">${e(name)}</span> · <span>${e(photo.caption)}</span></span> ` +
+        `<span class="gallery-credit"><a class="credit" href="${e(photo.url)}" rel="noopener" translate="no">${e(author)}</a> · <a rel="license" href="${e(licenseUrl)}" lang="en">${e(license)}</a></span>`,
+      rights: { caption: name + ' · ' + photo.caption, credit: photo.credit, copyright: author, license: licenseUrl, acquire: photo.url },
+    })}${drawing()}</div>`
+  }
   if (photo) {
     // Field-guide credits read "author · licence".
     const [author, license] = photo.credit.split(' · ')
@@ -112,15 +135,7 @@ function originFigure(model, lang, base, family, origin, activity) {
       rights: { caption: photo.caption, credit: photo.credit, copyright: /^(?:CC0|Public domain)$/.test(license) ? undefined : author, license: licenseUrls[license], acquire: photo.url },
     })
   }
-  if (family === 'airplane') {
-    // An Open Flight drawing of the real aircraft or record plane, © Open Flight (the SVG's own notice).
-    const { variant, landmark } = makePlane({ model_id: model }, lang).field
-    return figure({
-      path: `assets/planes/field/${model}.svg`, alt: variant,
-      caption: `<span class="gallery-caption"><span translate="no">${e(variant)}</span> · <span>${e(landmark)}</span></span> ${ownCredit('drawing', lang, base)}`,
-      rights: { caption: variant + ' · ' + landmark, ...ownRights('drawing', lang) },
-    })
-  }
+  if (family === 'airplane') return drawing()
   if (!activity) return ''
   // The fold diagram or pattern is part of the design, so it carries the design's credit line,
   // which names the licence; its link is in "Use this design" below and in the structured data.

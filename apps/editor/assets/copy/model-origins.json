@@ -184,6 +184,11 @@
     "es": "El 747 inauguró los vuelos de pasajeros con fuselaje ancho. Recorre la joroba del modelo de papel con el dedo.",
     "ru": "С 747 началась эпоха широкофюзеляжных пассажирских самолётов. Проведи пальцем по горбу бумажной модели."
   },
+  "origins.boeing-747.illustration.caption": {
+    "en": "Seen head-on. The hump above the cockpit is the raised upper deck.",
+    "es": "Visto de frente. La joroba sobre la cabina de mando es el piso superior elevado.",
+    "ru": "Вид спереди. Горб над кабиной пилотов — это поднятая верхняя палуба."
+  },
   "origins.boeing-747.people.0.0": {
     "en": "Joe Sutter",
     "es": "Joe Sutter",
@@ -229,6 +234,11 @@
     "es": "El DC-3 ayudó a las aerolíneas a ganar dinero transportando pasajeros. Toca el doble borde delantero y busca el ala ancha del modelo de papel.",
     "ru": "DC-3 помог авиакомпаниям зарабатывать на перевозке пассажиров. Нащупай двойной передний край и найди широкое крыло бумажной модели."
   },
+  "origins.douglas-dc3.illustration.caption": {
+    "en": "In flight, seen from below: two propellers and a long, slender wing.",
+    "es": "En vuelo, visto desde abajo: dos hélices y un ala larga y esbelta.",
+    "ru": "В полёте, вид снизу: два винта и длинное узкое крыло."
+  },
   "origins.douglas-dc3.people.0.0": {
     "en": "C. R. Smith",
     "es": "C. R. Smith",
@@ -268,6 +278,11 @@
     "en": "Four engines sat by the tail, leaving a clear wing. Two pairs of stripes on the illustrated paper wings recall those engines.",
     "es": "Cuatro motores junto a la cola dejaban el ala despejada. Dos pares de franjas en las alas de papel ilustradas recuerdan esos motores.",
     "ru": "Четыре двигателя разместили у хвоста, оставив крыло свободным. О них напоминают две пары полос на иллюстрированных бумажных крыльях."
+  },
+  "origins.ilyushin-il62.illustration.caption": {
+    "en": "At the Monino air force museum near Moscow. Its four engines sit in pairs at the tail.",
+    "es": "En el museo de la Fuerza Aérea de Monino, cerca de Moscú. Sus cuatro motores van por pares en la cola.",
+    "ru": "В музее ВВС в Монино под Москвой. Четыре двигателя стоят парами у хвоста."
   },
   "origins.ilyushin-il62.people.0.0": {
     "en": "Sergei Ilyushin",
@@ -313,6 +328,11 @@
     "en": "Its triangular wing was made for fast flight. The airplane first flew faster than sound in June 1969.",
     "es": "Su ala triangular se diseñó para volar a gran velocidad. El avión superó por primera vez la velocidad del sonido en junio de 1969.",
     "ru": "Треугольное крыло создали для скоростного полёта. Самолёт впервые превысил скорость звука в июне 1969 года."
+  },
+  "origins.tupolev-tu144.illustration.caption": {
+    "en": "On display in an open-air museum: a long delta wing and no horizontal tail.",
+    "es": "Expuesto en un museo al aire libre: un ala delta alargada y sin estabilizador horizontal.",
+    "ru": "В музее под открытым небом: длинное треугольное крыло, горизонтального оперения нет."
   },
   "origins.tupolev-tu144.people.0.0": {
     "en": "Eduard Elyan",
