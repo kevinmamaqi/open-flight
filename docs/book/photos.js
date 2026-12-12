@@ -122,6 +122,19 @@ export const photos = {
     caption: w('A kamifūsen, a Japanese paper balloon made from joined panels of thin paper.', 'Un kamifūsen, un globo de papel japonés hecho con piezas de papel fino unidas.', 'Камифусэн — японский бумажный шар из соединённых кусочков тонкой бумаги.') },
 }
 
+// Where each licence named above (and in the field-guide credits) can be read. The image
+// gallery links it beside the credit and gives it to search engines as ImageObject.license.
+export const licenseUrls = {
+  'Pixabay Content License': 'https://pixabay.com/service/license-summary/',
+  'Pexels License': 'https://www.pexels.com/license/',
+  'CC BY 2.0': 'https://creativecommons.org/licenses/by/2.0/',
+  'CC BY 3.0': 'https://creativecommons.org/licenses/by/3.0/',
+  'CC BY-SA 3.0': 'https://creativecommons.org/licenses/by-sa/3.0/',
+  'CC BY-SA 4.0': 'https://creativecommons.org/licenses/by-sa/4.0/',
+  CC0: 'https://creativecommons.org/publicdomain/zero/1.0/',
+  'Public domain': 'https://creativecommons.org/publicdomain/mark/1.0/',
+}
+
 export const photoFor = id => photos[id] ?? null
 export const photoPath = id => photos[id] ? 'assets/book/photos/' + photos[id].file : null
 const creditLabels = {

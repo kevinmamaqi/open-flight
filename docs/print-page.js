@@ -1,13 +1,13 @@
 // The markup of /print/: ready sets, design cards grouped by chapter and the sticky bar.
 // Pure: the static build writes it into the three language pages, and print.js draws it
 // itself when a page arrives without it (the development server).
-import { chapters, chapterLabel, plates } from './book/catalog.js?v=7724033ed62a'
-import { designName } from './print-guide-content.js?v=7724033ed62a'
-import { counted, printCopy, printName } from './print-copy.js?v=7724033ed62a'
-import { pageCount, pagesPerDesign, readySets, toolsFor } from './print-and-play.js?v=7724033ed62a'
-import { specimenPath } from './model-appearance.js?v=7724033ed62a'
-import { objects } from './assets/objects/activities.js?v=7724033ed62a'
-import { escapeHtml as e, navHref, siteLabels } from './site-navigation.js?v=7724033ed62a'
+import { chapters, chapterLabel, plates } from './book/catalog.js?v=ece76a4d22c3'
+import { designName } from './print-guide-content.js?v=ece76a4d22c3'
+import { counted, printCopy, printName } from './print-copy.js?v=ece76a4d22c3'
+import { pageCount, pagesPerDesign, readySets, toolsFor } from './print-and-play.js?v=ece76a4d22c3'
+import { specimenPath } from './model-appearance.js?v=ece76a4d22c3'
+import { objects } from './assets/objects/activities.js?v=ece76a4d22c3'
+import { escapeHtml as e, navHref, siteLabels } from './site-navigation.js?v=ece76a4d22c3'
 
 const thumbnail = (plate) => plate.chapter === 'airplanes' ? 'assets/planes/' + plate.model + '.svg'
   : plate.chapter === 'butterflies' ? specimenPath(plate.model)

@@ -1,8 +1,8 @@
-import { diagrams, instructions } from './assets/atlas/k3-lessons.js?v=7724033ed62a'
-import { makePlane } from './assets/planes/core.js?v=7724033ed62a'
-import { foldSvg } from './assets/planes/guide.js?v=7724033ed62a'
-import { modelOrigin } from './model-origins.js?v=7724033ed62a'
-import { escapeHtml as e } from './site-navigation.js?v=7724033ed62a'
+import { diagrams, instructions } from './assets/atlas/k3-lessons.js?v=ece76a4d22c3'
+import { makePlane } from './assets/planes/core.js?v=ece76a4d22c3'
+import { foldSvg } from './assets/planes/guide.js?v=ece76a4d22c3'
+import { modelOrigin } from './model-origins.js?v=ece76a4d22c3'
+import { escapeHtml as e } from './site-navigation.js?v=ece76a4d22c3'
 
 const words = {
   en: [

@@ -5,6 +5,9 @@ import { exposeSiteTools } from './agent-tools.js'
 // Agents can list, read and credit every design from any page (llms.txt explains how).
 exposeSiteTools()
 
+// Pages with a picture gallery load the lightbox; every other page skips its code and styles.
+if (document.querySelector('a[data-gallery]') && document.getElementById('gallery-ui')) import('./lightbox.js')
+
 if (location.href.startsWith(previousHome)) {
   let keepPrevious = new URLSearchParams(location.search).get('previous') === '1'
   try {

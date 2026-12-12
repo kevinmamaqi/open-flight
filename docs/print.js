@@ -1,15 +1,15 @@
 // /print/: choose one to three designs, then get one PDF.
 // One design, and the three ready sets, are static files from the build. Two or three designs
 // are those singles joined here with pdf-lib, which loads only when a second design is chosen.
-import { breadcrumbs, navHref, siteHeader, siteLabels, siteLocales } from './site-navigation.js?v=7724033ed62a'
-import { printFooterHtml, printPageHtml } from './print-page.js?v=7724033ed62a'
-import { counted, printCopy, printName } from './print-copy.js?v=7724033ed62a'
-import { designName } from './print-guide-content.js?v=7724033ed62a'
-import { localizedPrintSize, localizedPrintURL, printLocale, webCount, webLocale, webText } from './web-locale.js?v=7724033ed62a'
+import { breadcrumbs, navHref, siteHeader, siteLabels, siteLocales } from './site-navigation.js?v=ece76a4d22c3'
+import { printFooterHtml, printPageHtml } from './print-page.js?v=ece76a4d22c3'
+import { counted, printCopy, printName } from './print-copy.js?v=ece76a4d22c3'
+import { designName } from './print-guide-content.js?v=ece76a4d22c3'
+import { localizedPrintSize, localizedPrintURL, printLocale, webCount, webLocale, webText } from './web-locale.js?v=ece76a4d22c3'
 import {
   bookletLink, defaultPaper, formatBytes, maxDesigns, pageCount, printFilename, readSelection,
   readySetById, readySetFor, resolvePlate, selectionHash, setPath, singlePath, staticPath, toggleDesign,
-} from './print-and-play.js?v=7724033ed62a'
+} from './print-and-play.js?v=ece76a4d22c3'
 
 const storageKey = 'open-flight-print'
 const $ = (id) => document.getElementById(id)
@@ -144,7 +144,7 @@ async function prepareMerge() {
   if (merged.has(snapshot)) return merged.get(snapshot)
   const ids = [...state.plates], { paper } = state
   const [library, ...singles] = await Promise.all([
-    engine ??= import('./print-merge-engine.js?v=7724033ed62a'),
+    engine ??= import('./print-merge-engine.js?v=ece76a4d22c3'),
     ...ids.map((id) => fetchBytes(singlePath(id, paper, lang))),
   ])
   const bytes = await library.mergePdfs(singles, { title: webText(library.setTitle(ids)), lang: printLocale || lang })

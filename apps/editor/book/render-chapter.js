@@ -1,4 +1,5 @@
-import { photoCredit, photoFor, photoPath } from './photos.js'
+import { licenseUrls, photoCredit, photoFor, photoPath } from './photos.js'
+import { galleryFigure } from '../image-gallery.js'
 // Web rendering of a book chapter: chapterBody(chapterId, lang, base) returns an HTML
 // fragment (no <head>, no site header) for /how-it-flies/, /contests/ and /experiments/.
 // The book pipeline (packages/one-sheet) reuses inline(), chip(), boxes and tables from here,
@@ -126,10 +127,26 @@ export function sectionNumber(chapterId, section) {
 export function photoBlock(id, lang, base = './') {
   // Files, captions and credits come from photos.js; a slot without a photograph renders nothing.
   // The credit links the photo's source page, as plate captions do, so its licence can be checked.
+  // The picture opens in the page gallery (image-gallery.js); without JavaScript the link opens the file.
   const photo = photoFor(id)
   if (!photo) return ''
   const alt = photoAlt[id]
-  return `<figure class="chapter-figure chapter-photo${photo.shape === 'tall' ? ' chapter-photo-tall' : ''}" data-photo="${id}"><img src="${e(base + photoPath(id))}" alt="${e(alt ? say(alt, lang) : say(photo.caption, lang))}" loading="lazy" decoding="async"><figcaption>${e(say(photo.caption, lang))} <a class="credit" href="${e(photo.url)}" rel="noopener">${e(photoCredit(id, lang))}</a></figcaption></figure>`
+  const licenseUrl = licenseUrls[photo.license]
+  // Commons credits already name their licence; Pixabay and Pexels get the licence link here.
+  const license = licenseUrl && photo.source !== 'Wikimedia Commons'
+    ? ` · <a rel="license" href="${e(licenseUrl)}" lang="en">${e(photo.license)}</a>` : ''
+  return galleryFigure({
+    path: photoPath(id), group: 'photos',
+    figureClass: `chapter-figure chapter-photo${photo.shape === 'tall' ? ' chapter-photo-tall' : ''}`,
+    figureAttrs: ` data-photo="${id}"`,
+    alt: alt ? say(alt, lang) : say(photo.caption, lang),
+    caption: `${e(say(photo.caption, lang))} <a class="credit" href="${e(photo.url)}" rel="noopener">${e(photoCredit(id, lang))}</a>${license}`,
+    rights: {
+      caption: say(photo.caption, lang), credit: photoCredit(id, lang),
+      copyright: photo.license === 'Public domain' ? undefined : photo.user,
+      license: licenseUrl, acquire: photo.url,
+    },
+  }, base, lang)
 }
 
 export const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c])

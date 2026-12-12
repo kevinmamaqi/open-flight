@@ -1,0 +1,175 @@
+/* Image lightbox for page galleries (lightbox.js injects this sheet on pages with a gallery).
+   The night palette of the space chapter, so pictures sit on a dark, calm ground. */
+html:has(.lightbox[open]) {
+  overflow: hidden;
+  scrollbar-gutter: stable; /* the page behind does not shift when its scrollbar goes */
+}
+.lightbox {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: color-mix(in srgb, var(--color-night) 96%, transparent);
+  color: var(--color-night-text);
+  font-family: var(--font-text);
+  overscroll-behavior: contain;
+}
+.lightbox[open] {
+  display: grid;
+  /* Template order: picture, toolbar (within thumb reach on a phone), caption. */
+  grid-template-rows: minmax(0, 1fr) auto auto;
+  grid-template-columns: minmax(0, 1fr);
+  animation: lightbox-in var(--duration-base) var(--ease-standard);
+}
+.lightbox::backdrop {
+  background: var(--color-night);
+  opacity: 0.6;
+}
+@keyframes lightbox-in {
+  from { opacity: 0; }
+}
+.lightbox :focus-visible {
+  outline-color: var(--color-night-info);
+}
+
+.lightbox-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+}
+.lightbox-count {
+  margin: 0;
+  color: var(--color-night-muted);
+  font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums;
+}
+.lightbox .lightbox-tool,
+.lightbox-nav {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-width: var(--size-target);
+  min-height: var(--size-target);
+  padding: 0 var(--space-2);
+  border: var(--line-control) solid var(--color-night-rule);
+  border-radius: var(--radius-sm);
+  background: var(--color-night-raised);
+  color: var(--color-night-text);
+  font: inherit;
+  font-size: var(--text-sm);
+  text-decoration: none;
+  cursor: pointer;
+}
+/* The tools stay at the right edge, with or without the counter. */
+.lightbox [data-lightbox-zoom] {
+  margin-inline-start: auto;
+}
+.lightbox .lightbox-tool:hover,
+.lightbox-nav:hover {
+  border-color: var(--color-night-info);
+}
+.lightbox .lightbox-tool[aria-pressed='true'] {
+  background: var(--color-night-info);
+  border-color: var(--color-night-info);
+  color: var(--color-night);
+}
+.lightbox-nav {
+  position: absolute;
+  top: 50%;
+  z-index: 1;
+  translate: 0 -50%;
+  min-height: calc(var(--size-target) * 1.5);
+  border-radius: var(--radius-md);
+}
+.lightbox-prev { left: var(--space-2); }
+.lightbox-next { right: var(--space-2); }
+.lightbox-nav[hidden],
+.lightbox-count[hidden],
+.lightbox-status[hidden] {
+  display: none;
+}
+
+.lightbox-stage {
+  position: relative;
+  display: flex;
+  min-height: 0;
+  overflow: hidden;
+  touch-action: pan-y pinch-zoom; /* horizontal swipes move between pictures; pinch still zooms */
+}
+.lightbox[data-zoomed] .lightbox-stage {
+  overflow: auto;
+  touch-action: pan-x pan-y pinch-zoom;
+  cursor: grab;
+}
+.lightbox-image {
+  flex: none;
+  max-width: none;
+  margin: auto; /* centred when smaller than the stage, scrollable from the edge when larger */
+  background: var(--color-surface);
+  box-shadow: var(--shadow-float);
+  cursor: zoom-in;
+  user-select: none;
+  -webkit-user-drag: none;
+  transition: opacity var(--duration-base) var(--ease-standard);
+}
+.lightbox[data-zoomed] .lightbox-image {
+  cursor: inherit;
+}
+.lightbox[data-state='loading'] .lightbox-image,
+.lightbox[data-state='error'] .lightbox-image {
+  opacity: 0;
+}
+.lightbox-status {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  color: var(--color-night-muted);
+  font-size: var(--text-md);
+  pointer-events: none;
+}
+
+.lightbox-caption {
+  max-height: 30vh;
+  overflow: auto;
+  padding: var(--space-3) max(var(--space-4), calc((100% - var(--measure)) / 2)) var(--space-4);
+  font-size: var(--text-sm);
+  line-height: var(--leading-body);
+  text-align: center;
+}
+.lightbox-caption:empty {
+  display: none;
+}
+.lightbox-caption a {
+  color: var(--color-night-info);
+}
+.lightbox-caption .gallery-credit {
+  display: block;
+  margin-top: var(--space-1);
+  color: var(--color-night-muted);
+}
+.lightbox[data-zoomed] .lightbox-caption {
+  display: none; /* the whole screen goes to the picture while zoomed */
+}
+
+@media (max-width: 30rem) {
+  .lightbox-original span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+}
+@media print {
+  .lightbox { display: none !important; }
+}

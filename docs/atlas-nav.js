@@ -1,9 +1,12 @@
-import { breadcrumbs, navHref, navigationLinks, siteHeader, siteLabels, siteLocales, toolTrail } from './site-navigation.js?v=7724033ed62a'
-import { movedPage, previousHome, workshopHome } from './assets/workshop-address.js?v=7724033ed62a'
-import { exposeSiteTools } from './agent-tools.js?v=7724033ed62a'
+import { breadcrumbs, navHref, navigationLinks, siteHeader, siteLabels, siteLocales, toolTrail } from './site-navigation.js?v=ece76a4d22c3'
+import { movedPage, previousHome, workshopHome } from './assets/workshop-address.js?v=ece76a4d22c3'
+import { exposeSiteTools } from './agent-tools.js?v=ece76a4d22c3'
 
 // Agents can list, read and credit every design from any page (llms.txt explains how).
 exposeSiteTools()
+
+// Pages with a picture gallery load the lightbox; every other page skips its code and styles.
+if (document.querySelector('a[data-gallery]') && document.getElementById('gallery-ui')) import('./lightbox.js?v=ece76a4d22c3')
 
 if (location.href.startsWith(previousHome)) {
   let keepPrevious = new URLSearchParams(location.search).get('previous') === '1'

@@ -182,12 +182,18 @@ function decorate(html, { locale, source, paths, urls, indexed, translate, asset
     .on('script[type="application/ld+json"], script[data-cover-plates]', { text(node) {
       if (!node.text.trim()) return
       const data = JSON.parse(node.text)
+      // Image captions and credits repeat visible copy; a "name · feature" caption is translated part by part.
+      const label = text => {
+        const whole = translate(text)
+        return whole !== text || !text.includes(' · ') ? whole : text.split(' · ').map(part => words(part) ? translate(part) : part).join(' · ')
+      }
       const visit = value => {
         if (!value || typeof value !== 'object') return
         for (const [key, child] of Object.entries(value)) {
           if (typeof child === 'string') {
             if (['name','lineage','headline','description','text'].includes(key) && words(child.trim())) value[key] = translate(child.trim())
-            if (['href','url','item'].includes(key)) {
+            if (['caption','creditText'].includes(key) && words(child.trim())) value[key] = label(child.trim())
+            if (['href','url','item','license','acquireLicensePage'].includes(key)) {
               const href = localHref(child, source, paths, locale, downloads)
               value[key] = child.startsWith(domain) && href.startsWith('/') ? domain + href : href
             }

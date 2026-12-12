@@ -1,10 +1,10 @@
-import { color } from './assets/brand/tokens.js?v=7724033ed62a'
-import { makeWorld, clamp, butterflyGeometry, flightRun, practiceTabs } from './flight-geometry.js?v=7724033ed62a'
-import { diagramRenderer, framing, spatialRenderer } from './flight-render.js?v=7724033ed62a'
-import { flightCircuit, sampleFlight } from './flight-model.js?v=7724033ed62a'
-import { circuitWords } from './flight-circuit-copy.js?v=7724033ed62a'
-import { printFlightScorecard } from './flight-scorecard.js?v=7724033ed62a'
-import { viewerWords } from './flight-words.js?v=7724033ed62a'
+import { color } from './assets/brand/tokens.js?v=ece76a4d22c3'
+import { makeWorld, clamp, butterflyGeometry, flightRun, practiceTabs } from './flight-geometry.js?v=ece76a4d22c3'
+import { diagramRenderer, framing, spatialRenderer } from './flight-render.js?v=ece76a4d22c3'
+import { flightCircuit, sampleFlight } from './flight-model.js?v=ece76a4d22c3'
+import { circuitWords } from './flight-circuit-copy.js?v=ece76a4d22c3'
+import { printFlightScorecard } from './flight-scorecard.js?v=ece76a4d22c3'
+import { viewerWords } from './flight-words.js?v=ece76a4d22c3'
 
 const views = {
   orbit: [0.46, 0.69],

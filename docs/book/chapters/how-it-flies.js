@@ -1,4 +1,4 @@
-import localizedCopy from "../../assets/copy/book/chapters/how-it-flies.json?v=7724033ed62a" with { type: "json" }
+import localizedCopy from "../../assets/copy/book/chapters/how-it-flies.json?v=ece76a4d22c3" with { type: "json" }
 // Chapter 2 · How flight works. One source for the chapter page (/how-it-flies/)
 // and the book (One Sheet; spreads in packages/one-sheet/flatplan.json).
 //

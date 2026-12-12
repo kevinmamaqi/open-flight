@@ -5,11 +5,11 @@
 // A design is a plate of the book (A1-A4, B1-B3, F1-F3, see book/catalog.js). Each plate
 // prints as its pattern page, any shared build page and one quick guide page that the
 // print export draws. Airplanes take 2 pages, butterflies 3 and flying objects 2.
-import { plates, plateById, plateFor, chapterById } from './book/catalog.js?v=7724033ed62a'
-import { bookURL, localePaper, readBookURL } from './book-model.js?v=7724033ed62a'
-import { objects, packetPath } from './assets/objects/activities.js?v=7724033ed62a'
-import { paperSizes, sheetCatalog, sheetIdFor, sheetLocales, sheetPath } from './family-sheets.js?v=7724033ed62a'
-import { workshopHome } from './assets/workshop-address.js?v=7724033ed62a'
+import { plates, plateById, plateFor, chapterById } from './book/catalog.js?v=ece76a4d22c3'
+import { bookURL, localePaper, readBookURL } from './book-model.js?v=ece76a4d22c3'
+import { objects, packetPath } from './assets/objects/activities.js?v=ece76a4d22c3'
+import { paperSizes, sheetCatalog, sheetIdFor, sheetLocales, sheetPath } from './family-sheets.js?v=ece76a4d22c3'
+import { workshopHome } from './assets/workshop-address.js?v=ece76a4d22c3'
 
 export const maxDesigns = 3
 export const printPapers = Object.freeze([...paperSizes])

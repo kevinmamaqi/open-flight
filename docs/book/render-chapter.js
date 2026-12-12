@@ -1,23 +1,24 @@
-import { photoCredit, photoFor, photoPath } from './photos.js?v=7724033ed62a'
+import { licenseUrls, photoCredit, photoFor, photoPath } from './photos.js?v=ece76a4d22c3'
+import { galleryFigure } from '../image-gallery.js?v=ece76a4d22c3'
 // Web rendering of a book chapter: chapterBody(chapterId, lang, base) returns an HTML
 // fragment (no <head>, no site header) for /how-it-flies/, /contests/ and /experiments/.
 // The book pipeline (packages/one-sheet) reuses inline(), chip(), boxes and tables from here,
 // so the web edition and the book set the same words. Styles: apps/editor/chapter.css.
-import { chapterById } from './catalog.js?v=7724033ed62a'
-import howItFlies from './chapters/how-it-flies.js?v=7724033ed62a'
-import contests, { records } from './chapters/contests.js?v=7724033ed62a'
-import experiments from './chapters/experiments.js?v=7724033ed62a'
-import nature from './chapters/nature.js?v=7724033ed62a'
-import * as figuresNature from './figures/chapter-nature.js?v=7724033ed62a'
-import history from './chapters/history.js?v=7724033ed62a'
-import * as figuresHistory from './figures/chapter-history.js?v=7724033ed62a'
-import space from './chapters/space.js?v=7724033ed62a'
-import * as figuresSpace from './figures/chapter-space.js?v=7724033ed62a'
-import games from './chapters/games.js?v=7724033ed62a'
-import * as figuresHow from './figures/chapter-how-it-flies.js?v=7724033ed62a'
-import * as figuresContests from './figures/chapter-contests.js?v=7724033ed62a'
-import * as figuresExperiments from './figures/chapter-experiments.js?v=7724033ed62a'
-import { publicPath } from '../site-navigation.js?v=7724033ed62a'
+import { chapterById } from './catalog.js?v=ece76a4d22c3'
+import howItFlies from './chapters/how-it-flies.js?v=ece76a4d22c3'
+import contests, { records } from './chapters/contests.js?v=ece76a4d22c3'
+import experiments from './chapters/experiments.js?v=ece76a4d22c3'
+import nature from './chapters/nature.js?v=ece76a4d22c3'
+import * as figuresNature from './figures/chapter-nature.js?v=ece76a4d22c3'
+import history from './chapters/history.js?v=ece76a4d22c3'
+import * as figuresHistory from './figures/chapter-history.js?v=ece76a4d22c3'
+import space from './chapters/space.js?v=ece76a4d22c3'
+import * as figuresSpace from './figures/chapter-space.js?v=ece76a4d22c3'
+import games from './chapters/games.js?v=ece76a4d22c3'
+import * as figuresHow from './figures/chapter-how-it-flies.js?v=ece76a4d22c3'
+import * as figuresContests from './figures/chapter-contests.js?v=ece76a4d22c3'
+import * as figuresExperiments from './figures/chapter-experiments.js?v=ece76a4d22c3'
+import { publicPath } from '../site-navigation.js?v=ece76a4d22c3'
 
 const w = (en, es, ru) => ({ en, es, ru })
 export const contestWords = {
@@ -126,10 +127,26 @@ export function sectionNumber(chapterId, section) {
 export function photoBlock(id, lang, base = './') {
   // Files, captions and credits come from photos.js; a slot without a photograph renders nothing.
   // The credit links the photo's source page, as plate captions do, so its licence can be checked.
+  // The picture opens in the page gallery (image-gallery.js); without JavaScript the link opens the file.
   const photo = photoFor(id)
   if (!photo) return ''
   const alt = photoAlt[id]
-  return `<figure class="chapter-figure chapter-photo${photo.shape === 'tall' ? ' chapter-photo-tall' : ''}" data-photo="${id}"><img src="${e(base + photoPath(id))}" alt="${e(alt ? say(alt, lang) : say(photo.caption, lang))}" loading="lazy" decoding="async"><figcaption>${e(say(photo.caption, lang))} <a class="credit" href="${e(photo.url)}" rel="noopener">${e(photoCredit(id, lang))}</a></figcaption></figure>`
+  const licenseUrl = licenseUrls[photo.license]
+  // Commons credits already name their licence; Pixabay and Pexels get the licence link here.
+  const license = licenseUrl && photo.source !== 'Wikimedia Commons'
+    ? ` · <a rel="license" href="${e(licenseUrl)}" lang="en">${e(photo.license)}</a>` : ''
+  return galleryFigure({
+    path: photoPath(id), group: 'photos',
+    figureClass: `chapter-figure chapter-photo${photo.shape === 'tall' ? ' chapter-photo-tall' : ''}`,
+    figureAttrs: ` data-photo="${id}"`,
+    alt: alt ? say(alt, lang) : say(photo.caption, lang),
+    caption: `${e(say(photo.caption, lang))} <a class="credit" href="${e(photo.url)}" rel="noopener">${e(photoCredit(id, lang))}</a>${license}`,
+    rights: {
+      caption: say(photo.caption, lang), credit: photoCredit(id, lang),
+      copyright: photo.license === 'Public domain' ? undefined : photo.user,
+      license: licenseUrl, acquire: photo.url,
+    },
+  }, base, lang)
 }
 
 export const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c])

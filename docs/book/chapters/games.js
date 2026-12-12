@@ -1,4 +1,4 @@
-import localizedCopy from "../../assets/copy/book/chapters/games.json?v=7724033ed62a" with { type: "json" }
+import localizedCopy from "../../assets/copy/book/chapters/games.json?v=ece76a4d22c3" with { type: "json" }
 // Games between the chapters. One source for the chapter page and the book.
 // Same contract as how-it-flies.js, with `kind: 'game'` sections. Each game text holds:
 // title, lead, goal, players, need[], setup[], play[], score, teaches, tryIt, grownUps[].

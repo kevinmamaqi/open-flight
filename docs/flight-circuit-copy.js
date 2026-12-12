@@ -1,2 +1,2 @@
-import localizedCopy from "./assets/copy/flight-circuit-copy.json?v=7724033ed62a" with { type: "json" }
+import localizedCopy from "./assets/copy/flight-circuit-copy.json?v=ece76a4d22c3" with { type: "json" }
 export const circuitWords = localizedCopy["circuitWords"]

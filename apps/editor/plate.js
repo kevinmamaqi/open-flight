@@ -19,6 +19,8 @@ import { k3Facts } from './assets/atlas/k3-facts.js'
 import { plateWords } from './plate-words.js'
 import { balloonRoute, balloonText } from './book/chapters/paper-balloons.js'
 import { commercialNote, creditLine, designLicense, licenseScope } from './design-license.js'
+import { galleryFigure, galleryText, ownCredit, ownRights, termsUrl } from './image-gallery.js'
+import { licenseUrls } from './book/photos.js'
 import orgCopy from './assets/copy/organizations.json' with { type: 'json' }
 import { singlePath } from './print-and-play.js'
 
@@ -96,16 +98,44 @@ function figureBlock(model, lang, family) {
     </figure>${controlMarkup ? '<div class="figure-controls">' + controlMarkup + '</div>' : ''}`
 }
 
+// The picture beside "Why it exists" opens in the page gallery (image-gallery.js).
+function originFigure(model, lang, base, family, origin, activity) {
+  const photo = origin?.illustration
+  const figure = image => galleryFigure({ group: 'plate', figureClass: 'plate-origin', ...image }, base, lang)
+  if (photo) {
+    // Field-guide credits read "author · licence".
+    const [author, license] = photo.credit.split(' · ')
+    return figure({
+      path: `assets/${family === 'butterfly' ? 'field-guide/' : 'origins/'}${photo.file}`, alt: photo.caption,
+      caption: `${e(photo.caption)} · <a href="${e(photo.url)}">${e(photo.credit)}</a>`,
+      // CC0 and public-domain photographs have no copyright holder to name.
+      rights: { caption: photo.caption, credit: photo.credit, copyright: /^(?:CC0|Public domain)$/.test(license) ? undefined : author, license: licenseUrls[license], acquire: photo.url },
+    })
+  }
+  if (family === 'airplane') {
+    // An Open Flight drawing of the real aircraft or record plane, © Open Flight (the SVG's own notice).
+    const { variant, landmark } = makePlane({ model_id: model }, lang).field
+    return figure({
+      path: `assets/planes/field/${model}.svg`, alt: variant,
+      caption: `<span class="gallery-caption"><span translate="no">${e(variant)}</span> · <span>${e(landmark)}</span></span> ${ownCredit('drawing', lang, base)}`,
+      rights: { caption: variant + ' · ' + landmark, ...ownRights('drawing', lang) },
+    })
+  }
+  if (!activity) return ''
+  // The fold diagram or pattern is part of the design, so it carries the design's credit line,
+  // which names the licence; its link is in "Use this design" below and in the structured data.
+  return figure({
+    path: activity.illustration, alt: galleryText('alt.' + model, lang),
+    caption: `<span class="gallery-credit">${e(creditLine(model, lang))}</span>`,
+    rights: { caption: fieldModel(model, lang).name, credit: creditLine(model, lang), copyright: '© Open Flight', license: designLicense.url, acquire: termsUrl(lang) },
+  })
+}
+
 function whyBlock(model, lang, base, content) {
   const family = familyOf(model)
   const origin = modelOrigin(model, lang)
   const activity = objectActivity(model, lang)
-  const photo = origin?.illustration
-  const art = photo
-    ? `<figure class="plate-origin"><img loading="lazy" src="${base}assets/${family === 'butterfly' ? 'field-guide/' : 'origins/'}${e(photo.file)}" alt="${e(photo.caption)}"><figcaption>${e(photo.caption)} · <a href="${e(photo.url)}">${e(photo.credit)}</a></figcaption></figure>`
-    : family === 'airplane'
-      ? `<figure class="plate-origin"><img loading="lazy" src="${base}assets/planes/field/${model}.svg" alt=""></figure>`
-      : activity ? `<figure class="plate-origin"><img loading="lazy" src="${base}${activity.illustration}" alt=""></figure>` : ''
+  const art = originFigure(model, lang, base, family, origin, activity)
   const why = content?.why?.[lang]
   const title = why?.title ?? origin?.place ?? activity?.source.label ?? ''
   const body = why?.body ?? [origin?.story ?? activity?.physics ?? ''].filter(Boolean)

@@ -1,21 +1,22 @@
-import localizedCopy from "./assets/copy/site-pages.json?v=7724033ed62a" with { type: "json" }
-import { book, chapterById, chapterLabel, chapters, plateById, plateFor, plates } from './book/catalog.js?v=7724033ed62a'
-import { fieldModel } from './atlas-guide.js?v=7724033ed62a'
-import { specimenPath } from './model-appearance.js?v=7724033ed62a'
-import { workshopHome } from './assets/workshop-address.js?v=7724033ed62a'
-import { defaultPrintPath, plateMarkup, plateSteps } from './plate.js?v=7724033ed62a'
-import { chapterBody as writtenChapter, contestScorecard, contestWords } from './book/render-chapter.js?v=7724033ed62a'
-import { singlePath } from './print-and-play.js?v=7724033ed62a'
-import { balloonArt, balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=7724033ed62a'
-import { balloonBody } from './book/render-paper-balloons.js?v=7724033ed62a'
-import { availableIn, breadcrumbs, escapeHtml as e, navHref, pageLabel, publicPath, siteFooter, siteHeader, siteLabels, siteLocales } from './site-navigation.js?v=7724033ed62a'
-import { readingTogether } from './site-home.js?v=7724033ed62a'
-import { useBody, useWords } from './use-page.js?v=7724033ed62a'
-import { basedOn, creditLine, designLicense, designPage } from './design-license.js?v=7724033ed62a'
-import { specimenPath as specimen } from './model-appearance.js?v=7724033ed62a'
-import { workshopBody, workshopCard, workshopFor, workshopRoutes, workshops, workshopWords, hostQuestions } from './workshops.js?v=7724033ed62a'
-import { organizationPage, organizationRoutes, printableRoutes } from './organizations.js?v=7724033ed62a'
-import orgCopy from './assets/copy/organizations.json?v=7724033ed62a' with { type: 'json' }
+import localizedCopy from "./assets/copy/site-pages.json?v=ece76a4d22c3" with { type: "json" }
+import { book, chapterById, chapterLabel, chapters, plateById, plateFor, plates } from './book/catalog.js?v=ece76a4d22c3'
+import { fieldModel } from './atlas-guide.js?v=ece76a4d22c3'
+import { specimenPath } from './model-appearance.js?v=ece76a4d22c3'
+import { workshopHome } from './assets/workshop-address.js?v=ece76a4d22c3'
+import { defaultPrintPath, plateMarkup, plateSteps } from './plate.js?v=ece76a4d22c3'
+import { chapterBody as writtenChapter, contestScorecard, contestWords } from './book/render-chapter.js?v=ece76a4d22c3'
+import { singlePath } from './print-and-play.js?v=ece76a4d22c3'
+import { balloonArt, balloonRoute, balloonText } from './book/chapters/paper-balloons.js?v=ece76a4d22c3'
+import { balloonBody } from './book/render-paper-balloons.js?v=ece76a4d22c3'
+import { availableIn, breadcrumbs, escapeHtml as e, navHref, pageLabel, publicPath, siteFooter, siteHeader, siteLabels, siteLocales } from './site-navigation.js?v=ece76a4d22c3'
+import { readingTogether } from './site-home.js?v=ece76a4d22c3'
+import { useBody, useWords } from './use-page.js?v=ece76a4d22c3'
+import { basedOn, creditLine, designLicense, designPage } from './design-license.js?v=ece76a4d22c3'
+import { specimenPath as specimen } from './model-appearance.js?v=ece76a4d22c3'
+import { workshopBody, workshopCard, workshopFor, workshopRoutes, workshops, workshopWords, hostQuestions } from './workshops.js?v=ece76a4d22c3'
+import { organizationPage, organizationRoutes, printableRoutes } from './organizations.js?v=ece76a4d22c3'
+import orgCopy from './assets/copy/organizations.json?v=ece76a4d22c3' with { type: 'json' }
+import { galleryDialog, galleryFigure, galleryText, ownCredit, ownRights } from './image-gallery.js?v=ece76a4d22c3'
 
 const w = (en, es, ru) => ({ en, es, ru })
 
@@ -322,7 +323,12 @@ function bookBody(lang, base) {
   </section>
   ${partnerBand(lang, base)}
   <section class="book-look" aria-labelledby="look-title"><h2 id="look-title">${t('look')}</h2><p class="hint">${t('lookNote')}</p>
-    <ol class="look-inside">${lookInside.map(([id, label]) => `<li><a href="${base}assets/book/preview/${id}.webp"><img src="${base}assets/book/preview/${id}.webp" alt="${e(label[lang])}" loading="lazy" decoding="async"></a></li>`).join('')}</ol></section>
+    <ol class="look-inside">${lookInside.map(([id, label]) => '<li>' + galleryFigure({
+      path: `assets/book/preview/${id}.webp`, group: 'book-look', figureClass: 'look-page',
+      alt: galleryText('alt.' + id, lang),
+      caption: `<span class="gallery-caption">${e(label[lang])}</span> ${ownCredit('book', lang, base)}`,
+      rights: { caption: label[lang], ...ownRights('book', lang) },
+    }, base, lang) + '</li>').join('')}</ol></section>
   <section class="book-inside" aria-labelledby="inside-title"><h2 id="inside-title">${t('inside')}</h2>
     <p>${e(t('insideNote'))}</p>
     <ol class="book-chapters">${bookWords.printedChapters.map((title, i) => `<li><span class="contents-number">${i + 1}</span><div><strong>${e(title[lang])}</strong></div></li>`).join('')}<li><span class="contents-number">A</span><div><strong>${e(t('annex'))}</strong></div></li></ol>
@@ -641,6 +647,7 @@ export function renderProduct(route, lang, assetKey = '', evidence = { sessions:
   <main id="main" class="wrap product-page">
     ${body}
   </main>
+  ${body.includes(' data-gallery="') ? galleryDialog(lang) : ''}
   <footer class="site-footer wrap">${siteFooter(lang, base)}</footer>
 </body></html>`.replace(/[ \t]+$/gm, '')
 }

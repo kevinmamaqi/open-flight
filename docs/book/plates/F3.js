@@ -1,7 +1,7 @@
-import localizedCopy from "../../assets/copy/book/plates/F3.json?v=7724033ed62a" with { type: "json" }
+import localizedCopy from "../../assets/copy/book/plates/F3.json?v=ece76a4d22c3" with { type: "json" }
 // Plate F3, Williams tandem glider (Archibald Williams, Things To Make, 1918, Model B).
 // Quotations are from the public-domain text. Spanish and Russian need a native read.
-import { objectData } from '../figures/object-data.js?v=7724033ed62a'
+import { objectData } from '../figures/object-data.js?v=ece76a4d22c3'
 
 const w = (en, es, ru) => ({ en, es, ru })
 const t = objectData.tandem

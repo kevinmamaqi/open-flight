@@ -59,7 +59,7 @@
   order: -1;
   margin: 0 0 var(--space-5);
 }
-.chapter-head .chapter-photo img,
+.chapter-head .chapter-photo .gallery-link,
 .chapter-head .chapter-photo::after {
   grid-area: 1 / 1;
 }

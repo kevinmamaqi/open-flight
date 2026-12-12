@@ -942,3 +942,27 @@
   /* The licensing sheet prints its own free-use line (licensing.free), so it drops the panel to stay on one page. */
   .product-page:has(.licence-fields) .teacher-orgs { display: none; }
 }
+
+/* Page galleries (image-gallery.js): each picture links to its original file; lightbox.js opens
+   it in a viewer. width and height on the <img> reserve the space, so nothing moves on load. */
+.gallery-link {
+  display: block;
+  cursor: zoom-in;
+}
+.gallery-link img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.look-page {
+  margin: 0;
+}
+.look-page figcaption {
+  margin-top: var(--space-2);
+  color: var(--color-text-muted);
+  font-size: var(--text-xs);
+}
+/* One note under "Look inside" covers the pages; the viewer shows each page's own credit. */
+.look-page .gallery-credit {
+  display: none;
+}

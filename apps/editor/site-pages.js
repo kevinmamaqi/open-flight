@@ -16,6 +16,7 @@ import { specimenPath as specimen } from './model-appearance.js'
 import { workshopBody, workshopCard, workshopFor, workshopRoutes, workshops, workshopWords, hostQuestions } from './workshops.js'
 import { organizationPage, organizationRoutes, printableRoutes } from './organizations.js'
 import orgCopy from './assets/copy/organizations.json' with { type: 'json' }
+import { galleryDialog, galleryFigure, galleryText, ownCredit, ownRights } from './image-gallery.js'
 
 const w = (en, es, ru) => ({ en, es, ru })
 
@@ -322,7 +323,12 @@ function bookBody(lang, base) {
   </section>
   ${partnerBand(lang, base)}
   <section class="book-look" aria-labelledby="look-title"><h2 id="look-title">${t('look')}</h2><p class="hint">${t('lookNote')}</p>
-    <ol class="look-inside">${lookInside.map(([id, label]) => `<li><a href="${base}assets/book/preview/${id}.webp"><img src="${base}assets/book/preview/${id}.webp" alt="${e(label[lang])}" loading="lazy" decoding="async"></a></li>`).join('')}</ol></section>
+    <ol class="look-inside">${lookInside.map(([id, label]) => '<li>' + galleryFigure({
+      path: `assets/book/preview/${id}.webp`, group: 'book-look', figureClass: 'look-page',
+      alt: galleryText('alt.' + id, lang),
+      caption: `<span class="gallery-caption">${e(label[lang])}</span> ${ownCredit('book', lang, base)}`,
+      rights: { caption: label[lang], ...ownRights('book', lang) },
+    }, base, lang) + '</li>').join('')}</ol></section>
   <section class="book-inside" aria-labelledby="inside-title"><h2 id="inside-title">${t('inside')}</h2>
     <p>${e(t('insideNote'))}</p>
     <ol class="book-chapters">${bookWords.printedChapters.map((title, i) => `<li><span class="contents-number">${i + 1}</span><div><strong>${e(title[lang])}</strong></div></li>`).join('')}<li><span class="contents-number">A</span><div><strong>${e(t('annex'))}</strong></div></li></ol>
@@ -641,6 +647,7 @@ export function renderProduct(route, lang, assetKey = '', evidence = { sessions:
   <main id="main" class="wrap product-page">
     ${body}
   </main>
+  ${body.includes(' data-gallery="') ? galleryDialog(lang) : ''}
   <footer class="site-footer wrap">${siteFooter(lang, base)}</footer>
 </body></html>`.replace(/[ \t]+$/gm, '')
 }

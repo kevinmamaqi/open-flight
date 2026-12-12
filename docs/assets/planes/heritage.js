@@ -1,6 +1,6 @@
 // Prototype facts are shared by the workshop, atlas and printed markings.
 // Il-62 sources agree on January 1963. The atlas documents their differing days.
-import copy from '../copy/aircraft-heritage.json?v=7724033ed62a' with { type: 'json' }
+import copy from '../copy/aircraft-heritage.json?v=ece76a4d22c3' with { type: 'json' }
 
 const countries = {
   US: copy['country.US'],

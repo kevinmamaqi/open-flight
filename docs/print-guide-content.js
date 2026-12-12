@@ -1,13 +1,13 @@
-import localizedCopy from "./assets/copy/print-guide-content.json?v=7724033ed62a" with { type: "json" }
+import localizedCopy from "./assets/copy/print-guide-content.json?v=ece76a4d22c3" with { type: "json" }
 // What the one-page quick guide says. Pure data in English, Spanish and Russian:
 // the print export lays it out (packages/print-export/quick-guide.js).
 // Nothing here is a flight or a measurement. Launch and trim lines come from
 // book/flight-notes.js, with its note that they are not yet tested on this design.
-import { resolvePlate, shortURL, designURL } from './print-and-play.js?v=7724033ed62a'
-import { flightNoteLabels, flightNotesFor } from './book/flight-notes.js?v=7724033ed62a'
-import { baselines } from './assets/atlas/baselines.js?v=7724033ed62a'
-import { planeCatalog } from './assets/planes/catalog.js?v=7724033ed62a'
-import { objects } from './assets/objects/activities.js?v=7724033ed62a'
+import { resolvePlate, shortURL, designURL } from './print-and-play.js?v=ece76a4d22c3'
+import { flightNoteLabels, flightNotesFor } from './book/flight-notes.js?v=ece76a4d22c3'
+import { baselines } from './assets/atlas/baselines.js?v=ece76a4d22c3'
+import { planeCatalog } from './assets/planes/catalog.js?v=ece76a4d22c3'
+import { objects } from './assets/objects/activities.js?v=ece76a4d22c3'
 
 const w = (en, es, ru) => ({ en, es, ru })
 

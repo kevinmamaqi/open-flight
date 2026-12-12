@@ -1,8 +1,8 @@
-import { sheetPath } from './family-sheets.js?v=7724033ed62a'
-import { sheetAppearance } from './model-appearance.js?v=7724033ed62a'
-import { makePlane } from './assets/planes/core.js?v=7724033ed62a'
-import { planeBrowserPdf } from './assets/planes/print.js?v=7724033ed62a'
-import { browserK3Pdf } from './lab-print-browser.js?v=7724033ed62a'
+import { sheetPath } from './family-sheets.js?v=ece76a4d22c3'
+import { sheetAppearance } from './model-appearance.js?v=ece76a4d22c3'
+import { makePlane } from './assets/planes/core.js?v=ece76a4d22c3'
+import { planeBrowserPdf } from './assets/planes/print.js?v=ece76a4d22c3'
+import { browserK3Pdf } from './lab-print-browser.js?v=ece76a4d22c3'
 
 // Library PDFs carry original colors and, for airplanes, the cut border. Anything else is drawn.
 export async function loadAppearanceSheet(sheetId, paper, lang, appearance, loadAsset, edge = 'cut') {
@@ -13,7 +13,7 @@ export async function loadAppearanceSheet(sheetId, paper, lang, appearance, load
   if (airplane) {
     return planeBrowserPdf(makePlane({ model_id: sheet.model, paper, livery: sheet.appearance, edge }, lang))
   }
-  const api = await import('./browser-workshop.js?v=7724033ed62a')
+  const api = await import('./browser-workshop.js?v=ece76a4d22c3')
   const { makeFoldedButterfly, prepareFoldedPdf, foldedPdf, classicComparisonPdf, makeK2, k2Pdf, makeK3 } = api
   if (sheet.construction === 'k3')
     return browserK3Pdf(api, makeK3({ species: sheet.model, paper, appearance_id: sheet.appearance, locale: lang }))

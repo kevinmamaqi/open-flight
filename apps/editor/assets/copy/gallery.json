@@ -1,0 +1,130 @@
+{
+  "_review": {
+    "note": "Image gallery copy, added 12 December 2026. English is the source. The Spanish and Russian values here and the seven web-edition values in assets/copy/web are model drafts awaiting native review, like the rest of the added editions (web/glossary.json, reviewed: false). Book titles inside the alt text stay in English because the preview pages are in English."
+  },
+  "ui.viewer": {
+    "en": "Image viewer",
+    "es": "Visor de imágenes",
+    "ru": "Просмотр изображений"
+  },
+  "ui.close": {
+    "en": "Close",
+    "es": "Cerrar",
+    "ru": "Закрыть"
+  },
+  "ui.previous": {
+    "en": "Previous image",
+    "es": "Imagen anterior",
+    "ru": "Предыдущее изображение"
+  },
+  "ui.next": {
+    "en": "Next image",
+    "es": "Imagen siguiente",
+    "ru": "Следующее изображение"
+  },
+  "ui.zoomIn": {
+    "en": "Zoom in",
+    "es": "Acercar",
+    "ru": "Приблизить"
+  },
+  "ui.zoomOut": {
+    "en": "Zoom out",
+    "es": "Alejar",
+    "ru": "Отдалить"
+  },
+  "ui.counter": {
+    "en": "Image {n} of {total}",
+    "es": "Imagen {n} de {total}",
+    "ru": "Изображение {n} из {total}"
+  },
+  "ui.original": {
+    "en": "Open original",
+    "es": "Abrir original",
+    "ru": "Открыть оригинал"
+  },
+  "ui.loading": {
+    "en": "Loading image…",
+    "es": "Cargando imagen…",
+    "ru": "Загрузка изображения…"
+  },
+  "ui.error": {
+    "en": "This image could not be loaded.",
+    "es": "No se pudo cargar esta imagen.",
+    "ru": "Не удалось загрузить изображение."
+  },
+  "credit.book": {
+    "en": "Book pages © Open Flight",
+    "es": "Páginas del libro © Open Flight",
+    "ru": "Страницы книги © Open Flight"
+  },
+  "credit.drawing": {
+    "en": "Drawing © Open Flight",
+    "es": "Dibujo © Open Flight",
+    "ru": "Рисунок © Open Flight"
+  },
+  "credit.terms": {
+    "en": "Terms of use",
+    "es": "Condiciones de uso",
+    "ru": "Условия использования"
+  },
+  "alt.toc": {
+    "en": "Two-page contents spread: the ten chapters with their page numbers on the left; the nine games between the chapters and six small photographs on the right.",
+    "es": "Doble página del índice: los diez capítulos con sus números de página a la izquierda; los nueve juegos entre capítulos y seis fotografías pequeñas a la derecha.",
+    "ru": "Разворот с содержанием: слева десять глав с номерами страниц, справа девять игр между главами и шесть небольших фотографий."
+  },
+  "alt.nature": {
+    "en": "Chapter 3 opening spread: a large photograph of maple seeds crossed by a red flight-path arrow on the left; the chapter number 03, the title Nature’s flyers and its twelve sections on the right.",
+    "es": "Doble página de apertura del capítulo 3: a la izquierda, una gran fotografía de semillas de arce atravesada por una flecha roja de trayectoria; a la derecha, el número 03, el título «Nature’s flyers» y sus doce secciones.",
+    "ru": "Разворот, открывающий главу 3: слева большая фотография семян клёна, через неё проходит красная стрелка траектории; справа номер главы 03, заголовок «Nature’s flyers» и двенадцать разделов."
+  },
+  "alt.nature-insects": {
+    "en": "Section 3.2, The first flying animals: text about the oldest winged insects on the left; a timeline chart of the first insects, pterosaurs, birds and bats to fly, and a Try it box, on the right.",
+    "es": "Sección 3.2, «The first flying animals»: a la izquierda, texto sobre los insectos alados más antiguos; a la derecha, una cronología de los primeros insectos, pterosaurios, aves y murciélagos que volaron, y un recuadro «Try it».",
+    "ru": "Раздел 3.2 «The first flying animals»: слева текст о самых древних крылатых насекомых; справа шкала времени с первыми летающими насекомыми, птерозаврами, птицами и летучими мышами и блок «Try it»."
+  },
+  "alt.game-spot-the-trim": {
+    "en": "Game 1, Spot the trim: players, materials and set-up on the left; a drawing of the launch line and target rings from 1 to 5 metres, the rules and the scoring on the right.",
+    "es": "Juego 1, «Spot the trim»: a la izquierda, jugadores, materiales y preparación; a la derecha, un dibujo de la línea de lanzamiento y los anillos de puntuación de 1 a 5 metros, las reglas y la puntuación.",
+    "ru": "Игра 1 «Spot the trim»: слева игроки, материалы и подготовка; справа рисунок линии запуска и колец-мишеней на расстоянии от 1 до 5 метров, правила и подсчёт очков."
+  },
+  "alt.plate-A1": {
+    "en": "Plate A1, Upper Deck: build facts marked as estimates and the top of the printable sheet on the left; a drawing of the folded glider with launch and trim advice on the right.",
+    "es": "Lámina A1, Upper Deck: a la izquierda, datos de montaje marcados como estimaciones y la parte superior de la hoja imprimible; a la derecha, un dibujo del planeador plegado con consejos para lanzarlo y ajustarlo.",
+    "ru": "Таблица A1, Upper Deck: слева данные о сборке с пометкой «оценка» и верхняя часть листа для печати; справа рисунок сложенного планёра с советами по запуску и регулировке."
+  },
+  "alt.history-timeline": {
+    "en": "Section 7.1, Timeline up to 1903: a dated list of early flight events on the left; a numbered timeline from kites in China to the 1967 paper plane contest on the right.",
+    "es": "Sección 7.1, «Timeline: up to 1903»: a la izquierda, una lista fechada de los primeros hitos del vuelo; a la derecha, una línea de tiempo numerada desde las cometas en China hasta el concurso de aviones de papel de 1967.",
+    "ru": "Раздел 7.1 «Timeline: up to 1903»: слева датированный список ранних событий в истории полёта; справа нумерованная шкала времени от воздушных змеев в Китае до конкурса бумажных самолётов 1967 года."
+  },
+  "alt.space": {
+    "en": "Chapter 8 opening spread: a photograph of a cargo capsule held by the space station’s robotic arm above the Earth on the left; the chapter number 08, the title Beyond the sky and its fourteen sections on a dark blue page on the right.",
+    "es": "Doble página de apertura del capítulo 8: a la izquierda, una fotografía de una cápsula de carga sujeta por el brazo robótico de la estación espacial sobre la Tierra; a la derecha, sobre fondo azul oscuro, el número 08, el título «Beyond the sky» y sus catorce secciones.",
+    "ru": "Разворот, открывающий главу 8: слева фотография грузового корабля в манипуляторе космической станции над Землёй; справа на тёмно-синем фоне номер главы 08, заголовок «Beyond the sky» и четырнадцать разделов."
+  },
+  "alt.contests-records": {
+    "en": "Records over time: bar charts of paper plane distance and time-aloft records from 1985 to 2026, drawn to scale, with tables of record holders and their sources.",
+    "es": "«Records over time»: gráficos de barras a escala con los récords de distancia y de tiempo en el aire de aviones de papel entre 1985 y 2026, con tablas de los plusmarquistas y sus fuentes.",
+    "ru": "«Records over time»: столбчатые диаграммы в масштабе с рекордами бумажных самолётов по дальности и времени в воздухе с 1985 по 2026 год и таблицы рекордсменов с источниками."
+  },
+  "alt.index": {
+    "en": "Two-page alphabetical index of topics, each with its page numbers.",
+    "es": "Doble página con el índice alfabético de temas, cada uno con sus números de página.",
+    "ru": "Разворот с алфавитным указателем тем и номерами страниц."
+  },
+  "alt.ring": {
+    "en": "Fold diagram for the ring glider: fold along a diagonal, fold the long edge over twice, then curl it into a ring and tuck one end into the other.",
+    "es": "Diagrama de plegado del planeador de anillo: dobla por una diagonal, dobla dos veces el borde largo y enróllalo en un anillo metiendo un extremo en el otro.",
+    "ru": "Схема складывания кольцеплана: согните лист по диагонали, дважды загните длинный край, сверните его в кольцо и вставьте один конец в другой."
+  },
+  "alt.tandem": {
+    "en": "Cutting and folding pattern for the Williams tandem glider: cut the solid outline, then fold the dotted lines at the nose, the dashed centre line for the keel and the dash-dot lines at the four wing roots.",
+    "es": "Plantilla de corte y plegado del Planeador tándem de Williams: recorta el contorno continuo y luego dobla las líneas de puntos del morro, la línea central discontinua de la quilla y las líneas de raya y punto de las cuatro raíces de las alas.",
+    "ru": "Шаблон для вырезания и складывания планёра-тандема Уильямса: вырежьте по сплошному контуру, затем согните по пунктирным линиям на носу, по штриховой центральной линии киля и по штрихпунктирным линиям у основания четырёх крыльев."
+  },
+  "alt.samara": {
+    "en": "Full-size maple spinner pattern with two clip positions and a dotted edge to curl.",
+    "es": "Plantilla a tamaño real de la semilla giratoria, con dos posiciones para el clip y un borde punteado para curvar.",
+    "ru": "Шаблон кленовой крылатки в натуральную величину: два места для скрепки и пунктирный край, который нужно подогнуть."
+  }
+}
