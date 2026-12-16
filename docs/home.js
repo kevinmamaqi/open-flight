@@ -1,5 +1,5 @@
 // The cover turns through the book's plates and its title block names the plate shown.
-// Without this script it shows plate B1 and every model is listed.
+// Without this script it shows plate A4 and every model is listed.
 const cover = document.querySelector('[data-cover]')
 if (cover) {
   const { index: start, plates } = JSON.parse(cover.querySelector('[data-cover-plates]').textContent)
@@ -7,6 +7,10 @@ if (cover) {
   const field = name => cover.querySelector('[data-cover-' + name + ']')
   const show = () => {
     const plate = plates[index]
+    // When a supporting model takes centre stage, exchange it for the dart.
+    for (const [selector, id] of [['.study-butterfly', 'B1'], ['.study-glider', 'A2']]) {
+      cover.querySelector(selector).src = plate.id === id ? plates[start].src : plates.find(p => p.id === id).src
+    }
     field('image').src = plate.src
     field('image').alt = plate.name
     field('link').href = plate.href

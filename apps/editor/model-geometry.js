@@ -90,7 +90,7 @@ export function dartModel(plan, api) {
 }
 
 export function planeModel(id, appearance, paper = 'A4') {
-  const plan = makePlane({ model_id: id, livery: appearance, paper })
+  const plan = appearance?.decals ? appearance : makePlane({ model_id: id, livery: appearance, paper })
   const frame = plan.steps.at(-1).frame
   const world = makeWorld(
     {
@@ -102,5 +102,5 @@ export function planeModel(id, appearance, paper = 'A4') {
     },
     1,
   )
-  return { world, decoration: stripes(plan), stock: [frame.width, frame.height] }
+  return { world, decoration: stripes(plan), reverse: plan.reverseArt, stock: [frame.width, frame.height] }
 }

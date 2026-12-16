@@ -89,13 +89,13 @@ main > .book-band {
 }
 .hero h1 {
   /* Two lines, where book.titleLines breaks them. The longest line (THE SHAPE) is
-     7.1 em wide in this face, so 13.4% of the column keeps every language on two lines. */
+     7.1 em wide in this face, so 11.5% of the column keeps every language on two lines. */
   width: fit-content;
   max-width: 100%;
   margin: var(--space-3) 0 0;
   font-family: var(--font-poster);
   font-size: var(--text-hero);
-  font-size: min(var(--text-hero), 13.4cqi);
+  font-size: min(var(--text-hero), 11.5cqi);
   font-weight: var(--weight-ultra);
   letter-spacing: var(--tracking-poster);
   line-height: var(--leading-poster);
@@ -150,6 +150,7 @@ main > .book-band {
   perspective: 1600px;
 }
 .book-object {
+  container-type: inline-size;
   width: min(100%, 25rem);
   transform: rotateY(-14deg) rotateX(3deg) rotateZ(1deg);
   transform-style: preserve-3d;
@@ -165,8 +166,9 @@ main > .book-band {
   isolation: isolate;
   container-type: inline-size;
   display: grid;
-  grid-template-rows: auto auto auto minmax(0, 1fr) auto;
-  aspect-ratio: 3 / 4;
+  grid-template-rows: auto auto auto minmax(min-content, 1fr) auto;
+  /* Keep the usual 3:4 cover, allowing longer translations to grow. */
+  min-height: 133.333cqi;
   padding: var(--space-5);
   overflow: hidden;
   background: var(--color-surface);
@@ -182,14 +184,6 @@ main > .book-band {
     var(--space-3) var(--space-3) 0 calc(-1 * var(--line-hair)) var(--color-surface),
     var(--space-3) var(--space-3) 0 0 var(--color-text),
     var(--space-6) var(--space-7) var(--space-7) calc(-1 * var(--space-3)) var(--color-shadow);
-}
-.book-face::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background: var(--color-poster);
-  clip-path: polygon(0 82%, 0 95%, 100% 42%, 100% 29%);
 }
 .book-face-brand,
 .book-face-title,
@@ -210,7 +204,7 @@ main > .book-band {
   margin-top: var(--space-2);
   font-family: var(--font-poster);
   font-size: var(--text-3xl);
-  font-size: min(var(--text-3xl), 13.4cqi); /* same fit as the hero title */
+  font-size: min(var(--text-3xl), 10.8cqi);
   font-weight: var(--weight-ultra);
   letter-spacing: var(--tracking-poster);
   line-height: var(--leading-poster);
@@ -221,55 +215,79 @@ main > .book-band {
   font-size: var(--text-sm);
   text-wrap: balance;
 }
+.cover-study {
+  position: relative;
+  min-height: 63cqi;
+  margin-top: var(--space-2);
+}
+.cover-study svg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  stroke: var(--color-poster);
+  stroke-dasharray: var(--dash-valley);
+  stroke-width: 1.5;
+  fill: none;
+  opacity: 0.55;
+}
+.cover-study img {
+  object-fit: contain;
+  filter: drop-shadow(0 var(--space-1) var(--space-1) var(--color-shadow));
+}
+.study-butterfly,
+.study-glider,
 .book-face-art {
-  display: grid;
-  place-items: center;
-  min-height: 0;
+  position: absolute;
+}
+.study-butterfly {
+  width: 33%;
+  height: 40%;
+  top: -6%;
+  right: -3%;
+  transform: rotate(17deg);
+}
+.study-glider {
+  width: 56%;
+  height: 42%;
+  bottom: 0;
+  right: 4%;
+  transform: rotate(-9deg);
+}
+.book-face-art {
+  top: 11%;
+  left: -5%;
+  width: 80%;
+  height: 67%;
+  transform: rotate(-7deg);
 }
 .book-face-art img {
-  width: 86%;
-  max-height: 100%;
-  object-fit: contain;
-  filter: drop-shadow(0 var(--space-3) var(--space-2) var(--color-shadow));
-  /* Floats up and settles back within five seconds (WCAG 2.2.2). */
-  animation: cover-float calc(var(--duration-slow) * 5) var(--ease-standard) 2 alternate both;
-}
-@keyframes cover-float {
-  from {
-    transform: translateY(0) rotate(-3deg);
-  }
-  to {
-    transform: translateY(calc(-1 * var(--space-3))) rotate(2deg);
-  }
+  width: 100%;
+  height: 100%;
 }
 /* The drawing title block, as on the printed cover, names the plate shown. */
 .title-block {
-  justify-self: end;
   display: grid;
-  grid-template-columns: max-content minmax(0, 1fr);
-  width: min(100%, 17rem);
-  margin: var(--space-3) 0 0;
-  border: var(--line-strong) solid var(--color-text);
-  background: var(--color-surface);
-  font-size: var(--text-xs);
+  grid-template-columns: 1.4fr auto 1fr;
+  margin: var(--space-2) 0 0;
+  border-top: var(--line-hair) solid var(--color-border);
+  padding-block: var(--space-2) var(--space-1);
+  gap: var(--space-2);
   line-height: var(--leading-snug);
-}
-.title-block div {
-  display: contents;
-}
-.title-block dt,
-.title-block dd {
-  margin: 0;
-  padding: var(--space-1) var(--space-2);
-}
-.title-block div + div > * {
-  border-top: var(--line-hair) solid var(--color-text);
+  font-size: var(--text-xs);
 }
 .title-block dt {
-  border-right: var(--line-hair) solid var(--color-text);
+  color: var(--color-text);
+  font-size: calc(var(--text-xs) * 0.82);
   font-weight: var(--weight-bold);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
+}
+.title-block dd {
+  margin: var(--space-1) 0 0;
+  overflow-wrap: anywhere;
+}
+.title-block div:last-child {
+  text-align: end;
 }
 .title-block [data-cover-id] {
   color: var(--color-poster);
@@ -873,7 +891,7 @@ a.chapter-card:hover .chapter-card-title {
   }
   .book-face-title {
     font-size: var(--text-2xl);
-    font-size: min(var(--text-2xl), 13.4cqi);
+    font-size: min(var(--text-2xl), 11.5cqi);
   }
   .chapter-card .contents-number {
     font-size: var(--text-xl);
@@ -881,5 +899,66 @@ a.chapter-card:hover .chapter-card-title {
   .reading-together div {
     grid-template-columns: minmax(0, 1fr);
     gap: var(--space-2);
+  }
+}
+
+/* Test folds sit beside the web cover, outside the numbered book plates. */
+.flash {
+  margin-block: var(--space-4);
+}
+.flash ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-2);
+  margin: var(--space-2) 0 0;
+  padding: 0;
+  list-style: none;
+  text-align: center;
+}
+.flash li > a {
+  display: block;
+  text-decoration: none;
+  color: var(--color-text);
+}
+.flash img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 var(--space-1) var(--space-1) var(--color-shadow));
+}
+.flash li > a:hover strong {
+  text-decoration: underline;
+}
+.flash-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-size: var(--text-sm);
+}
+.flash-links a {
+  display: grid;
+  place-items: center;
+  min-height: 2.75rem;
+  padding-inline: var(--space-2);
+  font-weight: 700;
+}
+.fleet-list > li[data-fleet-item="airplanes"]:not([hidden]) {
+  display: grid;
+  grid-template-rows: 1fr auto;
+}
+.fleet-list .flash-links::before {
+  content: "PDF";
+  align-self: center;
+  font-weight: 700;
+}
+@media (max-width: 25rem) {
+  .flash-links a {
+    padding-inline: var(--space-1);
+  }
+}
+@media (min-width: 900px) {
+  .hero-in .book-stage {
+    align-self: start;
+    margin-top: var(--space-7);
   }
 }

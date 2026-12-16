@@ -1,4 +1,4 @@
-import * as THREE from './assets/viewer/three.js?v=b8a09c3b1924'
+import * as THREE from './assets/viewer/three.js?v=308b50cdb340'
 
 // The site’s minimized Three build exposes the shared vector type through its camera.
 const Vector3 = new THREE.OrthographicCamera().position.constructor
@@ -49,7 +49,14 @@ export async function textureFor(model, style) {
   if (!model.textureUrl && !stock && !svg && !coloring && !world.faces[0].image) return null
   if (model.textureUrl && !ink) surface = await loadImage(model.textureUrl)
   else if (model.textureUrl) return null
-  else if (stock) surface = paperTexture(model, ink)
+  else if (stock && model.reverse) {
+    // Pack the two print faces into one texture so orbiting never changes the ink.
+    const front = paperTexture(model, ink)
+    surface = canvas(front.width * 2, front.height)
+    const ctx = surface.getContext('2d')
+    ctx.drawImage(front, 0, 0)
+    ctx.drawImage(paperTexture({ stock, decoration: model.reverse }, ink), front.width, 0)
+  } else if (stock) surface = paperTexture(model, ink)
   else if (svg) {
     surface = await loadImage('data:image/svg+xml;charset=utf-8,' + encodeURIComponent(ink ? inkSvg : svg))
   } else surface = await loadImage(ink ? coloring : world.faces[0].image)
@@ -61,6 +68,7 @@ export async function textureFor(model, style) {
     surface = wash
   }
   const texture = new THREE.CanvasTexture(surface)
+  texture.userData.duplex = Boolean(model.reverse)
   texture.colorSpace = THREE.SRGBColorSpace
   texture.anisotropy = 8
   return texture
@@ -96,14 +104,31 @@ export function makeScene(world, style, eye, texture) {
     )
     if (!triples.length) continue
     const geometry = new THREE.BufferGeometry()
-    geometry.setAttribute('position', new THREE.Float32BufferAttribute(face.points.flat(), 3))
-    geometry.setIndex(triples.flat())
+    const duplex = face.uv && texture?.userData.duplex
+    if (duplex) {
+      // UV winding identifies the printed side independently of camera position.
+      const count = face.points.length
+      const indices = triples.flatMap(triangle => {
+        const [a, b, c] = triangle
+        const [u, v, w] = triangle.map(i => face.uv[i])
+        const positive = (v[0]-u[0])*(w[1]-u[1]) >= (v[1]-u[1])*(w[0]-u[0])
+        const [i, j, k] = positive ? [a,b,c] : [a,c,b]
+        return [i, j, k, k+count, j+count, i+count]
+      })
+      const uv = [0,1].flatMap(side => face.uv.flatMap(([u,v]) => [(u+side)/2, v]))
+      geometry.setAttribute('position', new THREE.Float32BufferAttribute([...face.points, ...face.points].flat(), 3))
+      geometry.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2))
+      geometry.setIndex(indices)
+    } else {
+      geometry.setAttribute('position', new THREE.Float32BufferAttribute(face.points.flat(), 3))
+      geometry.setIndex(triples.flat())
+      if (face.uv) geometry.setAttribute('uv', new THREE.Float32BufferAttribute(face.uv.flat(), 2))
+    }
     geometry.computeVertexNormals()
-    if (face.uv) geometry.setAttribute('uv', new THREE.Float32BufferAttribute(face.uv.flat(), 2))
-    const map = face.uv && printedSide(face, eye, triples) ? texture : null
+    const map = face.uv && (duplex || printedSide(face, eye, triples)) ? texture : null
     const params = {
       color: map || ink ? '#ffffff' : (face.color ?? (drawn ? '#ddcbb1' : '#f7ebd5')),
-      side: THREE.DoubleSide,
+      ...(duplex ? {} : { side: THREE.DoubleSide }),
       map,
       polygonOffset: true,
       polygonOffsetFactor: 1,

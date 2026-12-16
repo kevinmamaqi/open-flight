@@ -1,24 +1,24 @@
-import { licenseUrls, photoCredit, photoFor, photoPath } from './photos.js?v=b8a09c3b1924'
-import { galleryFigure } from '../image-gallery.js?v=b8a09c3b1924'
+import { licenseUrls, photoCredit, photoFor, photoPath } from './photos.js?v=308b50cdb340'
+import { galleryFigure } from '../image-gallery.js?v=308b50cdb340'
 // Web rendering of a book chapter: chapterBody(chapterId, lang, base) returns an HTML
 // fragment (no <head>, no site header) for /how-it-flies/, /contests/ and /experiments/.
 // The book pipeline (packages/one-sheet) reuses inline(), chip(), boxes and tables from here,
 // so the web edition and the book set the same words. Styles: apps/editor/chapter.css.
-import { chapterById } from './catalog.js?v=b8a09c3b1924'
-import howItFlies from './chapters/how-it-flies.js?v=b8a09c3b1924'
-import contests, { records } from './chapters/contests.js?v=b8a09c3b1924'
-import experiments from './chapters/experiments.js?v=b8a09c3b1924'
-import nature from './chapters/nature.js?v=b8a09c3b1924'
-import * as figuresNature from './figures/chapter-nature.js?v=b8a09c3b1924'
-import history from './chapters/history.js?v=b8a09c3b1924'
-import * as figuresHistory from './figures/chapter-history.js?v=b8a09c3b1924'
-import space from './chapters/space.js?v=b8a09c3b1924'
-import * as figuresSpace from './figures/chapter-space.js?v=b8a09c3b1924'
-import games from './chapters/games.js?v=b8a09c3b1924'
-import * as figuresHow from './figures/chapter-how-it-flies.js?v=b8a09c3b1924'
-import * as figuresContests from './figures/chapter-contests.js?v=b8a09c3b1924'
-import * as figuresExperiments from './figures/chapter-experiments.js?v=b8a09c3b1924'
-import { publicPath } from '../site-navigation.js?v=b8a09c3b1924'
+import { chapterById } from './catalog.js?v=308b50cdb340'
+import howItFlies from './chapters/how-it-flies.js?v=308b50cdb340'
+import contests, { records } from './chapters/contests.js?v=308b50cdb340'
+import experiments from './chapters/experiments.js?v=308b50cdb340'
+import nature from './chapters/nature.js?v=308b50cdb340'
+import * as figuresNature from './figures/chapter-nature.js?v=308b50cdb340'
+import history from './chapters/history.js?v=308b50cdb340'
+import * as figuresHistory from './figures/chapter-history.js?v=308b50cdb340'
+import space from './chapters/space.js?v=308b50cdb340'
+import * as figuresSpace from './figures/chapter-space.js?v=308b50cdb340'
+import games from './chapters/games.js?v=308b50cdb340'
+import * as figuresHow from './figures/chapter-how-it-flies.js?v=308b50cdb340'
+import * as figuresContests from './figures/chapter-contests.js?v=308b50cdb340'
+import * as figuresExperiments from './figures/chapter-experiments.js?v=308b50cdb340'
+import { publicPath } from '../site-navigation.js?v=308b50cdb340'
 
 const w = (en, es, ru) => ({ en, es, ru })
 export const contestWords = {

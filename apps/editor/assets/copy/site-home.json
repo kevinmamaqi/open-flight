@@ -1,13 +1,28 @@
 {
+  "cover.question": {
+    "en": "Why does a dart fly differently from a butterfly?",
+    "es": "¿Por qué vuela distinto un dardo de papel y una mariposa?",
+    "ru": "Почему стрела и бабочка летают по-разному?"
+  },
+  "flash.title": {
+    "en": "Three experimental planes",
+    "es": "Tres aviones experimentales",
+    "ru": "Три опытных самолёта"
+  },
   "copy.start": {
     "en": "Print your first three flyers",
     "es": "Imprime tus tres primeros modelos",
     "ru": "Распечатайте первые три модели"
   },
+  "collection.promise": {
+    "en": "Print and fold 11 airplanes and six other flyers. Try a flight experiment with each one.",
+    "es": "Imprime y pliega 11 aviones y otros seis modelos voladores. Prueba un experimento de vuelo con cada uno.",
+    "ru": "Распечатайте и сложите 11 самолётов и ещё шесть летающих моделей. Проведите опыт с каждой из них."
+  },
   "copy.facts.0": {
-    "en": "14 flyers, one sheet each",
-    "es": "14 modelos, una hoja cada uno",
-    "ru": "14 моделей, каждая из одного листа"
+    "en": "17 models, one sheet each",
+    "es": "17 modelos, una hoja por modelo",
+    "ru": "17 моделей, по одному листу на каждую"
   },
   "copy.facts.1": {
     "en": "Free to print on A4 or US Letter",
@@ -180,14 +195,14 @@
     "ru": "Начните с подъёмной силы, веса, балансировки и сопротивления, а затем проследите полёт в природе, истории и космосе."
   },
   "copy.fleetTitle": {
-    "en": "Fourteen flyers, one sheet each",
-    "es": "Catorce modelos, una hoja cada uno",
-    "ru": "Четырнадцать моделей, каждая из одного листа"
+    "en": "17 models, one sheet each",
+    "es": "17 modelos, una hoja por modelo",
+    "ru": "17 моделей, по одному листу на каждую"
   },
   "copy.fleetText": {
-    "en": "Explore 14 flying models, each with a printable pattern and illustrated steps, plus a separate paper balloon lesson.",
-    "es": "Explora 14 modelos voladores con plantillas para imprimir y pasos ilustrados, más una lección aparte para plegar un globo de papel.",
-    "ru": "Здесь 14 летающих моделей с шаблонами и пошаговыми рисунками, а также отдельный урок о бумажном шаре."
+    "en": "Each model has a printable pattern and illustrated steps. You can also learn to fold a paper balloon.",
+    "es": "Cada modelo incluye una plantilla imprimible y pasos ilustrados. También puedes aprender a plegar un globo de papel.",
+    "ru": "У каждой модели есть шаблон для печати и пошаговые рисунки. Можно также научиться складывать бумажный шар."
   },
   "copy.show": {
     "en": "Show",

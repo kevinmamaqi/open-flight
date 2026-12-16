@@ -1,10 +1,10 @@
-import localizedCopy from "./assets/copy/atlas-guide.json?v=b8a09c3b1924" with { type: "json" }
-import { k3Facts } from './assets/atlas/k3-facts.js?v=b8a09c3b1924'
-import { appearanceArtPath } from './model-appearance.js?v=b8a09c3b1924'
-import { objects } from './assets/objects/activities.js?v=b8a09c3b1924'
-import { flightPhysics } from './atlas-physics.js?v=b8a09c3b1924'
-import { baselines } from './assets/atlas/baselines.js?v=b8a09c3b1924'
-import { planeCatalog } from './assets/planes/catalog.js?v=b8a09c3b1924'
+import localizedCopy from "./assets/copy/atlas-guide.json?v=308b50cdb340" with { type: "json" }
+import { k3Facts } from './assets/atlas/k3-facts.js?v=308b50cdb340'
+import { appearanceArtPath } from './model-appearance.js?v=308b50cdb340'
+import { objects } from './assets/objects/activities.js?v=308b50cdb340'
+import { flightPhysics } from './atlas-physics.js?v=308b50cdb340'
+import { baselines } from './assets/atlas/baselines.js?v=308b50cdb340'
+import { planeCatalog } from './assets/planes/catalog.js?v=308b50cdb340'
 
 export const languages = ['en', 'es', 'ru']
 export const words = (en, es, ru) => ({ en, es, ru })

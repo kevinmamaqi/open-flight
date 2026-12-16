@@ -1,5 +1,5 @@
-import localizedCopy from "./assets/copy/site-navigation.json?v=b8a09c3b1924" with { type: "json" }
-import { appendix, chapterLabel, chapters } from './book/catalog.js?v=b8a09c3b1924'
+import localizedCopy from "./assets/copy/site-navigation.json?v=308b50cdb340" with { type: "json" }
+import { appendix, chapterLabel, chapters } from './book/catalog.js?v=308b50cdb340'
 
 export const siteLocales = ['en', 'es', 'ru']
 // The seven languages translated from the English pages at build time (scripts/localize_site.mjs).

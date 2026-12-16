@@ -17,8 +17,10 @@ let files = args.filter((a) => !a.startsWith('--'))
 if (!files.length) {
   const lib = root + 'apps/editor/library/'
   const objects = root + 'apps/editor/assets/objects/'
+  const flash = root + 'apps/editor/assets/flash/'
   files = [
     ...readdirSync(lib).filter((f) => f.endsWith('.pdf')).map((f) => lib + f),
+    ...readdirSync(flash).filter((f) => f.endsWith('.pdf')).map((f) => flash + f),
     ...readdirSync(objects).filter((f) => f.endsWith('.pdf')).map((f) => objects + f),
   ]
 }

@@ -142,7 +142,9 @@ export function planePdfBytes(plan, JsPDF, fonts, localization) {
     const portraitWidth = w * (compact ? 0.30 : 0.34)
     const fieldOffset = compact ? -5 : 0
     const creditOffset = compact ? -10 : 0
-    doc.addImage(
+    if (plan.experimental) {
+      draw(doc, foldScene(plan, plan.steps[field.step]), [12, y + 93 + fieldOffset], portraitWidth / 388)
+    } else doc.addImage(
       aircraftPortrait(plan.model_id),
       'JPEG',
       12,

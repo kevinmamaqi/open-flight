@@ -309,6 +309,27 @@
                 "US_LETTER"
               ],
               "description": "Paper size. Print at 100% (actual size)."
+            },
+            "pattern": {
+              "type": "string",
+              "enum": [
+                "race",
+                "feather",
+                "orbit",
+                "bolt",
+                "circuit"
+              ],
+              "description": "Airplanes only. Selects Flash."
+            },
+            "inks": {
+              "type": "array",
+              "minItems": 4,
+              "maxItems": 4,
+              "items": {
+                "type": "string",
+                "pattern": "^#[a-fA-F0-9]{6}$"
+              },
+              "description": "Four Flash colours in #RRGGBB, from dark base to highlight."
             }
           },
           "required": [],

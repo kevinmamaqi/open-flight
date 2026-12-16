@@ -1,22 +1,26 @@
+import { experiments, experimentalPlane } from './assets/planes/experiments.js?v=308b50cdb340'
+import { flashSettings, motifs, paintFlash } from './assets/planes/flash-art.js?v=308b50cdb340'
+import { makePlane } from './assets/planes/core.js?v=308b50cdb340'
+import { planeSpecimen } from './assets/planes/drawing.js?v=308b50cdb340'
 // Brings a plate to life: colors and paper update the picture and the print
 // link, figure controls redraw the "How it flies" figure, and the fold diagrams
 // follow the paper size. Everything works as plain links without this script.
-import { appearanceChoices, specimenPath } from './model-appearance.js?v=b8a09c3b1924'
-import { flightObjects } from './assets/objects/activities.js?v=b8a09c3b1924'
-import { coloredPacket, objectIds } from './assets/objects/appearance.js?v=b8a09c3b1924'
-import { sheetIdFor, sheetPath } from './family-sheets.js?v=b8a09c3b1924'
-import { singlePath } from './print-and-play.js?v=b8a09c3b1924'
-import { plateWords } from './plate-words.js?v=b8a09c3b1924'
-import { localePaper } from './book-model.js?v=b8a09c3b1924'
-import { mountZoom } from './viewer-zoom.js?v=b8a09c3b1924'
-import { deliverFile, exposeTools } from './agent-tools.js?v=b8a09c3b1924'
-import { labExportLocale } from './lab-print-browser.js?v=b8a09c3b1924'
-import { localizedPrintURL } from './web-locale.js?v=b8a09c3b1924'
+import { appearanceChoices, specimenPath } from './model-appearance.js?v=308b50cdb340'
+import { flightObjects } from './assets/objects/activities.js?v=308b50cdb340'
+import { coloredPacket, objectIds } from './assets/objects/appearance.js?v=308b50cdb340'
+import { sheetIdFor, sheetPath } from './family-sheets.js?v=308b50cdb340'
+import { singlePath } from './print-and-play.js?v=308b50cdb340'
+import { plateWords } from './plate-words.js?v=308b50cdb340'
+import { localePaper } from './book-model.js?v=308b50cdb340'
+import { mountZoom } from './viewer-zoom.js?v=308b50cdb340'
+import { deliverFile, exposeTools } from './agent-tools.js?v=308b50cdb340'
+import { labExportLocale } from './lab-print-browser.js?v=308b50cdb340'
+import { localizedPrintURL } from './web-locale.js?v=308b50cdb340'
 
 const figureModules = {
-  airplane: () => import('./book/figures/airplane.js?v=b8a09c3b1924'),
-  butterfly: () => import('./book/figures/butterfly.js?v=b8a09c3b1924'),
-  object: () => import('./book/figures/object.js?v=b8a09c3b1924'),
+  airplane: () => import('./book/figures/airplane.js?v=308b50cdb340'),
+  butterfly: () => import('./book/figures/butterfly.js?v=308b50cdb340'),
+  object: () => import('./book/figures/object.js?v=308b50cdb340'),
 }
 
 // A CAD-style view gizmo: an orbit ring and three named axes that follow the
@@ -199,7 +203,7 @@ function mountTurntable(root, model, lang, settings) {
   async function load() {
     const { paint, paper } = settings()
     try {
-      opening ??= import('./model-viewer.js?v=b8a09c3b1924').then(({ createViewer }) => createViewer(slot, model, lang, () => {}))
+      opening ??= import('./model-viewer.js?v=308b50cdb340').then(({ createViewer }) => createViewer(slot, model, lang, () => {}))
       viewer = await opening
       await viewer.setModel(paint, paper)
       if (!shown) gizmo?.show()
@@ -277,24 +281,35 @@ export function mountPlate(root) {
   const lang = document.documentElement.dataset.webLocale ? 'en' : document.documentElement.lang
   const $ = selector => root.querySelector(selector)
   const object = objectIds.includes(model)
-  const sheet = object ? model : sheetIdFor(model)
-  const choices = appearanceChoices(model, lang)
+  const trial = experiments.find(p => p.model === model)
+  const sheet = object || trial ? model : sheetIdFor(model)
+  const choices = trial ? [] : appearanceChoices(model, lang)
   const params = new URLSearchParams(location.search)
+  const tools = $('.flash-tools')
+  const plateId = root.dataset.plateId
+  const defaults = tools && flashSettings(plateId)
+  let settings = tools && flashSettings(plateId, params)
+  if (tools) choices.unshift({ id: 'flash', label: 'Flash' })
+  const customized = () => settings.motif !== defaults.motif || settings.inks.join() !== defaults.inks.join()
+  const foldPlan = size => trial ? experimentalPlane(plateId, size, lang) : makePlane({ model_id: model, paper: size }, lang)
+  const flashPlan = size => paintFlash(foldPlan(size), settings)
+  const flashFile = size => base + 'assets/flash/' + plateId + '-' + size + '-' + lang + '.pdf'
+  let preview
   const activity = object && flightObjects(lang).activities.find(item => item.id === model)
   const paper = $('.size'), status = $('.stage-status'), prints = [...root.querySelectorAll('[data-print]')]
   let paint = choices.find(choice => choice.id === params.get('colors'))?.id ?? choices[0]?.id
   // The address can choose the paper; otherwise the reader's region does (Carta/US Letter in most of the Americas).
   paper.value = ['A4', 'US_LETTER'].includes(params.get('paper')) ? params.get('paper') : localePaper(navigator.languages)
 
-  const turntable = mountTurntable(root, model, lang, () => ({ paint, paper: paper.value }))
+  const turntable = mountTurntable(root, model, lang, () => ({ paint: preview ?? paint, paper: paper.value }))
 
   let lessonPaper = 'A4'
   async function syncSteps() {
     if (family !== 'airplane' || lessonPaper === paper.value) return
     const requested = paper.value
-    const [{ makePlane }, { foldSvg }] = await Promise.all([import('./assets/planes/core.js?v=b8a09c3b1924'), import('./assets/planes/guide.js?v=b8a09c3b1924')])
+    const { foldSvg } = await import('./assets/planes/guide.js?v=308b50cdb340')
     if (paper.value !== requested) return
-    const plan = makePlane({ model_id: model, paper: requested }, lang)
+    const plan = foldPlan(requested)
     for (const [i, item] of root.querySelectorAll('.plate-steps li').entries()) {
       const step = plan.steps[i]
       if (!step) continue
@@ -308,11 +323,30 @@ export function mountPlate(root) {
   function sync(updateURL) {
     for (const button of root.querySelectorAll('[data-paint]'))
       button.setAttribute('aria-pressed', String(button.dataset.paint === paint))
-    if (paint) $('.plate-poster').src = base + specimenPath(model, paint)
+    const flash = paint === 'flash'
+    preview = flash ? flashPlan(paper.value) : null
+    if (tools) {
+      tools.hidden = !flash
+      if (flash) {
+        $('[data-pattern]').value = settings.motif
+        for (const input of tools.querySelectorAll('[data-ink]')) input.value = settings.inks[input.dataset.ink]
+      }
+      const poster = $('.plate-poster')
+      poster.src = flash ? (customized() || paper.value !== 'A4'
+        ? 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(planeSpecimen(preview))
+        : base + 'assets/flash/' + plateId + '.webp') : base + specimenPath(model, paint)
+      // The collection builder only knows the original book editions.
+      if (!trial) $('.plate-add').hidden = flash
+      for (const [i,link] of [...root.querySelectorAll('.plate-paper-links a')].entries()) {
+        const size = i ? 'US_LETTER' : 'A4'
+        link.href = flash ? flashFile(size) : base + sheetPath(sheet, size, lang)
+        link.onclick = event => download(event, size)
+      }
+    } else if (paint) $('.plate-poster').src = base + specimenPath(model, paint)
     void turntable.update()
     const samara = model === 'samara'
     const single = samara && paint === 'field'
-    const href = base + (single ? singlePath('F2', paper.value, lang) : object
+    const href = flash ? flashFile(paper.value) : base + (single ? singlePath('F2', paper.value, lang) : object
       ? coloredPacket(flightObjects(lang).packets[paper.value], paint) + '#page=' + activity.page
       : sheetPath(sheet, paper.value, lang))
     for (const print of prints) {
@@ -321,6 +355,14 @@ export function mountPlate(root) {
     }
     void syncSteps().catch(() => { status.textContent = plateWords.failed[lang] })
     const url = new URL(location.href)
+    if (tools) {
+      url.searchParams.delete('pattern')
+      url.searchParams.delete('inks')
+      if (flash && customized()) {
+        url.searchParams.set('pattern', settings.motif)
+        url.searchParams.set('inks', settings.inks.join('').replaceAll('#', ''))
+      }
+    }
     if (updateURL) {
       if (paint) url.searchParams.set('colors', paint)
       url.searchParams.set('paper', paper.value)
@@ -328,7 +370,10 @@ export function mountPlate(root) {
     }
     for (const a of document.querySelectorAll('.mast a[hreflang]')) {
       const target = new URL(a.href)
-      for (const key of ['colors', 'paper']) if (url.searchParams.has(key)) target.searchParams.set(key, url.searchParams.get(key))
+      for (const key of ['colors', 'paper', 'pattern', 'inks']) {
+        if (url.searchParams.has(key)) target.searchParams.set(key, url.searchParams.get(key))
+        else target.searchParams.delete(key)
+      }
       a.href = target.href
     }
   }
@@ -338,20 +383,45 @@ export function mountPlate(root) {
     if (choice) { paint = choice.dataset.paint; sync(true) }
   })
   paper.onchange = () => sync(true)
+  if (tools) {
+    $('[data-pattern]').onchange = event => {
+      settings = { ...settings, motif: event.target.value }
+      sync(true)
+    }
+    for (const input of tools.querySelectorAll('[data-ink]')) {
+      input.oninput = () => {
+        const inks = [...settings.inks]
+        inks[input.dataset.ink] = input.value
+        settings = { ...settings, inks }
+        sync(true)
+      }
+    }
+    $('[data-reset-flash]').onclick = () => {
+      settings = defaults
+      sync(true)
+    }
+  }
 
   // Default colors print the static sheet; other colors are drawn in the browser.
-  const drawnInBrowser = () => !object && !!paint && paint !== choices[0].id
-  const sheetFile = () => [sheet, paint, paper.value, labExportLocale ?? lang].join('-') + '.pdf'
-  async function drawSheet() {
-    const { loadAppearanceSheet } = await import('./appearance-sheet-browser.js?v=b8a09c3b1924')
-    return loadAppearanceSheet(sheet, paper.value, lang, paint)
+  const drawnInBrowser = () => paint === 'flash' ? customized() || Boolean(labExportLocale)
+    : !object && !!paint && paint !== (tools ? 'heritage' : choices[0].id)
+  const sheetFile = (size = paper.value) => [sheet, paint, size, labExportLocale ?? lang].join('-') + '.pdf'
+  async function drawSheet(size = paper.value) {
+    if (paint === 'flash') {
+      const plan = flashPlan(size)
+      const { planeBrowserPdf } = await import('./assets/planes/print.js?v=308b50cdb340')
+      return planeBrowserPdf(plan)
+    }
+    const { loadAppearanceSheet } = await import('./appearance-sheet-browser.js?v=308b50cdb340')
+    return loadAppearanceSheet(sheet, size, lang, paint)
   }
-  const download = async event => {
+  const download = async (event, size = paper.value) => {
     if (!drawnInBrowser()) return
     event.preventDefault()
     status.textContent = plateWords.preparing[lang]
     try {
-      deliverFile(new Blob([await drawSheet()], { type: 'application/pdf' }), 'application/pdf', sheetFile())
+      const name = sheetFile(size)
+      deliverFile(new Blob([await drawSheet(size)], { type: 'application/pdf' }), 'application/pdf', name)
       status.textContent = ''
     } catch {
       status.textContent = plateWords.failed[lang]
@@ -380,6 +450,7 @@ export function mountPlate(root) {
   // Agent tools: the same choices as the colour buttons, the paper menu and the print button.
   const design = () => ({
     id: root.dataset.plateId, slug: model, family, lang, name: $('h1').textContent,
+    ...(paint === 'flash' ? { pattern: settings.motif, patternOptions: [...motifs], inks: [...settings.inks] } : {}),
     colors: paint ?? null, colorOptions: choices.map(({ id, label }) => ({ id, label })),
     paper: paper.value, paperOptions: ['A4', 'US_LETTER'],
     print: { url: new URL(prints[0].getAttribute('href'), location.href).href, drawnInBrowser: drawnInBrowser() },
@@ -388,12 +459,20 @@ export function mountPlate(root) {
     })),
     credit: credit?.textContent.trim() ?? null,
     license: 'CC BY-NC 4.0',
-    data: new URL(base + 'api/v1/models/' + model + '.json', location.href).href,
+    data: trial ? null : new URL(base + 'api/v1/models/' + model + '.json', location.href).href,
     url: location.href,
   })
   exposeTools({
     openflight_page_get_design: design,
-    openflight_page_set_options: ({ colors, paper: size }) => {
+    openflight_page_set_options: ({ colors, paper: size, pattern, inks }) => {
+      if (pattern !== undefined || inks !== undefined) {
+        if (!tools || (colors !== undefined && colors !== 'flash')) return { error: 'Choose Flash on an airplane page.' }
+        if (pattern !== undefined && !motifs.includes(pattern)) return { error: 'Unknown wing pattern.' }
+        if (inks !== undefined && (!Array.isArray(inks) || inks.length !== 4 || !inks.every(c => /^#[0-9a-f]{6}$/i.test(c))))
+          return { error: 'Supply four #RRGGBB colors.' }
+        settings = { motif: pattern ?? settings.motif, inks: inks ? [...inks] : settings.inks }
+        colors = 'flash'
+      }
       if (colors !== undefined && !choices.some(choice => choice.id === colors))
         return { error: 'colors must be one of: ' + (choices.map(choice => choice.id).join(', ') || 'none for this design') + '.' }
       if (colors !== undefined) paint = colors

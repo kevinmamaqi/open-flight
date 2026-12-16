@@ -1,7 +1,7 @@
-import { objects } from './assets/objects/activities.js?v=b8a09c3b1924'
-import { baselines } from './assets/atlas/baselines.js?v=b8a09c3b1924'
-import { planeCatalog, sheetSizes } from './assets/planes/catalog.js?v=b8a09c3b1924'
-import { makePlane } from './assets/planes/core.js?v=b8a09c3b1924'
+import { objects } from './assets/objects/activities.js?v=308b50cdb340'
+import { baselines } from './assets/atlas/baselines.js?v=308b50cdb340'
+import { planeCatalog, sheetSizes } from './assets/planes/catalog.js?v=308b50cdb340'
+import { makePlane } from './assets/planes/core.js?v=308b50cdb340'
 
 export const sheetLocales = Object.freeze(['en', 'es', 'ru'])
 export const paperSizes = Object.freeze(Object.keys(sheetSizes))

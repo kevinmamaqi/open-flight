@@ -1,3 +1,5 @@
+import { collection, displayName, coverArt } from './web-collection.js'
+import { experiments } from './assets/planes/experiments.js'
 import localizedCopy from "./assets/copy/site-pages.json" with { type: "json" }
 import { book, chapterById, chapterLabel, chapters, plateById, plateFor, plates } from './book/catalog.js'
 import { fieldModel } from './atlas-guide.js'
@@ -111,7 +113,7 @@ export const productRoutes = [
   ...Object.keys(products),
   ...familyChapters,
   ...textChapters,
-  ...plates.map(plate => plate.chapter + '/' + plate.model),
+  ...collection.map(plate => plate.chapter + '/' + plate.model),
   balloonRoute,
   ...workshopRoutes,
   ...organizationRoutes,
@@ -186,10 +188,9 @@ function head(route, lang, title, description, trail, extra = []) {
 }
 
 function plateCard(plate, lang, base) {
-  const model = fieldModel(plate.model, lang)
   return `<li><a class="plate-card panel" href="${e(base + publicPath(plate.chapter + '/' + plate.model, lang))}">
-    <span class="plate-card-art stage-grid"><img src="${base}${e(specimenPath(plate.model))}" alt="" loading="lazy" decoding="async"></span>
-    <span class="plate-card-copy"><small>${plate.id}</small><strong>${e(model.name)}</strong>
+    <span class="plate-card-art stage-grid"><img src="${base}${e(coverArt(plate))}" alt="" loading="lazy" decoding="async"></span>
+    <span class="plate-card-copy"><small>${plate.id}</small><strong>${e(displayName(plate, lang))}</strong>
     <span>${e(plate.lineage[lang])}</span>
     <span class="plate-badges"><span class="chip">${e(plate.kind[lang])}</span></span></span>
   </a></li>`
@@ -233,7 +234,7 @@ function chapterBody(chapter, lang, base) {
     ${(chapterIntros[chapter.id] ?? []).map(p => '<p>' + e(p[lang]) + '</p>').join('')}
   </header>
   <section aria-labelledby="plates-title"><h2 id="plates-title" class="sr-only">${copy.plates[lang]}</h2>
-    <ol class="plate-list">${chapter.plates.map(id => plateCard(plates.find(plate => plate.id === id), lang, base)).join('')}${activityCard}</ol></section>
+    <ol class="plate-list">${collection.filter(p => p.chapter === chapter.id).map(p => plateCard(p, lang, base)).join('')}${activityCard}</ol></section>
   <aside class="chapter-print panel"><div><h2>${copy.print[lang]}</h2><p>${copy.printChapter[lang]}</p></div>
     ${link(base + publicPath('print', lang), copy.print[lang], 'button primary')}</aside>
   ${chapterPager(chapter, lang, base)}`
@@ -538,7 +539,8 @@ export function renderProduct(route, lang, assetKey = '', evidence = { sessions:
   const base = '../'.repeat(route.split('/').length + (lang === 'en' ? 0 : 1))
   if (products[route]?.redirect) return redirectPage(lang, base)
   const chapter = chapterById(category)
-  const plate = model ? plateFor(model) : null
+  const trial = experiments.find(p => p.model === model)
+  const plate = trial ?? (model ? plateFor(model) : null)
   const trail = [{ label: siteLabels.home[lang], route: 'home' }]
   let title, description, body, styles = ['product.css'], script = null
   if (organizationRoutes.includes(route)) {
@@ -559,13 +561,17 @@ export function renderProduct(route, lang, assetKey = '', evidence = { sessions:
     body = balloonBody(lang, base) + balloonPager(lang, base)
     styles = ['product.css', 'plate.css', 'chapter.css']
   } else if (plate) {
-    const field = fieldModel(model, lang)
+    const field = trial ?? fieldModel(model, lang)
     trail.push({ label: chapterLabel(chapter, lang), route: category }, { label: plate.id + ' ' + field.name, route })
     const search = modelSearchPages[model]
     // Keep the source aircraft or record plane ("after the Boeing 747") in the title: readers search for it.
     const after = plate.lineage[lang].match(/(?:\bafter|inspirado en|basado en|по мотивам) .+$/)?.[0] ?? ''
     title = (search ? search.title[lang] : field.name + ': ' + (modelSearchNoun[model] ?? modelSearchNoun[category])[lang] + (after ? ' ' + after : '')) + ' · Open Flight'
     description = search ? search.description[lang] : plate.lineage[lang] + '. ' + modelPrintLine[lang] + ' ' + plate.kind[lang] + '.'
+    if (trial) {
+      title = trial.name + ' · Open Flight'
+      description = trial.lineage[lang] + ' · ' + trial.kind[lang]
+    }
     body = plateMarkup(model, lang, base)
     styles = ['product.css', 'plate.css']
     script = 'plate-page.js'

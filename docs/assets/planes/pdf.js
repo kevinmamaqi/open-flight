@@ -1,9 +1,9 @@
-import { aircraftPortrait } from './field-portraits.js?v=b8a09c3b1924'
-import { backScene, pageSize, sheetScene, specimenScene } from './drawing.js?v=b8a09c3b1924'
-import { foldScene } from './guide.js?v=b8a09c3b1924'
-import { planeCredits, creditText, creditLinks } from './credits.js?v=b8a09c3b1924'
-import { atLeastLine, atLeastText, fontNotice as printFontNotice, ink, muted, registerFonts, textMm, useFont } from '../brand/print.js?v=b8a09c3b1924'
-import { labPrintFont, localizedPrintLines, setLabPdfLanguage } from '../lab-print.js?v=b8a09c3b1924'
+import { aircraftPortrait } from './field-portraits.js?v=308b50cdb340'
+import { backScene, pageSize, sheetScene, specimenScene } from './drawing.js?v=308b50cdb340'
+import { foldScene } from './guide.js?v=308b50cdb340'
+import { planeCredits, creditText, creditLinks } from './credits.js?v=308b50cdb340'
+import { atLeastLine, atLeastText, fontNotice as printFontNotice, ink, muted, registerFonts, textMm, useFont } from '../brand/print.js?v=308b50cdb340'
+import { labPrintFont, localizedPrintLines, setLabPdfLanguage } from '../lab-print.js?v=308b50cdb340'
 
 // Shared with the one-page quick guide (packages/print-export/quick-guide.js).
 export function draw(doc, parts, offset = [0, 0], scale = 1) {
@@ -142,7 +142,9 @@ export function planePdfBytes(plan, JsPDF, fonts, localization) {
     const portraitWidth = w * (compact ? 0.30 : 0.34)
     const fieldOffset = compact ? -5 : 0
     const creditOffset = compact ? -10 : 0
-    doc.addImage(
+    if (plan.experimental) {
+      draw(doc, foldScene(plan, plan.steps[field.step]), [12, y + 93 + fieldOffset], portraitWidth / 388)
+    } else doc.addImage(
       aircraftPortrait(plan.model_id),
       'JPEG',
       12,

@@ -1,3 +1,4 @@
+import { buildFlash } from './build_flash.mjs'
 import { languageAlternates, productRoutes, renderProduct, sitemapRoutes } from '../apps/editor/site-pages.js'
 import { evidenceCounts } from '../apps/editor/organizations.js'
 import { renderHome } from '../apps/editor/site-home.js'
@@ -57,6 +58,7 @@ function versionHtml(source, lang = 'en') {
   }
   return rewrite.transform(source)
 }
+await buildFlash(join(editor, 'assets/flash'))
 // The home page is the book's cover and contents, rendered in each language.
 // The files stay in apps/editor so the local editor server can serve them too.
 for (const [lang, file] of [['en', 'atlas.html'], ['es', 'es.html'], ['ru', 'ru.html']])

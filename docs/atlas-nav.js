@@ -1,12 +1,12 @@
-import { breadcrumbs, navHref, navigationLinks, siteHeader, siteLabels, siteLocales, toolTrail } from './site-navigation.js?v=b8a09c3b1924'
-import { movedPage, previousHome, workshopHome } from './assets/workshop-address.js?v=b8a09c3b1924'
-import { exposeSiteTools } from './agent-tools.js?v=b8a09c3b1924'
+import { breadcrumbs, navHref, navigationLinks, siteHeader, siteLabels, siteLocales, toolTrail } from './site-navigation.js?v=308b50cdb340'
+import { movedPage, previousHome, workshopHome } from './assets/workshop-address.js?v=308b50cdb340'
+import { exposeSiteTools } from './agent-tools.js?v=308b50cdb340'
 
 // Agents can list, read and credit every design from any page (llms.txt explains how).
 exposeSiteTools()
 
 // Pages with a picture gallery load the lightbox; every other page skips its code and styles.
-if (document.querySelector('a[data-gallery]') && document.getElementById('gallery-ui')) import('./lightbox.js?v=b8a09c3b1924')
+if (document.querySelector('a[data-gallery]') && document.getElementById('gallery-ui')) import('./lightbox.js?v=308b50cdb340')
 
 // A muted demo loop (preload="none") starts only on screen and only without a reduced-motion
 // preference. Once the reader pauses it, it stays under their control.

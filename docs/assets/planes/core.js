@@ -1,7 +1,7 @@
-import { planeCatalog, sheetSizes, liveries, revision, revisions, trimMm, sheetEdges, planeColors, referenceForLocale, planeFinish, recordRights } from './catalog.js?v=b8a09c3b1924'
-import { applyFolds, openSheet, outlineOf, publicPanels, wingShape, slantedWingShape, clipPanels, dedupeCreases } from './geometry.js?v=b8a09c3b1924'
-import { recordBuilders } from './records.js?v=b8a09c3b1924'
-export { planeCatalog, sheetSizes, liveries, revision, revisions, trimMm, sheetEdges } from './catalog.js?v=b8a09c3b1924'
+import { planeCatalog, sheetSizes, liveries, revision, revisions, trimMm, sheetEdges, planeColors, referenceForLocale, planeFinish, recordRights } from './catalog.js?v=308b50cdb340'
+import { applyFolds, openSheet, outlineOf, publicPanels, wingShape, slantedWingShape, clipPanels, dedupeCreases } from './geometry.js?v=308b50cdb340'
+import { recordBuilders } from './records.js?v=308b50cdb340'
+export { planeCatalog, sheetSizes, liveries, revision, revisions, trimMm, sheetEdges } from './catalog.js?v=308b50cdb340'
 
 function whole(value, min, max, fallback, label) {
   if (value === undefined) return fallback
@@ -13,6 +13,12 @@ export function makePlane(input, locale = 'en') {
   if (!input || typeof input !== 'object') throw new TypeError('A plane design is required')
   const model = planeCatalog.find((p) => p.model_id === input.model_id)
   if (!model) throw new RangeError('Unknown plane model')
+  return buildPlane(model, input, locale)
+}
+
+// Build-time collections supply their own opening folds without extending the
+// released workshop's model IDs or changing saved designs.
+export function buildPlane(model, input, locale) {
   if (!['en', 'ru', 'es'].includes(locale)) throw new RangeError('Unknown plane language')
   const rev = input.revision ?? revision
   if (!revisions.includes(rev)) throw new RangeError('Unknown plane revision')
@@ -145,6 +151,8 @@ export function makePlane(input, locale = 'en') {
     recorded.push(...record.folder.creases)
     layers = record.open ?? record.stock
     if (cutFirst) steps[0].instruction = cutFirst + steps[0].instruction
+  } else if (model.opening) {
+    model.opening({ add, horizontal, shoulders, cornerTitle, cornerText, c, t })
   } else if (model.model_id === 'boeing-747') {
     add(cornerTitle, cornerText, shoulders(c, 0, c))
     const step = 34,

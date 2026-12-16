@@ -133,6 +133,7 @@ function cropConvex(subject, shape) {
   return points
 }
 export function stripes(plan) {
+  if (plan.decals) return plan.decals
   const { width_mm: w, height_mm: h } = plan.dimensions
   const [a, b, c] = plan.colors
   const shapes = []
@@ -310,6 +311,8 @@ function creaseScene(plan, back) {
     const ink = kind === 'mountain' ? lineStyle.mountain.stroke : lineStyle.valley.stroke
     const inside = clipSegment([p, q], m, m, w - m, h - m)
     if (inside) {
+      // Knock out the dark artwork under the entire dashed fold.
+      if (plan.decals) parts.push(line(inside, '#ffffff', 1.15))
       parts.push(line(inside, ink, lineStyle.valley.weight, dash))
       if (plan.trim_mm) continue
       for (const end of [p, q]) {
@@ -517,12 +520,13 @@ export function sheetScene(plan, translate) {
   )
   return onPage(plan, parts)
 }
-// The back face for double-sided printing: the same folds seen from behind, no artwork.
+// The Flash edition prints mirrored nose panels on the reverse.
 export function backScene(plan, translate) {
   const { width_mm: w, height_mm: h } = plan.dimensions
   const words = backFaceWords(plan.locale, false, translate)
   const flip = (p) => [w - p[0], p[1]]
   const parts = [
+    ...(plan.reverseArt ? clipArtwork(plan.reverseArt, w, h) : []),
     ...(plan.trim_mm ? cutBorder(w, h) : cornerMarks(w, h)),
     ...creaseScene(plan, true),
     ...registrationMarks(plan, true),
@@ -664,7 +668,8 @@ export function specimenScene(plan) {
           0.5,
         ),
       )
-      if (panel.face !== 'front') continue
+      const reverse = panel.face !== 'front'
+      if (reverse && !plan.reverseArt) continue
       const a = panel.sourcePolygon[0],
         b = panel.sourcePolygon[1]
       const p = panel.polygon[0],
@@ -673,14 +678,15 @@ export function specimenScene(plan) {
         dy = b[1] - a[1],
         den = dx * dx + dy * dy
       if (den < 1e-8) continue
-      // An even number of paper flips exposes the print face. Its in-plane map is a rotation.
-      const cos = ((q[0] - p[0]) * dx + (q[1] - p[1]) * dy) / den
-      const sin = ((q[1] - p[1]) * dx - (q[0] - p[0]) * dy) / den
+      // An odd number of flips reflects the source before rotation.
+      const parity = reverse ? -1 : 1
+      const cos = ((q[0] - p[0]) * dx + parity * (q[1] - p[1]) * dy) / den
+      const sin = ((q[1] - p[1]) * dx - parity * (q[0] - p[0]) * dy) / den
       const place = ([x, y]) => [
-        p[0] + cos * (x - a[0]) - sin * (y - a[1]),
-        p[1] + sin * (x - a[0]) + cos * (y - a[1]),
+        p[0] + cos * (x - a[0]) - parity * sin * (y - a[1]),
+        p[1] + sin * (x - a[0]) + parity * cos * (y - a[1]),
       ]
-      for (const decal of decals) {
+      for (const decal of reverse ? plan.reverseArt : decals) {
         const patch = cropConvex(decal.points.map(place), piece)
         if (patch.length >= 3) parts.push(poly(patch.map(project), decal.fill))
       }

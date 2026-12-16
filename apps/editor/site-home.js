@@ -1,13 +1,15 @@
+import { collection, displayName, coverArt } from './web-collection.js'
+import { experiments } from './assets/planes/experiments.js'
+import { flashLinks } from './flash-links.js'
 import localizedCopy from "./assets/copy/site-home.json" with { type: "json" }
 // The home page is the book's cover and front door. It shows the book, how a sheet becomes a
 // flight, where each reader starts (families, teachers, publishers and press, the curious), every
 // model, and the chapters. Chapter 1, "One sheet", is set on the page itself. The header comes
 // from site-navigation.js at build time.
 import { appendix, book, chapterLabel, chapters, plates } from './book/catalog.js'
-import { balloonArt, balloonRoute, balloonText } from './book/chapters/paper-balloons.js'
+import { balloonRoute, balloonText } from './book/chapters/paper-balloons.js'
 import { openerPhoto } from './book/render-chapter.js'
 import { photoCredit, photoFor, photoPath } from './book/photos.js'
-import { fieldModel } from './atlas-guide.js'
 import { specimenPath } from './model-appearance.js'
 import { readySetById } from './print-and-play.js'
 import { workshopHome } from './assets/workshop-address.js'
@@ -15,7 +17,6 @@ import { availableIn, escapeHtml as e, publicPath, siteFooter, siteLabels, siteL
 
 const copy = {
   // Cover
-  start: localizedCopy["copy.start"],
   facts: [
     localizedCopy["copy.facts.0"],
     localizedCopy["copy.facts.1"],
@@ -139,26 +140,46 @@ const pictograms = [
     <text class="pg-label pg-a" x="60" y="68">A</text><text class="pg-label pg-b" x="94" y="68">B</text></svg>`,
 ]
 
+
+function prototypes(lang) {
+  return `<div class="flash" id="flash">
+    <p class="eyebrow">${localizedCopy['flash.title'][lang]} <span translate="no">· PDF ${lang.toUpperCase()}</span></p>
+    <ul>${experiments.map(plate => {
+      const { id, name } = plate
+      return `<li><a href="${plateHref(plate, lang)}" translate="no">
+        <img src="./assets/flash/${id}.webp" width="420" height="222" alt="">
+        <strong>${name}</strong></a>
+        ${flashLinks(id, lang)}</li>`
+    }).join('')}</ul>
+  </div>`
+}
+
 function cover(lang) {
-  const items = plates.map(plate => ({
+  const items = collection.map(plate => ({
     id: plate.id,
-    name: fieldModel(plate.model, lang).name,
+    name: displayName(plate, lang),
     lineage: plate.lineage[lang],
-    src: './' + specimenPath(plate.model),
+    src: './' + coverArt(plate),
     href: plateHref(plate, lang),
   }))
-  const index = Math.max(0, items.findIndex(item => item.id === 'B1'))
+  const index = Math.max(0, items.findIndex(item => item.id === 'A4'))
   const first = items[index]
+  const butterfly = items.find(item => item.id === 'B1')
+  const glider = items.find(item => item.id === 'A2')
   const row = (label, value, data) => `<div><dt>${e(label)}</dt><dd${data ? ' ' + data : ''}>${value}</dd></div>`
   return `<figure class="book-stage" data-cover>
       <div class="book-object">
         <div class="book-face">
           <p class="book-face-brand" aria-hidden="true">Open Flight · ${e(book.collection[lang])}</p>
           <p class="book-face-title" aria-hidden="true">${titleStack(lang)}</p>
-          <p class="book-face-sub" aria-hidden="true">${e(book.subtitle[lang])}</p>
+          <p class="book-face-sub">${e(localizedCopy['cover.question'][lang])}</p>
+          <div class="cover-study">
+            <svg viewBox="0 0 360 245" aria-hidden="true" focusable="false"><path d="M-5 160 Q92 148 157 93 T360 23 M5 54 C192 2 300 180 189 200 S111 111 184 142 S279 255 364 194"/></svg>
+            <img class="study-butterfly" src="${butterfly.src}" alt="" width="140" height="120">
+            <img class="study-glider" src="${glider.src}" alt="" width="170" height="90">
           <a class="book-face-art" href="${first.href}" data-cover-link><img src="${first.src}" alt="${e(first.name)}" width="440" height="245" fetchpriority="high" data-cover-image></a>
+          </div>
           <dl class="title-block">
-            ${row(copy.project[lang], e(book.title[lang]))}
             ${row(copy.plate[lang], `<span data-cover-id>${first.id}</span> <strong data-cover-name>${e(first.name)}</strong>`)}
             ${row(copy.sheet[lang], `<span data-cover-count>${index + 1}</span> / ${items.length}`)}
             ${row(copy.edition[lang], e(copy.webEdition[lang]))}
@@ -193,11 +214,12 @@ function doors(lang) {
 function fleet(lang) {
   const card = (family, href, art, id, name, lineage, kind) => `<li data-fleet-item="${family}"><a class="fleet-card" href="${href}">
       <span class="fleet-art stage-grid"><img src="./${art}" alt="" loading="lazy" decoding="async"></span>
-      <span class="fleet-copy"><small>${e(id)}</small><strong>${e(name)}</strong><span>${e(lineage)}</span><span class="chip">${e(kind)}</span></span></a></li>`
-  const cards = plates.map(plate => card(familyOf[plate.chapter], plateHref(plate, lang), specimenPath(plate.model),
-    plate.id, fieldModel(plate.model, lang).name, plate.lineage[lang], plate.kind[lang]))
+      <span class="fleet-copy"><small>${e(id)}</small><strong>${e(name)}</strong><span>${e(lineage)}</span><span class="chip">${e(kind)}</span></span></a>
+      ${family === 'airplanes' ? flashLinks(id, lang) : ''}</li>`
+  const cards = collection.map(plate => card(familyOf[plate.chapter], plateHref(plate, lang), coverArt(plate),
+    plate.id, displayName(plate, lang), plate.lineage[lang], plate.kind[lang]))
   const t = balloonText[lang]
-  cards.push(card('flying-objects', './' + publicPath(balloonRoute, lang), balloonArt, t.name, t.title, t.description, t.kind))
+  const lesson = `<p><a class="text-link" href="./${publicPath(balloonRoute, lang)}">${e(t.title)}<span aria-hidden="true"> →</span></a></p>`
   const families = chapters.filter(chapter => familyOf[chapter.id])
   const count = id => cards.filter(markup => markup.includes(`data-fleet-item="${id}"`)).length
   const filter = `<div class="fleet-filter" data-fleet-filter hidden><span class="fleet-filter-label">${copy.show[lang]}</span>
@@ -205,7 +227,7 @@ function fleet(lang) {
         <button type="button" aria-pressed="true" data-family="all">${copy.all[lang]} <span>${cards.length}</span></button>
         ${families.map(chapter => `<button type="button" aria-pressed="false" data-family="${chapter.id}">${e(chapter.title[lang])} <span>${count(chapter.id)}</span></button>`).join('')}
       </div></div>`
-  return filter + `<ol class="fleet-list">${cards.join('')}</ol>`
+  return filter + `<ol class="fleet-list">${cards.join('')}</ol>` + lesson
 }
 
 function chapterVisual(chapter) {
@@ -253,7 +275,7 @@ export function renderHome(lang) {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fbf9f4">
   <title>${e(title)}</title>
-  <meta name="description" content="${e(book.promise[lang])}">
+  <meta name="description" content="${e(localizedCopy['collection.promise'][lang])}">
   <link rel="canonical" href="${canonical}">
   <link rel="alternate" type="text/plain" title="Open Flight agent guide" href="${workshopHome}llms.txt">
   ${siteLocales.map(locale => `<link rel="alternate" hreflang="${locale}" href="${workshopHome + publicPath('home', locale)}">`).join('\n  ')}
@@ -261,7 +283,7 @@ export function renderHome(lang) {
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Open Flight">
   <meta property="og:title" content="${e(title)}">
-  <meta property="og:description" content="${e(book.promise[lang])}">
+  <meta property="og:description" content="${e(localizedCopy['collection.promise'][lang])}">
   <meta property="og:url" content="${canonical}">
   <meta property="og:locale" content="${ogLocale[lang]}">
   <meta property="og:image" content="${workshopHome}assets/brand/social-${lang}.png">
@@ -288,8 +310,9 @@ export function renderHome(lang) {
         <div class="hero-copy">
           <p class="eyebrow">Open Flight · ${e(book.collection[lang])}</p>
           <h1 id="book-title">${titleStack(lang)}</h1>
-          <p class="lede">${e(book.promise[lang])}</p>
-          <div class="actions"><a class="button primary" href="${firstSet}">${copy.start[lang]}</a></div>
+          ${prototypes(lang)}
+          <p class="lede">${e(localizedCopy['collection.promise'][lang])}</p>
+          <div class="actions"><a class="button primary" href="${firstSet}">${copy.familiesAction[lang]}</a><a class="text-link" href="#fleet">${chapters.find(c => c.id === 'airplanes').title[lang]} <span aria-hidden="true">↓</span></a></div>
           <p class="hint">${copy.printHelp[lang]}</p>
           <p><a class="text-link" href="${reserve}">${siteLabels.reserve[lang]} →</a></p>
           <ul class="hero-facts">${copy.facts.map((fact, index) => '<li' + (index === copy.facts.length - 1 ? ' data-language-count' : '') + '>' + e(fact[lang]) + '</li>').join('')}</ul>
@@ -297,6 +320,10 @@ export function renderHome(lang) {
         </div>
         ${cover(lang)}
       </div>
+    </section>
+    <section class="fleet wrap" id="fleet" aria-labelledby="fleet-title" data-fleet>
+      <div class="section-head"><h2 id="fleet-title">${copy.fleetTitle[lang]}</h2><p class="lede">${copy.fleetText[lang]}</p></div>
+      ${fleet(lang)}
     </section>
     <section class="how wrap" aria-labelledby="how-title">
       <h2 id="how-title" class="sr-only">${copy.howTitle[lang]}</h2>
@@ -323,10 +350,6 @@ export function renderHome(lang) {
           <figcaption class="hint">${copy.spreads[lang]}</figcaption>
         </figure>
       </div>
-    </section>
-    <section class="fleet wrap" id="fleet" aria-labelledby="fleet-title" data-fleet>
-      <div class="section-head"><h2 id="fleet-title">${copy.fleetTitle[lang]}</h2><p class="lede">${copy.fleetText[lang]}</p></div>
-      ${fleet(lang)}
     </section>
     <section class="contents wrap" id="contents" aria-labelledby="contents-title">
       <div class="section-head"><h2 id="contents-title">${siteLabels.contents[lang]}</h2><p class="lede">${copy.contentsLede[lang]}</p></div>

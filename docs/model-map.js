@@ -1,7 +1,7 @@
-import localizedCopy from "./assets/copy/model-map.json?v=b8a09c3b1924" with { type: "json" }
-import flyingObjectCopy from './assets/copy/flying-object-map.json?v=b8a09c3b1924' with { type: 'json' };
-import {modelOrigin, originModelIds, pilotStories} from './model-origins.js?v=b8a09c3b1924';
-import {planeCatalog} from './assets/planes/catalog.js?v=b8a09c3b1924';
+import localizedCopy from "./assets/copy/model-map.json?v=308b50cdb340" with { type: "json" }
+import flyingObjectCopy from './assets/copy/flying-object-map.json?v=308b50cdb340' with { type: 'json' };
+import {modelOrigin, originModelIds, pilotStories} from './model-origins.js?v=308b50cdb340';
+import {planeCatalog} from './assets/planes/catalog.js?v=308b50cdb340';
 
 // Offset the labels to keep their touch targets readable. Lines lead to the sites.
 const labelPositions = {

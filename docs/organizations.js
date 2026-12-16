@@ -2,14 +2,14 @@
 // evidence page. Each offer says who it is for, what they receive, what it needs, what it costs and how to start.
 // Prices and terms live in organizations.json (terms.*), translated like any other copy. An undecided one is a
 // visible PRICE, TERM or DECISION placeholder in square brackets; `bun scripts/check_site.mjs --release` refuses it.
-import copy from './assets/copy/organizations.json?v=b8a09c3b1924' with { type: 'json' }
-import { escapeHtml as e, publicPath, siteLabels } from './site-navigation.js?v=b8a09c3b1924'
-import { commercialRights } from './design-license.js?v=b8a09c3b1924'
-import { plateFor } from './book/catalog.js?v=b8a09c3b1924'
-import { fieldModel } from './atlas-guide.js?v=b8a09c3b1924'
-import { workshops } from './workshops.js?v=b8a09c3b1924'
-import { galleryFigure, gallerySize, galleryText, termsUrl } from './image-gallery.js?v=b8a09c3b1924'
-import { workshopHome } from './assets/workshop-address.js?v=b8a09c3b1924'
+import copy from './assets/copy/organizations.json?v=308b50cdb340' with { type: 'json' }
+import { escapeHtml as e, publicPath, siteLabels } from './site-navigation.js?v=308b50cdb340'
+import { commercialRights } from './design-license.js?v=308b50cdb340'
+import { plateFor } from './book/catalog.js?v=308b50cdb340'
+import { fieldModel } from './atlas-guide.js?v=308b50cdb340'
+import { workshops } from './workshops.js?v=308b50cdb340'
+import { galleryFigure, gallerySize, galleryText, termsUrl } from './image-gallery.js?v=308b50cdb340'
+import { workshopHome } from './assets/workshop-address.js?v=308b50cdb340'
 
 export const organizationRoutes = ['organizations', 'organizations/sponsors', 'organizations/academies',
   'organizations/licensing', 'organizations/classroom-unit', 'organizations/branded-kits', 'evidence']

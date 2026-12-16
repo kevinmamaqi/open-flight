@@ -1,3 +1,6 @@
+import { experiments, experimentalPlane } from './assets/planes/experiments.js'
+import { flashSettings, motifs } from './assets/planes/flash-art.js'
+import flashCopy from './assets/copy/flash.json' with { type: 'json' }
 // A design page is a plate of the book: what it is, how to print it, how it
 // flies, how to make, launch and trim it, why it exists and one experiment.
 // Rendered at build time; plate-page.js adds colours, paper and figure controls.
@@ -7,7 +10,8 @@ import { makePlane } from './assets/planes/core.js'
 import { foldSvg } from './assets/planes/guide.js'
 import { flightObjects } from './assets/objects/activities.js'
 import { fieldModel, studioLink } from './atlas-guide.js'
-import { chapterById, plateFor, plateNeighbours } from './book/catalog.js'
+import { collection, displayName } from './web-collection.js'
+import { chapterById, plateFor } from './book/catalog.js'
 import { flightNoteLabels, flightNotesFor } from './book/flight-notes.js'
 import { plateContent, plateFigure } from './book/content.js'
 import { sheetIdFor, sheetPath } from './family-sheets.js'
@@ -229,24 +233,32 @@ function useBlock(model, lang, base) {
 
 /** The whole plate, without the page head, header or footer. */
 export function plateMarkup(model, lang, base) {
-  const plate = plateFor(model)
+  const trial = experiments.find(p => p.model === model)
+  const plate = trial ?? plateFor(model)
   if (!plate) throw new RangeError('No plate for ' + model)
   const classWorkshop = workshops.find(item => item.plate === plate.id)
   const chapter = chapterById(plate.chapter)
-  const family = familyOf(model)
-  const field = fieldModel(model, lang)
-  const content = plateContent(plate.id)
-  const choices = appearanceChoices(model, lang)
+  const family = trial ? 'airplane' : familyOf(model)
+  const plan = trial && experimentalPlane(plate.id, 'A4', lang)
+  const field = trial ? { name: trial.name } : fieldModel(model, lang)
+  const content = trial ? null : plateContent(plate.id)
+  const choices = trial ? [] : appearanceChoices(model, lang)
+  const flash = family === 'airplane' && flashSettings(plate.id)
+  if (flash) choices.unshift({ id: 'flash', label: 'Flash', colors: flash.inks })
+  const [pattern, reset, ...names] = flashCopy[lang]
   const flight = content?.howItFlies?.[lang]
-  const notes = flightNotesFor(model, lang)
-  const { previous, next } = plateNeighbours(model)
+  const notes = trial ? null : flightNotesFor(model, lang)
+  const index = collection.indexOf(plate)
+  const previous = collection[index - 1]
+  const next = collection[index + 1]
   const title = field.name
-  const pager = item => item ? `<a href="${e(base + publicPath(item.chapter + '/' + item.model, lang))}"><small>${item.id}</small> ${e(fieldModel(item.model, lang).name)}</a>` : '<span></span>'
+  const pager = item => item ? `<a href="${e(base + publicPath(item.chapter + '/' + item.model, lang))}"><small>${item.id}</small> ${e(displayName(item, lang))}</a>` : '<span></span>'
   // After the last flying object comes the chapter's paper balloon lesson.
   const lesson = !next && plate.chapter === 'flying-objects'
     ? `<a href="${e(base + publicPath(balloonRoute, lang))}"><small>${e(balloonText[lang].name)}</small> ${e(balloonText[lang].title)}</a>` : null
-  const print = base + defaultPrintPath(model, 'A4', lang)
-  return `<article class="plate" data-plate-page="${e(model)}" data-plate-id="${plate.id}" data-family="${family}" data-base="${e(base)}">
+  const printFile = paper => base + (flash ? 'assets/flash/' + plate.id + '-' + paper + '-' + lang + '.pdf' : defaultPrintPath(model, paper, lang))
+  const print = printFile('A4')
+  const stage = `<article class="plate" data-plate-page="${e(model)}" data-plate-id="${plate.id}" data-family="${family}" data-base="${e(base)}">
   <header class="plate-head">
     <p class="eyebrow">${t('plate', lang)} ${plate.id} · <a href="${e(base + publicPath(chapter.route, lang))}">${t('chapter', lang)} ${chapter.n}</a></p>
     <h1>${e(title)}</h1>
@@ -255,23 +267,33 @@ export function plateMarkup(model, lang, base) {
     <a class="button primary plate-quick-print" data-print href="${e(print)}">${t('print', lang)}</a>
   </header>
   <div class="plate-hero">
-    <figure class="plate-specimen stage-grid"><img class="plate-poster" src="${e(base + specimenPath(model))}" alt="${e(title)}" fetchpriority="high"><div class="plate-model" data-plate-model hidden tabindex="0" role="group" aria-label="${e(title)} · ${t('turnLabel', lang)} ${e(zoomWords.hint[lang])}" aria-describedby="plate-lineage"></div><div class="plate-gizmo" data-gizmo hidden></div>${zoomMarkup(lang)}<span class="plate-turn-hint" aria-hidden="true" hidden><svg viewBox="0 0 24 24" width="18" height="18"><ellipse cx="12" cy="12" rx="9" ry="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M17.5 6.6l3 1.6-2.4 2.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>${t('turn', lang)}</span></figure>
+    <figure class="plate-specimen stage-grid"><img class="plate-poster" src="${e(base + (flash ? 'assets/flash/' + plate.id + '.webp' : specimenPath(model)))}" alt="${e(title)}" fetchpriority="high"><div class="plate-model" data-plate-model hidden tabindex="0" role="group" aria-label="${e(title)} · ${t('turnLabel', lang)} ${e(zoomWords.hint[lang])}" aria-describedby="plate-lineage"></div><div class="plate-gizmo" data-gizmo hidden></div>${zoomMarkup(lang)}<span class="plate-turn-hint" aria-hidden="true" hidden><svg viewBox="0 0 24 24" width="18" height="18"><ellipse cx="12" cy="12" rx="9" ry="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M17.5 6.6l3 1.6-2.4 2.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>${t('turn', lang)}</span></figure>
     <section class="plate-print panel" aria-label="${t('print', lang)}">
-      ${choices.length > 1 ? `<fieldset class="model-palette"><legend>${t('colors', lang)}</legend><div class="paint-grid">${choices.map(({ id, label, colors }, i) => `<button type="button" data-paint="${e(id)}" aria-pressed="${i === 0}"><span class="palette-chip" aria-hidden="true" style="background:linear-gradient(120deg,${colors[0]} 48%,${colors[1]} 48% 76%,${colors[2]} 76%)"></span>${e(label)}</button>`).join('')}</div></fieldset>` : ''}
+      ${choices.length > 1 ? `<fieldset class="model-palette"><legend>${t('colors', lang)}</legend><div class="paint-grid">${choices.map(({ id, label, colors }, i) => `<button type="button" data-paint="${e(id)}" ${id === 'flash' ? 'translate="no"' : ''} aria-pressed="${i === 0}"><span class="palette-chip" aria-hidden="true" style="background:linear-gradient(120deg,${colors[0]} 48%,${colors[1]} 48% 76%,${colors[2]} 76%)"></span>${e(label)}</button>`).join('')}</div></fieldset>` : ''}
+      ${flash ? `<fieldset class="flash-tools" hidden>
+        <legend>${pattern}</legend>
+        <select data-pattern aria-label="${pattern}">${motifs.map((m,i) => `<option value="${m}"${m === flash.motif ? ' selected' : ''}>${names[i]}</option>`).join('')}</select>
+        <div class="flash-inks">${flash.inks.map((color,i) => `<label><span class="sr-only"><span>${t('colors', lang)}</span> ${i+1}</span><input type="color" value="${color}" data-ink="${i}"></label>`).join('')}
+          <button type="button" class="text-link" data-reset-flash>${reset}</button></div>
+      </fieldset>` : ''}
       <label class="plate-paper">${t('paper', lang)}<select class="size"><option value="A4">A4</option><option value="US_LETTER">${t('letter', lang)}</option></select></label>
       <a class="button primary model-print" data-print href="${e(print)}">${t('print', lang)}</a>
-      <p class="plate-paper-links"><span>${t('paper', lang)}</span>: <a class="text-link" href="${e(print)}">A4</a> · <a class="text-link" href="${e(base + defaultPrintPath(model, 'US_LETTER', lang))}">${t('letter', lang)}</a></p>
+      <p class="plate-paper-links"><span>${t('paper', lang)}</span>: <a class="text-link" href="${e(print)}">A4</a> · <a class="text-link" href="${e(printFile('US_LETTER'))}">${t('letter', lang)}</a></p>
       ${classWorkshop ? `<p><a class="text-link" href="${base}${publicPath('teachers/' + classWorkshop.slug, lang)}">${w('Classroom workshop guide', 'Guía del taller para clase', 'Сценарий занятия для класса')[lang]}: ${classWorkshop.name[lang]}</a></p>` : ''}
       <p class="print-reminder" data-print-reminder></p>
-      <p class="plate-add"><a class="text-link" data-add-print href="${e(base + publicPath('print', lang) + '#add=' + plate.id)}">+ ${t('add', lang)}</a></p>
+      ${trial ? '' : `<p class="plate-add"><a class="text-link" data-add-print href="${e(base + publicPath('print', lang) + '#add=' + plate.id)}">+ ${t('add', lang)}</a></p>`}
       <p class="plate-license"><a href="#use">${e(licenseScope.short[lang])} · ${designLicense.short}</a></p>
       <span class="stage-status" role="status"></span>
-      <details class="plate-glance-box">
+      ${trial ? '' : `<details class="plate-glance-box">
         <summary><h2 class="plate-panel-title">${t('glance', lang)}</h2></summary>
         <dl class="plate-glance">${glanceRows(model, lang, content).map(row => '<div><dt>' + e(row.label) + '</dt><dd>' + e(row.value) + '</dd></div>').join('')}</dl>
-      </details>
+      </details>`}
     </section>
-  </div>
+  </div>`
+  const footer = `<nav class="plate-pager" aria-label="${t('plates', lang)}">${pager(previous)}${lesson ?? pager(next)}</nav>
+</article>`
+  if (trial) return stage + experimentalLesson(plan, lang, base) + footer
+  return stage + `
   <section class="plate-section plate-flight" aria-labelledby="flight-title">
     <h2 id="flight-title">${t(model === 'samara' ? 'spins' : 'flies', lang)}</h2>
     <div class="plate-flight-grid">
@@ -302,6 +324,23 @@ export function plateMarkup(model, lang, base) {
   ${tryBlock(model, lang, base, content)}
   ${grownUpsBlock(model, lang, base, content)}
   ${useBlock(model, lang, base)}
-  <nav class="plate-pager" aria-label="${t('plates', lang)}">${pager(previous)}${lesson ?? pager(next)}</nav>
-</article>`
+  ${footer}`
+}
+
+function experimentalLesson(plan, lang, base) {
+  return `<section class="plate-section plate-make" aria-labelledby="make-title">
+    <h2 id="make-title">${t('make', lang)}</h2>
+    <ol class="plate-steps">${plan.steps.map((step, i, all) => `<li>
+      <div class="step-picture" aria-hidden="true">${foldSvg(plan, step)}</div>
+      <div><span class="step-number">${t('step', lang)} ${i + 1} / ${all.length}</span>
+      <h3>${e(step.title)}</h3><p>${e(step.instruction)}</p></div>
+    </li>`).join('')}</ol>
+  </section>
+  <section class="plate-section"><h2>${flightNoteLabels.launch[lang]}</h2>
+    <p>${e(plan.experiment)}</p>
+  </section>
+  <section id="use" class="plate-section">
+    <p data-credit-text>${e(plan.name)} · Open Flight · ${designLicense.short}</p>
+    <a class="text-link" href="${e(base + publicPath('use', lang))}">${t('howToCredit', lang)}</a>
+  </section>`
 }

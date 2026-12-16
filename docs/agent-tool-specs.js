@@ -2,7 +2,8 @@
 // tool to the same functions their buttons and controls use (agent-tools.js registers them with
 // WebMCP where the browser offers it and always as window.openflight). The build reads this file
 // for llms.txt, llms-full.txt and /api/v1/index.json, so the published list matches the pages.
-import { labPrintLocales } from './assets/lab-print.js?v=b8a09c3b1924'
+import { motifs } from './assets/planes/flash-art.js?v=308b50cdb340'
+import { labPrintLocales } from './assets/lab-print.js?v=308b50cdb340'
 export const toolLocales = ['en', 'es', 'ru', ...labPrintLocales]
 const paper = { type: 'string', enum: ['A4', 'US_LETTER'], description: 'Paper size. Print at 100% (actual size).' }
 const lang = { type: 'string', enum: toolLocales, description: 'Language of the returned text. Defaults to the page language.' }
@@ -44,7 +45,12 @@ export const plateTools = {
   },
   openflight_page_set_options: {
     description: 'Choose the colours and paper size on this page, exactly as the colour buttons and paper menu do. Returns the updated print link.',
-    inputSchema: object({ colors: { type: 'string', description: 'A colour scheme ID from openflight_page_get_design (colorOptions).' }, paper }),
+    inputSchema: object({
+      colors: { type: 'string', description: 'A colour scheme ID from openflight_page_get_design (colorOptions).' },
+      paper,
+      pattern: { type: 'string', enum: motifs, description: 'Airplanes only. Selects Flash.' },
+      inks: { type: 'array', minItems: 4, maxItems: 4, items: { type: 'string', pattern: '^#[a-fA-F0-9]{6}$' }, description: 'Four Flash colours in #RRGGBB, from dark base to highlight.' },
+    }),
   },
   openflight_page_print: {
     description: 'Get the printable PDF with the chosen colours and paper. Default colours use the published PDF; other colours are drawn in the browser.',

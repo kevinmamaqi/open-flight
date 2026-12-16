@@ -1,11 +1,11 @@
-import localizedCopy from "../../assets/copy/book/plates/A4.json?v=b8a09c3b1924" with { type: "json" }
+import localizedCopy from "../../assets/copy/book/plates/A4.json?v=308b50cdb340" with { type: "json" }
 // Plate A4 · Delta Comet, after the Tupolev Tu-144. Content contract: ../README.md.
 // The fold is the traditional paper dart; nobody knows who folded it first. Open Flight drew it
 // to scale and added 4 mm tips. Numbers come from figures/airplane-balance.js (A4, cut border,
 // 80 g/m²): estimates, not measurements. Records belong to the contests chapter, not here.
 // Spanish (tú) and Russian (вы) are drafts and need a native read before release.
 // Editor: replace the general source for the Tu-144 elevons and canards with a primary source before print.
-import { references as shared } from './A-references.js?v=b8a09c3b1924'
+import { references as shared } from './A-references.js?v=308b50cdb340'
 
 export default {
   id: 'A4',

@@ -826,3 +826,40 @@
 .use-agents {
   padding: var(--space-5);
 }
+
+.flash-tools {
+  min-width: 0;
+  margin: 0;
+  border: 0;
+  padding: 0;
+}
+.flash-tools select {
+  margin-block: var(--space-2);
+  width: 100%;
+  min-height: var(--size-target);
+  font: inherit;
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: var(--line-control) solid var(--color-border);
+  border-radius: var(--radius-sm);
+}
+.flash-inks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  align-items: center;
+}
+.flash-inks input {
+  cursor: pointer;
+  width: var(--size-target);
+  height: var(--size-target);
+  background: var(--color-surface);
+  border: var(--line-hair) solid var(--color-border);
+  border-radius: var(--radius-sm);
+}
+.flash-inks button {
+  cursor: pointer;
+  border: 0;
+  background: none;
+  min-height: var(--size-target);
+}

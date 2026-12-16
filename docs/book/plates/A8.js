@@ -1,8 +1,8 @@
-import localizedCopy from "../../assets/copy/book/plates/A8.json?v=b8a09c3b1924" with { type: "json" }
+import localizedCopy from "../../assets/copy/book/plates/A8.json?v=308b50cdb340" with { type: "json" }
 // Plate A8 · Snub Nose, Open Flight's version of the Sky King by Takuo Toda. Content contract: ../README.md.
 // Numbers come from figures/airplane-balance.js (A4, cut border, 80 g/m²): estimates, not measurements.
 // Facts and sources: docs/research/unusual-flyer-sources.md. Spanish (tú) and Russian (вы) need a native read.
-import { references as shared } from './A-references.js?v=b8a09c3b1924'
+import { references as shared } from './A-references.js?v=308b50cdb340'
 
 export default {
   id: 'A8',

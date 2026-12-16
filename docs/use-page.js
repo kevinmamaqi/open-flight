@@ -1,8 +1,8 @@
 // /use/: how people, groups and agents may use the fourteen designs, and how to credit them.
 // The licence (CC BY-NC 4.0) and its scope come from design-license.js.
-import { creditHtml, creditLine, designLicense, licenseScope } from './design-license.js?v=b8a09c3b1924'
-import { escapeHtml as e, publicPath } from './site-navigation.js?v=b8a09c3b1924'
-import orgCopy from './assets/copy/organizations.json?v=b8a09c3b1924' with { type: 'json' }
+import { creditHtml, creditLine, designLicense, licenseScope } from './design-license.js?v=308b50cdb340'
+import { escapeHtml as e, publicPath } from './site-navigation.js?v=308b50cdb340'
+import orgCopy from './assets/copy/organizations.json?v=308b50cdb340' with { type: 'json' }
 
 const w = (en, es, ru) => ({ en, es, ru })
 const example = 'tupolev-tu144'

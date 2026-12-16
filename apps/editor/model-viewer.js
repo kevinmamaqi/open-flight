@@ -67,7 +67,7 @@ export function createViewer(container, id, lang, onProgress) {
       const current = ++version
       let model
       if (objectIds.includes(id)) model = objectModel(id, paint, second)
-      else if (id.includes('-')) model = planeModel(id, paint, paper)
+      else if (paint?.decals || id.includes('-')) model = planeModel(id, paint, paper)
       else {
         const api = await import('./browser-workshop.js')
         model = dartModel(api.makeK3({ species: id, appearance_id: paint, span_mm: span, paper, locale: lang }), api)
