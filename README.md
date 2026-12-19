@@ -32,7 +32,7 @@ The `docs/` folder is the ready-to-serve site:
 python3 -m http.server 8000 --directory docs
 ```
 
-To build from source, install Bun 1.4.2, then run `bun install --frozen-lockfile --ignore-scripts` and `bun run build:site`. Run `bun run test` and `bun run typecheck` before proposing a change. The local studio with HTTP and MCP access starts with `bun run editor --workspace ./local/studio --port 4180`. [HTTP routes](api/openapi.json) · [MCP tools](api/mcp-tools.json) · [Integration example](examples/agent-client/journey.ts)
+To build from source, install Bun 1.5.0, then run `bun install --frozen-lockfile --ignore-scripts` and `bun run build:site`. Run `bun run test` and `bun run typecheck` before proposing a change. The local studio with HTTP and MCP access starts with `bun run editor --workspace ./local/studio --port 4180`. [HTTP routes](api/openapi.json) · [MCP tools](api/mcp-tools.json) · [Integration example](examples/agent-client/journey.ts)
 
 ## For agents and apps
 

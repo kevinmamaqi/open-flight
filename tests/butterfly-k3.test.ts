@@ -109,14 +109,15 @@ test('every page fits both papers inside the safe margin, in every language', ()
       for (const paper of ['A4', 'US_LETTER'] as const)
         for (const locale of ['en', 'es', 'ru'] as const) {
           const plan = makeK3({ species: s, span_mm: span, paper, locale })
-          for (const page of [k3CutPage(plan), k3BackPage(plan), k3GuidePage(plan)]) {
+          const cutPage = k3CutPage(plan)
+          for (const page of [cutPage, k3BackPage(plan), k3GuidePage(plan)]) {
             for (const line of page.lines)
               for (const [x, y] of line.points)
                 assert.ok(x >= 0 && x <= page.width && y >= 0 && y <= page.height, `${s} ${span} ${paper} ${locale}: ${line.id} at ${x},${y}`)
             for (const label of page.labels) assert.ok(label.x >= printSafeMm - 0.01 && label.y <= page.height - printSafeMm + 0.01, `${s} ${paper} ${locale}: "${label.text}"`)
           }
-          const cut = k3CutPage(plan).lines.find((l) => l.id === 'cut')!
-          for (const [x, y] of cut.points) assert.ok(x > printSafeMm && x < k3CutPage(plan).width - printSafeMm && y > printSafeMm, `${s} ${paper}: cut at ${x},${y}`)
+          const cut = cutPage.lines.find((l) => l.id === 'cut')!
+          for (const [x, y] of cut.points) assert.ok(x > printSafeMm && x < cutPage.width - printSafeMm && y > printSafeMm, `${s} ${paper}: cut at ${x},${y}`)
         }
 })
 

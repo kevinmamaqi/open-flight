@@ -30,7 +30,7 @@ La carpeta `docs/` contiene la web lista para servir:
 python3 -m http.server 8000 --directory docs
 ```
 
-Para compilar desde el código, instala Bun 1.4.2 y ejecuta `bun install --frozen-lockfile --ignore-scripts` y `bun run build:site`. Antes de proponer un cambio, ejecuta `bun run test` y `bun run typecheck`.
+Para compilar desde el código, instala Bun 1.5.0 y ejecuta `bun install --frozen-lockfile --ignore-scripts` y `bun run build:site`. Antes de proponer un cambio, ejecuta `bun run test` y `bun run typecheck`.
 
 ## Cuéntanos cómo voló
 

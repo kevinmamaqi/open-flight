@@ -30,7 +30,7 @@
 python3 -m http.server 8000 --directory docs
 ```
 
-Чтобы собрать сайт из исходников, установите Bun 1.4.2 и выполните `bun install --frozen-lockfile --ignore-scripts` и `bun run build:site`. Перед тем как предлагать изменения, запустите `bun run test` и `bun run typecheck`.
+Чтобы собрать сайт из исходников, установите Bun 1.5.0 и выполните `bun install --frozen-lockfile --ignore-scripts` и `bun run build:site`. Перед тем как предлагать изменения, запустите `bun run test` и `bun run typecheck`.
 
 ## Расскажите, как летала модель
 

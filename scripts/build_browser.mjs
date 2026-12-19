@@ -24,16 +24,21 @@ const resources = [
   "packages/field-guide/species.json",
   // DejaVu Sans serves only the frozen b1 prototype renderer (packages/print-export/b1-frozen.ts).
   "node_modules/dejavu-fonts-ttf/LICENSE",
-  "content/en/butterfly-001/build.md",
-  "content/ru/butterfly-001/build.md",
-  "content/es/butterfly-001/build.md",
-  "games/garden-gate/en.md",
-  "games/garden-gate/ru.md",
-  "games/garden-gate/es.md",
 ];
 const files = Object.fromEntries(
   resources.map((p) => ["/" + p, readFileSync(join(root, p), "utf8")]),
 );
+// Only the released lesson and game translations belong in the browser bundle.
+const translations = import.meta.glob(
+  ["../content/{en,es,ru}/butterfly-001/build.md", "../games/garden-gate/{en,es,ru}.md"],
+  { eager: true, query: "?raw", import: "default" },
+);
+if (Object.keys(translations).length !== 6) {
+  throw new Error("Expected a build guide and Garden Gate rules in English, Spanish and Russian.");
+}
+for (const [path, text] of Object.entries(translations)) {
+  files[path.slice(2)] = text;
+}
 const runtimeDir = join(editor, "assets/planes/vendor");
 mkdirSync(runtimeDir, { recursive: true });
 for (const [source, name] of [
