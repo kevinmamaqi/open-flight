@@ -56,10 +56,125 @@
       "open": "openflight://model/B3"
     }
   ],
+  "lessons": {
+    "en": {
+      "guide": "/two-flights/",
+      "classPlan": "/two-flights/#class",
+      "a4": "/assets/two-flights/two-heights-en.pdf"
+    },
+    "es": {
+      "guide": "/es/two-flights/",
+      "classPlan": "/es/two-flights/#class",
+      "a4": "/assets/two-flights/two-heights-es.pdf"
+    },
+    "ru": {
+      "guide": "/ru/two-flights/",
+      "classPlan": "/ru/two-flights/#class",
+      "a4": "/assets/two-flights/two-heights-ru.pdf"
+    },
+    "pt-BR": {
+      "guide": "/pt-br/two-flights/",
+      "classPlan": "/pt-br/two-flights/#class",
+      "a4": "/assets/two-flights/two-heights-pt-br.pdf"
+    },
+    "de": {
+      "guide": "/de/two-flights/",
+      "classPlan": "/de/two-flights/#class",
+      "a4": "/assets/two-flights/two-heights-de.pdf"
+    },
+    "fr": {
+      "guide": "/fr/two-flights/",
+      "classPlan": "/fr/two-flights/#class",
+      "a4": "/assets/two-flights/two-heights-fr.pdf"
+    },
+    "it": {
+      "guide": "/it/two-flights/",
+      "classPlan": "/it/two-flights/#class",
+      "a4": "/assets/two-flights/two-heights-it.pdf"
+    },
+    "zh-Hans": {
+      "guide": "/zh-hans/two-flights/",
+      "classPlan": "/zh-hans/two-flights/#class",
+      "a4": "/assets/two-flights/two-heights-zh-hans.pdf"
+    },
+    "ja": {
+      "guide": "/ja/two-flights/",
+      "classPlan": "/ja/two-flights/#class",
+      "a4": "/assets/two-flights/two-heights-ja.pdf"
+    },
+    "tr": {
+      "guide": "/tr/two-flights/",
+      "classPlan": "/tr/two-flights/#class",
+      "a4": "/assets/two-flights/two-heights-tr.pdf"
+    }
+  },
   "lab": {
     "product": "flight_lab_01",
     "experiments": 12,
-    "type": "one-time"
+    "type": "one-time",
+    "guides": [
+      {
+        "id": "A4",
+        "name": "The quiet fold",
+        "question": "Can one crease quiet a flutter?"
+      },
+      {
+        "id": "A4",
+        "name": "Change hands",
+        "question": "Can your other hand follow the same path?"
+      },
+      {
+        "id": "A1",
+        "name": "Hold it here",
+        "question": "Does it matter where your fingers go?"
+      },
+      {
+        "id": "A1",
+        "name": "Rocking wings",
+        "question": "Can you calm a wobbly glide?"
+      },
+      {
+        "id": "A2",
+        "name": "A tiny nod",
+        "question": "Does a little nod change the glide?"
+      },
+      {
+        "id": "A2",
+        "name": "A curled corner",
+        "question": "Can the front of a wing steer?"
+      },
+      {
+        "id": "A3",
+        "name": "Two little fins",
+        "question": "Do the little fins help you fly straight?"
+      },
+      {
+        "id": "A3",
+        "name": "A small lean",
+        "question": "Can a tilted start change where you land?"
+      },
+      {
+        "id": "B1",
+        "name": "The soft push",
+        "question": "How slowly can a monarch set off?"
+      },
+      {
+        "id": "B1",
+        "name": "Two tiny tabs",
+        "question": "Can you change where the nose points in the air?"
+      },
+      {
+        "id": "B2",
+        "name": "Back to level",
+        "question": "Can a blue morpho straighten itself?"
+      },
+      {
+        "id": "B3",
+        "name": "Turn at the tail",
+        "question": "Can one tab turn a swallowtail?"
+      }
+    ],
+    "freeActivity": "/two-flights/"
   },
   "support": "https://openflight.design/app/support/",
   "privacy": "https://openflight.design/app/privacy/"

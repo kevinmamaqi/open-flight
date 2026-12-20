@@ -1,8 +1,72 @@
+import { twoFlights, lessons } from './two_flights.mjs'
 // Build the companion from the same public model records and print sheets as the workshop.
 // Set each listing only after the store confirms its public URL.
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs'
 import { join } from 'node:path'
 import { strict as assert } from 'node:assert'
+// Public descriptions of the twelve guides, checked against the mobile catalogue.
+const guides = [
+  {
+    "id": "A4",
+    "name": "The quiet fold",
+    "question": "Can one crease quiet a flutter?"
+  },
+  {
+    "id": "A4",
+    "name": "Change hands",
+    "question": "Can your other hand follow the same path?"
+  },
+  {
+    "id": "A1",
+    "name": "Hold it here",
+    "question": "Does it matter where your fingers go?"
+  },
+  {
+    "id": "A1",
+    "name": "Rocking wings",
+    "question": "Can you calm a wobbly glide?"
+  },
+  {
+    "id": "A2",
+    "name": "A tiny nod",
+    "question": "Does a little nod change the glide?"
+  },
+  {
+    "id": "A2",
+    "name": "A curled corner",
+    "question": "Can the front of a wing steer?"
+  },
+  {
+    "id": "A3",
+    "name": "Two little fins",
+    "question": "Do the little fins help you fly straight?"
+  },
+  {
+    "id": "A3",
+    "name": "A small lean",
+    "question": "Can a tilted start change where you land?"
+  },
+  {
+    "id": "B1",
+    "name": "The soft push",
+    "question": "How slowly can a monarch set off?"
+  },
+  {
+    "id": "B1",
+    "name": "Two tiny tabs",
+    "question": "Can you change where the nose points in the air?"
+  },
+  {
+    "id": "B2",
+    "name": "Back to level",
+    "question": "Can a blue morpho straighten itself?"
+  },
+  {
+    "id": "B3",
+    "name": "Turn at the tail",
+    "question": "Can one tab turn a swallowtail?"
+  }
+]
 const listing = { apple: null, google: null }
 const ids = ['A1', 'A2', 'A3', 'A4', 'B1', 'B2', 'B3']
 const esc = s => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"','&quot;')
@@ -25,6 +89,7 @@ h1{font-size:clamp(35px,5vw,63px)}h2{font-size:clamp(26px,3vw,39px)}h3{font-size
 section{padding:42px 0;border-top:1px solid #d5cdbd}section>p,article p{max-width:67ch}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(224px,100%),1fr));gap:22px 18px}.grid a{display:block}.grid .board{height:140px;display:grid;place-items:center}
 .grid img{width:92%;height:128px;object-fit:contain}.grid article{border-radius:14px;padding:8px}.grid article:target{outline:3px solid #b54225}
+#free{align-items:start}#free li{margin:14px 0}#free summary{color:#184d7a;cursor:pointer;font-weight:700;min-height:48px;padding:12px 0}#free>div:last-child{padding:21px 24px;border:1px solid #c8dbe8;border-radius:16px;background:#f0f6fa}#free strong{font-weight:700}
 .grid h3{letter-spacing:-.02em}.grid h3 a{color:inherit;text-decoration:none}.grid h3 a:hover{text-decoration:underline}
 .lab{display:grid;grid-template-columns:1fr 1fr;gap:30px}.test{background:#163d63;color:white;border-radius:15px;padding:25px}.test p{display:flex;gap:16px}.test b{font:700 23px Display;color:#fed09c}.test a{color:white}
 details{border-top:1px solid #c9c4b8;padding:14px 0}summary{cursor:pointer;color:#154c79;font-weight:700}
@@ -42,12 +107,12 @@ const html = (path,title,description,content) => `<!doctype html>
 <main class="wrap">${content}</main><footer><p>Open Flight · BUSCO TECH SLU</p><nav aria-label="App information"><a href="/app/">The app</a><a href="/app/support/">Support</a><a href="/app/privacy/">App privacy</a><a href="/contact/">Contact</a></nav></footer></body></html>\n`
 const help = `<article class="copy"><p class="kicker">Open Flight · App support</p><h1>Help with a flight</h1>
 <p>For help, email <a href="mailto:hello@openflight.design">hello@openflight.design</a>. Include your device type, the model you picked and where you got stuck. Leave out children’s names, photos and videos, passwords and payment details.</p>
-<h2>How do I start?</h2><p>Open Play, choose a model, then Fold for instructions, Play to launch or Learn more for a short lesson. The <a href="/app/#try">Two heights experiment</a> also works in your browser.</p>
+<h2>How do I start?</h2><p>Tap Fold Delta Comet to begin with a plain sheet. Fly once from waist height and once from shoulder height. Mark the first touch each time. You can also <a href="/two-flights/">try it in your browser</a>. For another design, tap Play and pick a model.</p>
 <h2>My sheet looks too small</h2><p>Choose the size loaded in the printer. Print at actual size (100%) and check the scale on the sheet with a ruler. Use plain paper for a plane if you prefer. Ask an adult to handle scoring, cutting and the clip for a butterfly.</p>
 <h2>Where are the photos?</h2><p>Choose Play → History. Tap the saved item to replay or delete it. If the camera is unavailable, you can still log a flight. To change permission, open the device settings for Open Flight.</p>
 <h2>Can I recover a purchase?</h2><p>Flight Lab is an optional one-time purchase in the store edition. Sign in to the store that processed the order with the same account. Connect to the internet, then choose Play → Menu → Restore purchases. If approval is pending, wait for the store to confirm it. Do not buy again. Apple and Google handle their own payments and refunds.</p>
 <h2>Can I move my notebook?</h2><p>Flights and saved media stay on this device. Restoring Flight Lab does not restore notebook entries. Read the <a href="/app/privacy/">app privacy policy</a> before deleting the app.</p>
-<h2>What can I do with a class?</h2><p>Choose Teach a class to try a pair of planes or one butterfly at two heights. The <a href="/teachers/">teacher page</a> has materials for further activities.</p></article>`
+<h2>What can I do with a class?</h2><p>Choose Teach a class, then Start the class plan for a 15-minute lesson with one sheet per pair. You can also compare two planes or fly one butterfly from two heights. The <a href="/teachers/">teacher page</a> has materials for further activities.</p></article>`
 const privacy = `<article class="copy"><p class="kicker">BUSCO TECH SLU · 20 December 2026</p><h1>Open Flight app privacy</h1>
 <p>This policy covers the Open Flight mobile app for iPhone, iPad and Android. Families and classes can use it without an Open Flight account. There are no ads or tracking services in the app.</p>
 <h2>What the app saves</h2><p>The app stores model choices, designs, dates, folds, observations, optional measurements and settings on the device. Anyone who can open the app on that device can see History. Open Flight does not send these records to us or sync them between devices.</p>
@@ -84,33 +149,44 @@ export function buildCompanion(root) {
     assert.equal(listing.google,'https://play.google.com/store/apps/details?id=design.openflight.notebook')
     stores.push('<a class="button" href="'+listing.google+'">Get it on Google Play</a>')
   }
-  const catalog={version:1,language:'en',listings:listing,models:shared,lab:{product:'flight_lab_01',experiments:12,type:'one-time'},support:domain+'/app/support/',privacy:domain+'/app/privacy/'}
+  const catalog={version:1,language:'en',listings:listing,models:shared,lessons:lessons(),lab:{product:'flight_lab_01',experiments:guides.length,type:'one-time',guides,freeActivity:'/two-flights/'},support:domain+'/app/support/',privacy:domain+'/app/privacy/'}
   put('api/v1/app.json',JSON.stringify(catalog,null,2)+'\n')
   put('app/workshop.css',style)
   put('app/support/index.html',html('/app/support/','App support','Get help with folding, printing, camera access, the notebook and restoring Flight Lab.',help))
   put('app/privacy/index.html',html('/app/privacy/','App privacy','How Open Flight handles your notebook, photos and class activities on iPhone, iPad and Android.',privacy))
+  assert.equal(guides.length,12)
+  assert(guides.every(g=>ids.includes(g.id)))
   const cards = shared.map(m=>`<article id="${m.id}"><a tabindex="-1" aria-hidden="true" class="board" href="${m.path}"><img width="220" height="128" src="${m.image}" alt=""></a>
     <h3><a href="${m.path}">${esc(m.name)}</a></h3><a href="${m.path}">Fold on the web →</a>
     <details><summary>Have the app?</summary><a href="${m.open}">Open ${esc(m.name)} in the app</a></details></article>`).join('')
   put('app/index.html',html('/app/','Fold and fly together','Explore seven paper flyers and try a free flight experiment with one sheet of paper. Meet the Open Flight app for families and educators.',`
-    <div class="hero"><div><p class="kicker">Open Flight · Mobile workshop</p><h1>One plane.<br>Two flights.</h1>
+    <div class="hero"><div><p class="kicker">Ages 5–12 · Fold with an adult</p><h1>Play here<br>for free</h1>
     <p>Fold a dart together. Can it go farther without a harder push? Let one person launch and the other mark where it lands.</p>
-    <div class="actions">${stores.join('')}<a class="${stores.length?'':'button'}" href="#try">Try a free experiment ↓</a><a href="#models">See the models</a></div>
-    <p class="fine">${stores.length?'The English app works offline after installation.':'The iPhone and Android app is in private testing. You can play here now without an account.'}</p></div>
-    <div class="board cover"><svg viewBox="0 0 480 360" aria-hidden="true"><path d="M-50 234 Q65 302 82 227 T170 180 Q320 20 550 63" fill="none" stroke="#b54225" stroke-dasharray="9 6" stroke-width="2"/></svg><img src="/assets/flash/A4.webp" alt="Delta Comet, a narrow paper dart with red and gold wings"><span>A4 · Delta Comet</span></div></div>
+    <div class="actions">${stores.join('')}<a class="${stores.length?'':'button'}" href="/two-flights/">Try Two heights free →</a><a href="#free">What’s free?</a></div>
+    <p class="fine">${stores.length?'The English app works offline after installation.':'The English app for iPhone and Android is in private testing. Start here with plain paper, without an account or a printer.'}</p></div>
+    <div class="board cover"><svg viewBox="0 0 480 360" aria-hidden="true"><path d="M-50 234 Q65 302 82 227 T170 180 Q320 20 550 63" fill="none" stroke="#b54225" stroke-dasharray="9 6" stroke-width="2"/></svg><img src="/assets/flash/A4.webp" alt="Delta Comet, a narrow paper dart with red and gold wings"><span>Delta Comet</span></div></div>
     <section id="try" class="lab"><div><p class="kicker">Free experiment · Two heights</p><h2>Which goes farther?</h2>
     <p>Start with plain paper or print a design. Fold one Delta Comet. Pick a clear lane and a starting line. Point to where you think the plane will land.</p>
-    <p class="actions"><a class="button" href="/airplanes/tupolev-tu144/">Fold Delta Comet →</a></p>
+    <p class="actions"><a class="button" href="/two-flights/">Fold Delta Comet →</a></p>
     <p class="fine">Print at 100% · <a href="/assets/flash/A4-A4-en.pdf">A4 PDF</a> · <a href="/assets/flash/A4-US_LETTER-en.pdf">US Letter PDF</a></p></div>
     <div class="test"><p><b>A</b> Launch from waist height. Give it a gentle push with the nose level.</p>
     <p><b>B</b> Keep the same plane, thrower and push. Start at shoulder height this time.</p>
     <p>Mark the first touch, ignoring slides. Try three pairs, then swap jobs.</p>
     <details><summary>Why might height matter?</summary><p>A higher start gives the plane more room to glide. A dive can use that height quickly. If landings overlap, say the difference was hard to see.</p></details></div></section>
+    <section class="lab" id="free"><div><p class="kicker">Free to keep playing</p>
+    <h2>One sheet is enough</h2><p>Fold Delta Comet, fly twice and compare the landings. Repeat as often as you like. All 17 web designs and the teaching guides stay free for families and classrooms.</p>
+    <p>The English app includes seven models, Two heights, History and the class tools for free. Print a butterfly with an adult or start with a plain sheet.</p>
+    <a class="button" href="/two-flights/">Fold Delta Comet free →</a></div>
+    <div><p class="kicker">For adults · Optional Flight Lab</p><h2>What can we try next?</h2>
+    <p>12 more experiments, ready to try together. Each gives you a question, one change and something to watch.</p>
+    <p><strong>The quiet fold · Delta Comet</strong><br>Ease the centre crease open a little. Fly once. Press it shut and repeat with the same gentle push. Which flight fluttered less? If neither fluttered, say so.</p>
+    <details><summary>See all 12 experiments</summary><ol>${guides.map(g=>'<li><strong>'+esc(g.name)+' · '+esc(shared.find(m=>m.id===g.id).name)+'</strong><br>'+esc(g.question)+'</li>').join('')}</ol><p>Four activities need printed butterfly sheets, scissors and a paper clip. Ask an adult to help.</p></details>
+    <p>${stores.length?'See the price in the app before confirming.':'The planned price in Spain is <strong>€5.99 once</strong>. Purchases are not available yet.'}</p>
+    <p class="fine">No subscription. Restore with the same store account. The printed book is separate.</p></div></section>
     <section id="models"><p class="kicker">On paper and on screen</p><h2>Pick a flyer</h2><p>Choose a design to print or fold here. Testers with the app installed can open the same model on their phone. An adult should help with scissors, scoring and the clip for a butterfly.</p><div class="grid">${cards}</div></section>
     <section class="lab"><div><p class="kicker">In the app</p><h2>Play or teach a class</h2><p>Follow the folds, tilt a wing on screen, then try it for real. Save a flight, time or silent clip in your device notebook. Classroom comparisons stay separate.</p>
     <a href="/teachers/">Explore the free teaching materials →</a></div>
-    <div><p class="kicker">Optional · Flight Lab</p><h2>12 more experiments</h2><p>Can a tiny crease calm a flutter? Can you steer a swallowtail? Change one thing, compare your two flights and try to explain what happened.</p>
-    <p>${stores.length?'Open Play → Menu → Flight Lab for the price in your store.':'The planned price in Spain is €5.99 once, with no subscription. Purchases are not available yet.'}</p><p class="fine">All seven models, the classroom tools and Two heights are free. The app is in English. Purchases belong to the store account used to buy them.</p></div></section>`))
+    <div><p class="kicker">The Shape of Flight</p><h2>Take it to the table</h2><p>The printed book is in preparation and cannot yet be ordered. The current proof contains 14 designs. Three additional experimental planes are on the web.</p><a href="/flight-book/">Read a free sample →</a></div></section>`))
   // Connect the model pages, the print desk and teacher tools back to the companion.
   for (const [lang,label] of Object.entries(languages)) {
     const dir = lang==='en'?'':lang+'/'
@@ -126,6 +202,7 @@ export function buildCompanion(root) {
       put(file,next)
     }
   }
+  twoFlights(root)
   console.log('Mobile companion, privacy, help and '+shared.length+' linked models ready')
 }
 if (import.meta.main) buildCompanion(process.argv[2] || 'dist/site')
