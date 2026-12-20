@@ -5,6 +5,23 @@
     "apple": null,
     "google": null
   },
+  "film": {
+    "landscape": "/assets/launch-film/wide.mp4",
+    "portrait": "/assets/launch-film/tall.mp4",
+    "durationSeconds": 19.433,
+    "captions": {
+      "en": "/assets/launch-film/en.vtt",
+      "es": "/assets/launch-film/es.vtt",
+      "ru": "/assets/launch-film/ru.vtt",
+      "pt-BR": "/assets/launch-film/pt-br.vtt",
+      "de": "/assets/launch-film/de.vtt",
+      "fr": "/assets/launch-film/fr.vtt",
+      "it": "/assets/launch-film/it.vtt",
+      "zh-Hans": "/assets/launch-film/zh-hans.vtt",
+      "ja": "/assets/launch-film/ja.vtt",
+      "tr": "/assets/launch-film/tr.vtt"
+    }
+  },
   "models": [
     {
       "id": "A1",

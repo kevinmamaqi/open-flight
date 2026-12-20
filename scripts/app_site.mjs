@@ -1,3 +1,4 @@
+import { film, filmHead, publishFilm } from './launch_film.mjs'
 import { twoFlights, lessons } from './two_flights.mjs'
 // Build the companion from the same public model records and print sheets as the workshop.
 // Set each listing only after the store confirms its public URL.
@@ -83,7 +84,6 @@ h1,h2,h3{font-family:Display,system-ui,sans-serif;line-height:1.13;letter-spacin
 h1{font-size:clamp(35px,5vw,63px)}h2{font-size:clamp(26px,3vw,39px)}h3{font-size:18px;margin:12px 0}
 .kicker{font-size:14px;color:#a93e20;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin:0 0 14px}
 .board{background-color:#edf4f9;background-image:linear-gradient(#dbe8f3 1px,transparent 1px),linear-gradient(90deg,#dbe8f3 1px,transparent 1px);background-size:22px 22px;position:relative;overflow:hidden;border-radius:14px}
-.cover{aspect-ratio:1.34}.cover img,.cover svg{position:absolute}.cover img{width:93%;top:18%;left:5%;height:66%;object-fit:contain;filter:drop-shadow(0 11px 1px #18394c20)}.cover svg{width:100%;height:100%}.cover span{position:absolute;bottom:12px;left:18px;font-size:15px;font-weight:bold;color:#174e7a}
 .button{background:#b54225;color:white;display:inline-block;text-decoration:none;padding:13px 22px;border-radius:10px;font-weight:700}.button:hover{background:#913013}
 .actions{margin:22px 0}.fine{color:#455566;font-size:16px}
 section{padding:42px 0;border-top:1px solid #d5cdbd}section>p,article p{max-width:67ch}
@@ -95,14 +95,14 @@ section{padding:42px 0;border-top:1px solid #d5cdbd}section>p,article p{max-widt
 details{border-top:1px solid #c9c4b8;padding:14px 0}summary{cursor:pointer;color:#154c79;font-weight:700}
 .copy{max-width:740px;padding:52px 0}.copy h2{margin:35px 0 12px;font-size:25px}.copy li{margin:12px 0}
 footer{border-top:1px solid #d5cdbd;padding:25px 0 44px}footer p{margin:0}
-@media(max-width:740px){body{font-size:17px}.hero,.lab{grid-template-columns:1fr;gap:16px}.hero{padding:28px 0}.cover{aspect-ratio:2.1;grid-row:1}.cover span{font-size:12px;bottom:6px;left:10px}.hero h1{max-width:16ch}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 6px}.grid .board{height:105px}.grid img{height:98px}.grid h3{font-size:15px}.grid article{padding:5px}.grid a{font-size:15px}.actions{gap:15px}.button{text-align:center}header,nav,footer{gap:10px 15px}header{padding:17px 0}section{padding:30px 0}header img{width:154px}}
+@media(max-width:740px){body{font-size:17px}.hero,.lab{grid-template-columns:1fr;gap:16px}.hero{padding:28px 0}.hero h1{max-width:16ch}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 6px}.grid .board{height:105px}.grid img{height:98px}.grid h3{font-size:15px}.grid article{padding:5px}.grid a{font-size:15px}.actions{gap:15px}.button{text-align:center}header,nav,footer{gap:10px 15px}header{padding:17px 0}section{padding:30px 0}header img{width:154px}}
 `
 const html = (path,title,description,content) => `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)} · Open Flight</title><meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${domain}${path}"><link rel="icon" href="/assets/brand/favicon.svg">
 <meta property="og:image" content="${domain}/assets/brand/social-en.png"><meta property="og:title" content="${esc(title)} · Open Flight">
-<link rel="stylesheet" href="/app/workshop.css"></head><body>
+<link rel="stylesheet" href="/app/workshop.css">${path==='/app/'?filmHead:''}</head><body>
 <header><a href="/"><img src="/assets/brand/logo.svg" alt="Open Flight" width="178" height="43"></a><nav aria-label="Workshop"><a href="/print/">Print &amp; Play</a><a href="/teachers/">For teachers</a><a href="/app/">The app</a><a href="/app/support/">Help</a></nav></header>
 <main class="wrap">${content}</main><footer><p>Open Flight · BUSCO TECH SLU</p><nav aria-label="App information"><a href="/app/">The app</a><a href="/app/support/">Support</a><a href="/app/privacy/">App privacy</a><a href="/contact/">Contact</a></nav></footer></body></html>\n`
 const help = `<article class="copy"><p class="kicker">Open Flight · App support</p><h1>Help with a flight</h1>
@@ -149,7 +149,7 @@ export function buildCompanion(root) {
     assert.equal(listing.google,'https://play.google.com/store/apps/details?id=design.openflight.notebook')
     stores.push('<a class="button" href="'+listing.google+'">Get it on Google Play</a>')
   }
-  const catalog={version:1,language:'en',listings:listing,models:shared,lessons:lessons(),lab:{product:'flight_lab_01',experiments:guides.length,type:'one-time',guides,freeActivity:'/two-flights/'},support:domain+'/app/support/',privacy:domain+'/app/privacy/'}
+  const catalog={version:1,language:'en',listings:listing,film:publishFilm(root),models:shared,lessons:lessons(),lab:{product:'flight_lab_01',experiments:guides.length,type:'one-time',guides,freeActivity:'/two-flights/'},support:domain+'/app/support/',privacy:domain+'/app/privacy/'}
   put('api/v1/app.json',JSON.stringify(catalog,null,2)+'\n')
   put('app/workshop.css',style)
   put('app/support/index.html',html('/app/support/','App support','Get help with folding, printing, camera access, the notebook and restoring Flight Lab.',help))
@@ -164,7 +164,7 @@ export function buildCompanion(root) {
     <p>Fold a dart together. Can it go farther without a harder push? Let one person launch and the other mark where it lands.</p>
     <div class="actions">${stores.join('')}<a class="${stores.length?'':'button'}" href="/two-flights/">Try Two heights free →</a><a href="#free">What’s free?</a></div>
     <p class="fine">${stores.length?'The English app works offline after installation.':'The English app for iPhone and Android is in private testing. Start here with plain paper, without an account or a printer.'}</p></div>
-    <div class="board cover"><svg viewBox="0 0 480 360" aria-hidden="true"><path d="M-50 234 Q65 302 82 227 T170 180 Q320 20 550 63" fill="none" stroke="#b54225" stroke-dasharray="9 6" stroke-width="2"/></svg><img src="/assets/flash/A4.webp" alt="Delta Comet, a narrow paper dart with red and gold wings"><span>Delta Comet</span></div></div>
+    ${film('en')}</div>
     <section id="try" class="lab"><div><p class="kicker">Free experiment · Two heights</p><h2>Which goes farther?</h2>
     <p>Start with plain paper or print a design. Fold one Delta Comet. Pick a clear lane and a starting line. Point to where you think the plane will land.</p>
     <p class="actions"><a class="button" href="/two-flights/">Fold Delta Comet →</a></p>

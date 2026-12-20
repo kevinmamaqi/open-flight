@@ -32,7 +32,7 @@
   <script type="module" src="./atlas-nav.js?v=308b50cdb340"></script>
   <script type="module" src="./home.js?v=308b50cdb340"></script>
 <link rel="stylesheet" href="/assets/two-flights/flight.css">
-<meta name="application-name" content="Open Flight" data-first-flight></head>
+<meta name="application-name" content="Open Flight" data-first-flight><link rel="stylesheet" href="/assets/launch-film/film.css"><script defer src="/assets/launch-film/play.js"></script></head>
 <body>
   <a class="skip-link" href="#main" data-site-skip>Перейти к содержанию</a>
   <header class="mast" data-site-page="home"><div class="mast-in">
@@ -49,7 +49,20 @@
     <p class="tf-question">Полетит ли он дальше, если запустить его выше?</p><p class="tf-muted">Один лист A4 или US Letter. Без принтера и регистрации.</p>
     <div class="tf-actions"><a class="tf-go" href="/ru/two-flights/">Сложить «Дельту-комету»<span aria-hidden="true"> →</span></a><a class="tf-text" href="/ru/two-flights/#class">Провести занятие<span aria-hidden="true"> →</span></a></div>
     <div class="tf-aux"><a href="#fleet">Другие модели</a><a href="/app/#free" hreflang="en">Что бесплатно? (EN)</a></div>
-    </div><div class="tf-art" aria-hidden="true"><svg viewBox="0 0 640 420" fill="none"><path d="M-25 352C143 410 196 292 122 281S78 416 312 275S507 141 680 152" stroke="#b83f24" stroke-width="2.6" stroke-dasharray="9 8"/><circle cx="123" cy="281" r="6" fill="#b83f24"/></svg><img width="720" height="450" src="/assets/flash/A4.webp" alt="" fetchpriority="high"><b>Дельта-комета</b></div></section>
+    </div><div id="film" class="of-film">
+    <a class="of-watch" href="/assets/launch-film/wide.mp4">
+      <picture><source media="(max-width: 700px) and (orientation: portrait)" srcset="/assets/launch-film/tall.jpg">
+        <img src="/assets/launch-film/wide.jpg" alt="" width="1280" height="720" fetchpriority="high"></picture>
+      <span class="of-play">Смотреть ролик <span>0:19</span></span>
+    </a>
+    <dialog aria-label="Open Flight">
+      <div class="of-bar"><span>Open Flight · Анимация с ИИ</span><button type="button" aria-label="Закрыть" autofocus>×</button></div>
+      <video playsinline controls preload="none" aria-label="Планер превращается в бабочку и приземляется в приложении Open Flight." data-portrait="/assets/launch-film/tall.mp4">
+        <track kind="captions" srclang="ru" label="ru" src="/assets/launch-film/ru.vtt">
+      </video>
+      <div class="of-after"><a href="/ru/two-flights/">Сложить «Дельту-комету» →</a></div>
+    </dialog>
+  </div></section>
     <div id="flash"></div><section class="fleet wrap" id="fleet" aria-labelledby="fleet-title" data-fleet>
       <div class="section-head"><h2 id="fleet-title">17 моделей, по одному листу на каждую</h2><p class="lede">У каждой модели есть шаблон для печати и пошаговые рисунки. Можно также научиться складывать бумажный шар.</p></div>
       <div class="fleet-filter" data-fleet-filter hidden><span class="fleet-filter-label">Показать</span>

@@ -32,7 +32,7 @@
   <script type="module" src="./atlas-nav.js?v=308b50cdb340"></script>
   <script type="module" src="./home.js?v=308b50cdb340"></script>
 <link rel="stylesheet" href="/assets/two-flights/flight.css">
-<meta name="application-name" content="Open Flight" data-first-flight></head>
+<meta name="application-name" content="Open Flight" data-first-flight><link rel="stylesheet" href="/assets/launch-film/film.css"><script defer src="/assets/launch-film/play.js"></script></head>
 <body>
   <a class="skip-link" href="/de/#main" data-site-skip>Zum Inhalt springen</a>
   <header class="mast" data-site-page="home"><div class="mast-in">
@@ -49,7 +49,20 @@
     <p class="tf-question">Fliegt er weiter, wenn du höher startest?</p><p class="tf-muted">Ein Blatt A4 oder US Letter. Ohne Drucker und Anmeldung.</p>
     <div class="tf-actions"><a class="tf-go" href="/de/two-flights/">Delta Comet falten<span aria-hidden="true"> →</span></a><a class="tf-text" href="/de/two-flights/#class">Unterricht planen<span aria-hidden="true"> →</span></a></div>
     <div class="tf-aux"><a href="#fleet">Mehr Modelle</a><a href="/app/#free" hreflang="en">Was ist kostenlos? (EN)</a></div>
-    </div><div class="tf-art" aria-hidden="true"><svg viewBox="0 0 640 420" fill="none"><path d="M-25 352C143 410 196 292 122 281S78 416 312 275S507 141 680 152" stroke="#b83f24" stroke-width="2.6" stroke-dasharray="9 8"/><circle cx="123" cy="281" r="6" fill="#b83f24"/></svg><img width="720" height="450" src="/assets/flash/A4.webp" alt="" fetchpriority="high"><b>Delta Comet</b></div></section>
+    </div><div id="film" class="of-film">
+    <a class="of-watch" href="/assets/launch-film/wide.mp4">
+      <picture><source media="(max-width: 700px) and (orientation: portrait)" srcset="/assets/launch-film/tall.jpg">
+        <img src="/assets/launch-film/wide.jpg" alt="" width="1280" height="720" fetchpriority="high"></picture>
+      <span class="of-play">Film ansehen <span>0:19</span></span>
+    </a>
+    <dialog aria-label="Open Flight">
+      <div class="of-bar"><span>Open Flight · KI-Animation</span><button type="button" aria-label="Schließen" autofocus>×</button></div>
+      <video playsinline controls preload="none" aria-label="Ein Gleiter wird zum Schmetterling und landet in der Open Flight App." data-portrait="/assets/launch-film/tall.mp4">
+        <track kind="captions" srclang="de" label="de" src="/assets/launch-film/de.vtt">
+      </video>
+      <div class="of-after"><a href="/de/two-flights/">Delta Comet falten →</a></div>
+    </dialog>
+  </div></section>
     <div id="flash"></div><section class="fleet wrap" id="fleet" aria-labelledby="fleet-title" data-fleet>
       <div class="section-head"><h2 id="fleet-title">17 Modelle aus je einem Blatt</h2><p class="lede">Zu jedem Modell gibt es eine Druckvorlage und eine bebilderte Anleitung. Du kannst auch lernen, einen Papierballon zu falten.</p></div>
       <div class="fleet-filter" data-fleet-filter hidden><span class="fleet-filter-label">Zeigen</span>

@@ -32,7 +32,7 @@
   <script type="module" src="./atlas-nav.js?v=308b50cdb340"></script>
   <script type="module" src="./home.js?v=308b50cdb340"></script>
 <link rel="stylesheet" href="/assets/two-flights/flight.css">
-<meta name="application-name" content="Open Flight" data-first-flight></head>
+<meta name="application-name" content="Open Flight" data-first-flight><link rel="stylesheet" href="/assets/launch-film/film.css"><script defer src="/assets/launch-film/play.js"></script></head>
 <body>
   <a class="skip-link" href="#main" data-site-skip>Ir al contenido</a>
   <header class="mast" data-site-page="home"><div class="mast-in">
@@ -49,7 +49,20 @@
     <p class="tf-question">¿Llegará más lejos si lo lanzas desde más alto?</p><p class="tf-muted">Una hoja A4 o carta. Sin impresora ni registro.</p>
     <div class="tf-actions"><a class="tf-go" href="/es/two-flights/">Dobla el Cometa delta<span aria-hidden="true"> →</span></a><a class="tf-text" href="/es/two-flights/#class">Dar una clase<span aria-hidden="true"> →</span></a></div>
     <div class="tf-aux"><a href="#fleet">Más modelos</a><a href="/app/#free" hreflang="en">¿Qué es gratis? (EN)</a></div>
-    </div><div class="tf-art" aria-hidden="true"><svg viewBox="0 0 640 420" fill="none"><path d="M-25 352C143 410 196 292 122 281S78 416 312 275S507 141 680 152" stroke="#b83f24" stroke-width="2.6" stroke-dasharray="9 8"/><circle cx="123" cy="281" r="6" fill="#b83f24"/></svg><img width="720" height="450" src="/assets/flash/A4.webp" alt="" fetchpriority="high"><b>Cometa delta</b></div></section>
+    </div><div id="film" class="of-film">
+    <a class="of-watch" href="/assets/launch-film/wide.mp4">
+      <picture><source media="(max-width: 700px) and (orientation: portrait)" srcset="/assets/launch-film/tall.jpg">
+        <img src="/assets/launch-film/wide.jpg" alt="" width="1280" height="720" fetchpriority="high"></picture>
+      <span class="of-play">Ver el vídeo <span>0:19</span></span>
+    </a>
+    <dialog aria-label="Open Flight">
+      <div class="of-bar"><span>Open Flight · Animación con IA</span><button type="button" aria-label="Cerrar" autofocus>×</button></div>
+      <video playsinline controls preload="none" aria-label="Un planeador se transforma en mariposa y aterriza en la app de Open Flight." data-portrait="/assets/launch-film/tall.mp4">
+        <track kind="captions" srclang="es" label="es" src="/assets/launch-film/es.vtt">
+      </video>
+      <div class="of-after"><a href="/es/two-flights/">Dobla el Cometa delta →</a></div>
+    </dialog>
+  </div></section>
     <div id="flash"></div><section class="fleet wrap" id="fleet" aria-labelledby="fleet-title" data-fleet>
       <div class="section-head"><h2 id="fleet-title">17 modelos, una hoja por modelo</h2><p class="lede">Cada modelo incluye una plantilla imprimible y pasos ilustrados. También puedes aprender a plegar un globo de papel.</p></div>
       <div class="fleet-filter" data-fleet-filter hidden><span class="fleet-filter-label">Mostrar</span>

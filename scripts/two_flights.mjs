@@ -1,3 +1,4 @@
+import { film, filmHead } from './launch_film.mjs'
 // The same one-sheet activity powers home, class, print and the free introduction.
 import { readFileSync, writeFileSync, mkdirSync, cpSync } from 'node:fs'
 import { join } from 'node:path'
@@ -9,7 +10,6 @@ const safe = t => String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').repla
 const asset = '/assets/two-flights/'
 const img = (file,alt='') => `<img src="${asset}${file}.png" alt="${safe(alt)}">`
 const sheet = '<link rel="stylesheet" href="/assets/two-flights/flight.css">'
-const cover = `<div class="tf-art" aria-hidden="true"><svg viewBox="0 0 640 420" fill="none"><path d="M-25 352C143 410 196 292 122 281S78 416 312 275S507 141 680 152" stroke="#b83f24" stroke-width="2.6" stroke-dasharray="9 8"/><circle cx="123" cy="281" r="6" fill="#b83f24"/></svg><img width="720" height="450" src="/assets/flash/A4.webp" alt="" fetchpriority="high"><b>Delta Comet</b></div>`
 const route = lang => lang==='en'?'':lang.toLowerCase()+'/'
 const link = (href,label,primary=false) => `<a class="${primary?'tf-go':'tf-text'}" href="${href}">${label}<span aria-hidden="true"> →</span></a>`
 const sample = c => asset+'two-heights-'+c.lang.toLowerCase()+'.pdf'
@@ -75,8 +75,8 @@ export function twoFlights(root) {
     <p class="tf-question">${c.question}</p><p class="tf-muted">${c.paper}</p>
     <div class="tf-actions">${link(page,c.fold,true)}${link(page+'#class',c.teacher)}</div>
     <div class="tf-aux"><a href="#fleet">${c.more}</a><a href="/app/#free" hreflang="en">${c.free}${lang==='en'?'':' (EN)'}</a></div>
-    </div>${cover.replace('Delta Comet',c.model)}</section>`
-    let s=src.replace(/<section class="hero stage-grid"[^>]*>[\s\S]*?<\/section>/,hero)
+    </div>${film(lang)}</section>`
+    let s=src.replace('</head>',filmHead+'</head>').replace(/<section class="hero stage-grid"[^>]*>[\s\S]*?<\/section>/,hero)
       .replace(/<section class="start wrap"[\s\S]*?<\/section>/,'<div id="start"></div>')
       .replace(/<div class="book-band-copy">[\s\S]*?<figure class="spreads">/,`<div class="book-band-copy"><h2 id="book-band-title">${src.match(/<h1 id="book-title">([\s\S]*?)<\/h1>/)[1]}</h2><p>${c.status}</p>${link(sample(c),c.sample+' · PDF',true)}${languages}</div><figure class="spreads">`)
       .replace(/<small>([ABFX]\d)<\/small>/g,(_,id)=>id[0]==='X'?'<small>'+c.trial+'</small>':'')
