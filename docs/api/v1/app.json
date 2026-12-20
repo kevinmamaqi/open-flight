@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "language": "en",
+  "listings": {
+    "apple": null,
+    "google": null
+  },
+  "models": [
+    {
+      "id": "A1",
+      "name": "Upper Deck",
+      "path": "/airplanes/boeing-747/",
+      "image": "/assets/flash/A1.webp",
+      "open": "openflight://model/A1"
+    },
+    {
+      "id": "A2",
+      "name": "Prairie Skipper",
+      "path": "/airplanes/douglas-dc3/",
+      "image": "/assets/flash/A2.webp",
+      "open": "openflight://model/A2"
+    },
+    {
+      "id": "A3",
+      "name": "Tailwind",
+      "path": "/airplanes/ilyushin-il62/",
+      "image": "/assets/flash/A3.webp",
+      "open": "openflight://model/A3"
+    },
+    {
+      "id": "A4",
+      "name": "Delta Comet",
+      "path": "/airplanes/tupolev-tu144/",
+      "image": "/assets/flash/A4.webp",
+      "open": "openflight://model/A4"
+    },
+    {
+      "id": "B1",
+      "name": "Monarch",
+      "path": "/butterflies/monarch/",
+      "image": "/assets/viewer/monarch-natural.webp",
+      "open": "openflight://model/B1"
+    },
+    {
+      "id": "B2",
+      "name": "Blue morpho",
+      "path": "/butterflies/morpho/",
+      "image": "/assets/viewer/morpho-natural.webp",
+      "open": "openflight://model/B2"
+    },
+    {
+      "id": "B3",
+      "name": "Old World swallowtail",
+      "path": "/butterflies/swallowtail/",
+      "image": "/assets/viewer/swallowtail-natural.webp",
+      "open": "openflight://model/B3"
+    }
+  ],
+  "lab": {
+    "product": "flight_lab_01",
+    "experiments": 12,
+    "type": "one-time"
+  },
+  "support": "https://openflight.design/app/support/",
+  "privacy": "https://openflight.design/app/privacy/"
+}
