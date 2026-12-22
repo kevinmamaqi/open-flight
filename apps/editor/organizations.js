@@ -8,7 +8,7 @@ import { commercialRights } from './design-license.js'
 import { plateFor } from './book/catalog.js'
 import { fieldModel } from './atlas-guide.js'
 import { workshops } from './workshops.js'
-import { galleryFigure, gallerySize, galleryText, termsUrl } from './image-gallery.js'
+import { flightCreator, galleryFigure, gallerySize, galleryText, termsUrl } from './image-gallery.js'
 import { workshopHome } from './assets/workshop-address.js'
 
 export const organizationRoutes = ['organizations', 'organizations/sponsors', 'organizations/academies',
@@ -144,7 +144,7 @@ function kitGallery(lang, base) {
       path: kitDir + id + '.webp', group: 'branded-kits', figureClass: 'kit-figure',
       alt: c('kits.alt.' + id, lang),
       caption: `<span class="gallery-caption">${e(caption)}</span> ${credit(creditText)}`,
-      rights: { caption, credit: creditText, copyright: '© Open Flight', license: termsUrl(lang), acquire },
+      rights: { caption, credit: creditText, creator: flightCreator, copyright: '© Open Flight', license: termsUrl(lang), acquire },
     }, base, lang) + '</li>'
   }
   const [width, height] = gallerySize(kitDir + kitVideo + '.webp')

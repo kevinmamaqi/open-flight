@@ -198,7 +198,7 @@ function decorate(html, { locale, source, paths, urls, indexed, translate, asset
               value[key] = child.startsWith(domain) && href.startsWith('/') ? domain + href : href
             }
             if (key === 'inLanguage') value[key] = locale
-          } else visit(child)
+          } else if (key !== 'creator') visit(child) // Preserve credited names across locales.
         }
       }
       visit(data)

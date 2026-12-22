@@ -38,8 +38,10 @@ export function ownCredit(kind, lang, base) {
 }
 
 /** The same credit as structured data. */
+export const flightCreator = { '@type': 'Organization', name: 'Open Flight' }
 export const ownRights = (kind, lang) => ({
   credit: galleryText('credit.' + kind, lang),
+  creator: flightCreator,
   copyright: '© Open Flight',
   license: termsUrl(lang),
   acquire: termsUrl(lang),
@@ -51,7 +53,7 @@ export const ownRights = (kind, lang) => ({
  *   group        images with the same group page through together in the lightbox
  *   alt          alternative text in the page language (plain text)
  *   caption      inner HTML of the figcaption, already escaped: caption, credit and licence
- *   rights       structured data in plain text: { caption, credit, copyright, license, acquire }
+ *   rights       structured data in plain text: { caption, credit, creator, copyright, license, acquire }
  *   figureClass, figureAttrs, imgAttrs   the figure's existing classes and attributes
  */
 export function galleryFigure(image, base, lang) {
@@ -77,6 +79,7 @@ export function imageObject(image, lang) {
     description: image.alt,
     caption: rights.caption,
     creditText: rights.credit,
+    creator: rights.creator,
     copyrightNotice: rights.copyright,
     license: rights.license,
     acquireLicensePage: rights.acquire,

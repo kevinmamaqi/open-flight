@@ -49,6 +49,7 @@ test('the book preview opens in the gallery and keeps its link to the file', () 
       assert.match(inner, /<figcaption><span class="gallery-caption">[^<]+<\/span> <span class="gallery-credit">/)
       assert.equal(data['@type'], 'ImageObject')
       assert.ok(data.contentUrl.startsWith('https://openflight.design/assets/book/preview/'))
+      assert.deepEqual(data.creator, { '@type': 'Organization', name: 'Open Flight' })
       assert.equal(data.copyrightNotice, '© Open Flight')
       assert.ok(data.acquireLicensePage.endsWith(lang === 'en' ? '/use/' : `/${lang}/use/`), data.acquireLicensePage)
       assert.equal(data.inLanguage, lang)
@@ -64,6 +65,13 @@ test('chapter photographs carry their credit and licence', () => {
       assert.match(inner, /<img src="[^"]+" alt="[^"]+" width="\d+" height="\d+"/, route)
       assert.match(inner, /<a class="credit" href="https:\/\/[^"]+"/, route)
       assert.ok(Object.values(licenseUrls).includes(data.license), `${route}: ${data.license}`)
+      if (data.license === licenseUrls['Public domain']) {
+        assert.equal(data.creator, undefined)
+        assert.equal(data.copyrightNotice, 'Public domain')
+      } else {
+        assert.ok(data.creator.name && data.creditText.includes(data.creator.name))
+        if (data.creator.name === 'SpaceX') assert.equal(data.creator['@type'], 'Organization')
+      }
       assert.ok(data.creditText && data.caption && data.acquireLicensePage.startsWith('https://'), route)
     }
   }
@@ -77,6 +85,8 @@ test('model pages show their picture with credit and licence', () => {
   assert.match(ring.inner, /Open Flight, after the ring glider activity by NASA\/JPL Education\. openflight\.design\/flying-objects\/ring\/ · CC BY-NC 4\.0/)
   assert.equal(ring.data.license, 'https://creativecommons.org/licenses/by-nc/4.0/')
   const butterfly = figures(renderProduct('butterflies/monarch', 'es'))[0]
+  assert.deepEqual(butterfly.data.creator, { '@type': 'Person', name: 'JamesDeMers' })
+  assert.equal(butterfly.data.copyrightNotice, 'CC0 1.0 Universal')
   assert.equal(butterfly.data.license, licenseUrls.CC0)
 })
 
@@ -97,6 +107,7 @@ test('A1–A4 show a credited photograph of the real aircraft before the drawing
     assert.match(photo.inner, new RegExp(`translate="no">${author}</a> · <a rel="license" href="https://[^"]+" lang="en">${license}</a>`))
     assert.equal(photo.data.license, licenseUrls[license])
     assert.equal(photo.data.creditText, `${author} · ${license}`)
+    assert.deepEqual(photo.data.creator, { '@type': 'Person', name: author })
     assert.equal(photo.data.copyrightNotice, author)
     assert.equal(photo.data.description, copy['alt.photo.' + model][lang])
     assert.ok(photo.data.acquireLicensePage.startsWith('https://'), model)

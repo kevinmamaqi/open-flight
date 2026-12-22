@@ -23,7 +23,7 @@ import { k3Facts } from './assets/atlas/k3-facts.js'
 import { plateWords } from './plate-words.js'
 import { balloonRoute, balloonText } from './book/chapters/paper-balloons.js'
 import { commercialNote, creditLine, designLicense, licenseScope } from './design-license.js'
-import { galleryFigure, galleryText, ownCredit, ownRights, termsUrl } from './image-gallery.js'
+import { flightCreator, galleryFigure, galleryText, ownCredit, ownRights, termsUrl } from './image-gallery.js'
 import { licenseUrls } from './book/photos.js'
 import orgCopy from './assets/copy/organizations.json' with { type: 'json' }
 import { singlePath } from './print-and-play.js'
@@ -126,7 +126,7 @@ function originFigure(model, lang, base, family, origin, activity) {
       path: 'assets/origins/' + photo.file, alt: galleryText('alt.photo.' + origin.id, lang),
       caption: `<span class="gallery-caption"><span translate="no">${e(name)}</span> · <span>${e(photo.caption)}</span></span> ` +
         `<span class="gallery-credit"><a class="credit" href="${e(photo.url)}" rel="noopener" translate="no">${e(author)}</a> · <a rel="license" href="${e(licenseUrl)}" lang="en">${e(license)}</a></span>`,
-      rights: { caption: name + ' · ' + photo.caption, credit: photo.credit, copyright: author, license: licenseUrl, acquire: photo.url },
+      rights: { caption: name + ' · ' + photo.caption, credit: photo.credit, creator: { '@type': 'Person', name: author }, copyright: author, license: licenseUrl, acquire: photo.url },
     })}${drawing()}</div>`
   }
   if (photo) {
@@ -136,7 +136,7 @@ function originFigure(model, lang, base, family, origin, activity) {
       path: `assets/${family === 'butterfly' ? 'field-guide/' : 'origins/'}${photo.file}`, alt: photo.caption,
       caption: `${e(photo.caption)} · <a href="${e(photo.url)}">${e(photo.credit)}</a>`,
       // CC0 and public-domain photographs have no copyright holder to name.
-      rights: { caption: photo.caption, credit: photo.credit, copyright: /^(?:CC0|Public domain)$/.test(license) ? undefined : author, license: licenseUrls[license], acquire: photo.url },
+      rights: { caption: photo.caption, credit: photo.credit, creator: { '@type': 'Person', name: author }, copyright: license === 'CC0' ? 'CC0 1.0 Universal' : license === 'Public domain' ? license : author, license: licenseUrls[license], acquire: photo.url },
     })
   }
   if (family === 'airplane') return drawing()
@@ -146,7 +146,7 @@ function originFigure(model, lang, base, family, origin, activity) {
   return figure({
     path: activity.illustration, alt: galleryText('alt.' + model, lang),
     caption: `<span class="gallery-credit">${e(creditLine(model, lang))}</span>`,
-    rights: { caption: fieldModel(model, lang).name, credit: creditLine(model, lang), copyright: '© Open Flight', license: designLicense.url, acquire: termsUrl(lang) },
+    rights: { caption: fieldModel(model, lang).name, credit: creditLine(model, lang), creator: flightCreator, copyright: '© Open Flight', license: designLicense.url, acquire: termsUrl(lang) },
   })
 }
 

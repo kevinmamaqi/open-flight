@@ -143,7 +143,12 @@ export function photoBlock(id, lang, base = './') {
     caption: `${e(say(photo.caption, lang))} <a class="credit" href="${e(photo.url)}" rel="noopener">${e(photoCredit(id, lang))}</a>${license}`,
     rights: {
       caption: say(photo.caption, lang), credit: photoCredit(id, lang),
-      copyright: photo.license === 'Public domain' ? undefined : photo.user,
+      // The BnF holds the 1783 print without a named creator. Keep its collection credit separate from authorship.
+      creator: id === 'montgolfier-1783' ? undefined : {
+        '@type': ['SpaceX', 'Pixabay', 'cottonbro studio'].includes(photo.user) ? 'Organization' : 'Person',
+        name: photo.user,
+      },
+      copyright: photo.license === 'Public domain' ? photo.license : photo.user,
       license: licenseUrl, acquire: photo.url,
     },
   }, base, lang)
