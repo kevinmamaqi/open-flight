@@ -24,7 +24,7 @@ await Promise.all(Object.keys(offer.copy).map(async lang => {
     await p.evaluate(async () => { for (const i of document.querySelectorAll('img[src*="book-offer"]')) { i.loading = 'eager'; await i.decode() } await document.fonts.ready })
     const [sw, h1] = await p.evaluate(() => [document.documentElement.scrollWidth, document.querySelectorAll('h1').length])
     if (sw > width + 1 || h1 !== 1) bad.push([url, width, sw, h1])
-    if (shots && (width === 1280 || width === 390) && ['en', 'es', 'de', 'ja'].includes(lang)) {
+    if (shots && (width === 1280 || width === 390) && ['en', 'ru', 'de', 'ja'].includes(lang)) {
       if (name === 'home') await p.locator('#book').screenshot({ path: `${shots}/${lang}-home-${width}.png` })
       else await p.screenshot({ path: `${shots}/${lang}-book-${width}.png`, fullPage: true })
     }
@@ -34,10 +34,12 @@ await Promise.all(Object.keys(offer.copy).map(async lang => {
   await p.locator('.gallery-link').first().click()
   await p.waitForFunction(() => document.querySelector('dialog.lightbox')?.open)
   await p.keyboard.press('Escape')
+  const own = await p.evaluate(() => [...document.querySelectorAll('main img[src*="book-offer"]')].map(i => i.getAttribute('src')))
+  assert(own.length === 10 && own.every(s => s.endsWith(`-${lang.toLowerCase()}.webp`)), lang + ' shows another edition')
   const pdf = await p.request.get(base + await p.locator('.product-hero a[href$=".pdf"]').getAttribute('href'))
   assert(pdf.ok())
   await p.locator('.product-hero .tf-go').first().click()
-  if (!offer.payment.en) {
+  if (!offer.payment) {
     await p.waitForURL('**/contact/?topic=copy', { waitUntil: 'domcontentloaded' })
     await p.waitForFunction(() => document.querySelector('#contact-message').value.length > 20)
     const [topic, message] = await p.evaluate(() => [document.querySelector('#contact-topic').value, document.querySelector('#contact-message').value])

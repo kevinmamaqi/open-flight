@@ -1,7 +1,8 @@
 // The book page, the home band and the pre-order message, in ten languages.
 // Runs last on a built site (app_site.mjs calls it), or alone: bun scripts/book_page.mjs <site>
 // Prices and words: apps/editor/assets/book-offer/offer.json. While `payment` is null a pre-order is a
-// message with no payment. Set both Stripe Payment Links, and publish /legal/, to take money.
+// message with no payment. To take money set `payment` to one Stripe Payment Link that asks for the language of the
+// book, and publish /legal/. Each language is its own edition, with its own cover, pages, sample and ISBN.
 import { cpSync, existsSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { strict as assert } from 'node:assert'
@@ -25,16 +26,14 @@ const spreads = [
 const size = [1600, 1132]
 
 function buy(lang, c) {
-  const paid = offer.payment.en && offer.payment.es
-  const links = !paid ? go(route(lang) + 'contact/?topic=copy', c.cta)
-    : (lang === 'es' ? ['es', 'en'] : ['en', 'es']).map(l => go(offer.payment[l], c.cta + ' · ' + { en: 'English', es: 'Español' }[l])).join('')
+  const paid = offer.payment, links = go(paid || route(lang) + 'contact/?topic=copy', c.cta)
   return `<p class="bo-price"><strong>${money(offer.price, lang)}</strong> ${safe(c.priceNote.replace('{full}', money(offer.full, lang)))}</p>
-      <div class="tf-actions">${links}${text(asset + `sample-${lang === 'es' ? 'es' : 'en'}.pdf`, c.sample + ' · PDF')}</div>
+      <div class="tf-actions">${links}${text(asset + `sample-${lang.toLowerCase()}.pdf`, c.sample + ' · PDF')}</div>
       <p class="tf-muted">${safe(paid ? c.paidNote : c.ctaNote)}</p>`
 }
 
 function figure([id, { ch, cap, credit }], c, lang, own, terms) {
-  const l = lang === 'es' ? 'es' : 'en', src = `${asset}${id}-${l}.webp`, label = ch === undefined ? c.caps[cap] : c.chapters[ch]
+  const l = lang.toLowerCase(), src = `${asset}${id}-${l}.webp`, label = ch === undefined ? c.caps[cap] : c.chapters[ch]
   const data = { '@context': 'https://schema.org', '@type': 'ImageObject', contentUrl: domain + src, encodingFormat: 'image/webp', width: size[0], height: size[1],
     description: label, caption: label, creditText: credit ? own + ' · ' + credit : own, copyrightNotice: '© Open Flight', license: domain + terms.href, acquireLicensePage: domain + terms.href,
     inLanguage: lang, creator: { '@type': 'Organization', name: 'Open Flight' } }
@@ -43,15 +42,15 @@ function figure([id, { ch, cap, credit }], c, lang, own, terms) {
 
 export function bookPage(root) {
   const read = p => readFileSync(join(root, p), 'utf8'), write = (p, t) => writeFileSync(join(root, p), t)
-  if (offer.payment.en || offer.payment.es) {
-    for (const l of ['en', 'es']) assert.match(offer.payment[l] || '', /^https:\/\/buy\.stripe\.com\/\w+$/, 'Both editions need a live payment link')
+  if (offer.payment) {
+    assert.match(offer.payment, /^https:\/\/buy\.stripe\.com\/\w+$/, 'Payment needs a live Stripe link')
     assert(existsSync(join(root, 'legal/index.html')), 'Publish the seller’s legal notice before taking payment')
   }
   cpSync(source, join(root, asset), { recursive: true })
   const css = `<link rel="stylesheet" href="${asset}book-offer.css">`
   const swap = (s, re, to, what) => { assert(re.test(s), 'Not found: ' + what); return s.replace(re, () => to) }
   for (const [lang, c] of Object.entries(offer.copy)) {
-    const dir = route(lang), l = lang === 'es' ? 'es' : 'en', file = dir + 'flight-book/index.html'
+    const dir = route(lang), l = lang.toLowerCase(), file = dir + 'flight-book/index.html'
     let s = read(file)
     const title = plain(s.match(/<h1>([\s\S]*?)<\/h1>/)[1]), available = s.match(/<nav class="available-in"[\s\S]*?<\/nav>/)[0]
     const credit = s.match(/<span class="gallery-credit"><span>([^<]*)<\/span> · <a href="[^"]*">([^<]*)<\/a>/)
@@ -77,13 +76,13 @@ export function bookPage(root) {
     // Old page pictures leave the head data with the old main; describe the book itself instead.
     // ISBNs belong to one language and one binding each. Leave them null until the agency assigns them.
     const org = { '@type': 'Organization', name: 'Open Flight', url: domain + '/' }
-    const editions = [['en', 'The Shape of Flight'], ['es', 'La forma del vuelo']].map(([code, name]) => ({ '@type': 'Book', name, inLanguage: code, bookFormat: 'https://schema.org/Paperback',
-      numberOfPages: 96, image: `${domain}${asset}cover-${code}.webp`, ...(offer.isbn[code] ? { isbn: offer.isbn[code] } : {}),
-      potentialAction: { '@type': 'ReadAction', target: `${domain}${asset}sample-${code}.pdf` } }))
-    const book = { '@context': 'https://schema.org', '@type': 'Book', '@id': domain + '/flight-book/#book', name: title, alternateName: ['The Shape of Flight', 'La forma del vuelo'].filter(n => n !== title), description: c.lede,
+    const editions = Object.entries(offer.copy).map(([code, { title: name }]) => ({ '@type': 'Book', name, inLanguage: code, bookFormat: 'https://schema.org/Paperback',
+      numberOfPages: 96, image: `${domain}${asset}cover-${code.toLowerCase()}.webp`, ...(offer.isbn[code] ? { isbn: offer.isbn[code] } : {}),
+      potentialAction: { '@type': 'ReadAction', target: `${domain}${asset}sample-${code.toLowerCase()}.pdf` } }))
+    const book = { '@context': 'https://schema.org', '@type': 'Book', '@id': domain + '/flight-book/#book', name: c.title, inLanguage: lang, alternateName: editions.map(e => e.name).filter(n => n !== c.title), description: c.lede,
       image: `${domain}${asset}cover-${l}.webp`, author: org, publisher: org, copyrightHolder: org, copyrightYear: 2026, creativeWorkStatus: 'Forthcoming', typicalAgeRange: '8-12',
       audience: { '@type': 'PeopleAudience', suggestedMinAge: 8, suggestedMaxAge: 12 }, about: ['Paper airplanes', 'Flight', 'Science experiments'], url: domain + dir + 'flight-book/', workExample: editions }
-    if (offer.payment.en) book.offers = { '@type': 'Offer', price: offer.price, priceCurrency: offer.currency, availability: 'https://schema.org/PreOrder', url: book.url }
+    if (offer.payment) book.offers = { '@type': 'Offer', price: offer.price, priceCurrency: offer.currency, availability: 'https://schema.org/PreOrder', url: book.url }
     s = s.replace(/<script type="application\/ld\+json" data-book>[\s\S]*?<\/script>/, '').replaceAll(css, '')
       .replace('</head>', () => `<script type="application/ld+json" data-book>${JSON.stringify(book).replaceAll('<', '\\u003c')}</script>${css}</head>`)
     const meta = (name, value) => { s = swap(s, new RegExp(`(<meta (?:name|property)="${name}" content=")[^"]*"`), s.match(new RegExp(`<meta (?:name|property)="${name}" content="`))?.[0] + safe(value) + '"', name) }
@@ -108,11 +107,11 @@ export function bookPage(root) {
     const contact = dir + 'contact/index.html'
     write(contact, swap(read(contact), /data-copy-message="[^"]*"/, `data-copy-message="${safe(c.message.replace('{price}', money(offer.price, lang))).replaceAll('\n', '&#10;')}"`, 'contact message'))
   }
-  const entry = `- [The printed book, The Shape of Flight](${domain}/flight-book/): a 96-page illustrated A4 book for ages 8 to 12, in English or Spanish (La forma del vuelo). Not printed yet. Pre-orders are requests at ${money(offer.price, 'en')} plus postage, with no payment now; ${money(offer.full, 'en')} after printing. Samples: ${domain}${asset}sample-en.pdf and ${domain}${asset}sample-es.pdf`
+  const entry = `- [The printed book, The Shape of Flight](${domain}/flight-book/): a 96-page illustrated A4 book for ages 8 to 12, in ten languages: ${Object.entries(offer.copy).map(([l, x]) => `${x.title} (${l})`).join(', ')}. Not printed yet. Pre-orders are requests at ${money(offer.price, 'en')} plus postage, with no payment now; ${money(offer.full, 'en')} after printing. Samples: ${domain}${asset}sample-<language>.pdf, for example ${domain}${asset}sample-en.pdf`
   const index = read('/llms.txt').replace(/^- \[The printed book, .*\n/m, '')
   write('/llms.txt', swap(index, /^- \[Work with Open Flight\]/m, entry + '\n- [Work with Open Flight]', 'llms.txt'))
   const app = '/app/index.html'
-  write(app, read(app).replace(/The printed book is in preparation and cannot yet be ordered\.[^<]*<\/p><a href="\/flight-book\/">[^<]*<\/a>/,
+  write(app, read(app).replace('A picture book to fold along with. 96 pages, in English or Spanish.', offer.copy.en.band).replace(/The printed book is in preparation and cannot yet be ordered\.[^<]*<\/p><a href="\/flight-book\/">[^<]*<\/a>/,
     `${offer.copy.en.band} Pre-order it for ${money(offer.price, 'en')}.</p><a href="/flight-book/">${offer.copy.en.about} →</a>`))
   console.log('Book page, home band and pre-order message ready in ' + Object.keys(offer.copy).length + ' languages')
 }
