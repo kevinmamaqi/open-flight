@@ -69,6 +69,7 @@ On every page, `window.openflight` lists and runs tools: `await openflight.call(
 
 ## For organisations
 
+- [The printed book, The Shape of Flight](https://openflight.design/flight-book/): a 96-page illustrated A4 book for ages 8 to 12, in English or Spanish (La forma del vuelo). Not printed yet. Pre-orders are requests at €24.90 plus postage, with no payment now; €29.90 after printing. Samples: https://openflight.design/assets/book-offer/sample-en.pdf and https://openflight.design/assets/book-offer/sample-es.pdf
 - [Work with Open Flight](https://openflight.design/organizations/): sponsorship, a licence for academies and camps, design licensing, the classroom unit and the book. Each offer says who it is for, what it includes, what it needs and how to ask. The designs stay free for non-commercial use.
 - [License a design](https://openflight.design/organizations/licensing/): which designs can be licensed commercially. A5, A6, A7, A8 are not available: their original designers' credit or permission is not settled. F1, F2, F3 can be licensed only after a source check of the activity or book they follow. Each model's `commercialLicensing` field says the same.
 - [Branded kits](https://openflight.design/organizations/branded-kits/): concept renders of an A4 Delta Comet in a company's livery, shown with fictional example brands and a placeholder logo. Only A1–A4 can carry a brand; a printed sample is approved before any run. Ask with `?topic=licence` (own printing) or `?topic=sponsor` (school packs).

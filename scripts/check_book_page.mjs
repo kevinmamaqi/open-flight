@@ -38,7 +38,7 @@ await Promise.all(Object.keys(offer.copy).map(async lang => {
   assert(pdf.ok())
   await p.locator('.product-hero .tf-go').first().click()
   if (!offer.payment.en) {
-    await p.waitForURL('**/contact/?topic=copy')
+    await p.waitForURL('**/contact/?topic=copy', { waitUntil: 'domcontentloaded' })
     await p.waitForFunction(() => document.querySelector('#contact-message').value.length > 20)
     const [topic, message] = await p.evaluate(() => [document.querySelector('#contact-topic').value, document.querySelector('#contact-message').value])
     assert.equal(topic, 'copy'); assert(message.split('\n').length === 4 && /24[.,]90/.test(message), message)

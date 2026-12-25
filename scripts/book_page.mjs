@@ -75,8 +75,14 @@ export function bookPage(root) {
   <section class="book-now"><p>${safe(c.free)} ${text(fold, c.freeLink)}</p><p class="tf-muted">${safe(c.fleet)}</p></section>
 </main>`, 'main')
     // Old page pictures leave the head data with the old main; describe the book itself instead.
-    const book = { '@context': 'https://schema.org', '@type': 'Book', name: title, inLanguage: ['en', 'es'], numberOfPages: 96, bookFormat: 'https://schema.org/Paperback',
-      image: `${domain}${asset}cover-${l}.webp`, description: c.lede, publisher: { '@type': 'Organization', name: 'Open Flight' }, url: domain + dir + 'flight-book/' }
+    // ISBNs belong to one language and one binding each. Leave them null until the agency assigns them.
+    const org = { '@type': 'Organization', name: 'Open Flight', url: domain + '/' }
+    const editions = [['en', 'The Shape of Flight'], ['es', 'La forma del vuelo']].map(([code, name]) => ({ '@type': 'Book', name, inLanguage: code, bookFormat: 'https://schema.org/Paperback',
+      numberOfPages: 96, image: `${domain}${asset}cover-${code}.webp`, ...(offer.isbn[code] ? { isbn: offer.isbn[code] } : {}),
+      potentialAction: { '@type': 'ReadAction', target: `${domain}${asset}sample-${code}.pdf` } }))
+    const book = { '@context': 'https://schema.org', '@type': 'Book', '@id': domain + '/flight-book/#book', name: title, alternateName: ['The Shape of Flight', 'La forma del vuelo'].filter(n => n !== title), description: c.lede,
+      image: `${domain}${asset}cover-${l}.webp`, author: org, publisher: org, copyrightHolder: org, copyrightYear: 2026, creativeWorkStatus: 'Forthcoming', typicalAgeRange: '8-12',
+      audience: { '@type': 'PeopleAudience', suggestedMinAge: 8, suggestedMaxAge: 12 }, about: ['Paper airplanes', 'Flight', 'Science experiments'], url: domain + dir + 'flight-book/', workExample: editions }
     if (offer.payment.en) book.offers = { '@type': 'Offer', price: offer.price, priceCurrency: offer.currency, availability: 'https://schema.org/PreOrder', url: book.url }
     s = s.replace(/<script type="application\/ld\+json" data-book>[\s\S]*?<\/script>/, '').replaceAll(css, '')
       .replace('</head>', () => `<script type="application/ld+json" data-book>${JSON.stringify(book).replaceAll('<', '\\u003c')}</script>${css}</head>`)
@@ -84,6 +90,9 @@ export function bookPage(root) {
     for (const n of ['description', 'og:description']) meta(n, c.band + ' ' + c.eyebrow + ', ' + money(offer.price, lang) + '.')
     meta('og:image', `${domain}${asset}share-${l}.jpg`)
     meta('og:image:alt', title)
+    const extra = [['property', 'og:image:type', 'image/jpeg'], ['property', 'og:image:width', 1200], ['property', 'og:image:height', 630],
+      ['name', 'twitter:title', title], ['name', 'twitter:description', c.band], ['name', 'twitter:image', `${domain}${asset}share-${l}.jpg`], ['name', 'twitter:image:alt', title]]
+    s = s.replace(/<meta [^>]*data-book-meta>/g, '').replace('</head>', () => extra.map(([k, n, v]) => `<meta ${k}="${n}" content="${safe(v)}" data-book-meta>`).join('') + '</head>')
     const pageTitle = `${title} · ${c.eyebrow.split(' · ')[0]} · Open Flight`
     s = s.replace(/<title>[^<]*<\/title>/, () => `<title>${safe(pageTitle)}</title>`); meta('og:title', pageTitle)
     write(file, s)
@@ -99,6 +108,9 @@ export function bookPage(root) {
     const contact = dir + 'contact/index.html'
     write(contact, swap(read(contact), /data-copy-message="[^"]*"/, `data-copy-message="${safe(c.message.replace('{price}', money(offer.price, lang))).replaceAll('\n', '&#10;')}"`, 'contact message'))
   }
+  const entry = `- [The printed book, The Shape of Flight](${domain}/flight-book/): a 96-page illustrated A4 book for ages 8 to 12, in English or Spanish (La forma del vuelo). Not printed yet. Pre-orders are requests at ${money(offer.price, 'en')} plus postage, with no payment now; ${money(offer.full, 'en')} after printing. Samples: ${domain}${asset}sample-en.pdf and ${domain}${asset}sample-es.pdf`
+  const index = read('/llms.txt').replace(/^- \[The printed book, .*\n/m, '')
+  write('/llms.txt', swap(index, /^- \[Work with Open Flight\]/m, entry + '\n- [Work with Open Flight]', 'llms.txt'))
   const app = '/app/index.html'
   write(app, read(app).replace(/The printed book is in preparation and cannot yet be ordered\.[^<]*<\/p><a href="\/flight-book\/">[^<]*<\/a>/,
     `${offer.copy.en.band} Pre-order it for ${money(offer.price, 'en')}.</p><a href="/flight-book/">${offer.copy.en.about} →</a>`))
