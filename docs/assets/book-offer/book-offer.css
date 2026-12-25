@@ -1,0 +1,6 @@
+.bo-price{font-size:1.1rem;margin:var(--space-3,1rem) 0 0}
+.bo-price strong{font-size:2rem;line-height:1.1;margin-inline-end:.35rem;white-space:nowrap}
+.bo-cover img{width:100%;max-width:25rem;height:auto;margin-inline:auto;display:block}
+@media(min-width:75rem){.bo-look{grid-template-columns:repeat(3,1fr)}}
+.product-art.bo-cover{aspect-ratio:auto;height:auto;min-height:0;max-height:none;overflow:visible;padding:0;background:none;border:0}
+.product-art.bo-cover img{position:static;width:100%;max-width:min(25rem,86%);max-height:none;aspect-ratio:900/1273;object-fit:contain}

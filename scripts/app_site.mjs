@@ -1,3 +1,4 @@
+import { bookPage } from './book_page.mjs'
 import { film, filmHead, publishFilm } from './launch_film.mjs'
 import { twoFlights, lessons } from './two_flights.mjs'
 // Build the companion from the same public model records and print sheets as the workshop.
@@ -203,6 +204,7 @@ export function buildCompanion(root) {
     }
   }
   twoFlights(root)
+  bookPage(root)
   console.log('Mobile companion, privacy, help and '+shared.length+' linked models ready')
 }
 if (import.meta.main) buildCompanion(process.argv[2] || 'dist/site')

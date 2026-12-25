@@ -1,0 +1,581 @@
+{
+ "price": 24.9,
+ "full": 29.9,
+ "currency": "EUR",
+ "payment": {
+  "en": null,
+  "es": null
+ },
+ "copy": {
+  "en": {
+   "eyebrow": "Pre-order · first printed edition",
+   "sub": "One sheet of paper, from the kitchen table to the edge of space",
+   "lede": "Vera and Teo fold a paper plane with their grandmother Inés. Then they follow it through one day: a maple tree, a balloon, a night sky. You fold along on ordinary paper, change one thing at a time and find out why it flew.",
+   "priceNote": "before printing. {full} afterwards. Postage is extra.",
+   "cta": "Pre-order the book",
+   "ctaNote": "Pay nothing today. We will write with the delivery date and postage, and you decide then.",
+   "paidNote": "Secure card payment. Your order email has the delivery date and how to cancel.",
+   "sample": "Read the first 17 pages",
+   "look": "Look inside",
+   "lookNote": "Real pages from the new edition, December 2026. Tap a page to enlarge it.",
+   "inside": "One day, eight chapters",
+   "chapters": [
+    "Fold it and let go",
+    "Falling forwards",
+    "The slow way down",
+    "Wings of every shape",
+    "Lighter than air",
+    "Is it really better?",
+    "Where the air runs out",
+    "Make your own"
+   ],
+   "caps": [
+    "One day, one climb",
+    "First, the nose",
+    "How far for one metre down?",
+    "One tenth of life size"
+   ],
+   "facts": [
+    [
+     "Format",
+     "A4, 210 × 297 mm, spiral bound so it lies flat"
+    ],
+    [
+     "Pages",
+     "96, in full colour"
+    ],
+    [
+     "For",
+     "Readers of about 8 to 12. Younger children fold with an adult."
+    ],
+    [
+     "Language",
+     "English or Spanish"
+    ],
+    [
+     "Status",
+     "Finished as a proof. Not printed yet. We will test a printed copy with families before it goes on sale."
+    ]
+   ],
+   "free": "Try before you order. Our models stay free to print at home and in class.",
+   "freeLink": "Print a free model",
+   "fleet": "The Paper Fleet, a separate book of tear-out models, comes later. It is not on sale yet.",
+   "band": "A picture book to fold along with. 96 pages, in English or Spanish.",
+   "about": "See the book",
+   "message": "I would like to pre-order The Shape of Flight at {price} plus postage.\nEdition (English or Spanish): English\nCopies: 1\nCountry: "
+  },
+  "es": {
+   "eyebrow": "Preventa · primera edición impresa",
+   "sub": "Una hoja de papel, de la mesa de la cocina al borde del espacio",
+   "lede": "Vera y Teo doblan un avión de papel con su abuela Inés. Después lo siguen durante un día entero: un arce, un globo, el cielo de noche. Tú doblas con ellos en papel normal, cambias una sola cosa cada vez y descubres por qué ha volado.",
+   "priceNote": "antes de imprimir. Después, {full}. Envío aparte.",
+   "cta": "Reservar en preventa",
+   "ctaNote": "Hoy no pagas nada. Te escribiremos con la fecha de entrega y los gastos de envío, y entonces decides.",
+   "paidNote": "Pago seguro con tarjeta. El correo del pedido indica la fecha de entrega y cómo cancelar.",
+   "sample": "Lee las primeras 17 páginas",
+   "look": "Mira por dentro",
+   "lookNote": "Páginas reales de la nueva edición, diciembre de 2026. Toca una página para ampliarla.",
+   "inside": "Un día, ocho capítulos",
+   "chapters": [
+    "Dobla y suelta",
+    "Caer hacia delante",
+    "Bajar despacio",
+    "Alas de todas las formas",
+    "Más ligero que el aire",
+    "¿Vuela mejor de verdad?",
+    "Donde se acaba el aire",
+    "Inventa el tuyo"
+   ],
+   "caps": [
+    "Un día, una subida",
+    "Primero, el morro",
+    "¿Hasta dónde por cada metro que baja?",
+    "Una décima parte del tamaño real"
+   ],
+   "facts": [
+    [
+     "Formato",
+     "A4, 210 × 297 mm, con espiral para que quede plano"
+    ],
+    [
+     "Páginas",
+     "96, a todo color"
+    ],
+    [
+     "Para",
+     "Lectores de unos 8 a 12 años. Los más pequeños doblan con un adulto."
+    ],
+    [
+     "Idioma",
+     "Español o inglés"
+    ],
+    [
+     "Estado",
+     "Terminado como prueba. Aún no está impreso. Probaremos un ejemplar con familias antes de venderlo."
+    ]
+   ],
+   "free": "Prueba antes de reservar. Nuestros modelos siguen siendo gratis para imprimir en casa y en clase.",
+   "freeLink": "Imprime un modelo gratis",
+   "fleet": "La flota de papel, un libro aparte con modelos para arrancar, llegará después. Aún no está a la venta.",
+   "band": "Un libro ilustrado para doblar mientras lees. 96 páginas, en español o en inglés.",
+   "about": "Ver el libro",
+   "message": "Quiero reservar La forma del vuelo por {price} más gastos de envío.\nEdición (español o inglés): español\nEjemplares: 1\nPaís: "
+  },
+  "ru": {
+   "eyebrow": "Предзаказ · первое печатное издание",
+   "sub": "Один лист бумаги: от кухонного стола до края космоса",
+   "lede": "Вера и Тео складывают бумажный самолёт вместе с бабушкой Инес. Потом они следуют за ним весь день: клён, воздушный шар, ночное небо. Вы складываете вместе с ними из обычной бумаги, меняете что-то одно и узнаёте, почему он полетел.",
+   "priceNote": "до печати. Потом {full}. Доставка оплачивается отдельно.",
+   "cta": "Оформить предзаказ",
+   "ctaNote": "Сегодня платить не нужно. Мы напишем вам срок и стоимость доставки, и тогда вы решите.",
+   "paidNote": "Безопасная оплата картой. В письме о заказе указаны срок доставки и порядок отмены.",
+   "sample": "Прочитать первые 17 страниц (на английском)",
+   "look": "Загляните внутрь",
+   "lookNote": "Настоящие страницы нового издания, декабрь 2026 года, на английском. Нажмите на страницу, чтобы увеличить.",
+   "inside": "Один день, восемь глав",
+   "chapters": [
+    "Сложи и отпусти",
+    "Падать вперёд",
+    "Медленный спуск",
+    "Крылья любой формы",
+    "Легче воздуха",
+    "Правда ли так лучше?",
+    "Где кончается воздух",
+    "Придумай свой"
+   ],
+   "caps": [
+    "Один день, один подъём",
+    "Сначала нос",
+    "Как далеко на каждый метр снижения?",
+    "Одна десятая натуральной величины"
+   ],
+   "facts": [
+    [
+     "Формат",
+     "A4, 210 × 297 мм, на пружине, чтобы книга лежала ровно"
+    ],
+    [
+     "Страницы",
+     "96, полноцветные"
+    ],
+    [
+     "Для кого",
+     "Для читателей примерно 8–12 лет. Младшие складывают со взрослым."
+    ],
+    [
+     "Язык",
+     "Английский или испанский. Русского печатного издания пока нет."
+    ],
+    [
+     "Состояние",
+     "Готов макет. Книга ещё не напечатана. До продажи мы проверим печатный экземпляр с семьями."
+    ]
+   ],
+   "free": "Попробуйте до заказа. Наши модели по-прежнему можно бесплатно печатать дома и в классе.",
+   "freeLink": "Напечатать модель бесплатно",
+   "fleet": "The Paper Fleet, отдельная книга с отрывными моделями, выйдет позже. Она пока не продаётся.",
+   "band": "Иллюстрированная книга, по которой можно складывать. 96 страниц, на английском или испанском.",
+   "about": "Посмотреть книгу",
+   "message": "Я хочу оформить предзаказ на книгу The Shape of Flight за {price} плюс доставка.\nИздание (английское или испанское): английское\nЭкземпляров: 1\nСтрана: "
+  },
+  "pt-BR": {
+   "eyebrow": "Pré-venda · primeira edição impressa",
+   "sub": "Uma folha de papel, da mesa da cozinha à beira do espaço",
+   "lede": "Vera e Teo dobram um avião de papel com a avó Inés. Depois o acompanham por um dia inteiro: um bordo, um balão, o céu à noite. Você dobra junto em papel comum, muda uma coisa de cada vez e descobre por que ele voou.",
+   "priceNote": "antes da impressão. Depois, {full}. Frete à parte.",
+   "cta": "Reservar na pré-venda",
+   "ctaNote": "Hoje você não paga nada. Vamos escrever com a data de entrega e o frete, e aí você decide.",
+   "paidNote": "Pagamento seguro com cartão. O e-mail do pedido traz a data de entrega e como cancelar.",
+   "sample": "Leia as primeiras 17 páginas (em inglês)",
+   "look": "Veja por dentro",
+   "lookNote": "Páginas reais da nova edição, dezembro de 2026, em inglês. Toque em uma página para ampliar.",
+   "inside": "Um dia, oito capítulos",
+   "chapters": [
+    "Dobre e solte",
+    "Cair para a frente",
+    "Descer devagar",
+    "Asas de todas as formas",
+    "Mais leve que o ar",
+    "Voa melhor mesmo?",
+    "Onde o ar acaba",
+    "Invente o seu"
+   ],
+   "caps": [
+    "Um dia, uma subida",
+    "Primeiro, o nariz",
+    "Até onde a cada metro de descida?",
+    "Um décimo do tamanho real"
+   ],
+   "facts": [
+    [
+     "Formato",
+     "A4, 210 × 297 mm, com espiral para ficar bem aberto"
+    ],
+    [
+     "Páginas",
+     "96, em cores"
+    ],
+    [
+     "Para",
+     "Leitores de cerca de 8 a 12 anos. Os menores dobram com um adulto."
+    ],
+    [
+     "Idioma",
+     "Inglês ou espanhol. Ainda não há edição impressa em português."
+    ],
+    [
+     "Situação",
+     "Pronto como prova. Ainda não foi impresso. Vamos testar um exemplar com famílias antes de vender."
+    ]
+   ],
+   "free": "Experimente antes de reservar. Nossos modelos continuam gratuitos para imprimir em casa e na escola.",
+   "freeLink": "Imprima um modelo grátis",
+   "fleet": "The Paper Fleet, um livro separado com modelos destacáveis, vem depois. Ainda não está à venda.",
+   "band": "Um livro ilustrado para dobrar enquanto lê. 96 páginas, em inglês ou espanhol.",
+   "about": "Ver o livro",
+   "message": "Quero reservar The Shape of Flight por {price} mais frete.\nEdição (inglês ou espanhol): inglês\nExemplares: 1\nPaís: "
+  },
+  "zh-Hans": {
+   "eyebrow": "预订 · 首个印刷版",
+   "sub": "一张纸，从厨房餐桌飞向太空边缘",
+   "lede": "Vera 和 Teo 与外婆 Inés 一起折了一架纸飞机，然后跟着它度过一整天：枫树、热气球、夜空。你也用普通纸一起折，每次只改变一处，看看它为什么能飞。",
+   "priceNote": "为印刷前的价格，之后为 {full}。邮费另计。",
+   "cta": "预订这本书",
+   "ctaNote": "今天无需付款。我们会写信告知送达日期和邮费，届时由你决定。",
+   "paidNote": "安全的银行卡支付。订单邮件会写明送达日期和取消方法。",
+   "sample": "阅读前 17 页（英文）",
+   "look": "翻开看看",
+   "lookNote": "新版的真实页面，2026 年 12 月，英文。点按页面可放大。",
+   "inside": "一天，八章",
+   "chapters": [
+    "折好，放手",
+    "向前坠落",
+    "慢慢落下",
+    "各种形状的翅膀",
+    "比空气还轻",
+    "真的更好吗？",
+    "空气的尽头",
+    "做你自己的"
+   ],
+   "caps": [
+    "一天，一次攀升",
+    "先折机头",
+    "每下降一米能飞多远？",
+    "实物的十分之一"
+   ],
+   "facts": [
+    [
+     "开本",
+     "A4，210 × 297 毫米，线圈装订，可平摊"
+    ],
+    [
+     "页数",
+     "96 页，全彩"
+    ],
+    [
+     "适合",
+     "约 8 至 12 岁的读者。更小的孩子请与大人一起折。"
+    ],
+    [
+     "语言",
+     "英文或西班牙文。目前没有中文印刷版。"
+    ],
+    [
+     "进度",
+     "样稿已完成，尚未印刷。发售前，我们会请家庭试用印刷样书。"
+    ]
+   ],
+   "free": "预订前可以先试试。我们的模型仍可在家和课堂免费打印。",
+   "freeLink": "免费打印一个模型",
+   "fleet": "The Paper Fleet 是另一本可撕下模型的书，将稍后推出，目前尚未发售。",
+   "band": "一本可以边读边折的图画书。96 页，英文或西班牙文。",
+   "about": "查看这本书",
+   "message": "我想以 {price} 加邮费预订 The Shape of Flight。\n版本（英文或西班牙文）：英文\n册数：1\n国家："
+  },
+  "de": {
+   "eyebrow": "Vorbestellung · erste gedruckte Ausgabe",
+   "sub": "Ein Blatt Papier, vom Küchentisch bis an den Rand des Weltraums",
+   "lede": "Vera und Teo falten mit ihrer Großmutter Inés einen Papierflieger. Dann folgen sie ihm einen Tag lang: ein Ahorn, ein Ballon, der Nachthimmel. Du faltest mit normalem Papier mit, änderst immer nur eine Sache und findest heraus, warum er geflogen ist.",
+   "priceNote": "vor dem Druck. Danach {full}. Zuzüglich Versand.",
+   "cta": "Buch vorbestellen",
+   "ctaNote": "Heute zahlst du nichts. Wir schreiben dir Liefertermin und Versandkosten, dann entscheidest du.",
+   "paidNote": "Sichere Kartenzahlung. In der Bestellmail stehen der Liefertermin und wie du stornierst.",
+   "sample": "Die ersten 17 Seiten lesen (Englisch)",
+   "look": "Blick ins Buch",
+   "lookNote": "Echte Seiten der neuen Ausgabe, Dezember 2026, auf Englisch. Zum Vergrößern antippen.",
+   "inside": "Ein Tag, acht Kapitel",
+   "chapters": [
+    "Falten und loslassen",
+    "Nach vorn fallen",
+    "Langsam hinunter",
+    "Flügel in jeder Form",
+    "Leichter als Luft",
+    "Fliegt er wirklich besser?",
+    "Wo die Luft aufhört",
+    "Erfinde deinen eigenen"
+   ],
+   "caps": [
+    "Ein Tag, ein Aufstieg",
+    "Zuerst die Nase",
+    "Wie weit pro Meter Höhe?",
+    "Ein Zehntel der echten Größe"
+   ],
+   "facts": [
+    [
+     "Format",
+     "A4, 210 × 297 mm, mit Spiralbindung, damit es flach liegt"
+    ],
+    [
+     "Seiten",
+     "96, durchgehend farbig"
+    ],
+    [
+     "Für",
+     "Leserinnen und Leser von etwa 8 bis 12 Jahren. Jüngere falten mit Erwachsenen."
+    ],
+    [
+     "Sprache",
+     "Englisch oder Spanisch. Eine deutsche Druckausgabe gibt es noch nicht."
+    ],
+    [
+     "Stand",
+     "Als Probe fertig. Noch nicht gedruckt. Vor dem Verkauf testen wir ein gedrucktes Exemplar mit Familien."
+    ]
+   ],
+   "free": "Probier es vorher aus. Unsere Modelle bleiben für zu Hause und den Unterricht kostenlos.",
+   "freeLink": "Modell kostenlos drucken",
+   "fleet": "The Paper Fleet, ein eigenes Buch mit Modellen zum Heraustrennen, kommt später. Es ist noch nicht erhältlich.",
+   "band": "Ein Bilderbuch zum Mitfalten. 96 Seiten, auf Englisch oder Spanisch.",
+   "about": "Zum Buch",
+   "message": "Ich möchte The Shape of Flight für {price} zuzüglich Versand vorbestellen.\nAusgabe (Englisch oder Spanisch): Englisch\nExemplare: 1\nLand: "
+  },
+  "fr": {
+   "eyebrow": "Précommande · première édition imprimée",
+   "sub": "Une feuille de papier, de la table de la cuisine au bord de l’espace",
+   "lede": "Vera et Teo plient un avion en papier avec leur grand-mère Inés. Puis ils le suivent toute une journée : un érable, une montgolfière, le ciel de nuit. Vous pliez avec eux sur du papier ordinaire, vous changez une seule chose à la fois et vous découvrez pourquoi il a volé.",
+   "priceNote": "avant l’impression. Ensuite {full}. Frais de port en plus.",
+   "cta": "Précommander le livre",
+   "ctaNote": "Rien à payer aujourd’hui. Nous vous écrirons avec la date de livraison et les frais de port, et vous déciderez alors.",
+   "paidNote": "Paiement sécurisé par carte. L’e-mail de commande indique la date de livraison et comment annuler.",
+   "sample": "Lire les 17 premières pages (en anglais)",
+   "look": "Feuilleter",
+   "lookNote": "De vraies pages de la nouvelle édition, décembre 2026, en anglais. Touchez une page pour l’agrandir.",
+   "inside": "Une journée, huit chapitres",
+   "chapters": [
+    "Plie et lâche",
+    "Tomber vers l’avant",
+    "Descendre lentement",
+    "Des ailes de toutes les formes",
+    "Plus léger que l’air",
+    "Vole-t-il vraiment mieux ?",
+    "Là où l’air s’arrête",
+    "Invente le tien"
+   ],
+   "caps": [
+    "Une journée, une montée",
+    "D’abord, le nez",
+    "Jusqu’où pour un mètre de descente ?",
+    "Un dixième de la taille réelle"
+   ],
+   "facts": [
+    [
+     "Format",
+     "A4, 210 × 297 mm, à spirale pour rester bien à plat"
+    ],
+    [
+     "Pages",
+     "96, tout en couleurs"
+    ],
+    [
+     "Pour",
+     "Les lecteurs d’environ 8 à 12 ans. Les plus jeunes plient avec un adulte."
+    ],
+    [
+     "Langue",
+     "Anglais ou espagnol. Il n’y a pas encore d’édition imprimée en français."
+    ],
+    [
+     "État",
+     "Terminé sous forme d’épreuve. Pas encore imprimé. Nous testerons un exemplaire avec des familles avant la vente."
+    ]
+   ],
+   "free": "Essayez avant de commander. Nos modèles restent gratuits à imprimer à la maison et en classe.",
+   "freeLink": "Imprimer un modèle gratuit",
+   "fleet": "The Paper Fleet, un livre séparé de modèles à détacher, viendra plus tard. Il n’est pas encore en vente.",
+   "band": "Un livre illustré à plier en lisant. 96 pages, en anglais ou en espagnol.",
+   "about": "Voir le livre",
+   "message": "Je souhaite précommander The Shape of Flight à {price} plus frais de port.\nÉdition (anglais ou espagnol) : anglais\nExemplaires : 1\nPays : "
+  },
+  "it": {
+   "eyebrow": "Prevendita · prima edizione stampata",
+   "sub": "Un foglio di carta, dal tavolo della cucina al bordo dello spazio",
+   "lede": "Vera e Teo piegano un aereo di carta con la nonna Inés. Poi lo seguono per un giorno intero: un acero, una mongolfiera, il cielo di notte. Tu pieghi con loro su carta comune, cambi una cosa alla volta e scopri perché ha volato.",
+   "priceNote": "prima della stampa. Dopo, {full}. Spedizione esclusa.",
+   "cta": "Prenota in prevendita",
+   "ctaNote": "Oggi non paghi nulla. Ti scriveremo con la data di consegna e le spese di spedizione, e allora deciderai.",
+   "paidNote": "Pagamento sicuro con carta. L’e-mail dell’ordine indica la data di consegna e come annullare.",
+   "sample": "Leggi le prime 17 pagine (in inglese)",
+   "look": "Sfoglia il libro",
+   "lookNote": "Pagine vere della nuova edizione, dicembre 2026, in inglese. Tocca una pagina per ingrandirla.",
+   "inside": "Un giorno, otto capitoli",
+   "chapters": [
+    "Piega e lascia andare",
+    "Cadere in avanti",
+    "Scendere piano",
+    "Ali di ogni forma",
+    "Più leggero dell’aria",
+    "Vola davvero meglio?",
+    "Dove finisce l’aria",
+    "Inventa il tuo"
+   ],
+   "caps": [
+    "Un giorno, una salita",
+    "Prima il muso",
+    "Quanto lontano per ogni metro di discesa?",
+    "Un decimo della grandezza reale"
+   ],
+   "facts": [
+    [
+     "Formato",
+     "A4, 210 × 297 mm, con spirale perché resti aperto"
+    ],
+    [
+     "Pagine",
+     "96, a colori"
+    ],
+    [
+     "Per",
+     "Lettori da circa 8 a 12 anni. I più piccoli piegano con un adulto."
+    ],
+    [
+     "Lingua",
+     "Inglese o spagnolo. Non c’è ancora un’edizione stampata in italiano."
+    ],
+    [
+     "Stato",
+     "Finito come bozza. Non ancora stampato. Proveremo una copia con le famiglie prima della vendita."
+    ]
+   ],
+   "free": "Prova prima di prenotare. I nostri modelli restano gratuiti da stampare a casa e in classe.",
+   "freeLink": "Stampa un modello gratis",
+   "fleet": "The Paper Fleet, un libro a parte con modelli da staccare, arriverà più avanti. Non è ancora in vendita.",
+   "band": "Un libro illustrato da piegare mentre leggi. 96 pagine, in inglese o spagnolo.",
+   "about": "Vedi il libro",
+   "message": "Vorrei prenotare The Shape of Flight a {price} più spedizione.\nEdizione (inglese o spagnolo): inglese\nCopie: 1\nPaese: "
+  },
+  "ja": {
+   "eyebrow": "予約受付 · 初の印刷版",
+   "sub": "一枚の紙で、台所のテーブルから宇宙のふちまで",
+   "lede": "ベラとテオは、おばあさんのイネスと紙飛行機を折ります。そして一日じゅう、そのあとを追います。カエデの木、気球、夜空。読者も普通の紙で一緒に折り、一度に一つだけ変えて、なぜ飛んだのかを見つけます。",
+   "priceNote": "は印刷前の価格です。印刷後は {full}。送料は別です。",
+   "cta": "本を予約する",
+   "ctaNote": "今日のお支払いはありません。お届け日と送料をご連絡しますので、そのあとでお決めください。",
+   "paidNote": "安全なカード決済です。注文メールにお届け日とキャンセル方法を記載します。",
+   "sample": "最初の17ページを読む（英語）",
+   "look": "中を見る",
+   "lookNote": "2026年12月、新版の実際のページです（英語）。タップすると拡大します。",
+   "inside": "一日、八つの章",
+   "chapters": [
+    "折って、放す",
+    "前へ落ちる",
+    "ゆっくり降りる",
+    "いろいろな形の翼",
+    "空気より軽い",
+    "本当によくなった？",
+    "空気がなくなるところ",
+    "自分の一機を作る"
+   ],
+   "caps": [
+    "一日で、空の上へ",
+    "まずは機首",
+    "1メートル下がる間に、どこまで？",
+    "実物の十分の一"
+   ],
+   "facts": [
+    [
+     "判型",
+     "A4、210 × 297 mm。平らに開くリング製本"
+    ],
+    [
+     "ページ数",
+     "96ページ、フルカラー"
+    ],
+    [
+     "対象",
+     "8～12歳くらい。小さなお子さまは大人と一緒に折ります。"
+    ],
+    [
+     "言語",
+     "英語またはスペイン語。日本語の印刷版はまだありません。"
+    ],
+    [
+     "状況",
+     "校正版が完成。まだ印刷していません。発売前に、印刷した本を家族に試してもらいます。"
+    ]
+   ],
+   "free": "予約の前にお試しください。モデルはこれからも、家庭や授業で無料で印刷できます。",
+   "freeLink": "モデルを無料で印刷する",
+   "fleet": "切り離して使うモデル集 The Paper Fleet は、後日の予定です。まだ販売していません。",
+   "band": "読みながら折れる絵本。96ページ、英語またはスペイン語。",
+   "about": "本を見る",
+   "message": "The Shape of Flight を {price}（送料別）で予約します。\n版（英語またはスペイン語）：英語\n冊数：1\n国："
+  },
+  "tr": {
+   "eyebrow": "Ön sipariş · ilk basılı baskı",
+   "sub": "Tek bir kâğıt, mutfak masasından uzayın kıyısına",
+   "lede": "Vera ve Teo, büyükanneleri Inés ile bir kâğıt uçak katlar. Sonra bütün gün onu izlerler: bir akçaağaç, bir balon, gece göğü. Siz de sıradan kâğıtla birlikte katlar, her seferinde tek bir şeyi değiştirir ve neden uçtuğunu bulursunuz.",
+   "priceNote": "baskıdan önceki fiyattır. Sonra {full}. Kargo ayrıdır.",
+   "cta": "Kitabı ön sipariş ver",
+   "ctaNote": "Bugün ödeme yapmazsınız. Teslim tarihini ve kargo ücretini yazarız, o zaman karar verirsiniz.",
+   "paidNote": "Güvenli kart ödemesi. Sipariş e-postasında teslim tarihi ve iptal yolu yazar.",
+   "sample": "İlk 17 sayfayı okuyun (İngilizce)",
+   "look": "İçine bakın",
+   "lookNote": "Yeni baskının gerçek sayfaları, Aralık 2026, İngilizce. Büyütmek için sayfaya dokunun.",
+   "inside": "Bir gün, sekiz bölüm",
+   "chapters": [
+    "Katla ve bırak",
+    "Öne doğru düşmek",
+    "Yavaşça inmek",
+    "Her biçimde kanat",
+    "Havadan hafif",
+    "Gerçekten daha mı iyi?",
+    "Havanın bittiği yer",
+    "Kendininkini yap"
+   ],
+   "caps": [
+    "Bir gün, bir yükseliş",
+    "Önce burun",
+    "Bir metre alçalırken ne kadar uzağa?",
+    "Gerçek boyutun onda biri"
+   ],
+   "facts": [
+    [
+     "Biçim",
+     "A4, 210 × 297 mm, düz açılması için spiralli"
+    ],
+    [
+     "Sayfa",
+     "96, tam renkli"
+    ],
+    [
+     "Kimler için",
+     "Yaklaşık 8–12 yaş okurlar. Küçükler bir yetişkinle katlar."
+    ],
+    [
+     "Dil",
+     "İngilizce veya İspanyolca. Henüz Türkçe basılı sürüm yok."
+    ],
+    [
+     "Durum",
+     "Prova olarak hazır. Henüz basılmadı. Satıştan önce basılı bir kopyayı ailelerle deneyeceğiz."
+    ]
+   ],
+   "free": "Sipariş vermeden önce deneyin. Modellerimiz evde ve sınıfta ücretsiz basılabilir.",
+   "freeLink": "Ücretsiz bir model bas",
+   "fleet": "Koparılabilir modellerden oluşan ayrı kitap The Paper Fleet daha sonra gelecek. Henüz satışta değil.",
+   "band": "Okurken katlanan resimli bir kitap. 96 sayfa, İngilizce veya İspanyolca.",
+   "about": "Kitabı gör",
+   "message": "The Shape of Flight kitabını {price} artı kargo ile ön sipariş vermek istiyorum.\nBaskı (İngilizce veya İspanyolca): İngilizce\nAdet: 1\nÜlke: "
+  }
+ }
+}
